@@ -5434,6 +5434,14 @@
       ],
       "channels": [
         {
+          "label": "스타벅스 코리아 (앱·온라인 스토어)",
+          "url": "https://www.starbucks.co.kr/"
+        },
+        {
+          "label": "스타벅스×헬로키티 공식 안내 (신세계 뉴스룸)",
+          "url": "https://www.shinsegaegroupnewsroom.com/starbucks-x-hello-kitty-christmas-promotion/"
+        },
+        {
           "label": "오픈런 현장 (한국경제 12.08)",
           "url": "https://www.hankyung.com/article/2026120873671"
         },
@@ -5453,6 +5461,9 @@
           "label": "1·2차 MD 5만 원대 리셀 (헤럴드경제 12.05)",
           "url": "https://biz.heraldcorp.com/article/10960021"
         }
+      ],
+      "related_items": [
+        "sb-dante-tumbler"
       ],
       "stock_guide": {
         "app": "스타벅스 앱",
