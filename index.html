@@ -174,6 +174,87 @@
   .btn.ask-btn:hover{background:#16151A;border-color:#16151A;color:#fff}
   .btn.sm{padding:8px 11px;font-size:12px;font-weight:600;border-radius:8px}
 
+  /* ---------- 가이드 3편 (2026-12-12) ---------- */
+  .guide-sec{margin:14px 0 26px}
+  .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+  @media (max-width:980px){.guide-grid{grid-template-columns:1fr}}
+  .gcard{display:flex;flex-direction:column;text-align:left;width:100%;padding:19px 19px 16px;
+    border:1px solid var(--line);border-radius:var(--radius);background:#fff;cursor:pointer;
+    transition:border-color .15s,box-shadow .18s}
+  .gcard:hover{border-color:#FFB3CC;box-shadow:0 12px 26px rgba(230,0,76,.07)}
+  .gcard:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+  .gcard .gtop{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .gcard .gnum{font-size:11px;font-weight:900;letter-spacing:.07em;color:var(--rose);font-variant-numeric:tabular-nums}
+  .gcard .gkick{font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:#C81450;
+    background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);border:1px solid #F7C6D7;border-radius:6px;padding:3px 7px}
+  .gcard h3{margin:0 0 8px;font-size:16px;line-height:1.36;font-weight:900;letter-spacing:-.035em;color:var(--ink)}
+  .gcard .gsub{margin:0;font-size:12px;line-height:1.62;color:var(--sub)}
+  .gcard .gfoot{margin-top:14px;padding-top:12px;border-top:1px solid #F5F5F7;display:flex;align-items:center;gap:10px}
+  .gcard .gline{min-width:0;flex:1;font-size:11.5px;font-weight:700;color:var(--ink-2);letter-spacing:-.01em;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .gcard .gopen{flex:none;display:inline-flex;align-items:center;gap:3px;font-size:11.5px;font-weight:800;color:var(--rose)}
+  .gcard .gopen .ar{transition:transform .16s}
+  .gcard:hover .gopen .ar{transform:translateX(3px)}
+
+  /* 가이드 본문 (읽기 모달) */
+  .gintro{margin:0 0 12px;font-size:12.5px;color:var(--sub);line-height:1.7}
+  .gsec{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+  .gsec:first-child{margin-top:0;padding-top:0;border-top:0}
+  .gsec-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+  .gsec-h h3{margin:0;font-size:15px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  .gsec-h .m{font-size:11.5px;font-weight:600;color:var(--muted)}
+  .gtbl{margin:6px 0 4px;border-top:1px solid var(--line-2)}
+  .grow{display:flex;align-items:center;gap:12px;width:100%;padding:11px 2px;text-align:left;
+    border-bottom:1px solid var(--line);transition:background .13s}
+  .grow:hover{background:#FFFAFB}
+  .grow-l{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
+  .grow .gnm{font-size:13px;font-weight:700;line-height:1.42;letter-spacing:-.025em;color:var(--ink)}
+  .grow .gmeta2{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:11px;color:var(--muted);line-height:1.45}
+  .grow .gflag{border:1px solid var(--line-2);background:var(--soft);border-radius:5px;padding:1px 5px;font-size:10px;font-weight:700;color:var(--muted)}
+  .grow .gpr{flex:none;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--rose);
+    text-align:right;font-variant-numeric:tabular-nums}
+  .grow .gar{flex:none;font-size:12px;color:#D8D7DE}
+  .gsteps{list-style:none;counter-reset:gs;margin:14px 0 0;padding:0;display:grid;gap:9px}
+  .gsteps li{position:relative;padding-left:24px;font-size:12.5px;line-height:1.68;color:var(--sub)}
+  .gsteps li::before{counter-increment:gs;content:counter(gs);position:absolute;left:0;top:1px;
+    width:17px;height:17px;border-radius:50%;display:grid;place-items:center;line-height:1;
+    background:var(--rose-soft);border:1px solid var(--rose-line);color:var(--rose);font-size:10.5px;font-weight:900}
+  .gsteps li b{color:var(--ink-2);font-weight:700}
+  .gcallout{margin:14px 0 0;background:var(--butter);border-radius:9px;padding:11px 13px;
+    font-size:12px;line-height:1.68;color:var(--butter-ink)}
+  .gcallout b{color:#6E520E;font-weight:800}
+  .gnote{margin:14px 0 0;font-size:11px;line-height:1.7;color:var(--muted)}
+  .gcheck{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}
+  .gcheck button{display:flex;align-items:flex-start;gap:9px;width:100%;padding:10px 12px;text-align:left;
+    border:1px solid var(--line);border-radius:9px;background:#fff;font-size:12.5px;line-height:1.55;color:var(--ink-2);
+    transition:border-color .13s,background .13s}
+  .gcheck button:hover{border-color:#FFB3CC}
+  .gcheck .bx{flex:none;width:16px;height:16px;margin-top:1px;border-radius:5px;border:1px solid var(--line-2);
+    background:#fff;display:grid;place-items:center;font-size:10px;line-height:1;color:transparent}
+  .gcheck .tx{min-width:0}
+  .gcheck button[aria-pressed="true"]{background:#FFFAFB;border-color:var(--rose-line)}
+  .gcheck button[aria-pressed="true"] .bx{background:var(--rose);border-color:var(--rose);color:#fff}
+  .gcheck button[aria-pressed="true"] .tx{color:var(--muted);text-decoration:line-through;text-decoration-color:#FFC2D4}
+  .gactions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+  @media (max-width:640px){
+    .guide-sec{margin:12px 0 18px}
+    .guide-sec .sec-head{gap:6px;margin-bottom:2px}
+    .guide-sec .sec-head h2{font-size:17px}
+    .guide-sec .sec-head p{font-size:11px;line-height:1.5}
+    .guide-grid{gap:9px;margin-top:12px}
+    .gcard{padding:14px 15px 13px;border-radius:12px}
+    .gcard .gtop{margin-bottom:9px}
+    .gcard h3{font-size:14.5px;margin-bottom:6px}
+    .gcard .gsub{font-size:11.5px;line-height:1.55}
+    .gcard .gfoot{margin-top:11px;padding-top:10px}
+    .grow{gap:9px;padding:10px 1px}
+    .grow .gnm{font-size:12.5px}
+    .grow .gpr{font-size:12px}
+    .gsec{margin-top:22px;padding-top:20px}
+    .gintro{font-size:12px}
+    .gsteps li{font-size:12px}
+  }
+
   footer.site{border-top:1px solid var(--line);background:var(--cream)}
   .foot{max-width:var(--max);margin:0 auto;padding:36px 24px 46px;display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:30px;font-size:12.5px;color:var(--sub)}
   @media (max-width:760px){.foot{grid-template-columns:1fr;gap:22px}}
@@ -325,7 +406,7 @@
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
   .mthumb svg{width:74%;height:auto;color:var(--rose)}
-  #calendar,#grid,#stores{scroll-margin-top:86px}
+  #calendar,#grid,#stores,#guide{scroll-margin-top:86px}
 
   /* ---------- 모바일: 첫 화면 몰입 · 헤더 1줄 · 2열 그리드 ---------- */
   @media (max-width:640px){
@@ -335,7 +416,7 @@
     .logo b{font-size:15px}
     .logo small{display:none}
     main{padding:0 16px 52px}
-    #calendar,#grid,#stores{scroll-margin-top:60px}
+    #calendar,#grid,#stores,#guide{scroll-margin-top:60px}
 
     nav.top{gap:11px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;min-width:0;padding:6px 0}
     nav.top::-webkit-scrollbar{display:none}
@@ -506,6 +587,7 @@
     <nav class="top" aria-label="주요 메뉴">
       <a href="#grid" class="active" aria-current="page"><span class="lbl-full">신상 목록</span><span class="lbl-sm">상품</span></a>
       <a href="#calendar"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
+      <a href="#guide"><span class="lbl-full">가이드</span><span class="lbl-sm">가이드</span></a>
       <a href="#stores">판매처</a>
       <a href="#" id="navInsta" target="_blank" rel="noopener"><span class="lbl-full">인스타그램</span><span class="lbl-sm">인스타</span></a>
       <a href="#" class="ask" id="btnContactTop"><span class="lbl-full">광고·제휴 문의</span><span class="lbl-sm">문의</span></a>
@@ -525,6 +607,34 @@
         <input id="q" type="search" placeholder="상품명·판매처·태그로 검색 (예: 키링, 세븐일레븐)" autocomplete="off" aria-label="신상 검색">
         <button class="search-clear" id="clearQ" aria-label="검색어 지우기">×</button>
       </label>
+    </div>
+  </section>
+
+  <!-- 가이드 3편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
+  <section class="guide-sec" id="guide" aria-label="가이드">
+    <div class="sec-head">
+      <h2>가이드</h2>
+      <p>인스타에서 이어 읽는 실전 정리 3편 · 카드를 누르면 전체가 열립니다</p>
+    </div>
+    <div class="guide-grid">
+      <article class="gcard" role="button" tabindex="0" data-guide="verish" aria-label="가이드 1편 베리시 X 헬로키티 전 품목 비교표 열기">
+        <span class="gtop"><span class="gnum">01</span><span class="gkick">전 품목 비교표</span></span>
+        <h3>베리시 X 헬로키티<br>전 품목 비교표</h3>
+        <p class="gsub">인스타 카드에 담지 못한 브라렛·슬립·파자마·타월 로브까지, 정가를 한 번에. 줄을 누르면 상세로</p>
+        <span class="gfoot"><span class="gline" id="gLine1">베리시 언더웨어 전 라인업 · 12.12 확인</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="stock" aria-label="가이드 2편 품절템 실전 공략 열기">
+        <span class="gtop"><span class="gnum">02</span><span class="gkick">품절템 공략</span></span>
+        <h3>세븐일레븐·다이소·스벅<br>품절템 실전 공략</h3>
+        <p class="gsub">앱 재고찾기 3단계, 다이소 품번, 시작 10분 만에 완판된 컵의 리셀 시세까지</p>
+        <span class="gfoot"><span class="gline" id="gLine2">세븐일레븐 4종 · 다이소 4종</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="popup" aria-label="가이드 3편 연말 키티 팝업 2곳 방문 체크리스트 열기">
+        <span class="gtop"><span class="gnum">03</span><span class="gkick">팝업 체크리스트</span></span>
+        <h3>성수·용산 키티 팝업<br>방문 체크리스트</h3>
+        <p class="gsub">성수 베리시 팝업과 용산 물음표 상점, 헛걸음 줄이는 준비물만 모았습니다</p>
+        <span class="gfoot"><span class="gline" id="gLine3">성수 베리시 · 용산 물음표 상점</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
     </div>
   </section>
 
@@ -584,6 +694,7 @@
       <ul>
         <li><a href="#calendar">신상 캘린더</a></li>
         <li><a href="#grid">신상 목록·가격표</a></li>
+        <li><a href="#guide">가이드 3편</a></li>
         <li><a href="#stores">판매처 안내</a></li>
         <li><a href="#" id="btnContactFoot">광고·제휴·공구 문의</a></li>
         <li><a href="#" id="footInsta" target="_blank" rel="noopener">인스타그램 @todaykitty.kr</a></li>
@@ -710,6 +821,23 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 가이드 읽기 모달 (3편 공용) -->
+<div class="modal-wrap" id="gWrap" hidden>
+  <div class="modal-bg" data-gclose="1"></div>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="gTitle">
+    <div class="modal-head">
+      <div class="mthumb" aria-hidden="true"><svg viewBox="0 0 64 44" fill="none" aria-hidden="true"><g fill="currentColor"><ellipse cx="17.5" cy="21" rx="13.5" ry="9" transform="rotate(-16 17.5 21)"/><ellipse cx="46.5" cy="21" rx="13.5" ry="9" transform="rotate(16 46.5 21)"/><rect x="27.6" y="17" width="8.8" height="8" rx="2.6"/></g></svg></div>
+      <div style="min-width:0">
+        <div class="modal-meta" id="gMeta"></div>
+        <h2 id="gTitle">가이드</h2>
+        <p class="sub" id="gSub"></p>
+      </div>
+      <button class="modal-close" id="gClose" aria-label="닫기">×</button>
+    </div>
+    <div class="modal-body" id="gBody"></div>
+  </div>
+</div>
 
 <script src="affiliate-config.js?v=2026121214"></script>
 <script src="kitty-track.js?v=20261212links"></script>
@@ -2052,6 +2180,326 @@
     if (window.trackClick) window.trackClick({ vendor: "instagram", vendorLabel: "인스타그램", kind: "inquiry", page: "index.html" });
   });
 
+  /* ================= 가이드 3편 (2026-12-12) =================
+     가이드 본문은 모두 data.json 값으로 그립니다. 가격·일정·재고 팁을
+     페이지에 복사해 두지 않아 데이터와 어긋나지 않습니다. */
+  var gWrap = document.getElementById("gWrap");
+  var gEl = {
+    title: document.getElementById("gTitle"), sub: document.getElementById("gSub"),
+    meta: document.getElementById("gMeta"), body: document.getElementById("gBody"),
+    close: document.getElementById("gClose")
+  };
+  var GUIDE_TITLE = {
+    verish: "베리시 X 헬로키티 전 품목 비교",
+    stock: "품절템 실전 공략",
+    popup: "연말 키티 팝업 2곳 체크리스트"
+  };
+  var GUIDE_SUB = {
+    verish: "정가 낮은 순 · 2026.12.12 확인",
+    stock: "세븐일레븐 · 다이소 · 스타벅스",
+    popup: "성수 베리시 · 용산 물음표 상점"
+  };
+  var GUIDE_KICK = { verish: ["01", "품목 비교표"], stock: ["02", "품절템 공략"], popup: ["03", "팝업 체크리스트"] };
+  var VG_CAT = {
+    "verish-hk-bralette": "언더웨어", "verish-hk-pushup-bra": "언더웨어",
+    "verish-hk-charm-bralette-set": "세트", "verish-hk-boyshort": "언더웨어",
+    "verish-hk-brief": "언더웨어", "verish-hk-slip": "슬립",
+    "verish-hk-loungewear-set": "라운지웨어", "verish-hk-cardigan-set": "파자마",
+    "verish-hk-pajama-set": "파자마", "verish-hk-bratop-set": "파자마",
+    "verish-hk-bratop": "브라탑", "verish-hk-shorts-set": "파자마",
+    "verish-hk-towel-robe": "로브", "verish-hk-pouch": "소품", "verish-hk-gift": "사은품"
+  };
+  /* 팝업 방문 체크리스트 — 모두 data.json 의 specs · stock_guide 값 */
+  var GCHECK = {
+    "popup-verish-hello-kitty": [
+      "성수역 4번 출구에서 도보 5분 · 연무장길 36 서연무장 1·2층",
+      "11:00 오픈, 예약 없이 현장 입장 (매일 11:00~22:00)",
+      "KREAM에서 품절된 파우치·파자마·타월 로브는 매장 재고 먼저 확인",
+      "6만 원 이상이면 프리미엄 패키징 + 럭키 운세 카드 (당일 영수증)"
+    ],
+    "popup-sanrio-question-shop": [
+      "주말·공휴일 방문이면 네이버 사전예약 먼저 (1인 최대 2명)",
+      "평일은 현장 웨이팅 · 접수는 매일 09:30부터 (10:30 이전 테이스트파크 6F 통로)",
+      "호출 후 10분 내 입장, 현금 없는 매장",
+      "크리스마스 한정 굿즈·스티커 19종 픽앤믹스 · 럭키백 59,000원",
+      "일일 선착순 1,000명 크리스마스 머리띠"
+    ]
+  };
+  var CHK_KEY = "kitty_guide_checks";
+  var checks = {};
+  try { checks = JSON.parse(localStorage.getItem(CHK_KEY) || "{}") || {}; } catch (e) { checks = {}; }
+  var gCurrent = "";
+
+  function gTrack(name, params) {
+    if (typeof window.gtag !== "function") return;
+    try { window.gtag("event", name, params || {}); } catch (e) {}
+  }
+  function gSaveChecks() { try { localStorage.setItem(CHK_KEY, JSON.stringify(checks)); } catch (e) {} }
+  function gItem(id) { return (state.byId && state.byId[id]) || null; }
+  function gShort(it) { return String((it && it.title) || "").replace(/^베리시 X 헬로키티\s*/, ""); }
+  function gWon(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + "원"; }
+  function gPriceNum(it) {
+    if (!it) return 0;
+    if (it.id === "verish-hk-gift") return 1e9;
+    var n = String(it.price || "").replace(/[^0-9]/g, "");
+    return n ? parseInt(n, 10) : 0;
+  }
+  /* 색상·옵션 이름만 뽑아 낸다 (예: 트라이앵글 브라렛 핑크/그레이 → 핑크 · 그레이) */
+  function gVariants(it) {
+    var pt = (it && it.price_table) || [];
+    if (pt.length < 2) return "";
+    var names = pt.map(function (p) { return String(p.name || ""); });
+    var pre = names[0];
+    names.forEach(function (n) {
+      var i = 0;
+      while (i < pre.length && i < n.length && pre.charAt(i) === n.charAt(i)) i++;
+      pre = pre.slice(0, i);
+    });
+    var tails = names.map(function (n) { return n.slice(pre.length).trim(); });
+    var short = tails.every(function (t) { return t.length > 0 && t.length <= 9; });
+    if (!short) return "옵션 " + names.length + "개";
+    return tails.join(" · ");
+  }
+  function gRow(it, label, meta) {
+    if (!it) return "";
+    var bits = [];
+    if (meta) bits.push(meta);
+    var v = gVariants(it);
+    if (v) bits.push(v);
+    var flag = it.badge === "일시품절" ? '<span class="gflag">일시품절</span>' : "";
+    return '<button type="button" class="grow" data-gitem="' + esc(it.id) + '">' +
+      '<span class="grow-l"><span class="gnm">' + esc(label || gShort(it)) + "</span>" +
+      '<span class="gmeta2">' + (bits.length ? "<span>" + esc(bits.join(" · ")) + "</span>" : "") + flag + "</span></span>" +
+      '<span class="gpr">' + esc(it.price || "가격 미확인") + "</span>" +
+      '<span class="gar" aria-hidden="true">›</span></button>';
+  }
+  function gSpecs(it, skip) {
+    var rows = ((it && it.specs) || []).filter(function (r) { return !skip || skip.indexOf(r[0]) === -1; });
+    if (!rows.length) return "";
+    return '<table class="specs"><tbody>' + rows.map(function (r) {
+      return "<tr><th>" + esc(r[0]) + "</th><td>" + esc(r[1]) + "</td></tr>";
+    }).join("") + "</tbody></table>";
+  }
+  function gLinks(it, kind) {
+    var ch = (it && it.channels) || [];
+    if (!ch.length) return "";
+    return '<div class="buy-chips">' + ch.map(function (c) {
+      return '<a class="buy-chip" href="' + esc(c.url) + '" target="_blank" rel="noopener" data-track="1"' +
+        ' data-kind="' + esc(kind || "channel") + '" data-item="' + esc(it.id) + '"' +
+        ' data-item-title="' + esc(it.title) + '" data-link-kind="channel_direct">' + esc(c.label) + "</a>";
+    }).join("") + "</div>";
+  }
+  function gOpenBtn(id, label) {
+    return '<div class="gactions"><button type="button" class="btn" data-gitem="' + esc(id) + '">' + esc(label) + "</button></div>";
+  }
+
+  /* ① 베리시 X 헬로키티 전 품목 */
+  function gBodyVerish() {
+    var list = items().filter(function (it) { return /^verish-hk-/.test(it.id) && it.id !== "verish-hk-gift"; });
+    list.sort(function (a, b) { return gPriceNum(a) - gPriceNum(b); });
+    var opt = list.reduce(function (n, it) { return n + Math.max(1, ((it.price_table) || []).length); }, 0);
+    var gift = gItem("verish-hk-gift");
+    var popup = gItem("popup-verish-hello-kitty");
+    var h = '<p class="gintro">베리시 X 헬로키티 콜라보 정가 비교입니다. 품목 <b>' + list.length +
+      "개</b> · 색상까지 세면 <b>" + opt + "개 옵션</b>. 정가 낮은 순으로 놓았고, 줄을 누르면 그 상품의 가격표·판매처가 바로 열립니다.</p>";
+    h += '<div class="gtbl">' + list.map(function (it) { return gRow(it, gShort(it), VG_CAT[it.id] || it.category); }).join("") +
+      (gift ? gRow(gift, "6만 원 이상 구매 사은품", "사은품") : "") + "</div>";
+    if (popup && popup.stock_guide && popup.stock_guide.tip) {
+      h += '<p class="gcallout">' + esc(popup.stock_guide.tip) + "</p>";
+    }
+    h += '<p class="gnote">가격은 KREAM 정가 기준입니다. 11.27~12.01 선발매 기간에는 전 품목 10% 할인이 적용됐고, 지금은 정가입니다. (2026.12.12 확인)</p>';
+    if (popup) {
+      h += '<p class="sec-title sp">판매처 · 원문</p>' + gLinks(popup, "source") + gOpenBtn(popup.id, "성수 팝업 상세 열기");
+    }
+    return h;
+  }
+
+  /* ② 품절템 실전 공략 */
+  function gBodyStock() {
+    var sv = ["seven-wreath-set", "seven-tree-cushion", "seven-keyring-set", "seven-diary"];
+    var ds = ["daiso-pocket-keyholder", "daiso-kitty-clear-pouch", "daiso-kitty-face-pouch", "daiso-kitty-heart-round-pouch"];
+    var diary = gItem("seven-diary");
+    var sb = gItem("fandom-starbucks-openrun-guide");
+    var h = "";
+
+    h += '<div class="gsec"><div class="gsec-h"><h3>세븐일레븐</h3><span class="m">크리스마스 4종 · 재고 확인 3단계</span></div>';
+    h += '<div class="gtbl">' + sv.map(function (id) {
+      var it = gItem(id);
+      return it ? gRow(it, gShort(it), it.date_label || "") : "";
+    }).join("") + "</div>";
+    h += '<ol class="gsteps">' +
+      "<li>세븐일레븐 앱 → 메뉴에서 <b>재고찾기</b> → 상품명 검색으로 주변 점포별 재고 확인</li>" +
+      "<li>앱 재고는 실제 입고가 반영되기까지 <b>최대 2일</b> 늦을 수 있음. 앱에 없어도 매장에 있는 경우가 있습니다</li>" +
+      "<li>방문 전 매장에 전화로 남은 수량 확인</li>" +
+      "</ol>";
+    var keyring = gItem("seven-keyring-set");
+    if (keyring && keyring.stock_guide && keyring.stock_guide.tip) {
+      h += '<p class="gcallout">' + esc(keyring.stock_guide.tip) + "</p>";
+    }
+    if (diary && diary.stock_guide && diary.stock_guide.tip) {
+      h += '<p class="gcallout"><b>다이어리 2차 2026.12.23</b> — ' + esc(diary.stock_guide.tip) + "</p>";
+    }
+    h += "</div>";
+
+    h += '<div class="gsec"><div class="gsec-h"><h3>다이소</h3><span class="m">1,000~3,000원대 4종 · 품번으로 찾기</span></div>';
+    h += '<div class="gtbl">' + ds.map(function (id) {
+      var it = gItem(id);
+      if (!it) return "";
+      var pn = "";
+      (it.specs || []).forEach(function (r) { if (r[0] === "품번") pn = String(r[1]); });
+      return gRow(it, gShort(it), pn ? "품번 " + pn.split(" ")[0] : "상시 판매");
+    }).join("") + "</div>";
+    h += '<ol class="gsteps">' +
+      "<li>다이소몰에서 <b>품번</b>으로 검색 → 가까운 매장에 재고 문의 (매장별 입고 상이)</li>" +
+      "<li>1,000~3,000원 상품이라 온라인 주문은 <b>배송비가 상품값보다 클 수</b> 있습니다. 매장 방문이 낫습니다</li>" +
+      "<li>포켓 키홀더는 색마다 품번이 다름 — 핑크 363033050 · 블랙 363033049 · 레드 363033048</li>" +
+      "</ol>";
+    h += "</div>";
+
+    if (sb) {
+      h += '<div class="gsec"><div class="gsec-h"><h3>스타벅스 리유저블컵</h3><span class="m">시작 10분 완판 · 증정 종료</span></div>';
+      h += '<p class="gintro">그란데로 주문하면 주던 헬로키티 리유저블컵. 1·2차 증정이 모두 끝나 지금은 중고 리셀 시세로만 볼 수 있습니다.</p>';
+      h += gSpecs(sb);
+      if (sb.stock_guide && sb.stock_guide.tip) h += '<p class="gcallout">' + esc(sb.stock_guide.tip) + "</p>";
+      h += '<p class="sec-title sp">리셀 시세 확인</p>' + gLinks(sb, "source") + gOpenBtn(sb.id, "오픈런 상세 열기");
+      h += "</div>";
+    }
+    return h;
+  }
+
+  /* ③ 팝업 2곳 방문 체크리스트 */
+  function gBodyPopup() {
+    var ids = ["popup-verish-hello-kitty", "popup-sanrio-question-shop"];
+    return ids.map(function (id) {
+      var it = gItem(id);
+      if (!it) return "";
+      var list = GCHECK[id] || [];
+      var h = '<div class="gsec"><div class="gsec-h"><h3>' + esc(it.title) + '</h3><span class="m">' + esc(it.date_label || '') + '</span></div>';
+      h += gSpecs(it);
+      if (list.length) {
+        h += '<p class="sec-title" style="margin-top:4px">방문 전 체크</p><ul class="gcheck">' + list.map(function (t, i) {
+          var k = id + ":" + i;
+          var on = !!checks[k];
+          return '<li><button type="button" data-gcheck="' + esc(k) + '" aria-pressed="' + (on ? "true" : "false") + '">' +
+            '<span class="bx" aria-hidden="true">✓</span><span class="tx">' + esc(t) + "</span></button></li>";
+        }).join("") + "</ul>";
+      }
+      if (it.stock_guide && it.stock_guide.tip) h += '<p class="gcallout">' + esc(it.stock_guide.tip) + "</p>";
+      h += '<p class="sec-title sp">원문 · 예약</p>' + gLinks(it, "source") + gOpenBtn(it.id, "팝업 상세 열기");
+      return h + "</div>";
+    }).join("");
+  }
+
+  function openGuide(key, force) {
+    if (!gWrap || !GUIDE_TITLE[key]) return;
+    var same = (gCurrent === key && gWrap.classList.contains("open"));
+    if (same && !force) return;
+    var body = key === "verish" ? gBodyVerish() : key === "stock" ? gBodyStock() : gBodyPopup();
+    if (!body) return;
+    var kick = GUIDE_KICK[key] || ["", ""];
+    gEl.title.textContent = GUIDE_TITLE[key];
+    gEl.sub.textContent = GUIDE_SUB[key] || "";
+    gEl.meta.innerHTML = '<span class="st">GUIDE ' + esc(kick[0]) + '</span><span class="dt">' + esc(kick[1]) + "</span>";
+    gEl.body.innerHTML = body;
+    gWrap.hidden = false;
+    gWrap.classList.add("open");
+    document.body.classList.add("modal-open");
+    var m = gWrap.querySelector(".modal");
+    if (m) m.scrollTop = 0;
+    if (gEl.close) gEl.close.focus({ preventScroll: true });
+    gCurrent = key;
+    if (!same) gTrack("kitty_guide_view", { guide_id: key, guide_title: GUIDE_TITLE[key], page: "index.html" });
+  }
+
+  function closeGuide() {
+    gCurrent = "";
+    if (!gWrap || !gWrap.classList.contains("open")) return;
+    gWrap.classList.remove("open");
+    gWrap.hidden = true;
+    if (!(el.wrap && el.wrap.classList.contains("open"))) document.body.classList.remove("modal-open");
+  }
+
+  function syncGuide(force) {
+    var h = "";
+    try { h = decodeURIComponent((location.hash || "").replace(/^#\/?/, "")); } catch (e) { h = ""; }
+    var m = /^guide-([a-z]+)$/.exec(h || "");
+    if (m && GUIDE_TITLE[m[1]]) { openGuide(m[1], force); return; }
+    closeGuide();
+  }
+
+  /* 인스타 DM·스토리의 ?guide=verish 같은 직행 링크 */
+  function guideFromQuery() {
+    var q = "";
+    try { q = new URLSearchParams(location.search || "").get("guide") || ""; } catch (e) { q = ""; }
+    if (!q) {
+      var m = /[?&]guide=([a-z]+)/.exec(location.search || "");
+      q = m ? m[1] : "";
+    }
+    return GUIDE_TITLE[q] ? q : "";
+  }
+
+  function renderGuideLines() {
+    var l1 = document.getElementById("gLine1");
+    var v = items().filter(function (it) { return /^verish-hk-/.test(it.id) && it.id !== "verish-hk-gift"; });
+    if (l1 && v.length) {
+      var ns = v.map(gPriceNum).filter(function (n) { return n > 0 && n < 1e9; });
+      if (ns.length) l1.textContent = gWon(Math.min.apply(null, ns)) + " ~ " + gWon(Math.max.apply(null, ns));
+    }
+    var l2 = document.getElementById("gLine2");
+    if (l2) {
+      var nSeven = ["seven-wreath-set", "seven-tree-cushion", "seven-keyring-set", "seven-diary"].filter(gItem).length;
+      var nDaiso = ["daiso-pocket-keyholder", "daiso-kitty-clear-pouch", "daiso-kitty-face-pouch", "daiso-kitty-heart-round-pouch"].filter(gItem).length;
+      l2.textContent = "세븐일레븐 " + nSeven + "종 · 다이소 " + nDaiso + "종 · 리셀 시세";
+    }
+    var l3 = document.getElementById("gLine3");
+    var p1 = gItem("popup-verish-hello-kitty"), p2 = gItem("popup-sanrio-question-shop");
+    if (l3 && p1 && p2) l3.textContent = (p1.date_label || "") + " · " + (p2.date_label || "");
+  }
+
+  if (gWrap) {
+    gWrap.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      if (t.getAttribute("data-gclose") === "1") { location.hash = ""; return; }
+      var chk = t.closest("[data-gcheck]");
+      if (chk) {
+        var ck = chk.getAttribute("data-gcheck");
+        checks[ck] = !checks[ck];
+        chk.setAttribute("aria-pressed", checks[ck] ? "true" : "false");
+        gSaveChecks();
+        gTrack("kitty_guide_check", { guide_id: gCurrent || "-", check_id: ck });
+        return;
+      }
+      var row = t.closest("[data-gitem]");
+      if (row) {
+        var gid = row.getAttribute("data-gitem");
+        gTrack("kitty_guide_item_click", { guide_id: gCurrent || "-", item_id: gid, page: "index.html" });
+        location.hash = gid;
+      }
+    });
+  }
+  if (gEl.close) gEl.close.addEventListener("click", function () { location.hash = ""; });
+
+  var gSec = document.getElementById("guide");
+  if (gSec) {
+    gSec.addEventListener("click", function (e) {
+      var card = e.target.closest ? e.target.closest("[data-guide]") : null;
+      if (card) location.hash = "guide-" + card.getAttribute("data-guide");
+    });
+    gSec.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      var card = e.target.closest ? e.target.closest("[data-guide]") : null;
+      if (!card) return;
+      e.preventDefault();
+      location.hash = "guide-" + card.getAttribute("data-guide");
+    });
+  }
+  window.addEventListener("hashchange", function () { syncGuide(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (gWrap && gWrap.classList.contains("open")) location.hash = "";
+  });
+
   /* ---------- 시작 ---------- */
   function boot(d) {
     state.data = (d && d.items) ? d : { items: [], categories: [], updated: "" };
@@ -2062,6 +2510,9 @@
     state.data.items.forEach(function (it) { state.byId[it.id] = it; });
     render();
     verifyPhotos();
+    renderGuideLines();
+    var gq = guideFromQuery();
+    if (gq) openGuide(gq, true); else syncGuide(true);
   }
 
   initConfig();
