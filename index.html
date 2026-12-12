@@ -1351,7 +1351,7 @@
       <div id="mStores" aria-label="구매처 바로가기"></div>
       <p class="disclosure-note" id="mDisclosure">이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트·29CM·에이블리·카카오 선물하기 등 제휴 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
 
-      <p class="sec-title sp">직통 링크</p>
+      <p class="sec-title sp" id="mChTitle">직통 링크</p>
       <div class="actions" id="mChannels" style="margin-bottom:22px"></div>
 
       <div class="stock" id="mStock"></div>
@@ -2757,10 +2757,11 @@
     el.mIcon.innerHTML = headPhoto
       ? '<img src="' + esc(headPhoto) + '" alt="" style="width:100%;height:100%;object-fit:cover;display:block">'
       : '<span class="mi" aria-hidden="true">' + esc(it.icon || "🎀") + "</span>";
+    var metaSale = saleShort(it.sale_method);
     el.mMeta.innerHTML =
       '<span class="st ' + stt.tone + '">' + esc(ddTxt) + "</span>" +
       '<span class="dt">' + esc(it.date_label || it.date || "") + "</span>" +
-      (it.sale_method ? '<span class="dt">· ' + esc(saleShort(it.sale_method) || it.sale_method) + "</span>" : "");
+      (metaSale ? '<span class="dt">· ' + esc(metaSale) + "</span>" : "");
     el.mTitle.textContent = it.title;
     el.mSub.textContent = it.subtitle || "";
 
@@ -2824,6 +2825,17 @@
     el.mLink.title = linkLabel;
 
     var chs = it.channels || [];
+    /* 이미 상단 CTA·원문 버튼으로 간 주소는 직통 링크에서 다시 그리지 않는다 */
+    var usedHref = {};
+    if (tp && tp.href) usedHref[urlKey(tp.href)] = 1;
+    if (it.link) usedHref[urlKey(it.link)] = 1;
+    chs = chs.filter(function (c) {
+      if (!c || !c.url) return false;
+      var k = urlKey(c.url);
+      if (usedHref[k]) { usedHref[k] = 1; return false; }
+      usedHref[k] = 1;
+      return true;
+    });
     el.mChannels.innerHTML = chs.length ? chs.map(function (c) {
       var v = TRACK.detectVendor(c.url) || { key: "official", label: "원문·공식" };
       if (v.key === "official" && it.store && TRACK.vendorForStore && /공식|앱|스토어|몰|매장|사이트/.test(c.label || "")) {
@@ -2836,6 +2848,10 @@
         esc(v.key) + '" data-vendor-label="' + esc(v.label) + '" data-item="' + esc(it.id) + '" data-kind="channel">' +
         lbl + "</a>";
     }).join("") : '<span style="color:#9B99A5;font-size:12px">직통 링크 없음</span>';
+
+    var mChTitle = document.getElementById("mChTitle");
+    if (mChTitle) mChTitle.style.display = chs.length ? "" : "none";
+    if (el.mChannels) el.mChannels.style.display = chs.length ? "" : "none";
 
     var sg = it.stock_guide;
     if (sg) {
@@ -2861,7 +2877,7 @@
       el.mCtaPrice.textContent = it.price || "가격 미확인";
     }
     if (el.mCtaDday) { el.mCtaDday.className = "st " + stt.tone; el.mCtaDday.textContent = ddTxt; }
-    if (el.mCtaSub) el.mCtaSub.textContent = [it.store, saleShort(it.sale_method) || it.sale_method].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
+    if (el.mCtaSub) el.mCtaSub.textContent = [it.store, metaSale].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
     renderCtaExtra(it, tp);
 
     /* 하단 '같이 볼 키티 3선' — related_items 가 비어 있거나 3개 미만이면 사진 있는 항목으로 자동 채움 */
