@@ -209,7 +209,7 @@
     border-bottom:1px solid var(--line);transition:background .13s}
   .grow:hover{background:#FFFAFB}
   .grow-l{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
-  .grow .gnm{font-size:13px;font-weight:700;line-height:1.42;letter-spacing:-.025em;color:var(--ink)}
+  .grow .gnm{font-size:13px;font-weight:700;line-height:1.42;letter-spacing:-.025em;color:var(--ink);word-break:keep-all}
   .grow .gmeta2{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:11px;color:var(--muted);line-height:1.45}
   .grow .gflag{border:1px solid var(--line-2);background:var(--soft);border-radius:5px;padding:1px 5px;font-size:10px;font-weight:700;color:var(--muted)}
   .grow .gpr{flex:none;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--rose);
@@ -235,12 +235,17 @@
   .gpick-l{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
   .gpick .gtag{align-self:flex-start;font-size:9.5px;font-weight:800;letter-spacing:-.01em;color:#C81450;
     background:var(--rose-soft);border:1px solid var(--rose-line);border-radius:5px;padding:1px 5px;line-height:1.5}
-  .gpick .gnm{font-size:12.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--ink)}
-  .gpick .gwhy{font-size:11px;line-height:1.5;color:var(--sub)}
+  .gpick .gline-top{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  .gpick .gflag{align-self:center;border:1px solid var(--line-2);background:var(--soft);border-radius:5px;
+    padding:1px 5px;font-size:9.5px;font-weight:700;color:var(--muted);line-height:1.5}
+  .gpick .gflag.soon{background:var(--rose-soft);border-color:var(--rose-line);color:#C81450}
+  .gpick .gnm{font-size:12.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--ink);word-break:keep-all}
+  .gpick .gwhy{font-size:11px;line-height:1.5;color:var(--sub);word-break:keep-all;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .gpick .gpr{flex:none;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--rose);
     text-align:right;font-variant-numeric:tabular-nums}
   .gpick .gar{flex:none;font-size:12px;color:#D8D7DE}
-  .gcur-foot{margin:2px 0 0;font-size:11px;line-height:1.65;color:var(--muted)}
+  .gcur-foot{margin:2px 0 0;font-size:11px;line-height:1.65;color:var(--muted);word-break:keep-all}
   /* 팝업 2곳 비교 카드 */
   .gpop{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px}
   .gbite{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:12px;
@@ -2354,9 +2359,14 @@
     if (meta) bits.push(meta);
     var v = gVariants(it);
     if (v) bits.push(v);
+    var bitTxt = bits.join(" · ");
+    var chip = gState(it);
+    /* 날짜가 이미 옆에 적혀 있으면 같은 날짜 칩은 겹치지 않게 뺀다 */
+    var dm = /(\d{1,2}\.\d{1,2})/.exec(chip);
+    if (dm && bitTxt.indexOf(dm[1]) > -1) chip = "";
     return '<button type="button" class="grow" data-gitem="' + esc(it.id) + '">' + gThumb(it) +
       '<span class="grow-l"><span class="gnm">' + esc(label || gShort(it)) + "</span>" +
-      '<span class="gmeta2">' + (bits.length ? "<span>" + esc(bits.join(" · ")) + "</span>" : "") + gState(it) + "</span></span>" +
+      '<span class="gmeta2">' + (bitTxt ? "<span>" + esc(bitTxt) + "</span>" : "") + chip + "</span></span>" +
       '<span class="gpr">' + esc(it.price || "가격 미확인") + "</span>" +
       '<span class="gar" aria-hidden="true">›</span></button>';
   }
@@ -2364,8 +2374,10 @@
   function gPick(p) {
     var it = gItem(p.id);
     if (!it || !hasPhoto(it)) return "";
+    var chip = gState(it);
     return '<button type="button" class="gpick" data-gitem="' + esc(it.id) + '">' + gThumb(it) +
-      '<span class="gpick-l">' + (p.tag ? '<span class="gtag">' + esc(p.tag) + "</span>" : "") +
+      '<span class="gpick-l"><span class="gline-top">' +
+      (p.tag ? '<span class="gtag">' + esc(p.tag) + "</span>" : "") + chip + "</span>" +
       '<span class="gnm">' + esc(p.name || gShort(it)) + "</span>" +
       '<span class="gwhy">' + esc(p.why) + "</span></span>" +
       '<span class="gpr">' + esc(it.price || "가격 미확인") + "</span>" +
@@ -2422,7 +2434,7 @@
     var opt = list.reduce(function (n, it) { return n + Math.max(1, ((it.price_table) || []).length); }, 0);
     var popup = gItem("popup-verish-hello-kitty");
     var h = gCur("에디터 큐레이션", "지금 사도 되는 3픽 · 누르면 가격표·판매처", PICK_VERISH,
-      "6만 원 이상 구매 사은품(로브 인형·이어폰 세트 중 1종 랜덤)은 KREAM 선발매 11.27~12.04 기간 한정이었습니다. 지금은 성수 팝업에서 6만 원 이상 구매 시 프리미엄 패키징·럭키 운세 카드로 대신합니다.");
+      "6만 원 이상 구매 사은품은 KREAM 선발매 11.27~12.04 기간 한정이었습니다. 지금은 성수 팝업에서 6만 원 이상 구매 시 프리미엄 패키징·럭키 운세 카드로 대신합니다.");
     h += '<p class="gintro">베리시 X 헬로키티 콜라보 정가 비교입니다. 품목 <b>' + list.length +
       "개</b> · 색상까지 세면 <b>" + opt + "개 옵션</b>. 정가 낮은 순으로 놓았고, 줄을 누르면 그 상품의 가격표·판매처가 바로 열립니다.</p>";
     h += '<div class="gtbl">' + list.map(function (it) { return gRow(it, gShort(it), VG_CAT[it.id] || it.category); }).join("") + "</div>";
