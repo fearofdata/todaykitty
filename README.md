@@ -89,17 +89,29 @@ contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로
 | 저장 위치 | `localStorage["kitty_click_stats"]` (최근 4,000건) |
 | 기록 필드 | `id`(상품) · `item` · `store` · `vendor`(쿠팡/네이버/올리브영/무신사/크림/세븐일레븐…) · `vendorLabel` · `kind`(channel·affiliate·source·banner·inquiry) · `page` · `stage` · `url` · `ts` · `day` |
 | 공개 훅 | `window.trackClick(record)` |
-| 외부 전송 | `window.KITTY_TRACK_HOOK = function(r){ gtag('event','kitty_click', r) }` |
+| 외부 전송 | `window.KITTY_TRACK_HOOK = function(r){ … }` (선택) |
+| GA4 | 측정 ID `G-Q8MB34WJS9` · 스트림 `오늘의키티` |
 
-```html
-<script>
-window.KITTY_TRACK_HOOK = function (r) {
-  if (window.gtag) gtag('event', 'kitty_click', {
-    item_id: r.id, item_name: r.item, vendor: r.vendor, click_kind: r.kind
-  });
-};
-</script>
+### GA4 연결 (내장)
+
+`index.html`·`card-generator.html`·`analytics.html` 세 페이지 모두 `<head>` 최상단에 gtag.js 스니펫과 `gtag('config', 'G-Q8MB34WJS9')`가 들어 있습니다. `window.gtag`가 있으면 `kitty-track.js`가 아래 이벤트를 자동 전송합니다(없으면 조용히 건너뜁니다).
+
+| 이벤트 | 언제 | 파라미터 |
+|---|---|---|
+| `kitty_store_click` | 판매처·제휴·원문 링크 클릭 (`trackClick` 경유) | `channel`(vendor 키) · `channel_label` · `item_id` · `item_title` · `link_kind`(`affiliate`·`official`·`direct`) |
+| `kitty_item_view` | 상품 상세 모달이 열릴 때 | `item_id` · `item_title` · `category` · `content_type` |
+| `kitty_filter_change` | 카테고리 칩을 누를 때 | `category` |
+
+`link_kind`는 클릭 기록의 `kind`에서 옵니다: `affiliate` → affiliate, `source`(원문·공식 보도) → official, `channel`·`banner` → direct.
+
+```js
+// 상세 모달·필터는 페이지에서 직접 호출 (index.html에 이미 연결됨)
+window.KITTY_GA.itemView(item);
+window.KITTY_GA.filterChange('굿즈');
+window.KITTY_GA.ready();   // gtag 로드 여부
 ```
+
+다른 도구로도 보내려면 훅을 추가하세요.
 
 새 링크에 추적을 붙일 때는 속성만 추가하면 됩니다.
 

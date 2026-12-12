@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) · GA4 오늘의키티 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8MB34WJS9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q8MB34WJS9');
+</script>
 <title>클릭·추정 수익 현황 · 오늘의키티</title>
 <meta name="description" content="오늘의키티 허브에 쌓인 판매처별·상품별 클릭을 표와 막대 그래프로 보고, 전환율·객단가·수수료율을 곱해 예상 수익을 시뮬레이션하는 로컬 대시보드.">
 <meta name="robots" content="noindex">
@@ -229,7 +237,7 @@
   <section class="panel">
     <div class="panel-head">
       <h2>GA4 · 서버 연동</h2>
-      <p class="desc"><b>window.trackClick()</b> · 아래 훅을 &lt;head&gt;에 추가하면 GA4 전송</p>
+      <p class="desc"><b>window.trackClick()</b> · GA4는 이미 내장입니다 (kitty_store_click · kitty_item_view · kitty_filter_change)</p>
     </div>
     <pre id="hookCode"></pre>
   </section>
@@ -246,7 +254,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="affiliate-config.js?v=20261212e"></script>
-<script src="kitty-track.js?v=20261212e"></script>
+<script src="kitty-track.js?v=20261212ga"></script>
 <script>
 (function () {
   "use strict";
@@ -699,15 +707,19 @@
   var code = document.getElementById("hookCode");
   if (code) {
     code.textContent = [
-      "<!-- GA4를 쓰는 경우, 두 스크립트 뒤에 아래를 넣으세요 -->",
-      "<script>",
+      "<!-- GA4(G-Q8MB34WJS9)는 페이지 <head>의 gtag.js 스니펫으로 이미 연결되어 있고,",
+      "     kitty-track.js 가 아래 이벤트를 자동 전송합니다 -->",
+      "//   kitty_store_click   { channel, channel_label, item_id, item_title, link_kind }",
+      "//   kitty_item_view     { item_id, item_title, category, content_type }",
+      "//   kitty_filter_change { category }",
+      "",
+      "// 다른 도구로도 보내려면 훅을 추가하세요",
       "window.KITTY_TRACK_HOOK = function (r) {",
       "  if (window.gtag) gtag('event', 'kitty_click', {",
       "    item_id: r.id, item_name: r.item, vendor: r.vendor,",
       "    click_kind: r.kind, page_location: location.href",
       "  });",
       "};",
-      "<\/script>",
       "",
       "// 임의의 클릭을 직접 남길 때 (허브·생성기 공통)",
       "window.trackClick({ itemId: 'seven-diary', itemTitle: '헬로키티 다이어리',",

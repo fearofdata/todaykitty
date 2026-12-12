@@ -10,14 +10,14 @@
    공개 훅
    · window.trackClick(record)  : 페이지 어디서든 호출 가능한 기록 함수
    · window.KITTY_TRACK_HOOK(r) : 정의해 두면 record마다 자동 호출됩니다.
-                                  GA4/서버로 보낼 때 여기에 붙이세요.
+                                  별도 서버·도구로 보낼 때 여기에 붙이세요.
 
-   예) GA4 연결
-   window.KITTY_TRACK_HOOK = function (r) {
-     if (window.gtag) gtag('event', 'kitty_click', {
-       item_id: r.id, item_name: r.item, vendor: r.vendor, click_kind: r.kind
-     });
-   };
+   GA4 (측정 ID G-Q8MB34WJS9 · 스트림 '오늘의키티')
+   페이지 <head>의 gtag.js 스니펫이 window.gtag 를 만들면 아래가 자동 전송됩니다.
+   · kitty_store_click   (channel, channel_label, item_id, item_title, link_kind)
+   · kitty_item_view     (item_id, item_title, category, content_type)
+   · kitty_filter_change (category)
+   링크 클릭은 trackClick() 한 번이면 자동, 나머지 둘은 window.KITTY_GA 로 호출.
    ========================================================================== */
 (function (w) {
   "use strict";
@@ -52,6 +52,59 @@
     "29CM": "29cm", "에이블리": "ably", "카카오 선물하기": "kakaogift",
     "산리오 코리아": "sanrio", "텐바이텐": "tenbyten", "편의점 앱": "cvs", "GS25": "cvs"
   };
+
+  /* ---------- GA4 브리지 ---------------------------------------------------
+     window.gtag 가 있을 때만 이벤트를 보냅니다. gtag.js 가 차단·미로드면 조용히
+     건너뛰고, 클릭 기록(localStorage)은 그대로 남습니다.
+     link_kind 정리: affiliate(제휴·수수료 링크) / official(원문·공식 보도)
+                     / direct(판매처 직통·재고 확인처)
+  ------------------------------------------------------------------------ */
+  var GA_EVENT = {
+    store: "kitty_store_click",
+    view: "kitty_item_view",
+    filter: "kitty_filter_change"
+  };
+  /* 실제로 GA4로 보낼 클릭 종류 (문의·복사 같은 내부 액션은 제외) */
+  var GA_LINK_KINDS = { affiliate: 1, channel: 1, source: 1, banner: 1, link: 1 };
+
+  function hasGtag() { return typeof w.gtag === "function"; }
+
+  function sendEvent(name, params) {
+    if (!hasGtag()) return false;
+    try { w.gtag("event", name, params || {}); return true; } catch (e) { return false; }
+  }
+
+  function linkKindOf(kind) {
+    var k = String(kind || "").toLowerCase();
+    if (k === "affiliate") return "affiliate";
+    if (k === "source" || k === "official") return "official";
+    return "direct";
+  }
+
+  function gaStoreClick(r) {
+    if (!r) return false;
+    return sendEvent(GA_EVENT.store, {
+      channel: String(r.vendor || "direct"),
+      channel_label: String(r.vendorLabel || r.vendor || "기타"),
+      item_id: String(r.id || "-"),
+      item_title: String(r.item || ""),
+      link_kind: linkKindOf(r.kind)
+    });
+  }
+
+  function gaItemView(it) {
+    if (!it) return false;
+    return sendEvent(GA_EVENT.view, {
+      item_id: String(it.id || "-"),
+      item_title: String(it.title || ""),
+      category: String(it.category || ""),
+      content_type: String(it.content_type || "sale")
+    });
+  }
+
+  function gaFilterChange(category) {
+    return sendEvent(GA_EVENT.filter, { category: String(category || "전체") });
+  }
 
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function ymd(d) {
@@ -110,6 +163,7 @@
     var list = readAll();
     list.push(r);
     writeAll(list);
+    if (GA_LINK_KINDS[r.kind]) gaStoreClick(r);
     try { if (typeof w.KITTY_TRACK_HOOK === "function") w.KITTY_TRACK_HOOK(r); } catch (e) {}
     return r;
   }
@@ -209,6 +263,15 @@
     detectVendor: detectVendor,
     vendorForStore: vendorForStore,
     ymd: ymd
+  };
+  w.KITTY_GA = {
+    events: GA_EVENT,
+    ready: hasGtag,
+    send: sendEvent,
+    storeClick: gaStoreClick,
+    itemView: gaItemView,
+    filterChange: gaFilterChange,
+    linkKindOf: linkKindOf
   };
   if (typeof w.trackClick !== "function") w.trackClick = track;
 })(window);
