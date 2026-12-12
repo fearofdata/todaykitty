@@ -51,7 +51,7 @@ window.KITTY_CONFIG = {
   stores: ["coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift", "sanrio", "tenbyten", "daiso", "cvs"],
 
   groups: {
-    affiliate: { label: "바로 살 수 있는 제휴몰" },
+    affiliate: { label: "제휴 판매처" },
     stock: { label: "재고·예약 확인처" }
   },
 
