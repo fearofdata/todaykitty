@@ -72,7 +72,7 @@ contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로
 | 애드센스 | `<div class="ad-slot" data-slot="bottom|modal">` 2곳 | 승인 후 `<script>` + `<ins class="adsbygoogle">` 삽입 |
 | 대가성 고지 | 최상단 `.disclosure` / 생성기의 캡션·블로그 문구 | `affiliate.*.label`을 읽어 자동 생성 |
 
-- 채널마다 URL이 **두 개**입니다. `searchTemplate`은 기본 검색 URL(항상 동작), `linkTemplate`은 제휴 프로그램에서 받은 링크(넣으면 자동으로 이쪽을 씀). 상품 모달의 `전 판매처 가격·재고 한 번에 보기` 5종 버튼이 이 설정을 그대로 읽습니다.
+- 채널마다 URL이 **두 개**입니다. `searchTemplate`은 기본 검색 URL(항상 동작), `linkTemplate`은 제휴 프로그램에서 받은 링크(넣으면 자동으로 이쪽을 씀). 상품 모달의 `어디서 살 수 있나`(제휴몰 8곳·재고 확인처 4곳)와 첫 화면 판매처 안내가 이 설정을 그대로 읽습니다.
 - `stores` 배열로 모달에 노출할 채널과 순서를 바꿀 수 있습니다(기본 `coupang·naver·oliveyoung·musinsa·kream`). `enabled:false`면 그 버튼이 숨습니다.
 - `brandColor`·`brandInk`·`mark`가 판매처 뱃지의 색과 글자입니다.
 - `params` 객체에 값을 넣으면 모든 제휴 URL 뒤에 쿼리로 붙습니다(추적 파라미터용).
@@ -82,7 +82,7 @@ contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로
 
 ## 4. 클릭 트래킹 (`kitty-track.js`)
 
-허브 모달의 전 판매처 5종 버튼(쿠팡·네이버 쇼핑·올리브영·무신사·크림)·직통 링크·배너·문의 창구 클릭이 모두 기록됩니다.
+허브 모달과 첫 화면 판매처 안내의 12개 채널(쿠팡·네이버 쇼핑·올리브영·무신사·크림·29CM·에이블리·카카오 선물하기·산리오 코리아·텐바이텐·다이소·편의점 앱)·직통 링크·문의 창구 클릭이 모두 기록됩니다.
 
 | 항목 | 내용 |
 |---|---|
