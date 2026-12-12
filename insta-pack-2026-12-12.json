@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "handle": "@today.kitty.kr",
+ "handle": "@todaykitty.kr",
  "hub": "https://todaykitty.kr",
  "note": "2026-12-12 오늘의키티 인스타 콘텐츠 팩. 6편 = 스타벅스 · 주말 신상 · 팝업 · 베리시 언더웨어 · 베리시 라운지웨어 · 일본. render_cards.py --item-json insta-pack-2026-12-12.json --item-id <id> 로 그대로 렌더된다. 발행 순서는 projects/kitty-publish-board/index.html 참고(추천 #1 스타벅스 → #6 일본, 바이럴 기준).",
  "pieces": [

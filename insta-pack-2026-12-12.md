@@ -1,6 +1,6 @@
 # 오늘의키티 인스타 콘텐츠 팩 · 2026-12-12
 
-- 계정: `@today.kitty.kr` (오늘의키티) · 허브: `https://todaykitty.kr`
+- 계정: `@todaykitty.kr` (오늘의키티) · 허브: `https://todaykitty.kr`
 - 렌더 입력: `insta-pack-2026-12-12.json` (편마다 `items[]` = 1장당 상품 1개, `closing` = 마무리)
 - 테마: 밀크 화이트 라이트(`--theme milk`, 기본) · 포인트 `#E6004C`
 - 구성: 표지(1, 상품 사진 번들) + 상품 N장 + 마무리(랩업·todaykitty.kr·CTA) = **N+2장**

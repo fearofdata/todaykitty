@@ -211,8 +211,8 @@ STORE_NEWS = [
 ]
 
 # 허브·인스타·문의 공식 채널 (2026-12-12 확정)
-INSTAGRAM_HANDLE = "@today.kitty.kr"
-INSTAGRAM_URL = "https://www.instagram.com/today.kitty.kr/"
+INSTAGRAM_HANDLE = "@todaykitty.kr"
+INSTAGRAM_URL = "https://www.instagram.com/todaykitty.kr/"
 PROFILE_LINK = "https://todaykitty.kr"
 CONTACT_EMAIL = "todaykitty.kr@gmail.com"
 

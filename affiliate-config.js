@@ -23,9 +23,9 @@ window.KITTY_CONFIG = {
   site: {
     name: "오늘의키티",
     tagline: "오늘의 헬로키티 신상·판매처 캘린더",
-    handle: "@today.kitty.kr",
+    handle: "@todaykitty.kr",
     hub: "https://todaykitty.kr/",
-    instagram: "https://www.instagram.com/today.kitty.kr/",
+    instagram: "https://www.instagram.com/todaykitty.kr/",
     blog: "",        // 예: "https://blog.naver.com/아이디" (네이버 블로그 주소를 넣으세요)
     bannerKeyword: "헬로키티 굿즈"
   },
@@ -36,8 +36,8 @@ window.KITTY_CONFIG = {
   contact: {
     email: "todaykitty.kr@gmail.com",   // 임시 주소 · 실제 개설한 메일로 바꾸면 그대로 반영됩니다
     emailSubject: "[오늘의키티] 광고·제휴·공구 문의",
-    instagram: "@today.kitty.kr",
-    instagramDm: "https://ig.me/m/today.kitty.kr",
+    instagram: "@todaykitty.kr",
+    instagramDm: "https://ig.me/m/todaykitty.kr",
     kakaoChannel: "",       // 카카오톡 채널 링크(선택)
     googleForm: "",         // 구글폼(선택)
     responseNote: "영업일 기준 2일 내 회신 · 제품 정보·희망 일정·예산 범위"

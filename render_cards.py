@@ -31,7 +31,7 @@
     --latest           --id 대신 data.json 에서 date 가 가장 최근인 아이템 사용
     --date YYYY-MM-DD  출력 폴더 날짜 (기본: 오늘, Asia/Seoul)
     --out DIR          기준 폴더 (기본: 이 폴더의 assets/cards)
-    --handle TEXT      카드 우상단 계정 핸들 (기본: @today.kitty.kr)
+    --handle TEXT      카드 우상단 계정 핸들 (기본: @todaykitty.kr)
     --brand TEXT       카드 좌상단 브랜드 문구
     --accent HEX       강조색 (기본: #E6004C)
     --theme milk|light|dark  배경 테마 (기본: milk · light는 milk 별칭)
@@ -67,7 +67,7 @@ TZ = ZoneInfo("Asia/Seoul")
 W, H = 1080, 1350
 PAD = 72
 
-DEFAULT_HANDLE = "@today.kitty.kr"
+DEFAULT_HANDLE = "@todaykitty.kr"
 DEFAULT_BRAND = "HELLO KITTY 신상"
 DEFAULT_ACCENT = "#E6004C"
 DEFAULT_HUB = "https://todaykitty.kr"
@@ -76,7 +76,7 @@ DEFAULT_THEME = "milk"
 # 공식 채널 (2026-12-12 확정) — 캡션·CTA 카드에 같은 값으로 들어간다.
 PROFILE_LINK = "https://todaykitty.kr"
 PROFILE_LINK_LABEL = "todaykitty.kr"
-INSTAGRAM_URL = "https://www.instagram.com/today.kitty.kr/"
+INSTAGRAM_URL = "https://www.instagram.com/todaykitty.kr/"
 CONTACT_EMAIL = "todaykitty.kr@gmail.com"
 
 FONT_CANDIDATES_REGULAR = [

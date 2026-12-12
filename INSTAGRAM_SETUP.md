@@ -1,4 +1,4 @@
-# 인스타그램 자동 발행 세팅 (@today.kitty.kr)
+# 인스타그램 자동 발행 세팅 (@todaykitty.kr)
 
 이 문서는 **검수 후 원클릭 발행**에 필요한 계정·토큰·배포 준비를 순서대로 정리한 것입니다.
 준비가 끝나면 매일 07:40 루틴이 만든 카드 5장을 `python3 publish_instagram.py --live` 한 줄로 올릴 수 있습니다.
@@ -29,13 +29,13 @@
 1. 인스타그램 앱 → **설정 → 계정 유형 → 프로페셔널 계정으로 전환** (비즈니스 또는 크리에이터)
 2. **설정 → 계정 센터/페이지 연결**에서 페이스북 페이지를 새로 만들거나 연결
    - Graph API는 "인스타그램 비즈니스 계정 ↔ 페이스북 페이지" 연결이 있어야 동작합니다.
-3. 핸들 확인: `@today.kitty.kr` (카드 기본 핸들로 이미 설정됨)
+3. 핸들 확인: `@todaykitty.kr` (카드 기본 핸들로 이미 설정됨)
 4. 프로필 링크: 허브 사이트 <https://todaykitty.kr> 를 인스타 프로필에 걸어 둡니다(캡션·CTA 카드·DM 문구의 공통 목적지).
 5. 제휴·문의 메일: `todaykitty.kr@gmail.com` (허브 푸터·캡션에 같은 주소로 들어감)
 
 | 채널 | 값 | 쓰이는 곳 |
 |---|---|---|
-| 인스타그램 | `@today.kitty.kr` · <https://www.instagram.com/today.kitty.kr/> | 카드 우상단·CTA 카드·캡션 |
+| 인스타그램 | `@todaykitty.kr` · <https://www.instagram.com/todaykitty.kr/> | 카드 우상단·CTA 카드·캡션 |
 | 프로필 링크(허브 사이트) | <https://todaykitty.kr> | CTA 카드 하단·캡션·DM 문구 |
 | 이메일 | `todaykitty.kr@gmail.com` | 캡션(제휴·문의)·허브 푸터 |
 

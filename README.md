@@ -1,6 +1,6 @@
 # 🎀 오늘의키티 · 헬로키티 신상·판매처 캘린더 (+ 3단계 생성기 · 클릭·수익 현황)
 
-`오늘의키티` (@today.kitty.kr) — 헬로키티·산리오 신상을 D-Day와 판매처별로 정리하고,
+`오늘의키티` (@todaykitty.kr) — 헬로키티·산리오 신상을 D-Day와 판매처별로 정리하고,
 같은 아이템으로 인스타 카드뉴스 5장 + 캡션 + 블로그 원고를 뽑아내는 정적 사이트입니다.
 빌드 도구 없이 **바닐라 HTML/CSS/JS**만 씁니다. 폴더째로 올리면 그게 사이트입니다.
 
@@ -45,17 +45,17 @@
 
 ```js
 site:    { name: "오늘의키티", tagline: "오늘의 헬로키티 신상·판매처 캘린더",
-           handle: "@today.kitty.kr", hub: "https://todaykitty.kr/",
-           instagram: "https://www.instagram.com/today.kitty.kr/", blog: "" },
+           handle: "@todaykitty.kr", hub: "https://todaykitty.kr/",
+           instagram: "https://www.instagram.com/todaykitty.kr/", blog: "" },
 contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로 교체
-           instagram: "@today.kitty.kr",
-           instagramDm: "https://ig.me/m/today.kitty.kr",
+           instagram: "@todaykitty.kr",
+           instagramDm: "https://ig.me/m/todaykitty.kr",
            emailSubject: "[오늘의키티] 광고·제휴·공구 문의" }
 ```
 
 - `contact.email`이 비면 "이메일로 문의" 버튼이 자동으로 숨겨지고 **문의 내용 복사**만 남습니다(죽은 버튼이 생기지 않음).
 - `site.blog`가 비면 푸터의 블로그 링크가 숨겨집니다.
-- 카드 기본 핸들은 `card-generator.html`의 `fHandle` 값(=`@today.kitty.kr`)입니다.
+- 카드 기본 핸들은 `card-generator.html`의 `fHandle` 값(=`@todaykitty.kr`)입니다.
 
 ---
 
