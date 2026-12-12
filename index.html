@@ -2246,6 +2246,8 @@
   }
   /* 색상·옵션 이름만 뽑아 낸다 (예: 트라이앵글 브라렛 핑크/그레이 → 핑크 · 그레이) */
   function gVariants(it) {
+    if (!it || !/^verish-hk-/.test(it.id)) return "";
+    if (it.id === "verish-hk-gift") return "랜덤 2종";
     var pt = (it && it.price_table) || [];
     if (pt.length < 2) return "";
     var names = pt.map(function (p) { return String(p.name || ""); });
