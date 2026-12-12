@@ -196,8 +196,8 @@ CSS = r"""
   .m-rel{margin:16px 0 0;display:flex;gap:8px;flex-wrap:wrap}
   .m-rel a{font-size:12px;font-weight:700;border:1px solid var(--line2);padding:7px 11px;color:var(--ink2)}
   .m-rel a:hover{border-color:var(--rose);color:var(--rose)}
-  .m-nav{display:flex;justify-content:space-between;gap:10px;padding:12px 30px 16px;
-    position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line)}
+  .m-nav{display:flex;justify-content:space-between;gap:10px;padding:14px 30px 22px;
+    border-top:1px solid var(--line);margin-top:6px}
   .m-nav button{font-size:12px;font-weight:800;color:var(--sub);padding:8px 2px}
   .m-nav button:hover{color:var(--rose)}
   .m-nav button[disabled]{opacity:.32;cursor:default}
