@@ -333,11 +333,13 @@
   /* 가이드 비교표 (가이드 4~7편) */
   .gcmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 2px}
   .gcmp{width:100%;border-collapse:collapse;font-size:12px}
-  .gcmp th,.gcmp td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+  .gcmp th,.gcmp td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5;word-break:keep-all}
   .gcmp thead th{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line-2);white-space:nowrap}
   .gcmp td.nm{font-weight:700;color:var(--ink);word-break:keep-all}
   .gcmp td.pr{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
   .gcmp td.mu{color:var(--muted);font-size:11px}
+  .gcmp td.sh{white-space:nowrap}
+  @media (max-width:640px){.gcmp{font-size:11.5px}.gcmp th,.gcmp td{padding:8px 6px}}
   .gcmp tbody tr:hover{background:#FFFAFB}
   .gcmp .tag{display:inline-block;margin-top:3px;font-size:9.5px;font-weight:800;color:#C81450;
     background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);border:1px solid #F7C6D7;border-radius:5px;padding:1px 5px}
@@ -3551,7 +3553,7 @@
       { cls: "nm", html: esc(gShort(it)) },
       { cls: "pr", html: esc(gWonOrRaw(it)) },
       { cls: "mu", html: esc(gDiscount(it) || "-") },
-      { cls: "mu", html: esc(gShip(it) || "-") }
+      { cls: "mu sh", html: esc(gSpecVal(it, "배송비") || "-") }
     ];
   }
   function gCmpRows(ids) {

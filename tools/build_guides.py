@@ -186,12 +186,13 @@ li{margin:0 0 6px;line-height:1.7;word-break:keep-all}
 b,strong{color:var(--ink)}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 16px}
 .gtbl{width:100%;border-collapse:collapse;font-size:13px}
-.gtbl th,.gtbl td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;line-height:1.55}
+.gtbl th,.gtbl td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;line-height:1.55;word-break:keep-all}
 .gtbl thead th{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line2);white-space:nowrap}
 .gtbl td.pr{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gtbl td.nm{font-weight:700;word-break:keep-all}
 .gtbl td.mu{color:var(--sub);font-size:12px}
 .gtbl tbody tr:hover{background:#FFFAFB}
+@media(max-width:640px){.gtbl{font-size:12px}.gtbl th,.gtbl td{padding:8px 6px}.gtbl thead th{font-size:10px}}
 .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 8px}
 @media(max-width:760px){.picks{grid-template-columns:1fr}}
 .pick{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
