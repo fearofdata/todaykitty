@@ -78,6 +78,33 @@ contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로
 - `params` 객체에 값을 넣으면 모든 제휴 URL 뒤에 쿼리로 붙습니다(추적 파라미터용).
 - 링크가 없으면 배너는 안내 문구만 있는 자리표시자로 남습니다. 그대로 배포해도 동작에 문제 없습니다.
 
+### 3-1. 제휴 직링크는 "개별 상품" 단위가 기본 (2026-12-12 고정 규칙)
+
+제휴 정산은 채널 공통 검색 링크가 아니라 **상품별 개별 제휴 직링크**에서 나옵니다.
+`data.json` 아이템에 `affiliate_links` 를 두고, 허브·카드 생성기가 아래 4단계 순서로만 링크를 고릅니다.
+
+| 순위 | 값 | 의미 | `link_kind` |
+|---|---|---|---|
+| ① | `item.affiliate_links[채널]` | 상품별 개별 제휴 직링크 (**최우선**) | `direct_affiliate` |
+| ② | `affiliate.<채널>.linkTemplate` | 채널 공통 제휴 링크 | `template_affiliate` |
+| ③ | `affiliate.<채널>.searchTemplate` | 제휴 코드 없을 때 기본 검색 | `search_fallback` |
+| ④ | `fallback` | 마지막 안전망 (빈 값 → 버튼 숨김) | `channel_direct` |
+
+- 직링크가 붙은 버튼은 자동으로 제휴 버튼이 됩니다(`rel="sponsored"`·라벨 `제휴 직링크`·수익 집계 대상).
+  `affiliate-config.js`의 `linkTemplate`을 비워 둬도 상품 직링크만으로 수수료가 잡힙니다.
+- 클릭은 `kitty-track.js`로 `link_kind`까지 남고, GA4 `kitty_store_click`의 `link_kind` 파라미터로도 나갑니다.
+- 링크를 꽂는 방법(링크 하나 받을 때마다):
+
+```bash
+python3 collect_news.py --set-affiliate ITEM_ID CHANNEL URL   # 검증·백업·인라인 폴백 동기화까지 한 번에
+python3 collect_news.py --verify                              # 직링크 커버리지·무결성 점검
+python3 tools/test_affiliate_links.py                         # 우선순위 고정 회귀 검사
+```
+
+- 수집·병합(`--apply`)은 `affiliate_links`·`image`·`imageCredit`·`price_table`을 **절대 덮어쓰지 않습니다**.
+  같은 id가 다시 들어오면 `preserve_item_fields()`/`guard_existing_items()`가 사람이 넣은 값을 되살립니다.
+- `analytics.html`의 **제휴 직링크 커버리지** 패널에서 판매처별 직링크 상품 수·미연결 상품 수를 바로 볼 수 있습니다.
+
 ---
 
 ## 4. 클릭 트래킹 (`kitty-track.js`)
@@ -98,11 +125,11 @@ contact: { email: "todaykitty.kr@gmail.com",          // 실제 개설 메일로
 
 | 이벤트 | 언제 | 파라미터 |
 |---|---|---|
-| `kitty_store_click` | 판매처·제휴·원문 링크 클릭 (`trackClick` 경유) | `channel`(vendor 키) · `channel_label` · `item_id` · `item_title` · `link_kind`(`affiliate`·`official`·`direct`) |
+| `kitty_store_click` | 판매처·제휴·원문 링크 클릭 (`trackClick` 경유) | `channel`(vendor 키) · `channel_label` · `item_id` · `item_title` · `link_kind`(`direct_affiliate`·`template_affiliate`·`search_fallback`·`channel_direct`·`affiliate`·`official`·`direct`) |
 | `kitty_item_view` | 상품 상세 모달이 열릴 때 | `item_id` · `item_title` · `category` · `content_type` |
 | `kitty_filter_change` | 카테고리 칩을 누를 때 | `category` |
 
-`link_kind`는 클릭 기록의 `kind`에서 옵니다: `affiliate` → affiliate, `source`(원문·공식 보도) → official, `channel`·`banner` → direct.
+`link_kind`는 호출부가 넘긴 `linkKind`(data-link-kind)를 그대로 쓰고, 없으면 클릭 기록의 `kind`에서 옵니다: `affiliate` → affiliate, `source`(원문·공식 보도) → official, `channel`·`banner` → direct. 판매처 버튼은 3-1의 우선순위에 따라 `direct_affiliate`·`template_affiliate`·`search_fallback`·`channel_direct` 중 하나를 넘깁니다.
 
 ```js
 // 상세 모달·필터는 페이지에서 직접 호출 (index.html에 이미 연결됨)
@@ -200,6 +227,7 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 | `dday` | `{type, from, to, label}` — 아래 규칙 |
 | `price_table` | `[{name, released, price, channel}]` |
 | `channels` | `[{label, url}]` 판매처 직통 링크 (클릭 시 자동 트래킹) |
+| `affiliate_links` | `{"coupang": "https://…", "naver": "https://…"}` **상품별 개별 제휴 직링크** (링크 우선순위 ①번 · 위 3-1 참고) |
 | `stock_guide` | `{app, steps[], tip}` |
 | `specs` | `[[라벨, 값]]` |
 | `card_slides` | 발매 당일 5장 문구. `type`은 `cover`·`table`·`detail`·`guide`·`cta` |

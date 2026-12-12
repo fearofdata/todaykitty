@@ -53,6 +53,9 @@ def main():
                           vendor: "official", vendorLabel: "원문·공식", kind: "source" });
       window.trackClick({ itemId: "cu-star-jelly", itemTitle: "산리오별빛젤리",
                           vendor: "naver", vendorLabel: "네이버 쇼핑", kind: "channel" });
+      window.trackClick({ itemId: "seven-diary", itemTitle: "헬로키티 다이어리",
+                          vendor: "coupang", vendorLabel: "쿠팡(파트너스)",
+                          kind: "affiliate", linkKind: "direct_affiliate" });
       window.trackClick({ vendor: "contact", vendorLabel: "문의·제휴", kind: "inquiry-copy" });
       window.KITTY_GA.itemView({ id: "seven-wreath-set", title: "헬로키티 리스인형세트",
                                  category: "편의점·마트", content_type: "sale" });
@@ -68,12 +71,12 @@ def main():
     views = find("kitty_item_view")
     filters = find("kitty_filter_change")
 
-    if len(store) != 3:
-        failures.append(f"kitty_store_click {len(store)}건 (기대 3건, 문의 클릭은 제외): {events}")
+    if len(store) != 4:
+        failures.append(f"kitty_store_click {len(store)}건 (기대 4건, 문의 클릭은 제외): {events}")
     else:
         kinds = [e["p"].get("link_kind") for e in store]
-        if kinds != ["affiliate", "official", "direct"]:
-            failures.append(f"link_kind 매핑 {kinds} (기대 affiliate·official·direct)")
+        if kinds != ["affiliate", "official", "direct", "direct_affiliate"]:
+            failures.append(f"link_kind 매핑 {kinds} (기대 affiliate·official·direct·direct_affiliate)")
         first = store[0]["p"]
         if first.get("channel") != "coupang" or first.get("item_id") != "seven-diary" \
                 or first.get("item_title") != "헬로키티 다이어리":
@@ -95,8 +98,10 @@ def main():
         failures.append(f"kitty_filter_change {filters}")
 
     # 클릭 기록(localStorage)은 GA와 무관하게 남아야 한다
-    if ctx.eval("window.KITTY_TRACK.read().length") != 4:
-        failures.append("localStorage 클릭 기록이 4건이 아님 (GA 연동이 기록을 막음)")
+    if ctx.eval("window.KITTY_TRACK.read().length") != 5:
+        failures.append("localStorage 클릭 기록이 5건이 아님 (GA 연동이 기록을 막음)")
+    if ctx.eval("window.KITTY_TRACK.read()[3].linkKind") != "direct_affiliate":
+        failures.append("클릭 기록에 linkKind(direct_affiliate)가 남지 않음")
 
     # ---- gtag 없음 ----
     ctx2 = quickjs.Context()
@@ -117,7 +122,7 @@ def main():
         for f in failures:
             print(" -", f)
         return 1
-    print("PASS · kitty_store_click 3건(affiliate/official/direct) · kitty_item_view 2건 · "
+    print("PASS · kitty_store_click 4건(affiliate/official/direct/direct_affiliate) · kitty_item_view 2건 · "
           "kitty_filter_change 1건 · 문의 클릭 GA 미전송 · gtag 없을 때 무예외·기록 유지")
     return 0
 

@@ -5,7 +5,8 @@
    기록 필드 : id(상품 id) · item(상품명) · store(아이템 판매처) · vendor(클릭한
               판매처/채널 키 — coupang·naver·oliveyoung·musinsa·kream 등)
               · vendorLabel · kind(channel/affiliate/source/banner/
-              inquiry) · page · stage · url · ts(밀리초) · day(YYYY-MM-DD)
+              inquiry) · linkKind(direct_affiliate/template_affiliate/
+              search_fallback/channel_direct) · page · stage · url · ts(밀리초) · day(YYYY-MM-DD)
 
    공개 훅
    · window.trackClick(record)  : 페이지 어디서든 호출 가능한 기록 함수
@@ -18,6 +19,13 @@
    · kitty_item_view     (item_id, item_title, category, content_type)
    · kitty_filter_change (category)
    링크 클릭은 trackClick() 한 번이면 자동, 나머지 둘은 window.KITTY_GA 로 호출.
+
+   link_kind (2026-12-12 고정 · 상품별 제휴 직링크가 수익 정산의 기준)
+   · direct_affiliate   data.json 아이템의 affiliate_links[판매처] 개별 직링크
+   · template_affiliate affiliate-config.js 의 linkTemplate(채널 공통 제휴 링크)
+   · search_fallback    제휴 코드 없이 판매처 검색으로 나간 링크
+   · channel_direct     판매처 자체 링크(재고·예약 확인처 등)
+   호출부가 rec.linkKind 로 직접 넘기면 그 값을 쓰고, 없으면 kind 에서 추정합니다.
    ========================================================================== */
 (function (w) {
   "use strict";
@@ -67,6 +75,9 @@
   /* 실제로 GA4로 보낼 클릭 종류 (문의·복사 같은 내부 액션은 제외) */
   var GA_LINK_KINDS = { affiliate: 1, channel: 1, source: 1, banner: 1, link: 1 };
 
+  /* link_kind 값 — index.html 의 data-link-kind 가 이 값을 그대로 넘긴다 */
+  var LINK_KIND_VALUES = { direct_affiliate: 1, template_affiliate: 1, search_fallback: 1, channel_direct: 1 };
+
   function hasGtag() { return typeof w.gtag === "function"; }
 
   function sendEvent(name, params) {
@@ -76,6 +87,7 @@
 
   function linkKindOf(kind) {
     var k = String(kind || "").toLowerCase();
+    if (LINK_KIND_VALUES[k]) return k;
     if (k === "affiliate") return "affiliate";
     if (k === "source" || k === "official") return "official";
     return "direct";
@@ -88,7 +100,7 @@
       channel_label: String(r.vendorLabel || r.vendor || "기타"),
       item_id: String(r.id || "-"),
       item_title: String(r.item || ""),
-      link_kind: linkKindOf(r.kind)
+      link_kind: String(r.linkKind || linkKindOf(r.kind))
     });
   }
 
@@ -154,6 +166,7 @@
       vendor: String(detected.key || "official"),
       vendorLabel: String(rec.vendorLabel || detected.label || "기타"),
       kind: String(rec.kind || "link"),
+      linkKind: String(rec.linkKind || ""),
       page: String(rec.page || (w.location.pathname.split("/").pop() || "index.html")),
       stage: rec.stage ? String(rec.stage) : "",
       url: rec.url ? String(rec.url).slice(0, 500) : "",

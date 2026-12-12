@@ -14,6 +14,10 @@ build.py(index.html·card-generator.html 인라인 폴백 갱신)와 daily/YYYY-
     python3 collect_news.py --apply            # 신규 항목 data.json 병합 + build.py + daily 초안 생성
     python3 collect_news.py --daily            # 병합 없이 daily 초안만 생성
     python3 collect_news.py --check-links      # 후보 링크의 HTTP 상태까지 확인(교차 검증 전 사전 점검)
+    python3 collect_news.py --verify           # data.json·affiliate_links·인라인 폴백 검증만
+    python3 collect_news.py --set-affiliate seven-diary coupang https://link.coupang.com/a/XXXX
+                                               # 상품 1건에 제휴 직링크 꽂기(검증·백업·폴백 동기화 포함)
+    python3 collect_news.py --sync-fallback    # data.json 을 index.html·card-generator.html 에 재반영
 
 주요 옵션
 ---------
@@ -83,6 +87,23 @@ build.py(index.html·card-generator.html 인라인 폴백 갱신)와 daily/YYYY-
 - 차단·로그인 필요 소스는 우회하지 않고 status_log 에 blocked / no_public_endpoint / network_fail 로 남긴다.
 - 판매처는 '몰 이름(mallName)' > '본문에 적힌 판매처명' > '검색 쿼리' 순으로 신뢰한다.
   후보의 store_basis 가 그 근거(mall / text / query)를 밝힌다.
+
+제휴 직링크 = 개별 상품 단위 (고정 규칙)
+------------------------------------------
+제휴 정산은 채널 공통 검색 링크가 아니라 **상품별 개별 제휴 직링크**에서 나온다.
+    data.json 아이템의 affiliate_links = {"coupang": "https://...", "naver": "https://..."}
+허브(index.html)·카드 생성기(card-generator.html)는 링크를 아래 순서로만 고른다.
+    ① item.affiliate_links[채널] → ② 채널 linkTemplate → ③ 채널 searchTemplate → ④ fallback
+직링크가 있으면 그 버튼은 자동으로 제휴 버튼(rel=sponsored·수익 집계)이 되고,
+클릭 이벤트에는 link_kind=direct_affiliate 가 남는다(템플릿=template_affiliate,
+검색=search_fallback).
+
+    --set-affiliate ITEM_ID CHANNEL URL   링크 한 줄로 꽂기(검증·백업·인라인 폴백 동기화)
+    --verify                              무결성·직링크 커버리지·폴백 일치 점검
+
+수집·병합은 affiliate_links·image·imageCredit·price_table 을 **절대 덮어쓰지 않는다**.
+새 스텁에는 affiliate_links={} 가 기본으로 들어가고, 같은 id 가 다시 병합될 때는
+preserve_item_fields()/guard_existing_items() 가 사람이 넣은 값을 되살린다.
 """
 
 from __future__ import annotations
@@ -1693,6 +1714,9 @@ def to_hub_item(cand, base: date):
         "icon": "🎀",
         "link": cand["link"],
         "link_label": "%s (%s)" % (source_label, cand.get("press") or cand["source"]),
+        # 상품별 개별 제휴 직링크 자리. 사람이 --set-affiliate 로 채우면 허브 버튼이
+        # 채널 검색 대신 이 직링크를 쓴다(수익 정산의 기준).
+        "affiliate_links": {},
         "coupang_keyword": coupang_keyword,
         "tags": tags,
         # 판매 방식은 원문에서 확인되기 전까지 비워 둔다(허브에서 '판매처 확인'으로 표시됨)
@@ -1786,12 +1810,262 @@ def validate_data(data):
             problems.append("items[%d] title 누락" % idx)
         if not isinstance(item.get("price_table", []), list):
             problems.append("items[%d] price_table 형식 오류" % idx)
+        links = item.get("affiliate_links")
+        if links is not None and not isinstance(links, dict):
+            problems.append("items[%d] affiliate_links 형식 오류(dict 아님) (id=%s)" % (idx, item.get("id", "?")))
+        elif isinstance(links, dict):
+            for ch, url in links.items():
+                if ch not in AFFILIATE_CHANNELS:
+                    problems.append("items[%d] affiliate_links 알 수 없는 채널 '%s' (id=%s)" % (idx, ch, item.get("id", "?")))
+                if not isinstance(url, str) or not re.match(r"^https?://\S+$", url.strip(), re.I):
+                    problems.append("items[%d] affiliate_links['%s'] URL 형식 오류 (id=%s)" % (idx, ch, item.get("id", "?")))
         if not isinstance(item.get("card_slides", []), list) or not item.get("card_slides"):
             problems.append("items[%d] card_slides 누락" % idx)
         if item.get("id") in seen:
             problems.append("중복 id: %s" % item.get("id"))
         seen.add(item.get("id"))
     return problems
+
+
+# ---------------------------------------------------------------------------
+# 제휴 직링크(affiliate_links) — 개별 상품 제휴 링크
+# ---------------------------------------------------------------------------
+# 허브(index.html)의 판매처 버튼은 아래 4단계 순서로 링크를 고른다.
+#   ① item.affiliate_links[채널]   상품별 개별 제휴 직링크 (정산의 기준·최우선)
+#   ② 채널 linkTemplate             채널 공통 제휴 링크 (affiliate-config.js)
+#   ③ 채널 searchTemplate           기본 검색 (수수료 없음)
+#   ④ fallback
+# 이 순서와 affiliate_links 필드는 시스템에 고정된 규칙이므로 바꾸지 않는다.
+# 채널 키는 affiliate-config.js 의 stores/affiliate 키와 반드시 같야 한다.
+AFFILIATE_CHANNELS = (
+    "coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift",
+    "sanrio", "tenbyten", "daiso", "cvs",
+)
+
+# 사람이 직접 넣은 값 — 병합·재수집 때 절대 덮어쓰거나 삭제하지 않는다.
+PRESERVED_ITEM_FIELDS = ("affiliate_links", "image", "imageCredit", "price_table")
+
+INLINE_FALLBACK_FILES = ("index.html", "card-generator.html")
+_INLINE_FALLBACK_RE = re.compile(
+    r'(<script id="fallback-data" type="application/json">)(.*?)(</script>)', re.S)
+
+
+def item_affiliate_links(item):
+    """아이템의 affiliate_links 를 항상 dict 로 돌려준다."""
+    links = item.get("affiliate_links") if isinstance(item, dict) else None
+    return links if isinstance(links, dict) else {}
+
+
+def normalize_affiliate_url(url: str) -> str:
+    """제휴 직링크 검증·정리. http(s) URL 이 아니면 ValueError."""
+    value = (url or "").strip()
+    if not value:
+        raise ValueError("URL이 비어 있음")
+    if not re.match(r"^https?://\S+$", value, re.I):
+        raise ValueError("http(s):// 로 시작하는 URL만 넣을 수 있음: %s" % value)
+    return value
+
+
+def sync_inline_fallback(data=None):
+    """data.json 을 index.html·card-generator.html 의 인라인 폴백에 그대로 반영한다.
+
+    (build.py 가 없는 환경에서도 file:// 미리보기와 배포본이 같은 데이터를 갖게 한다)
+    """
+    if data is None:
+        data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    changed = []
+    for name in INLINE_FALLBACK_FILES:
+        path = HERE / name
+        if not path.exists():
+            continue
+        src = path.read_text(encoding="utf-8")
+        new_src, count = _INLINE_FALLBACK_RE.subn(
+            lambda m: m.group(1) + payload + m.group(3), src, count=1)
+        if count and new_src != src:
+            path.write_text(new_src, encoding="utf-8")
+            changed.append(name)
+    return changed
+
+
+def preserve_item_fields(new_items, existing_items):
+    """새로 병합되는 아이템에 같은 id 의 기존 아이템이 있으면 사람이 넣은 값을 되살린다.
+
+    수집 스크립트가 같은 상품을 다시 만들어 내도 제휴 직링크·이미지·가격표는 남는다.
+    """
+    by_id = {it.get("id"): it for it in existing_items if isinstance(it, dict) and it.get("id")}
+    kept = 0
+    for item in new_items:
+        old = by_id.get(item.get("id"))
+        if not old:
+            continue
+        for field in PRESERVED_ITEM_FIELDS:
+            if field not in old:
+                continue
+            old_value = old[field]
+            if old_value in (None, "", [], {}):
+                if field not in item:
+                    item[field] = old_value
+                continue
+            if item.get(field) != old_value:
+                item[field] = old_value
+                kept += 1
+    return kept
+
+
+def guard_existing_items(items, original_items):
+    """병합 결과의 기존 아이템에서 보존 필드를 원본 값으로 되돌린다(최종 방어선).
+
+    어떤 경로로든 기존 아이템의 affiliate_links·image·imageCredit·price_table 이
+    바뀌면 이 함수가 원본으로 돌려놓는다. 값이 비어 있는 경우도 삭제로 보지 않는다.
+    """
+    origin = {it.get("id"): it for it in original_items if isinstance(it, dict) and it.get("id")}
+    restored = 0
+    for item in items:
+        old = origin.get(item.get("id"))
+        if not old:
+            continue
+        for field in PRESERVED_ITEM_FIELDS:
+            if field in old and item.get(field) != old[field]:
+                item[field] = old[field]
+                restored += 1
+    return restored
+
+
+def verify_data(verbose=True):
+    """data.json 무결성 + affiliate_links + 인라인 폴백 일치를 점검한다."""
+    problems = []
+    try:
+        raw = DATA_PATH.read_text(encoding="utf-8")
+        data = json.loads(raw)
+    except Exception as exc:  # noqa: BLE001
+        print("[!] data.json 을 읽지 못했습니다: %s" % exc, file=sys.stderr)
+        return ["data.json 파싱 실패"]
+
+    problems += validate_data(data)
+    items = data.get("items") or []
+    per_channel = {key: 0 for key in AFFILIATE_CHANNELS}
+    links_total = 0
+    with_direct = 0
+    unknown_channels = {}
+    for item in items:
+        links = item_affiliate_links(item)
+        if links:
+            with_direct += 1
+        for channel, url in links.items():
+            if channel not in AFFILIATE_CHANNELS:
+                unknown_channels[channel] = unknown_channels.get(channel, 0) + 1
+                continue
+            try:
+                normalize_affiliate_url(url)
+            except ValueError as exc:
+                problems.append("%s affiliate_links['%s']: %s" % (item.get("id"), channel, exc))
+                continue
+            per_channel[channel] += 1
+            links_total += 1
+
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    inline_state = []
+    for name in INLINE_FALLBACK_FILES:
+        path = HERE / name
+        if not path.exists():
+            inline_state.append((name, "파일 없음"))
+            continue
+        src = path.read_text(encoding="utf-8")
+        match = _INLINE_FALLBACK_RE.search(src)
+        if not match:
+            inline_state.append((name, "fallback-data 없음"))
+            continue
+        if match.group(2) != payload:
+            inline_state.append((name, "data.json 과 다름"))
+            problems.append("%s 인라인 폴백이 data.json 과 다릅니다 (--sync-fallback 로 맞춤)" % name)
+        else:
+            inline_state.append((name, "일치"))
+
+    if verbose:
+        total = len(items)
+        print("=" * 78)
+        print("오늘의키티 데이터 검증 · data.json (%s)" % (data.get("updated") or "-"))
+        print("=" * 78)
+        print("상품 %d건 · 직링크 보유 %d건 · 미연결 %d건 · 직링크 %d개" % (
+            total, with_direct, total - with_direct, links_total))
+        if links_total:
+            print("채널별 직링크: " + " · ".join(
+                "%s %d" % (k, v) for k, v in per_channel.items() if v))
+        print("미연결 채널: " + " · ".join(k for k, v in per_channel.items() if not v))
+        if unknown_channels:
+            print("[!] 알 수 없는 채널 키: %s" % ", ".join("%s(%d)" % kv for kv in unknown_channels.items()))
+        print("인라인 폴백: " + " · ".join("%s %s" % (n, s) for n, s in inline_state))
+        if problems:
+            print("-" * 78)
+            for p in problems[:20]:
+                print("  [문제] %s" % p)
+            if len(problems) > 20:
+                print("  … %d건 더" % (len(problems) - 20))
+            print("결과: 실패 (%d건)" % len(problems))
+        else:
+            print("결과: 통과")
+        print("=" * 78)
+    return problems
+
+
+def cmd_set_affiliate(item_id: str, channel: str, url: str):
+    """--set-affiliate ITEM_ID CHANNEL URL — 상품 하나에 제휴 직링크 한 줄로 꽂기."""
+    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    items = data.get("items") or []
+    target = next((it for it in items if it.get("id") == item_id), None)
+    if target is None:
+        print("[!] id '%s' 를 찾지 못했습니다." % item_id, file=sys.stderr)
+        near = difflib.get_close_matches(item_id, [str(it.get("id")) for it in items], n=3, cutoff=0.4)
+        if near:
+            print("    비슷한 id: %s" % ", ".join(near), file=sys.stderr)
+        return 2
+    if channel not in AFFILIATE_CHANNELS:
+        print("[!] 알 수 없는 채널 '%s'. 사용 가능: %s" % (channel, ", ".join(AFFILIATE_CHANNELS)),
+              file=sys.stderr)
+        return 2
+    try:
+        clean = normalize_affiliate_url(url)
+    except ValueError as exc:
+        print("[!] %s" % exc, file=sys.stderr)
+        return 2
+
+    links = item_affiliate_links(target)
+    before = links.get(channel, "")
+    links[channel] = clean
+    target["affiliate_links"] = links
+
+    problems = validate_data(data)
+    if problems:
+        print("[!] 검증 실패로 저장하지 않았습니다:", file=sys.stderr)
+        for p in problems[:5]:
+            print("    %s" % p, file=sys.stderr)
+        return 1
+
+    BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+    backup_path = BACKUP_DIR / ("data-%s.json" % now().strftime("%Y%m%d-%H%M%S-%f"))
+    shutil.copy2(DATA_PATH, backup_path)
+    DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    changed = sync_inline_fallback(data)
+
+    aff_channels = [k for k in AFFILIATE_CHANNELS if k in ("coupang", "naver", "oliveyoung",
+                                                          "musinsa", "kream", "29cm", "ably", "kakaogift")]
+    left = [k for k in aff_channels if not links.get(k)]
+    print("=" * 78)
+    print("제휴 직링크 설정 · %s" % item_id)
+    print("  상품: %s" % (target.get("title") or "-"))
+    print("  채널: %s" % channel)
+    print("  이전: %s" % (before or "(없음)"))
+    print("  이후: %s" % clean)
+    print("  저장: data.json · 백업 %s" % backup_path.relative_to(HERE))
+    if changed:
+        print("  인라인 폴백 갱신: %s" % ", ".join(changed))
+    print("  이 상품 직링크: %d/%d 채널%s" % (
+        len([k for k in aff_channels if links.get(k)]), len(aff_channels),
+        (" · 남은 채널 " + ", ".join(left)) if left else " (제휴 채널 전체 연결)"))
+    print("  다음: python3 collect_news.py --verify")
+    print("=" * 78)
+    return 0
 
 
 # ---------------------------------------------------------------------------
@@ -2288,6 +2562,9 @@ def merge_into_data(collected, data, base, max_apply):
     if not new_items:
         return [], None, None
 
+    # 사람이 넣은 값(제휴 직링크·이미지·가격표)은 같은 id 가 다시 들어와도 보존한다.
+    preserved = preserve_item_fields(new_items, data["items"])
+
     existing_ids = {item.get("id") for item in data["items"]}
     for item in new_items:
         while item["id"] in existing_ids:
@@ -2298,6 +2575,7 @@ def merge_into_data(collected, data, base, max_apply):
     candidate_data = dict(data)
     candidate_data["items"] = new_items + data["items"]
     candidate_data["updated"] = base.isoformat()
+    preserved += guard_existing_items(candidate_data["items"], data["items"])
     problems = validate_data(candidate_data)
     if problems:
         return [], None, "; ".join(problems[:5])
@@ -2306,7 +2584,8 @@ def merge_into_data(collected, data, base, max_apply):
     backup_path = BACKUP_DIR / ("data-%s.json" % now().strftime("%Y%m%d-%H%M%S"))
     shutil.copy2(DATA_PATH, backup_path)
 
-    DATA_PATH.write_text(json.dumps(candidate_data, ensure_ascii=False, indent=2), encoding="utf-8")
+    DATA_PATH.write_text(json.dumps(candidate_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    inline_changed = sync_inline_fallback(candidate_data)
 
     build_result = {"ok": False, "stdout": "", "stderr": ""}
     try:
@@ -2324,6 +2603,8 @@ def merge_into_data(collected, data, base, max_apply):
     build_result["added"] = len(new_items)
     build_result["backup"] = str(backup_path.relative_to(HERE))
     build_result["skipped"] = skipped
+    build_result["preserved"] = preserved
+    build_result["inline"] = inline_changed
     return new_items, build_result, None
 
 
@@ -2372,6 +2653,10 @@ def print_summary(collected, collected_path, applied_items, build_result, daily_
             print("  자동 병합 제외: X게시물 %d · 마켓상품 %d · 상품성 판단보류 %d · 같은 판매처 중복 %d" % (
                 skipped.get("social", 0), skipped.get("price", 0),
                 skipped.get("not_product", 0), skipped.get("same_store", 0)))
+        if build_result.get("preserved"):
+            print("  보존한 사람 입력값: %d항목 (affiliate_links·image·price_table)" % build_result["preserved"])
+        if build_result.get("inline"):
+            print("  인라인 폴백 갱신: %s" % ", ".join(build_result["inline"]))
         if not build_result.get("ok"):
             print("  [stderr] %s" % (build_result.get("stderr") or "")[:300])
     if daily_path:
@@ -2401,7 +2686,24 @@ def main():
     parser.add_argument("--keep-duplicates", action="store_true", help="중복 제거 끄기(디버깅)")
     parser.add_argument("--timeout", type=float, default=15.0, help="HTTP 타임아웃(초)")
     parser.add_argument("--quiet", action="store_true", help="요약 출력 생략")
+    parser.add_argument("--verify", action="store_true",
+                        help="data.json 무결성·affiliate_links·인라인 폴백 일치 점검만 하고 끝냄")
+    parser.add_argument("--sync-fallback", action="store_true",
+                        help="data.json 을 index.html·card-generator.html 인라인 폴백에 재반영")
+    parser.add_argument("--set-affiliate", nargs=3, metavar=("ITEM_ID", "CHANNEL", "URL"),
+                        help="상품 하나에 제휴 직링크를 꽂는다 "
+                             "(예: --set-affiliate seven-diary coupang https://link.coupang.com/a/XXXX)")
     args = parser.parse_args()
+
+    # 수집 없이 데이터만 다루는 경로 (제휴 직링크 운영용)
+    if args.set_affiliate:
+        return cmd_set_affiliate(*args.set_affiliate)
+    if args.sync_fallback:
+        changed = sync_inline_fallback()
+        print("인라인 폴백 갱신: %s" % (", ".join(changed) if changed else "변경 없음"))
+        return 0
+    if args.verify:
+        return 0 if not verify_data() else 1
 
     try:
         return run(args)
