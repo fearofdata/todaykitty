@@ -31,8 +31,13 @@
           var head = d.querySelector(".modal-head");
           var cta = d.getElementById("mCta");
           if (m && t) {
-            var off = (head ? head.offsetHeight : 0) + (cta ? cta.offsetHeight : 0);
-            m.scrollTop = Math.max(0, t.offsetTop - off - 54);
+            function fit(n) {
+              if (n <= 0 || !m || !t) return;
+              var off = (head ? head.offsetHeight : 0) + (cta ? cta.offsetHeight : 0);
+              m.scrollTop = Math.max(0, t.offsetTop - off - 10);
+              setTimeout(function () { fit(n - 1); }, 350);
+            }
+            fit(3);
           }
         }, 300);
       } else if (mode !== "none") {
