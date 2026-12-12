@@ -174,6 +174,21 @@ def credit_tag(draw, text, box):
     draw.text((x2 - 13, y2 - 15), text, font=rc.get_fonts().get(size, 600), fill=PAL["muted"], anchor="rm")
 
 
+def photo_row(img, draw, items, top, height, gap=16, inset=12, radius=22, credit=""):
+    """같은 높이의 사진 패널을 한 줄로 붙인다. 돌려주는 값은 줄의 아래쪽 y."""
+    items = [x for x in (items or []) if x]
+    n = max(len(items), 1)
+    w = int((rc.W - rc.PAD * 2 - gap * (n - 1)) / n)
+    for i, item in enumerate(items[:n]):
+        x1 = rc.PAD + i * (w + gap)
+        box = (x1, top, x1 + w, top + height)
+        photo_panel(img, draw, item.get("path"), box, radius=radius, inset=inset, fill=WHITE,
+                    fit=item.get("fit") or "contain")
+        draw = ImageDraw.Draw(img, "RGBA")
+        credit_tag(draw, item.get("credit") or credit, box)
+    return top + height
+
+
 def clipping(img, draw, path, box, source="", url=""):
     """보도 기사 화면 캡처를 브라우저 창 모양 액자에 넣는다.
 
@@ -298,12 +313,25 @@ def lay_bullets(img, draw, s):
 def lay_timeline(img, draw, s):
     y, _ = headline(draw, s["title"], 200, 64, 2, 44)
     rows = s.get("rows") or []
+    photos = s.get("photos") or []
     top = int(max(y + 52, 424))
     bottom = 1150
-    gap = 14
+    if photos:
+        bottom = 1226
+        top = int(max(y + 34, 340))
+        top = photo_row(img, draw, photos, top, int(s.get("photo_h") or 290),
+                        credit=s.get("credit") or "") + 12
+        draw = ImageDraw.Draw(img, "RGBA")
+        note = s.get("photo_note") or ""
+        if note:
+            n_lines, n_size = rc.fit_text(draw, note, rc.W - rc.PAD * 2, 1, 21, 17, 600)
+            draw.text((rc.PAD, top), n_lines[0], font=rc.get_fonts().get(n_size, 600), fill=PAL["muted"], anchor="la")
+            top += int(n_size * 1.6)
+    gap = 12
     row_h = min(134, int((bottom - top - gap * (len(rows) - 1)) / max(len(rows), 1)))
     col_w = 200
     text_w = rc.W - rc.PAD * 2 - col_w - 40
+    size = 26 if row_h >= 104 else (24 if row_h >= 90 else 22)
     for i, row in enumerate(rows):
         ry = top + i * (row_h + gap)
         draw.rounded_rectangle([rc.PAD, ry, rc.W - rc.PAD, ry + row_h], radius=18,
@@ -313,7 +341,7 @@ def lay_timeline(img, draw, s):
         block_h = len(d_lines) * d_size * 1.3
         rc.draw_lines(draw, d_lines, rc.PAD + 22, ry + row_h / 2 - block_h / 2 + d_size * 0.1,
                       d_size * 1.3, ACCENT, d_size, 800, "left")
-        lines, sz = rc.fit_multiline(draw, row.get("text", ""), text_w, 3, 26, 20, 500)
+        lines, sz = rc.fit_multiline(draw, row.get("text", ""), text_w, 3, size, 18, 500)
         t_h = len(lines) * sz * 1.42
         rc.draw_lines(draw, lines, rc.PAD + col_w + 26, ry + row_h / 2 - t_h / 2 + sz * 0.08,
                       sz * 1.42, PAL["ink"], sz, 500, "left")
@@ -321,27 +349,38 @@ def lay_timeline(img, draw, s):
 
 def lay_compare(img, draw, s):
     y, _ = headline(draw, s["title"], 200, 64, 2, 44)
-    top = int(max(y + 44, 420))
-    box_h = 640 if s.get("summary") else 700
+    cols = [s.get("left") or {}, s.get("right") or {}]
+    has_photo = any(col.get("photo") for col in cols)
+    top = int(max(y + 44, 340 if has_photo else 420))
+    box_h = int(s.get("box_h") or (690 if has_photo else (640 if s.get("summary") else 700)))
+    photo_h = int(s.get("photo_h") or 250)
     gap = 18
     w = (rc.W - rc.PAD * 2 - gap) // 2
-    cols = [s.get("left") or {}, s.get("right") or {}]
     for i, col in enumerate(cols):
         x1 = rc.PAD + i * (w + gap)
         accent_col = ACCENT if i == 0 else (120, 110, 118)
         draw.rounded_rectangle([x1, top, x1 + w, top + box_h], radius=24, fill=(255, 255, 255, 248),
                                outline=PAL["line"], width=2)
+        offset = 0
+        if col.get("photo"):
+            box = (x1 + 18, top + 18, x1 + w - 18, top + 18 + photo_h)
+            photo_panel(img, draw, col["photo"], box, radius=18, inset=10, fill=(255, 255, 255, 255),
+                        fit=col.get("fit") or "contain")
+            draw = ImageDraw.Draw(img, "RGBA")
+            credit_tag(draw, col.get("credit") or s.get("credit") or "", box)
+            offset = photo_h + 18
         head = col.get("head") or ""
+        head_y = top + 26 + offset
         if head:
-            rc.pill(draw, head, x1 + 24, top + 26, size=23, weight=900,
+            rc.pill(draw, head, x1 + 24, head_y, size=23, weight=900,
                     fill=rc.rgba(accent_col, 0.10), stroke=rc.rgba(accent_col, 0.45), color=accent_col)
         items = [x for x in (col.get("items") or []) if x][:4]
         prepared = []
         for text in items:
-            lines, sz = rc.fit_multiline(draw, text, w - 96, 3, 29, 22, 600)
+            lines, sz = rc.fit_multiline(draw, text, w - 96, 3, 28, 22, 600)
             prepared.append((lines, sz, len(lines) * sz * 1.44))
         total = sum(x[2] for x in prepared)
-        area_top, area_bottom = top + 110, top + box_h - 34
+        area_top, area_bottom = head_y + 84, top + box_h - 32
         step = (area_bottom - area_top - total) / max(len(prepared) - 1, 1)
         iy = area_top
         for lines, sz, h in prepared:
@@ -426,8 +465,57 @@ def lay_closing(img, draw, s):
               font=rc.get_fonts().get(25, 600), fill=PAL["muted"], anchor="mm")
 
 
+def lay_closing_photos(img, draw, s):
+    """마무리 장 — 굿즈 사진 줄 + 한 줄 인용 + 프로필 링크 카드."""
+    closing = s.get("closing") or {}
+    lines, size = rc.fit_multiline(draw, s.get("title") or "", rc.W - rc.PAD * 2, 2, 64, 40, 900)
+    y = rc.draw_lines(draw, lines, rc.PAD, 158, size * 1.16, PAL["ink"], size, 900, "left")
+    top = int(max(y + 26, 336))
+    cy = photo_row(img, draw, s.get("photos") or [], top, int(s.get("photo_h") or 280),
+                   credit=s.get("credit") or "") + 14
+    draw = ImageDraw.Draw(img, "RGBA")
+    note = s.get("photo_note") or ""
+    if note:
+        n_lines, n_size = rc.fit_text(draw, note, rc.W - rc.PAD * 2, 1, 21, 17, 600)
+        draw.text((rc.PAD, cy), n_lines[0], font=rc.get_fonts().get(n_size, 600), fill=PAL["muted"], anchor="la")
+        cy += int(n_size * 1.6)
+    quote = s.get("quote")
+    if quote:
+        q_lines, q_size = rc.fit_multiline(draw, quote, rc.W - rc.PAD * 2 - 64, 3, 40, 26, 700)
+        q_h = len(q_lines) * q_size * 1.46 + 60
+        qy = int(cy + 14)
+        draw.rounded_rectangle([rc.PAD, qy, rc.W - rc.PAD, qy + q_h], radius=20, fill=rc.rgba(ACCENT, 0.055))
+        draw.rounded_rectangle([rc.PAD, qy, rc.PAD + 6, qy + q_h], radius=3, fill=ACCENT)
+        rc.draw_lines(draw, q_lines, rc.PAD + 32, qy + 30, q_size * 1.46, PAL["ink"], q_size, 700, "left")
+        cy = qy + q_h
+    card_top = int(cy + 26)
+    card_h = 150
+    draw.rounded_rectangle([rc.PAD, card_top, rc.W - rc.PAD, card_top + card_h], radius=22,
+                           fill=(255, 255, 255, 248), outline=PAL["line"], width=2)
+    draw.text((rc.PAD + 30, card_top + 22), "프로필 링크", font=rc.get_fonts().get(20, 800), fill=ACCENT,
+              stroke_width=rc.Fonts.stroke_for(20, 800), stroke_fill=ACCENT)
+    draw.text((rc.PAD + 30, card_top + 50), "todaykitty.kr", font=rc.get_fonts().get(38, 900),
+              fill=PAL["ink"], stroke_width=rc.Fonts.stroke_for(38, 900), stroke_fill=PAL["ink"])
+    sub = " · ".join([x for x in (closing.get("page_lines") or []) if x])
+    if sub:
+        sb_lines, sb_size = rc.fit_text(draw, sub, rc.W - rc.PAD * 2 - 60, 1, 22, 17, 500)
+        draw.text((rc.PAD + 30, card_top + 108), sb_lines[0], font=rc.get_fonts().get(sb_size, 500),
+                  fill=PAL["sub"], anchor="la")
+    cta = closing.get("cta") or "댓글에 [키티] 남기면 링크 DM"
+    tw = rc.text_width(draw, cta, 30, 900)
+    cta_h = 74
+    cta_y = card_top + card_h + 30
+    left = (rc.W - (tw + 76)) / 2
+    draw.rounded_rectangle([left, cta_y, left + tw + 76, cta_y + cta_h], radius=cta_h / 2,
+                           fill=rc.rgba(ACCENT, 0.09), outline=rc.rgba(ACCENT, 0.55), width=2)
+    draw.text((rc.W / 2, cta_y + cta_h / 2 + 1), cta, font=rc.get_fonts().get(30, 900), fill=ACCENT, anchor="mm",
+              stroke_width=rc.Fonts.stroke_for(30, 900), stroke_fill=ACCENT)
+    draw.text((rc.W / 2, cta_y + cta_h + 32), "@todaykitty.kr · todaykitty.kr",
+              font=rc.get_fonts().get(24, 600), fill=PAL["muted"], anchor="mm")
+
+
 LAYOUTS = {
-    "cover": lay_cover,
+    "cover": lay_cover, "closing_photos": lay_closing_photos,
     "photo": lay_photo,
     "capture": lay_capture,
     "duo": lay_duo,
@@ -454,6 +542,13 @@ def piece_meme():
              "photo": "assets/items/cshop-pillow-body-redclassic-kitty.jpg",
              "bottom_left": "2024.12 시작 · 2026.12 확인", "bottom_right": "산리오 공식 굿즈 사진"},
             {"layout": "timeline", "title": "어디서 시작됐나",
+             "photos": [
+                 {"path": "assets/items/cshop-case-iphone16-pro-kitty.jpg"},
+                 {"path": "assets/items/cshop-mug-ceramic-kitty.jpg"},
+                 {"path": "assets/items/cshop-lunchbox-kitty.jpg"},
+             ],
+             "credit": "산리오 공식 굿즈",
+             "photo_note": "사진은 산리오 공식 굿즈 · 밈 원본 짤은 샤오홍슈 'hellokitty头像'에서",
              "rows": [
                  {"date": "2024.12.05", "text": "X에서 눈에 띄기 시작, 가장 퍼진 게시물 리포스트 1.4만·좋아요 12만"},
                  {"date": "2024.12.06", "text": "ITmedia가 '반항아 키티(破天荒キティ)'로 소개, 이미지가 망가진다는 반응도"},
@@ -481,10 +576,13 @@ def piece_meme():
                  "샤오홍슈 'hellokitty头像' 태그 9,100만 뷰",
                  "AI 도구 Recraft로 몇 초 만에 만든다",
              ]},
-            {"layout": "compare", "title": "일본 반응은 갈렸다",
-             "left": {"head": "공감", "items": ["직장 고민이 겹쳐 보인다", "보고 있으면 힘이 난다", "프사로 쓴다"]},
-             "right": {"head": "반대", "items": ["키티는 그런 짓 안 한다", "캐릭터 이미지가 망가진다", "해석이 다르다는 반응"]},
-             "summary": "같은 그림을 두고 '내 하루'라고 읽는 쪽과 '내 캐릭터'라고 읽는 쪽이 갈렸습니다."},
+            {"layout": "compare", "title": "일본의 반응",
+             "left": {"head": "공감", "photo": "assets/items/cshop-pillow-round-sanrio.jpg",
+                      "items": ["직장 고민이 겹쳐 보인다", "보고 있으면 힘이 난다", "프사로 쓴다"]},
+             "right": {"head": "반대", "photo": "assets/items/cshop-doll-sound-blush-kitty.jpg",
+                       "items": ["키티는 그런 짓 안 한다", "캐릭터 이미지가 망가진다", "해석이 다르다는 반응"]},
+             "credit": "산리오 공식 굿즈",
+             "summary": "같은 그림을 두고 '내 하루'라고 읽는 쪽과 '내 캐릭터'라고 읽는 쪽으로 나뉘었습니다."},
             {"layout": "capture", "title": "한국에서는 '일하기 싫은 키티'",
              "photo": "assets/items/press-hsad-250109.png",
              "source": "HSADzine · 2025.01.09", "url": "blog.hsad.co.kr/3576",
@@ -495,8 +593,13 @@ def piece_meme():
                  "키티짤은 모두 AI를 활용한 이미지라고 밝혔다",
                  "연말이면 야근·이직 얘기와 함께 다시 돈다",
              ]},
-            {"layout": "closing", "title": "이 밈이 남긴 것",
-             "rows": [],
+            {"layout": "closing_photos", "title": "공식 굿즈와 별개로\n이런 화제도 모읍니다",
+             "photos": [
+                 {"path": "assets/items/cshop-griptok-wink-kitty-magsafe.jpg"},
+                 {"path": "assets/items/cshop-tumbler-steel-350-kitty.jpg"},
+             ],
+             "credit": "산리오 공식 굿즈",
+             "photo_note": "밈 원본 짤은 AI 이미지 · 아래 사진은 산리오 정식 굿즈입니다",
              "quote": "화를 내면 회사에 걸리지만, 키티가 대신 내주면 웃으면서 넘길 수 있습니다.",
              "closing": {"title": "공식 굿즈와 별개로\n이런 화제도 모읍니다",
                          "page_lines": ["밈·화제 아카이브", "공식·비공식 구분 표기", "연말 키티 큐레이션"],
@@ -504,7 +607,7 @@ def piece_meme():
         ],
         "caption": """프사로 돌아온 반항아 키티
 
-모니터를 망치로 내려치고, 불붙은 화면을 물끄러미 보는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 짤이 X를 거쳐 전 세계 직장인의 프사가 됐어요. 일본에서는 '반항아 키티(破天荒キティ)'로 불렸고, 원작 팬 사이에서도 반응이 갈렸습니다.
+모니터를 망치로 내려치고, 불붙은 화면을 물끄러미 보는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 짤이 X를 거쳐 전 세계 직장인의 프사가 됐어요. 일본에서는 '반항아 키티(破天荒キティ)'로 불렸고, 원작 팬 사이에서는 해석이 갈렸습니다.
 
 1. 어디서 시작됐나
 2024년 12월 5일 X에서 처음 눈에 띄기 시작했고, 가장 많이 퍼진 게시물은 리포스트 1만 4,000·좋아요 12만을 기록했어요(ITmedia, 12월 6일). 12월 10일 스페인 엘파이스가 '번아웃 키티'로 다뤘고, 12월 11일 중국 澎湃는 "직장인의 마지막 감정 배출구"라고 썼습니다.
@@ -515,7 +618,7 @@ def piece_meme():
 3. 왜 통했나
 키티는 입이 없는 얼굴이라 화난 사람의 감정을 그대로 얹을 수 있어요. 샤오홍슈 'hellokitty头像' 태그는 9,100만 뷰를 넘겼고(南方周末, 2025년 1월), AI 도구 Recraft의 Hard Flash 필터로 누구나 몇 초 만에 짤을 만들 수 있었습니다.
 
-4. 일본은 갈렸다
+4. 일본의 반응
 "친근하다", "힘 났다"는 쪽과 "해석이 다르다", "캐릭터 이미지가 망가진다"는 쪽이 함께 나왔어요. 과격한 장면이 따라올 수 있다는 지적도 있었습니다(Znews).
 
 5. 한국에서는
@@ -583,7 +686,7 @@ def piece_9090girl():
             {"layout": "compare", "title": "1차와 달라진 점",
              "left": {"head": "1차 · 2026.01", "items": ["10종으로 시작", "온라인 1.23 · 매장 1.24", "태닝 키티가 처음 등장"]},
              "right": {"head": "2차 · 2026.12", "items": ["13종으로 확대", "룸웨어·아이마스크·슬리퍼 추가", "표범·카모·도트·스타에 스톤 장식"]},
-             "summary": "태닝 키티는 그대로 두고, 집에서 입는 라인까지 넓힌 것이 이번 2차의 차이입니다."},
+             "summary": "태닝 키티는 그대로 두고 집에서 입는 라인까지 넓혔습니다."},
             {"layout": "table", "title": "13종 가격표", "note": "세금 포함 엔화 · 2026.12.10 발표",
              "rows": [
                  ["90 로고 집업 후디", "14,900엔"],

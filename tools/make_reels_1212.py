@@ -162,11 +162,62 @@ def frame_clip(title, photo, source, url, items, note=None):
     return img
 
 
-def frame_cta(line1, lines2, cta="[키티]"):
+def frame_reaction(title, photos, items, note=None):
+    """반응이 나뉘는 장 — 사진 두 장 + 짧은 목록."""
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 92, 56, 900)
+    y = rc.draw_lines(draw, lines, PAD, 260, size * 1.16, PAL["ink"], size, 900, "left")
+    top = int(max(y + 50, 520))
+    gap = 20
+    w = (RW - PAD * 2 - gap) // 2
+    ph = 620
+    for i, item in enumerate((photos or [])[:2]):
+        x1 = PAD + i * (w + gap)
+        box = (x1, top, x1 + w, top + ph)
+        story.photo_panel(img, draw, item.get("path"), box, radius=26, inset=14,
+                          fill=(255, 255, 255, 250), fit="contain")
+        draw = ImageDraw.Draw(img, "RGBA")
+        label = item.get("label") or ""
+        if label:
+            accent = ACCENT if i == 0 else (120, 110, 118)
+            rc.pill(draw, label, x1, top + ph + 16, size=27, weight=900,
+                    fill=rc.rgba(accent, 0.10), stroke=rc.rgba(accent, 0.45), color=accent)
+    ty = top + ph + 96
+    n = max(len(items), 1)
+    bottom = 1640
+    gap2 = 18
+    card_h = max(96, min(210, int((bottom - ty - gap2 * (n - 1)) / n)))
+    for i, text in enumerate(items):
+        cy = ty + i * (card_h + gap2)
+        draw.rounded_rectangle([PAD, cy, RW - PAD, cy + card_h], radius=26, fill=(255, 255, 255, 240),
+                               outline=PAL["line"], width=2)
+        draw.rounded_rectangle([PAD, cy, PAD + 10, cy + card_h], radius=5, fill=ACCENT if i == 0 else (170, 160, 166))
+        t_lines, t_size = rc.fit_multiline(draw, text, RW - PAD * 2 - 90, 2, 44, 30, 700)
+        block_h = len(t_lines) * t_size * 1.36
+        rc.draw_lines(draw, t_lines, PAD + 46, cy + card_h / 2 - block_h / 2 + t_size * 0.1, t_size * 1.36,
+                      PAL["ink"], t_size, 700, "left")
+    draw.text((RW / 2, 1800), note or "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
+              fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_cta(line1, lines2, cta="[키티]", photos=None):
     img = gradient()
     draw = ImageDraw.Draw(img, "RGBA")
     brand(img, draw)
     y = 545
+    if photos:
+        gap = 20
+        w = (RW - PAD * 2 - gap) // 2
+        top, ph = 286, 470
+        for i, path in enumerate(list(photos)[:2]):
+            box = (PAD + i * (w + gap), top, PAD + i * (w + gap) + w, top + ph)
+            story.photo_panel(img, draw, path, box, radius=26, inset=14,
+                              fill=(255, 255, 255, 250), fit="contain")
+            draw = ImageDraw.Draw(img, "RGBA")
+        y = top + ph + 92
     l1, s1 = rc.fit_text(draw, line1, RW - PAD * 2, 2, 40, 28, 600)
     y = rc.draw_lines(draw, l1, RW / 2, y, s1 * 1.4, PAL["muted"], s1, 600, "center")
     big, s2 = rc.fit_text(draw, lines2, RW - PAD * 2, 2, 104, 60, 900)
@@ -197,14 +248,19 @@ def frames_meme():
                    "itmedia.co.jp/news/article/2412/06/1241206132",
                    ["망치로 모니터를 내려친다", "불붙은 화면을 무표정하게 본다", "담배를 물고 야근을 버틴다"],
                    "보도 화면 캡처 · ITmedia"),
-        frame_text("일본 반응은 갈렸다", ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\"", "\"해석이 다르다\"는 반응도"],
-                   "출처 · ITmedia · Znews"),
+        frame_reaction("일본의 반응",
+                       [{"path": "assets/items/cshop-pillow-round-sanrio.jpg", "label": "공감"},
+                        {"path": "assets/items/cshop-doll-sound-blush-kitty.jpg", "label": "반대"}],
+                       ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\"", "\"해석이 다르다\"는 반응도"],
+                       "사진은 산리오 공식 굿즈 · 출처 · ITmedia · Znews"),
         frame_clip("한국에서는\n'일하기 싫은 키티'", "assets/items/press-hsad-250109.png", "HSADzine · 2025.01.09",
                    "blog.hsad.co.kr/3576",
                    ["2025년 1월 HSADzine이 소개하며 굳었다", "키티짤은 모두 AI 이미지라고 밝혔다",
                     "연말이면 야근·이직 얘기와 함께 다시 돈다"],
                    "화면 캡처 · HSADzine"),
-        frame_cta("마지막 한 가지", "팔로우 + 댓글"),
+        frame_cta("마지막 한 가지", "팔로우 + 댓글",
+                  photos=["assets/items/cshop-cushion-face-red-classic.jpg",
+                          "assets/items/cshop-tumbler-steel-350-kitty.jpg"]),
     ]
 
 
@@ -266,10 +322,17 @@ def build(piece_id, frames, seg=2.4, fade=0.75):
     return out_mp4, small, poster
 
 
-def main():
-    for pid, frames in (("pack-1212-rebel-kitty-meme", frames_meme()),
-                        ("pack-1212-9090girl-tan-kitty", frames_9090())):
-        big, small, poster = build(pid, frames)
+def main(argv=None):
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--only", choices=["meme", "9090girl"], help="한 편만 만든다")
+    opts = parser.parse_args(argv)
+    jobs = {"meme": ("pack-1212-rebel-kitty-meme", frames_meme),
+            "9090girl": ("pack-1212-9090girl-tan-kitty", frames_9090)}
+    keys = [opts.only] if opts.only else list(jobs)
+    for key in keys:
+        pid, build_frames = jobs[key]
+        big, small, poster = build(pid, build_frames())
         print(pid, big.stat().st_size, small.stat().st_size, poster.stat().st_size)
     return 0
 

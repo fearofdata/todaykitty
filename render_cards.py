@@ -83,6 +83,7 @@ CONTACT_EMAIL = "todaykitty.kr@gmail.com"
 
 FONT_CANDIDATES_REGULAR = [
     os.environ.get("HK_FONT_REGULAR", ""),
+    "/workspace/assets/fonts/NotoSansKR-Regular.ttf",
     "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
     "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
