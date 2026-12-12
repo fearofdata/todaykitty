@@ -250,7 +250,7 @@ def frame_reaction(title, photos, items, note=None):
     return img
 
 
-def frame_cta(line1, lines2, cta="[키티]", photos=None):
+def frame_cta(line1, lines2, cta="[키티]", photos=None, quote=None):
     img = gradient()
     draw = ImageDraw.Draw(img, "RGBA")
     brand(img, draw)
@@ -258,30 +258,50 @@ def frame_cta(line1, lines2, cta="[키티]", photos=None):
     if photos:
         gap = 20
         w = (RW - PAD * 2 - gap) // 2
-        top, ph = 286, 470
+        # 인용문이 붙는 마무리 컷은 사진을 조금 낮춰 인용·제목·버튼이 겹치지 않게 한다.
+        top, ph = 286, (372 if quote else 470)
         for i, path in enumerate(list(photos)[:2]):
             box = (PAD + i * (w + gap), top, PAD + i * (w + gap) + w, top + ph)
             story.photo_panel(img, draw, path, box, radius=26, inset=14,
                               fill=(255, 255, 255, 250), fit="contain")
             draw = ImageDraw.Draw(img, "RGBA")
-        y = top + ph + 92
-    l1, s1 = rc.fit_text(draw, line1, RW - PAD * 2, 2, 40, 28, 600)
-    y = rc.draw_lines(draw, l1, RW / 2, y, s1 * 1.4, PAL["muted"], s1, 600, "center")
+        y = top + ph + (76 if quote else 92)
+    if quote:
+        q_lines, q_size = rc.fit_multiline(draw, quote, RW - PAD * 2 - 64, 3, 34, 24, 600)
+        q_h = len(q_lines) * q_size * 1.46 + 52
+        draw.rounded_rectangle([PAD, y, RW - PAD, y + q_h], radius=20,
+                               fill=rc.rgba(ACCENT, 0.055), outline=rc.rgba(ACCENT, 0.16), width=2)
+        draw.rounded_rectangle([PAD, y, PAD + 8, y + q_h], radius=4, fill=ACCENT)
+        rc.draw_lines(draw, q_lines, PAD + 34, y + 26, q_size * 1.46, PAL["ink"], q_size, 600, "left")
+        y = int(y + q_h + 44)
+    if line1:
+        l1, s1 = rc.fit_text(draw, line1, RW - PAD * 2, 2, 40, 28, 600)
+        y = rc.draw_lines(draw, l1, RW / 2, y, s1 * 1.4, PAL["muted"], s1, 600, "center")
     big, s2 = rc.fit_text(draw, lines2, RW - PAD * 2, 2, 104, 60, 900)
     y = rc.draw_lines(draw, big, RW / 2, y + 44, s2 * 1.2, PAL["ink"], s2, 900, "center")
     tw = rc.text_width(draw, cta, 74, 900)
     bx = (RW - (tw + 150)) / 2
-    by = y + 96
-    draw.rounded_rectangle([bx, by, bx + tw + 150, by + 150], radius=75,
+    by = y + (84 if quote else 96)
+    bh = 136 if quote else 150
+    draw.rounded_rectangle([bx, by, bx + tw + 150, by + bh], radius=bh / 2,
                            fill=rc.rgba(ACCENT, 0.10), outline=rc.rgba(ACCENT, 0.55), width=3)
-    draw.text((RW / 2, by + 77), cta, font=rc.get_fonts().get(74, 900), fill=ACCENT, anchor="mm",
+    draw.text((RW / 2, by + bh / 2 + 1), cta, font=rc.get_fonts().get(74, 900), fill=ACCENT, anchor="mm",
               stroke_width=rc.Fonts.stroke_for(74, 900), stroke_fill=ACCENT)
-    draw.text((RW / 2, by + 236), "→ 링크 DM", font=rc.get_fonts().get(48, 800), fill=PAL["ink"], anchor="mm",
-              stroke_width=rc.Fonts.stroke_for(48, 800), stroke_fill=PAL["ink"])
-    draw.text((RW / 2, by + 400), "@todaykitty.kr", font=rc.get_fonts().get(64, 900), fill=PAL["ink"], anchor="mm",
-              stroke_width=rc.Fonts.stroke_for(64, 900), stroke_fill=PAL["ink"])
-    draw.rounded_rectangle([RW / 2 - 150, by + 446, RW / 2 + 150, by + 502], radius=28, fill=(255, 255, 255, 190))
-    draw.text((RW / 2, by + 474), "todaykitty.kr", font=rc.get_fonts().get(28, 600), fill=PAL["sub"], anchor="mm")
+    if quote:
+        sub = "→ 링크 DM · 팔로우 + 댓글 [키티]"
+        sl, ss = rc.fit_text(draw, sub, RW - PAD * 2, 1, 44, 32, 800)
+        draw.text((RW / 2, by + bh + 68), sl[0], font=rc.get_fonts().get(ss, 800), fill=PAL["ink"], anchor="mm",
+                  stroke_width=rc.Fonts.stroke_for(ss, 800), stroke_fill=PAL["ink"])
+        draw.text((RW / 2, by + bh + 158), "@todaykitty.kr · todaykitty.kr",
+                  font=rc.get_fonts().get(30, 600), fill=PAL["sub"], anchor="mm")
+    else:
+        draw.text((RW / 2, by + 236), "→ 링크 DM", font=rc.get_fonts().get(48, 800), fill=PAL["ink"], anchor="mm",
+                  stroke_width=rc.Fonts.stroke_for(48, 800), stroke_fill=PAL["ink"])
+        draw.text((RW / 2, by + 400), "@todaykitty.kr", font=rc.get_fonts().get(64, 900), fill=PAL["ink"], anchor="mm",
+                  stroke_width=rc.Fonts.stroke_for(64, 900), stroke_fill=PAL["ink"])
+        draw.rounded_rectangle([RW / 2 - 150, by + 446, RW / 2 + 150, by + 502], radius=28,
+                               fill=(255, 255, 255, 190))
+        draw.text((RW / 2, by + 474), "todaykitty.kr", font=rc.get_fonts().get(28, 600), fill=PAL["sub"], anchor="mm")
     draw.text((RW / 2, 1800), "DM이 안 보이면 메시지 요청함 확인", font=rc.get_fonts().get(24, 600),
               fill=PAL["muted"], anchor="mm")
     return img
@@ -306,9 +326,10 @@ def frames_meme():
                    ["2025년 1월 HSADzine이 소개하며 굳었다", "키티짤은 모두 AI 이미지라고 밝혔다",
                     "연말이면 야근·이직 얘기와 함께 다시 돈다"],
                    "포스트 본문 캡처 · HSADzine"),
-        frame_cta("마지막 한 가지", "팔로우 + 댓글",
+        frame_cta("연말 키티 굿즈 · 화제 모음", "야근 잦은 연말,\n프사로 꺼내는 키티",
                   photos=["assets/items/cshop-cushion-face-red-classic.jpg",
-                          "assets/items/cshop-tumbler-steel-350-kitty.jpg"]),
+                          "assets/items/cshop-tumbler-steel-350-kitty.jpg"],
+                  quote="직접 화내긴 어렵고, 키티 프사 하나 걸어두면\n말 안 해도 다 통하니까요."),
     ]
 
 
