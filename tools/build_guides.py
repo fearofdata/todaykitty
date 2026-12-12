@@ -145,9 +145,9 @@ def note_box(text):
 
 # ---------------------------------------------------------------- 공통 틀
 def logo(prefix):
-    """헤더 로고 — 인스타 프로필 로고에서 리본 마크만 잘라 쓴 이미지."""
-    return ('<img class="mk" src="%sassets/logo/todaykitty-mark-240.png" alt="" width="27" height="22" decoding="async">'
-            % prefix)
+    """헤더 로고 — 리본 + A안 젤리체 '오늘의키티' 가로형 로고(인스타와 같은 모양)."""
+    return ('<img class="lg" src="%sassets/logo/todaykitty-logo-horizontal.png" alt="오늘의키티"'
+            ' width="113" height="28" decoding="async">' % prefix)
 
 CSS = """
 :root{--bg:#fff;--ink:#16151A;--ink2:#33323B;--sub:#6C6A77;--muted:#9B99A5;--line:#EFEFF2;--line2:#E3E3E9;
@@ -161,8 +161,8 @@ a{color:inherit;text-decoration:none}
 ::selection{background:#FFE2EC;color:#A8003A}
 header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{max-width:900px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:14px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15.5px;letter-spacing:-.04em;white-space:nowrap}
-.logo .mk{width:27px;height:22px;object-fit:contain;flex:none;display:block}
+.logo{display:flex;align-items:center;gap:8px;flex:none}
+.logo .lg{height:28px;width:auto;display:block;flex:none}
 nav.top{margin-left:auto;display:flex;align-items:center;gap:15px;font-size:12.5px;color:var(--sub);flex-wrap:wrap}
 nav.top a:hover{color:var(--ink)}
 nav.top a.pv{color:var(--rose);font-weight:700}
@@ -322,7 +322,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
 <body>
 <header class="site">
   <div class="bar">
-    <a class="logo" href="../index.html">{logo("../")}<span>오늘의키티</span></a>
+    <a class="logo" href="../index.html" aria-label="오늘의키티 홈">{logo("../")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="../index.html">신상 목록</a>
       <a href="../index.html#guide">큐레이션 7편</a>
@@ -384,7 +384,7 @@ def page_verish():
     body += table(["품목", "정가", "색상·구성", "12.12 재고"], rows)
     body += note_box("표의 재고는 2026.12.12 KREAM 표시 기준. 일시품절 품목은 성수 팝업 매장 재고를 직접 확인하는 편이 빠릅니다.")
 
-    body += "<h2>어디서 살 수 있나 — KREAM · 베리시 자사몰 · 성수 팝업</h2>"
+    body += "<h2>판매처 — KREAM · 베리시 자사몰 · 성수 팝업</h2>"
     body += ("<p>2026년 11월 27일 KREAM 선발매를 시작으로, 12월 1일부터는 베리시 자사몰과 성수 플래그십 팝업에서도 판매합니다. "
              "선발매 기간(11.27~12.01)에 붙었던 전 품목 10% 할인은 끝났고, 지금은 정가 그대로. "
              "KREAM 배송비는 4만 원 이상이면 무료입니다.</p>")
@@ -830,7 +830,7 @@ def privacy_page():
 <body>
 <header class="site">
   <div class="bar">
-    <a class="logo" href="./index.html">{logo("./")}<span>오늘의키티</span></a>
+    <a class="logo" href="./index.html" aria-label="오늘의키티 홈">{logo("./")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
       <a href="./index.html#guide">큐레이션 7편</a>

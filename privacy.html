@@ -30,8 +30,8 @@ a{color:inherit;text-decoration:none}
 ::selection{background:#FFE2EC;color:#A8003A}
 header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{max-width:900px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:14px}
-.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15.5px;letter-spacing:-.04em;white-space:nowrap}
-.logo .mk{width:27px;height:22px;object-fit:contain;flex:none;display:block}
+.logo{display:flex;align-items:center;gap:8px;flex:none}
+.logo .lg{height:28px;width:auto;display:block;flex:none}
 nav.top{margin-left:auto;display:flex;align-items:center;gap:15px;font-size:12.5px;color:var(--sub);flex-wrap:wrap}
 nav.top a:hover{color:var(--ink)}
 nav.top a.pv{color:var(--rose);font-weight:700}
@@ -106,7 +106,7 @@ footer .foot a{text-decoration:underline;text-decoration-color:var(--line2);colo
 <body>
 <header class="site">
   <div class="bar">
-    <a class="logo" href="./index.html"><img class="mk" src="./assets/logo/todaykitty-mark-240.png" alt="" width="27" height="22" decoding="async"><span>오늘의키티</span></a>
+    <a class="logo" href="./index.html" aria-label="오늘의키티 홈"><img class="lg" src="./assets/logo/todaykitty-logo-horizontal.png" alt="오늘의키티" width="113" height="28" decoding="async"></a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
       <a href="./index.html#guide">큐레이션 7편</a>
