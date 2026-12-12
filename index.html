@@ -436,11 +436,13 @@
 
   .mcta{position:sticky;top:var(--headh,0px);z-index:1;background:#fff;margin:0 -26px 18px;
     padding:11px 26px 12px;border-bottom:1px solid var(--line)}
-  .mcta-meta{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-bottom:8px}
-  .mcta-meta .p{font-size:19px;font-weight:900;letter-spacing:-.03em;color:var(--ink);line-height:1.1}
+  .mcta-meta{display:flex;align-items:center;gap:8px;margin-bottom:3px}
+  .mcta-meta .p{font-size:19px;font-weight:900;letter-spacing:-.03em;color:var(--ink);line-height:1.15;min-width:0;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .mcta-meta .p.na{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:0}
-  .mcta-meta .m{font-size:11.5px;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .mcta-meta .st{margin-left:auto}
+  .mcta-meta .st{margin-left:auto;flex:none}
+  .mcta-sub{margin:0 0 9px;font-size:11.5px;color:var(--muted);line-height:1.4;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .mcta-btns{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
   .mcta-btns::-webkit-scrollbar{display:none}
   .mcta-btns .btn{flex:none;padding:9px 12px;font-size:12.5px;border-radius:8px;white-space:nowrap}
@@ -601,7 +603,8 @@
 
       <!-- 핵심 CTA: 이미지·제목·가격 바로 아래, 스크롤해도 상단 고정 -->
       <div class="mcta" id="mCta">
-        <div class="mcta-meta" id="mCtaMeta"></div>
+        <div class="mcta-meta"><span class="p" id="mCtaPrice"></span><span class="st" id="mCtaDday"></span></div>
+        <p class="mcta-sub" id="mCtaSub"></p>
         <div class="mcta-btns" id="mCtaBtns">
           <a class="btn primary" id="mLink" target="_blank" rel="noopener">원문 · 공식 정보</a>
           <span class="hstack" id="mCtaExtra"></span>
@@ -731,7 +734,8 @@
     mPricesTitle: document.getElementById("mPricesTitle"), mPricesWrap: document.getElementById("mPricesWrap"),
     mStoresTitle: document.getElementById("mStoresTitle"), mStoresNote: document.getElementById("mStoresNote"),
     mDisclosure: document.getElementById("mDisclosure"),
-    mCtaMeta: document.getElementById("mCtaMeta"), mCtaExtra: document.getElementById("mCtaExtra")
+    mCtaPrice: document.getElementById("mCtaPrice"), mCtaDday: document.getElementById("mCtaDday"),
+    mCtaSub: document.getElementById("mCtaSub"), mCtaExtra: document.getElementById("mCtaExtra")
   };
 
   function esc(s) {
@@ -1577,13 +1581,12 @@
     el.mTags.innerHTML = (it.tags || []).map(function (t) { return '<span class="tag">#' + esc(t) + "</span>"; }).join("");
 
     /* 상단 고정 CTA: 가격·판매방식 + 원문·리셀·주요 채널 2개 */
-    if (el.mCtaMeta) {
-      el.mCtaMeta.innerHTML =
-        (it.price ? '<span class="p">' + esc(it.price) + "</span>" : '<span class="p na">가격 미확인</span>') +
-        (it.store ? '<span class="m">' + esc(it.store) + "</span>" : "") +
-        (it.sale_method ? '<span class="m">· ' + esc(it.sale_method) + "</span>" : "") +
-        '<span class="st ' + dd.tone + '">' + esc(ddTxt) + "</span>";
+    if (el.mCtaPrice) {
+      el.mCtaPrice.className = "p" + (it.price ? "" : " na");
+      el.mCtaPrice.textContent = it.price || "가격 미확인";
     }
+    if (el.mCtaDday) { el.mCtaDday.className = "st " + dd.tone; el.mCtaDday.textContent = ddTxt; }
+    if (el.mCtaSub) el.mCtaSub.textContent = [it.store, it.sale_method].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
     renderCtaExtra(it);
 
     /* 하단 '같이 볼 키티 3선' — related_items 가 비어 있거나 3개 미만이면 사진 있는 항목으로 자동 채움 */
