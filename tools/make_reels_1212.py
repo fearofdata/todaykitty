@@ -65,18 +65,20 @@ def frame_cover(title, subtitle, photo, tag, bottom=None, fit="cover", note=None
     brand(img, draw)
     if tag:
         rc.pill(draw, tag, RW - PAD, 96, size=26, weight=900, fill=ACCENT, color=(255, 255, 255), align="right")
-    y = 250
+    # 인스타 프로필 그리드 썸네일은 9:16 프레임의 가운데 4:5(y 285~1635)만 보여 준다.
+    # 큰 제목이 잘리지 않도록 0초 표지 제목은 y=300 아래에서 시작한다.
+    y = 330
     lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 104, 64, 900)
     y = rc.draw_lines(draw, lines, PAD, y, size * 1.14, PAL["ink"], size, 900, "left")
     if subtitle:
         s_lines, s_size = rc.fit_text(draw, subtitle, RW - PAD * 2, 2, 34, 24, 500)
         y = rc.draw_lines(draw, s_lines, PAD, y + 22, s_size * 1.4, PAL["sub"], s_size, 500, "left")
     top = int(max(y + 46, 660))
-    box = (PAD, top, RW - PAD, 1560)
+    box = (PAD, top, RW - PAD, 1520)
     story.photo_panel(img, draw, photo, box, radius=30, inset=16, fill=(255, 255, 255, 250), fit=fit)
     draw = ImageDraw.Draw(img, "RGBA")
     if bottom:
-        draw.text((PAD, 1612), bottom, font=rc.get_fonts().get(44, 900), fill=ACCENT, anchor="la",
+        draw.text((PAD, 1568), bottom, font=rc.get_fonts().get(44, 900), fill=ACCENT, anchor="la",
                   stroke_width=rc.Fonts.stroke_for(44, 900), stroke_fill=ACCENT)
     draw.text((RW / 2, 1800), note or "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
               fill=PAL["muted"], anchor="mm")

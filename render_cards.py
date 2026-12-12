@@ -51,6 +51,7 @@
 from __future__ import annotations
 
 import argparse
+import contextlib
 import json
 import os
 import pathlib
@@ -66,6 +67,9 @@ TZ = ZoneInfo("Asia/Seoul")
 
 W, H = 1080, 1350
 PAD = 72
+# 인스타 프로필 3열 그리드는 4:5(1080×1350) 카드의 좌우를 잘라 중앙 3:4로 보여 준다.
+# 표지(1.jpg)는 이 안전 여백(x = 135~945) 안에 로고·제목·사진을 모두 넣어야 1글자도 안 잘린다.
+SAFE_X = 135
 
 DEFAULT_HANDLE = "@todaykitty.kr"
 DEFAULT_BRAND = "오늘의키티"
@@ -510,12 +514,13 @@ def draw_slide_cover(img, draw, item, slide, p, accent, state):
                   embedded_color=True)
         text_top = 804
 
-    lines, size = fit_text(draw, slide.get("title") or item.get("title") or "", 936, 2, 96, 56, 900)
+    inner_w = W - PAD * 2
+    lines, size = fit_text(draw, slide.get("title") or item.get("title") or "", inner_w, 2, 96, 56, 900)
     after = draw_lines(draw, lines, PAD, text_top, size * 1.14, p["ink"], size, 900, "left")
 
     sub = slide.get("subtitle") or item.get("subtitle") or ""
     if sub:
-        s_lines, s_size = fit_text(draw, sub, 900, 2, 32, 24, 500)
+        s_lines, s_size = fit_text(draw, sub, inner_w, 2, 32, 24, 500)
         draw_lines(draw, s_lines, PAD, after + 20, s_size * 1.36, p["sub"], s_size, 500, "left")
 
     price = item.get("price") or ""
@@ -1269,6 +1274,19 @@ def build_caption(item, hub: str = ""):
 # ---------------------------------------------------------------------------
 # 렌더 / 검증
 # ---------------------------------------------------------------------------
+@contextlib.contextmanager
+def safe_margin(on: bool = True):
+    """표지를 그리는 동안 좌우 여백을 안전 여백(SAFE_X)으로 넓힌다."""
+    global PAD
+    old = PAD
+    if on:
+        PAD = SAFE_X
+    try:
+        yield
+    finally:
+        PAD = old
+
+
 def render(item, out_dir: pathlib.Path, opts):
     fonts = get_fonts()
     theme = opts.theme
@@ -1292,19 +1310,21 @@ def render(item, out_dir: pathlib.Path, opts):
         layout = slide.get("layout") or slide.get("type") or "detail"
         painter = LAYOUTS.get(layout, draw_slide_detail)
 
-        img = paint_base(theme, accent)
-        draw = ImageDraw.Draw(img, "RGBA")
-        draw = draw_brand(img, draw, p, accent, opts.brand, opts.handle,
-                          handle_left=getattr(opts, "handle_left", False))
-        painter(img, draw, item, slide, p, accent, state)
-        draw = ImageDraw.Draw(img, "RGBA")
-        source = None
-        prod = slide.get("item")
-        if isinstance(prod, dict) and prod.get("store"):
-            source = "출처 · " + prod["store"]
-            if item.get("date_label"):
-                source += " / " + item["date_label"]
-        draw_footer(draw, p, item, index + 1, total, source=source)
+        is_cover = layout == "cover"
+        with safe_margin(is_cover):
+            img = paint_base(theme, accent)
+            draw = ImageDraw.Draw(img, "RGBA")
+            draw = draw_brand(img, draw, p, accent, opts.brand, opts.handle,
+                              handle_left=getattr(opts, "handle_left", False))
+            painter(img, draw, item, slide, p, accent, state)
+            draw = ImageDraw.Draw(img, "RGBA")
+            source = None
+            prod = slide.get("item")
+            if isinstance(prod, dict) and prod.get("store"):
+                source = "출처 · " + prod["store"]
+                if item.get("date_label"):
+                    source += " / " + item["date_label"]
+            draw_footer(draw, p, item, index + 1, total, source=source)
 
         path = out_dir / ("%d.jpg" % (index + 1))
         img.convert("RGB").save(path, "JPEG", quality=opts.quality, optimize=True,

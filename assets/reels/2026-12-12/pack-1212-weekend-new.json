@@ -1,0 +1,54 @@
+{
+  "item": "pack-1212-weekend-new",
+  "title": "이번 주말 키티 신상 4건",
+  "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new.mp4",
+  "duration": 9.0,
+  "frames": 270,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 1.5,
+  "keyword": "키티",
+  "hook": {
+    "main": "이번 주말 키티 신상\n4종 실물",
+    "sub": "1,000원~29,900원 · GS25 · 29CM · 다이소 외 1곳",
+    "chips": [
+      "주말 정리",
+      "12.23 재입고 예정"
+    ]
+  },
+  "products": [
+    "티머니 X 산리오 스테인드글라스 교통카드",
+    "켄트로얄 X 헬로키티 구강케어",
+    "다이소 키티 파우치 3종",
+    "세븐일레븐 키티 다이어리 2차"
+  ],
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 9.0,
+    "bytes": 3058707,
+    "stills": [
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-1-0.5s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-2-4.0s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-3-8.7s.jpg"
+    ],
+    "motion_diff_0.4s": 5.41,
+    "check_dir": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check"
+  }
+}

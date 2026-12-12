@@ -575,7 +575,7 @@ def piece_meme():
              "source": "ITmedia NEWS · 2024.12.06",
              "url": "itmedia.co.jp/news/article/2412/06/1241206132",
              "caption": "기사 본문에 실린 실제 짤 6컷 · 모두 AI 이미지"}, 
-            {"layout": "timeline", "title": "어디서 시작됐나",
+            {"layout": "timeline", "title": "시작은 2024년 12월",
              "photos": [
                  {"path": "assets/items/cshop-case-iphone16-pro-kitty.jpg"},
                  {"path": "assets/items/cshop-mug-ceramic-kitty.jpg"},
@@ -605,7 +605,7 @@ def piece_meme():
                  "물을 뿌리고 카메라·PC에 총구를 겨누기도",
                  "장면은 모두 AI 이미지라 끝없이 늘어난다",
              ]},
-            {"layout": "photo", "title": "왜 하필 키티인가",
+            {"layout": "photo", "title": "입이 없는 얼굴",
              "photo": "assets/items/cshop-cushion-face-red-classic.jpg",
              "credit": "산리오 공식 굿즈 사진",
              "name": "입이 없는 얼굴",
@@ -645,15 +645,15 @@ def piece_meme():
         ],
         "caption": """프사로 돌아온 반항아 키티
 
-모니터를 망치로 내려치고, 불붙은 화면을 물끄러미 보는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 짤이 X를 거쳐 전 세계 직장인의 프사가 됐어요. 일본에서는 '반항아 키티(破天荒キティ)'로 불렸고, 원작 팬 사이에서는 해석이 갈렸습니다.
+모니터를 망치로 내려치고, 불붙은 화면을 물끄러미 보는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 짤이 X를 거쳐 전 세계 직장인의 프사가 됐어요. 일본에서는 '반항아 키티(破天荒キティ)'로 불렸고, 원작 팬 사이에서는 해석이 둘로 나뉘었습니다.
 
-1. 어디서 시작됐나
+1. 시작은 2024년 12월
 2024년 12월 5일 X에서 처음 눈에 띄기 시작했고, 가장 많이 퍼진 게시물은 리포스트 1만 4,000·좋아요 12만을 기록했어요(ITmedia, 12월 6일). 12월 10일 스페인 엘파이스가 '번아웃 키티'로 다뤘고, 12월 11일 중국 澎湃는 "직장인의 마지막 감정 배출구"라고 썼습니다.
 
-2. 무슨 장면인가
+2. 장면은 모두 AI 이미지
 망치로 모니터를 부수고, 사무실에 물을 뿌리고, 카메라와 PC에 총구를 겨누고, 담배를 물고 야근을 버팁니다. 모두 AI로 만든 이미지라 장면은 끝없이 늘어났어요.
 
-3. 왜 통했나
+3. 입이 없는 얼굴이라
 키티는 입이 없는 얼굴이라 화난 사람의 감정을 그대로 얹을 수 있어요. 샤오홍슈 'hellokitty 프사' 태그는 9,100만 뷰를 넘겼고(南方周末, 2025년 1월), AI 도구 Recraft의 Hard Flash 필터로 누구나 몇 초 만에 짤을 만들 수 있었습니다.
 
 4. 일본의 반응
@@ -762,7 +762,7 @@ def piece_9090girl():
 2. 매장
 12.19(토)부터 9090 매장 15곳(도쿄·신주쿠·요코하마·오사카·나고야·후쿠오카·삿포로 등)과 팝업 2곳(고베 산노미야, 히로시마 아울렛), 9090girl 도쿄점까지 18곳이에요. 시작 시간은 각 매장 오픈 시간을 따릅니다.
 
-3. 무엇이 나오나
+3. 나오는 물건 13종
 - 90 로고 집업 후디 14,900엔 · 스웨트 팬츠 12,900엔
 - 빅 리본 후디 15,900엔 · 이어드 집업 후디 12,900엔
 - 보더 니트 집업 후디 14,900엔
@@ -796,11 +796,13 @@ def render_piece(piece) -> dict:
     total = len(slides)
     files = []
     for i, slide in enumerate(slides):
-        img = rc.paint_base("milk", ACCENT)
-        draw = ImageDraw.Draw(img, "RGBA")
-        draw = brand(draw, img)
-        LAYOUTS[slide["layout"]](img, draw, slide)
-        footer(img, draw, i + 1, total, piece["source_footer"])
+        # 표지는 인스타 3열 그리드에서 좌우가 잘리므로 안전 여백(135~945) 안에 그린다.
+        with rc.safe_margin(slide["layout"] == "cover"):
+            img = rc.paint_base("milk", ACCENT)
+            draw = ImageDraw.Draw(img, "RGBA")
+            draw = brand(draw, img)
+            LAYOUTS[slide["layout"]](img, draw, slide)
+            footer(img, draw, i + 1, total, piece["source_footer"])
         path = out_dir / ("%d.jpg" % (i + 1))
         img.convert("RGB").save(path, "JPEG", quality=92, optimize=True, subsampling=1, dpi=(72, 72))
         files.append(path)
