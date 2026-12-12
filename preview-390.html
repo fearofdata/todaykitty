@@ -26,9 +26,14 @@
         if (w.location.hash !== "#" + item) w.location.hash = "#" + item;
         setTimeout(function () {
           var m = d.querySelector(".modal");
-          var t = d.getElementById("mStoresTitle");
-          if (m && t) m.scrollTop = Math.max(0, t.offsetTop - 96);
-        }, 260);
+          var t = d.getElementById("mStores");
+          var head = d.querySelector(".modal-head");
+          var cta = d.getElementById("mCta");
+          if (m && t) {
+            var off = (head ? head.offsetHeight : 0) + (cta ? cta.offsetHeight : 0);
+            m.scrollTop = Math.max(0, t.offsetTop - off - 10);
+          }
+        }, 300);
       } else if (mode !== "none") {
         var s = d.getElementById("stores");
         if (s) s.scrollIntoView({ block: "start" });
