@@ -68,7 +68,9 @@ W, H = 1080, 1350
 PAD = 72
 
 DEFAULT_HANDLE = "@todaykitty.kr"
-DEFAULT_BRAND = "HELLO KITTY 신상"
+DEFAULT_BRAND = "오늘의키티"
+# A안 리본 로고(확정본). 카드 좌상단 브랜드 블록에 쓴다.
+LOGO_PATH = os.environ.get("HK_LOGO") or str(HERE / "assets" / "logo" / "todaykitty-logo-transparent.png")
 DEFAULT_ACCENT = "#E6004C"
 DEFAULT_HUB = "https://todaykitty.kr"
 DEFAULT_THEME = "milk"
@@ -327,23 +329,50 @@ def paint_base(theme: str, accent):
     return img
 
 
-def draw_brand(draw, p, accent, brand: str, handle: str, handle_left: bool = False):
-    """좌상단 브랜드 라인. handle_left=True면 핸들도 좌측에 붙인다.
+_LOGO_CACHE: dict = {}
 
-    인스타 캐러셀은 우상단에 장수 표시를 겹쳐 그리므로, 표지에서는 핸들을 좌측으로 옮겨
-    로고가 캐러셀 아이콘과 겹치지 않게 한다.
+
+def logo_mark(height: int):
+    """A안 리본 로고 PNG에서 리본 마크만 잘라 height 에 맞춰 돌려준다.
+
+    원본은 리본(위) + '오늘의키티' 워드마크(아래) 2단 구성이다. 카드에서는 워드마크가
+    작아지면 뭉개지므로 리본 마크만 쓰고, 브랜드 문구는 카드 폰트로 직접 그린다.
+    로고 파일이 없거나 깨져 있으면 None 을 돌려주고 브랜드 문구만 그린다.
     """
-    draw.ellipse([80 - 7, 96 - 7, 80 + 7, 96 + 7], fill=accent)
-    brand_font = get_fonts().get(26, 700)
-    draw.text((100, 97), brand, font=brand_font, fill=p["sub"], anchor="lm")
-    if not handle:
-        return
-    if handle_left:
-        offset = draw.textlength(brand, font=brand_font)
-        draw.text((100 + offset + 16, 97), handle, font=get_fonts().get(24, 700),
-                  fill=p["muted"], anchor="lm")
-    else:
-        draw.text((W - PAD, 97), handle, font=get_fonts().get(24, 600), fill=p["muted"], anchor="rm")
+    if height in _LOGO_CACHE:
+        return _LOGO_CACHE[height]
+    mark = None
+    try:
+        raw = Image.open(LOGO_PATH).convert("RGBA")
+        w, h = raw.size
+        top = raw.crop((0, 0, w, int(h * 0.66)))  # 리본 블록까지만(워드마크 제외)
+        box = top.split()[-1].getbbox()
+        if box:
+            mark = raw.crop(box)
+            ratio = height / mark.height
+            mark = mark.resize((max(1, int(mark.width * ratio)), height), Image.LANCZOS)
+    except Exception:  # noqa: BLE001 - 로고가 없어도 카드는 계속 그린다
+        mark = None
+    _LOGO_CACHE[height] = mark
+    return mark
+
+
+def draw_brand(img, draw, p, accent, brand: str, handle: str, handle_left: bool = False):
+    """좌상단 브랜드 블록: 리본 로고 + 오늘의키티 / @todaykitty.kr.
+
+    인스타 캐러셀은 우상단에 장수 아이콘을 겹쳐 그리므로 브랜드는 좌상단에만 두고
+    우상단은 배지 자리로 비워 둔다(handle_left 는 예전 옵션 호환용).
+    """
+    mark = logo_mark(58)
+    x = PAD
+    if mark is not None:
+        img.paste(mark, (int(x), 58), mark)
+        x += mark.width + 16
+    draw.text((x, 76), brand, font=get_fonts().get(28, 700), fill=p["ink"], anchor="lm",
+              stroke_width=Fonts.stroke_for(28, 700), stroke_fill=p["ink"])
+    if handle:
+        draw.text((x, 106), handle, font=get_fonts().get(20, 600), fill=p["muted"], anchor="lm")
+    return ImageDraw.Draw(img, "RGBA")
 
 
 def draw_footer(draw, p, item, page_no: int, total: int, source: str | None = None):
@@ -422,16 +451,16 @@ def build_slides(item):
         n = len(prods)
         slides = [{"layout": "bundle", "items": prods}]
         if item.get("teaser"):
-            # 티저 퍼널: 표지 1 + 맛보기 N(사진·훅 한 줄, 체크리스트는 3개만) + todaykitty.kr 랩업 1
-            for i, prod in enumerate(prods):
+            # 티저 퍼널: 표지 1 + 맛보기 N(사진·훅 한 줄, 체크리스트는 목록으로) + todaykitty.kr 랩업 1
+            for prod in prods:
                 layout = "checklist" if prod.get("bullets") else "teaser"
-                slides.append({"layout": layout, "item": prod, "no": i + 1, "of": n})
-            slides.append({"layout": "closing", "items": prods, "of": n})
+                slides.append({"layout": layout, "item": prod})
+            slides.append({"layout": "closing", "items": prods})
             return slides
-        for i, prod in enumerate(prods):
+        for prod in prods:
             layout = "checklist" if prod.get("bullets") else "product"
-            slides.append({"layout": layout, "item": prod, "no": i + 1, "of": n})
-        slides.append({"layout": "closing", "items": prods, "of": n})
+            slides.append({"layout": layout, "item": prod})
+        slides.append({"layout": "closing", "items": prods})
         return slides
     return [slide_for(item, i) for i in range(5)]
 
@@ -834,8 +863,8 @@ def collage_boxes(n: int, top: int, bottom: int, gap: int = 16):
     return boxes
 
 
-def tile_chip(draw, img, box, label: str, index: int, p, accent):
-    """사진 위에 상품 이름 칩을 깐다(번호는 포인트 컬러)."""
+def tile_chip(draw, img, box, label: str, index: int, p, accent, top=None):
+    """사진 위에 상품 이름 칩을 깐다(번호는 포인트 컬러). top 을 주면 그 높이에 둔다."""
     if not label:
         return
     x1, _, x2, y2 = box
@@ -850,7 +879,8 @@ def tile_chip(draw, img, box, label: str, index: int, p, accent):
     name_w = draw.textlength(txt, font=name_face)
     chip_h = 42
     left = x1 + 14
-    top = y2 - 14 - chip_h
+    if top is None:
+        top = y2 - 14 - chip_h
     draw.rounded_rectangle([left, top, left + num_w + name_w + 46, top + chip_h], radius=chip_h / 2,
                            fill=(255, 255, 255, 240))
     draw.text((left + 18, top + chip_h / 2 + 1), num, font=num_face, fill=accent, anchor="lm",
@@ -864,12 +894,12 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
     prods = slide.get("items") or []
     n = len(prods)
     tag = slide.get("tag") or item.get("category") or "정리"
-    unit = item.get("count_unit") or "건"
     pill(draw, tag, PAD, 150, size=24, weight=800, fill=rgba(accent, 0.07),
          stroke=rgba(accent, 0.40), color=accent)
-    pill(draw, slide.get("pill") or item.get("bundle_pill") or "총 %d%s" % (n, unit),
-         W - PAD, 150, size=24, weight=900, fill=accent,
-         color=(255, 255, 255), align="right")
+    pill_label = slide.get("pill") or item.get("bundle_pill") or ""
+    if pill_label:
+        pill(draw, pill_label, W - PAD, 150, size=24, weight=900, fill=accent,
+             color=(255, 255, 255), align="right")
 
     title = slide.get("title") or item.get("cover_title") or item.get("title") or ""
     lines, size = fit_multiline(draw, title, 936, 2, 84, 48, 900)
@@ -885,6 +915,7 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
     for i, (prod, box) in enumerate(zip(prods, collage_boxes(n, top, bottom))):
         photo = load_photo(state, prod.get("image"))
         radius = 22
+        chip_top = None
         if photo is None:
             draw.rounded_rectangle(box, radius=radius, fill=(255, 255, 255, 246),
                                    outline=p["line"], width=2)
@@ -893,8 +924,8 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
                 # 체크리스트 항목은 빈 카드 대신 체크 목록 미리보기를 그린다(세로 가운데).
                 bx1, by1, bx2, by2 = box
                 shown = bullets[:3]
-                block = len(shown) * 40
-                ly = by1 + int(max(28, (by2 - by1 - 76 - block) / 2))
+                block = len(shown) * 40 + 22 + 42
+                ly = by1 + int(max(24, (by2 - by1 - block) / 2))
                 for j, b in enumerate(shown):
                     label = ellipsize(draw, b, (bx2 - bx1) - 92, 21, 600)
                     draw.rounded_rectangle([bx1 + 26, ly, bx1 + 40, ly + 14], radius=4,
@@ -902,8 +933,10 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
                     draw.text((bx1 + 52, ly + 7), label, font=get_fonts().get(21, 600),
                               fill=p["sub"], anchor="lm")
                     ly += 40
-                draw.text((bx1 + 26, min(ly + 6, by2 - 28)), "+ %d" % max(0, len(bullets) - 3)
-                          if len(bullets) > 3 else "", font=get_fonts().get(19, 700), fill=p["muted"], anchor="lm")
+                chip_top = ly + 22
+                if len(bullets) > 3:
+                    draw.text((bx1 + 26 + 96, ly + 6), "+ %d" % (len(bullets) - 3),
+                              font=get_fonts().get(19, 700), fill=p["muted"], anchor="lm")
             else:
                 preview = ellipsize(draw, prod.get("chip") or prod.get("name") or "",
                                     (box[2] - box[0]) - 60, 28, 800)
@@ -914,13 +947,18 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
                        focus=prod.get("cover_focus", 0.5))
             draw = ImageDraw.Draw(img, "RGBA")
         if n > 1:
-            tile_chip(draw, img, box, prod.get("chip") or prod.get("name") or "", i + 1, p, accent)
+            tile_chip(draw, img, box, prod.get("chip") or prod.get("name") or "", i + 1, p, accent,
+                      top=chip_top)
 
     summary = slide.get("summary") or item.get("summary") or ""
     if summary:
         draw.text((PAD, 1176), summary, font=get_fonts().get(23, 600), fill=p["muted"], anchor="lm")
-        if item.get("date_label"):
-            draw.text((W - PAD, 1176), item["date_label"], font=get_fonts().get(21, 500),
+        date_label = item.get("date_label") or ""
+        # 요약과 날짜가 겹치면 날짜는 생략한다(좌상단 요약 우선).
+        room = (W - PAD * 2) - text_width(draw, summary, 23, 600) - 28
+        same = date_label and (date_label in summary or summary in date_label)
+        if date_label and not same and text_width(draw, date_label, 21, 500) <= room:
+            draw.text((W - PAD, 1176), date_label, font=get_fonts().get(21, 500),
                       fill=p["muted"], anchor="rm")
 
 
@@ -938,11 +976,6 @@ def contain_box(photo, stage):
 def draw_slide_product(img, draw, item, slide, p, accent, state):
     """중간 장: 상품 딱 하나 — 원본 사진 크게 + 짧은 소개."""
     prod = slide.get("item") or {}
-    no = slide.get("no") or 1
-    of = slide.get("of") or 1
-    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
-              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
-    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
     store = prod.get("store") or ""
     if store:
         pill(draw, ellipsize(draw, store, 420, 21, 700), W - PAD, 146, size=21, weight=700,
@@ -999,11 +1032,6 @@ def draw_slide_teaser(img, draw, item, slide, p, accent, state):
     가격은 호기심을 당기는 한 줄이라 함께 둔다.
     """
     prod = slide.get("item") or {}
-    no = slide.get("no") or 1
-    of = slide.get("of") or 1
-    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
-              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
-    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
     store = prod.get("store") or ""
     if store:
         pill(draw, ellipsize(draw, store, 430, 21, 700), W - PAD, 146, size=21, weight=700,
@@ -1029,14 +1057,17 @@ def draw_slide_teaser(img, draw, item, slide, p, accent, state):
         descs = [descs]
     hook = prod.get("hook") or next((d for d in descs if d), "")
     h_lines, h_size = fit_text(draw, hook, 936, 1, 30, 21, 500) if hook else ([], 0)
+    meta = ellipsize(draw, prod.get("meta") or "", 936, 23, 500)
 
     text_h = len(lines) * size * 1.16
     if price:
         text_h += 12 + p_size * 1.05
     if hook:
         text_h += 22 + h_size * 1.2
+    if meta:
+        text_h += 34
     block_h = photo_h + 44 + text_h
-    photo_top = 200 + max(0, (1010 - block_h) / 2)
+    photo_top = 200 + max(0, (1120 - 200 - block_h) / 2)
     box = ((W - photo_w) / 2, photo_top, (W + photo_w) / 2, photo_top + photo_h)
 
     if photo is None:
@@ -1061,6 +1092,10 @@ def draw_slide_teaser(img, draw, item, slide, p, accent, state):
 
     if hook:
         draw.text((PAD, y + 22), h_lines[0], font=get_fonts().get(h_size, 500), fill=p["sub"], anchor="la")
+        y += 22 + h_size * 1.2
+
+    if meta:
+        draw.text((PAD, y + 14), meta, font=get_fonts().get(23, 500), fill=p["muted"], anchor="la")
 
 
 def draw_slide_checklist(img, draw, item, slide, p, accent, state):
@@ -1069,11 +1104,6 @@ def draw_slide_checklist(img, draw, item, slide, p, accent, state):
     팩 항목에 `bullets` 배열이 있으면 이 레이아웃으로 그린다(사진 없이 글자만).
     """
     prod = slide.get("item") or {}
-    no = slide.get("no") or 1
-    of = slide.get("of") or 1
-    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
-              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
-    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
     store = prod.get("store") or ""
     if store:
         pill(draw, ellipsize(draw, store, 460, 21, 700), W - PAD, 146, size=21, weight=700,
@@ -1116,7 +1146,7 @@ def draw_slide_closing(img, draw, item, slide, p, accent, state):
     closing = item.get("closing") or {}
     prods = slide.get("items") or []
     n = len(prods)
-    title = closing.get("title") or "오늘 정리한 %d건" % n
+    title = closing.get("title") or "전 품목은\ntodaykitty.kr에"
     lines, size = fit_multiline(draw, title, 936, 2, 66, 42, 900)
     y = draw_lines(draw, lines, PAD, 166, size * 1.16, p["ink"], size, 900, "left")
 
@@ -1145,7 +1175,7 @@ def draw_slide_closing(img, draw, item, slide, p, accent, state):
     card_top = row_top + rows_h + 26
     draw.rounded_rectangle([PAD, card_top, W - PAD, card_top + card_h], radius=24,
                            fill=(255, 255, 255, 248), outline=p["line"], width=2)
-    draw.text((PAD + 32, card_top + 30), "내 페이지", font=get_fonts().get(20, 800), fill=accent,
+    draw.text((PAD + 32, card_top + 30), "프로필 링크", font=get_fonts().get(20, 800), fill=accent,
               stroke_width=Fonts.stroke_for(20, 800), stroke_fill=accent)
     draw.text((PAD + 32, card_top + 62), "todaykitty.kr", font=get_fonts().get(40, 900),
               fill=p["ink"], stroke_width=Fonts.stroke_for(40, 900), stroke_fill=p["ink"])
@@ -1263,8 +1293,8 @@ def render(item, out_dir: pathlib.Path, opts):
 
         img = paint_base(theme, accent)
         draw = ImageDraw.Draw(img, "RGBA")
-        draw_brand(draw, p, accent, opts.brand, opts.handle,
-                   handle_left=getattr(opts, "handle_left", False))
+        draw = draw_brand(img, draw, p, accent, opts.brand, opts.handle,
+                          handle_left=getattr(opts, "handle_left", False))
         painter(img, draw, item, slide, p, accent, state)
         draw = ImageDraw.Draw(img, "RGBA")
         source = None
