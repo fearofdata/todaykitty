@@ -55,13 +55,16 @@ def credit(it):
 
 
 def is_aff(it):
-    return bool((it.get("affiliate_links") or {}).get("naver"))
+    aff = it.get("affiliate_links") or {}
+    return bool(aff.get("naver") or aff.get("coupang"))
 
 
 def buy_url(it):
-    aff = (it.get("affiliate_links") or {}).get("naver")
-    if aff:
-        return aff
+    aff = it.get("affiliate_links") or {}
+    if aff.get("naver"):
+        return aff["naver"]
+    if aff.get("coupang"):
+        return aff["coupang"]
     ch = it.get("channels") or []
     if ch:
         return ch[0].get("url") or it.get("link") or "#"

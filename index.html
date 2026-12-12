@@ -3603,10 +3603,12 @@
   /* 사진이 없어도 줄을 남기는 행 (가이드 7편 뷰티) — 판매처로 바로 이동하는 직링크 */
   function gTrow(it, label, meta, noState) {
     if (!it) return "";
-    var url = (it.channels && it.channels[0] && it.channels[0].url) || it.link || "#";
-    return '<a class="grow" href="' + esc(url) + '" target="_blank" rel="noopener sponsored"' +
-      ' data-track="1" data-vendor-label="' + esc(it.store || "") + '" data-kind="channel"' +
-      ' data-item-title="' + esc(it.title) + '" data-link-kind="channel_direct">' +
+    var aff4 = hasAffiliateCode("coupang", it);
+    var url = aff4 ? affiliateUrl("coupang", it.coupang_keyword || it.title, "", it)
+      : ((it.channels && it.channels[0] && it.channels[0].url) || it.link || "#");
+    return '<a class="grow" href="' + esc(url) + '" target="_blank" rel="' + (aff4 ? "noopener sponsored" : "noopener") + '"' +
+      ' data-track="1" data-vendor-label="' + esc(it.store || "") + '" data-kind="' + (aff4 ? "affiliate" : "channel") + '"' +
+      ' data-item-title="' + esc(it.title) + '" data-link-kind="' + esc(linkKindFor("coupang", it)) + '">' +
       (hasPhoto(it) ? gThumb(it) : '<span class="gth ph" aria-hidden="true"></span>') +
       '<span class="grow-l"><span class="gnm">' + esc(label || it.title) + "</span>" +
       '<span class="gmeta2">' + (meta ? "<span>" + esc(meta) + "</span>" : "") + (noState ? "" : gState(it)) + "</span></span>" +
