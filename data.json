@@ -5365,62 +5365,128 @@
       "content_type": "popup"
     },
     {
-      "id": "fandom-starbucks-cup-rush",
-      "date": "2026-12-05",
-      "date_label": "12.05 화제",
-      "badge": "화제",
+      "id": "fandom-starbucks-openrun-guide",
+      "date": "2026-12-12",
+      "date_label": "11.30~12.10 증정 · 12.12 확인",
+      "badge": "10분 컷",
       "category": "팬덤",
-      "title": "스타벅스 키티 컵 대란 3줄 요약",
-      "subtitle": "10분 컷 완판 · 당근엔 줄서기 알바",
-      "image": "",
-      "imageCredit": "",
-      "store": "X @kuroneko_shasha",
-      "price": "",
-      "icon": "💬",
-      "link": "https://x.com/kuroneko_shasha/status/2129187592210149564",
-      "link_label": "원문 게시물 (X)",
+      "title": "스타벅스 X 헬로키티 리유저블컵 오픈런",
+      "subtitle": "그란데로 시키면 주던 컵, 시작 10분 만에 완판",
+      "image": "./assets/items/sb-reusable-cup-1st-2nd-asiae.jpg?v=2026121218",
+      "imageCredit": "스타벅스코리아 (아시아경제)",
+      "store": "스타벅스",
+      "price": "리셀 1만2천~2만6천원",
+      "icon": "☕",
+      "link": "https://www.hankyung.com/article/2026120873671",
+      "link_label": "오픈런 보도 (한국경제)",
       "affiliate_links": {},
       "coupang_keyword": "스타벅스 헬로키티 리유저블컵",
       "tags": [
         "오픈런",
         "리셀",
-        "화제"
+        "완판"
       ],
-      "sale_method": "",
-      "sale_note": "X 게시물 요약, 공식 정보 아님",
-      "channel_type": "online",
+      "sale_method": "매장 계산대 주문",
+      "sale_note": "1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준",
+      "channel_type": "offline",
       "dday": {
-        "type": "ongoing",
-        "from": "2026-12-05"
+        "type": "until",
+        "from": "2026-11-30",
+        "to": "2026-12-10"
       },
-      "price_table": [],
+      "price_table": [
+        {
+          "name": "리유저블컵 1차 (초록 뚜껑)",
+          "released": "11.30~12.03",
+          "price": "증정 (음료 6종 그란데)",
+          "channel": "매장"
+        },
+        {
+          "name": "리유저블컵 2차 (빨간 뚜껑)",
+          "released": "12.07~12.10",
+          "price": "증정 (음료 6종 그란데)",
+          "channel": "매장"
+        },
+        {
+          "name": "중고 거래 (번개장터·당근)",
+          "released": "12.05",
+          "price": "12,000~26,000원",
+          "channel": "중고"
+        },
+        {
+          "name": "당근알바 대리 줄서기",
+          "released": "12.03~",
+          "price": "컵 2개 3,000원",
+          "channel": "중고"
+        },
+        {
+          "name": "컬러체인지 글라스 (정가 23,000원)",
+          "released": "11.19",
+          "price": "5만 원대 리셀",
+          "channel": "번개장터"
+        },
+        {
+          "name": "위드 헬로키티 머그 (정가 38,000원)",
+          "released": "11.19",
+          "price": "5만 원대 리셀",
+          "channel": "번개장터"
+        }
+      ],
       "channels": [
         {
-          "label": "원문 게시물 (X)",
-          "url": "https://x.com/kuroneko_shasha/status/2129187592210149564"
+          "label": "오픈런 현장 (한국경제 12.08)",
+          "url": "https://www.hankyung.com/article/2026120873671"
+        },
+        {
+          "label": "중고 웃돈·대리 알바 (뉴시스 12.05)",
+          "url": "https://www.newsis.com/view/NISX20261205_0003897028"
+        },
+        {
+          "label": "앱 대기 3,000명 (이데일리 12.02)",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04083606645674584"
+        },
+        {
+          "label": "11월 결제액 1,385.6억 (이투데이 12.06)",
+          "url": "https://www.etoday.co.kr/news/view/2657305"
+        },
+        {
+          "label": "1·2차 MD 5만 원대 리셀 (헤럴드경제 12.05)",
+          "url": "https://biz.heraldcorp.com/article/10960021"
         }
       ],
       "stock_guide": {
-        "app": "",
-        "steps": [],
-        "tip": ""
+        "app": "스타벅스 앱",
+        "steps": [
+          "공식 증정(1·2차)은 12월 10일 종료, 앱 공지에 다음 차수 안내가 올라온다",
+          "다음 차수가 열리면 오후 2시 시작 전에 매장 번호표부터 받는다",
+          "매장 계산대에서 대상 음료 6종을 그란데로 직접 주문 (1인 2잔)"
+        ],
+        "tip": "1·2차 컵과 뚜껑은 서로 맞지 않고, 전자레인지·식기세척기·냉동실은 안 됩니다. 중고는 12월 12일 기준 1만 2,000~1만 4,000원대 매물도 보입니다."
       },
       "specs": [
         [
-          "게시자",
-          "@kuroneko_shasha"
+          "증정 기간",
+          "1차 11.30~12.03 · 2차 12.07~12.10 (현재 종료)"
         ],
         [
-          "게시일",
-          "2026.12.05"
+          "조건",
+          "대상 음료 6종 그란데 · 1인 2잔 · 사이렌오더·DT·배달 제외"
         ],
         [
-          "요지",
-          "리유저블컵 10분 컷 완판, 당근에 줄서기 알바 등장"
+          "현장",
+          "오후 2시 시작, 주요 매장은 1시간 30분~2시간 30분 전 번호표"
         ],
         [
-          "성격",
-          "팬 커뮤니티 관찰 (공식 정보 아님)"
+          "결과",
+          "시작 10분 만에 완판 · 1차 전국 물량 소진"
+        ],
+        [
+          "리셀",
+          "중고 12,000~26,000원, 개당 4만 원 제시 사례까지"
+        ],
+        [
+          "특수",
+          "11월 카드 결제 1,385.6억 원(+10.1%) 올해 최대"
         ]
       ],
       "card_slides": [
@@ -5428,148 +5494,45 @@
           "type": "cover",
           "layout": "cover",
           "tag": "팬덤 화제",
-          "title": "10분 컷\n키티 컵",
-          "subtitle": "당근엔 줄서기 알바까지"
+          "title": "10분 컷\n키티 리유저블컵",
+          "subtitle": "그란데로 시키면 주던 컵, 오픈런에 리셀까지"
         },
         {
           "type": "detail",
           "layout": "detail",
           "title": "무슨 일이 있었나",
           "bullets": [
-            "그란데 음료 구매 시 주는 리유저블컵이 10분 만에 소진",
-            "중고거래에 대리 줄서기 알바 등장",
-            "공짜 증정컵이 리셀 시장까지 번진 사례"
+            "대상 음료 6종을 그란데로 주문하면 헬로키티 컵에 담아 증정",
+            "오후 2시 시작, 주요 매장은 1시간 30분~2시간 30분 전부터 번호표",
+            "시작 10분 만에 준비 물량 소진, 1차는 전국 매장 물량 완판"
           ]
         },
         {
           "type": "guide",
           "layout": "guide",
-          "title": "현명하게 사는 법",
+          "title": "지금 상황과 주의",
           "app": "스타벅스 앱",
           "steps": [
-            "재입고는 앱 공지로만 안내",
-            "오픈 시간 확인 후 방문",
-            "리셀가보다 매장 재고 우선"
-          ]
+            "공식 증정은 12.10 종료, 다음 차수는 앱 공지로만 안내",
+            "1·2차 컵과 뚜껑은 서로 맞지 않음",
+            "전자레인지·식기세척기·냉동실 사용 금지"
+          ],
+          "tip": "중고는 12.12 기준 1만 2,000~1만 4,000원대 매물도 확인됩니다. 정가가 없는 증정품이라 시세 변동이 큽니다."
         },
         {
           "type": "table",
           "layout": "table",
-          "title": "사실 정리",
-          "note": "X 게시물 · 2026.12.05"
+          "title": "숫자로 본 키티 특수",
+          "note": "한국경제·뉴시스·이데일리·이투데이·헤럴드경제 · 12.12 정리"
         },
         {
           "type": "cta",
           "layout": "cta",
           "title": "댓글에 [키티] 남겨주세요",
-          "body": "재입고 소식 오면 DM으로 알려드려요 · todaykitty.kr"
+          "body": "다음 차수 소식 오면 가장 먼저 DM으로 알려드려요 · todaykitty.kr"
         }
       ],
-      "note": "X 게시물(2026-12-05) 요약입니다. 판매 조건은 스타벅스 공식 공지를 확인하세요.",
-      "content_type": "fandom"
-    },
-    {
-      "id": "fandom-starbucks-openrun-guide",
-      "date": "2026-12-05",
-      "date_label": "12.05 화제",
-      "badge": "화제",
-      "category": "팬덤",
-      "title": "스타벅스 키티 리유저블컵 오픈런",
-      "subtitle": "그란데 음료 구매 시 한정 컵",
-      "image": "./assets/items/fandom-starbucks-openrun-guide.jpg?v=2026121213",
-      "imageCredit": "X @soxx_i",
-      "store": "X @soxx_i",
-      "price": "",
-      "icon": "☕",
-      "link": "https://x.com/soxx_i/status/2129035577953845659",
-      "link_label": "원문 게시물 (X)",
-      "affiliate_links": {},
-      "coupang_keyword": "스타벅스 헬로키티 리유저블컵",
-      "tags": [
-        "오픈런",
-        "리유저블컵",
-        "화제"
-      ],
-      "sale_method": "",
-      "sale_note": "X 게시물 요약, 공식 정보 아님",
-      "channel_type": "offline",
-      "dday": {
-        "type": "ongoing",
-        "from": "2026-12-05"
-      },
-      "price_table": [],
-      "channels": [
-        {
-          "label": "원문 게시물 (X)",
-          "url": "https://x.com/soxx_i/status/2129035577953845659"
-        }
-      ],
-      "stock_guide": {
-        "app": "",
-        "steps": [],
-        "tip": ""
-      },
-      "specs": [
-        [
-          "게시자",
-          "@soxx_i"
-        ],
-        [
-          "게시일",
-          "2026.12.05"
-        ],
-        [
-          "요지",
-          "지정 음료 그란데 구매 시 헬로키티 리유저블컵 증정"
-        ],
-        [
-          "성격",
-          "팬 정리 게시물 (공식 정보 아님)"
-        ]
-      ],
-      "card_slides": [
-        {
-          "type": "cover",
-          "layout": "cover",
-          "tag": "팬덤 정리",
-          "title": "그란데 사면\n키티 컵",
-          "subtitle": "리유저블컵 오픈런 정리"
-        },
-        {
-          "type": "detail",
-          "layout": "detail",
-          "title": "참여 조건",
-          "bullets": [
-            "지정 음료를 그란데 사이즈로 구매",
-            "헬로키티 한정판 리유저블컵에 담아 제공",
-            "차수별로 일정이 나뉘어 진행"
-          ]
-        },
-        {
-          "type": "guide",
-          "layout": "guide",
-          "title": "오픈런 체크",
-          "app": "스타벅스 앱",
-          "steps": [
-            "앱 공지에서 차수·대상 음료 확인",
-            "오픈 시간 10분 전 도착",
-            "매장별 수량 소진 시 종료"
-          ]
-        },
-        {
-          "type": "table",
-          "layout": "table",
-          "title": "사실 정리",
-          "note": "X 게시물 · 2026.12.05"
-        },
-        {
-          "type": "cta",
-          "layout": "cta",
-          "title": "댓글에 [키티] 남겨주세요",
-          "body": "차수 일정 오면 DM으로 알려드려요 · todaykitty.kr"
-        }
-      ],
-      "note": "X 게시물(2026-12-05) 요약입니다. 대상 음료·차수는 스타벅스 공식 공지를 확인하세요.",
+      "note": "한국경제(12.08)·뉴시스(12.05)·이데일리(12.02)·이투데이(12.06)·헤럴드경제(12.05) 보도와 스타벅스 안내를 2026-12-12에 정리했습니다. 증정은 종료됐고, 1·2차 물량 모두 소진 상태입니다.",
       "content_type": "fandom"
     },
     {
