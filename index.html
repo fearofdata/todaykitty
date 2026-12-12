@@ -335,11 +335,8 @@
   <section class="hero">
     <span class="kicker">2026년 12월 · 국내 신상</span>
     <h1>키티 신상은,<br><em>달력</em>으로 본다</h1>
-    <p class="lead">
-      세븐일레븐·스타벅스·올리브영·다이소·CU에서 실제로 팔고 있는 헬로키티·산리오 신상만 골라 담았습니다.
-      출시일과 판매 방식, 품목별 가격, 어디서 살 수 있는지까지 한 장에 정리했습니다. 확인되지 않은 가격은 비워 두었습니다.
-    </p>
-    <p class="hero-note"><b id="heroNote">2026.12.12</b> 확인 기준 · 새 소식은 인스타그램에서 가장 먼저</p>
+    <p class="lead">세븐일레븐·스타벅스·올리브영·다이소·CU의 헬로키티 신상을 한 장에.</p>
+    <p class="hero-note"><b id="heroNote">2026.12.12</b> 확인 기준</p>
     <div class="search-row">
       <label class="search">
         <span class="icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
@@ -354,7 +351,6 @@
     <div class="cal-head">
       <div>
         <p class="t">신상 캘린더</p>
-        <p class="s">날짜를 누르면 그날 출시·입고·종료되는 신상만 아래에 모아 보여줍니다.</p>
       </div>
       <div class="cal-nav">
         <button id="calPrev" type="button" aria-label="이전 달">‹</button>
@@ -375,15 +371,14 @@
   <section class="stores-sec" id="stores" aria-label="판매처 안내">
     <div class="sec-head">
       <h2>어디서 살 수 있나</h2>
-      <p>제휴몰에서 바로 사거나, 공식몰·다이소·편의점 앱에서 재고를 확인하세요.</p>
     </div>
     <div id="storeDirectory"></div>
   </section>
 
   <div class="ask-line">
     <div class="tx">
-      <b>브랜드·소품샵 담당자라면</b>
-      <span>제품 협찬, 공동구매, 배너·원고 광고를 받습니다. 카드뉴스 5장과 인스타 캡션, 블로그 원고를 한 번에 준비합니다.</span>
+      <b>광고·제휴·공구 문의</b>
+      <span>제품 협찬, 공동구매, 배너 광고.</span>
     </div>
     <button class="btn primary" id="btnContactBanner" type="button">문의하기</button>
   </div>
@@ -393,7 +388,7 @@
   <div class="foot">
     <div>
       <h4>오늘의키티 · 헬로키티 신상 매거진</h4>
-      <p>2026년 12월 국내에서 실제 판매 중인 헬로키티·산리오 신상만 골라 정리합니다. 가격·재고·행사 기간은 확인 시점 기준이며, 판매처 사정에 따라 달라질 수 있습니다.</p>
+      <p>2026년 12월 국내 헬로키티·산리오 신상을 정리합니다. 가격·재고는 확인 시점 기준입니다.</p>
       <p>© 2026 오늘의키티 · 개인이 운영하는 정보 페이지입니다. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.</p>
       <p class="disc">대가성 고지 · 이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 제휴 링크가 없는 판매처는 일반 검색 링크로 연결됩니다.<br>상품 이미지 · 코리아세븐·스타벅스 코리아·올리브영·다이소몰·서주 제공. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
     </div>
@@ -450,7 +445,7 @@
 
       <p class="sec-title sp">어디서 살 수 있나</p>
       <div id="mStores" aria-label="판매처 바로가기"></div>
-      <p class="store-note" id="mStoresNote">버튼을 누르면 해당 판매처에서 상품명으로 검색한 결과가 새 탭으로 열립니다. 제휴 링크가 설정된 판매처는 자동으로 제휴 링크로 연결됩니다. 가격·재고는 각 판매처 기준입니다.</p>
+      <p class="store-note" id="mStoresNote">상품명으로 검색한 결과가 새 탭으로 열립니다. 가격·재고는 각 판매처 기준입니다.</p>
       <p class="disclosure-note">이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트·29CM·에이블리·카카오 선물하기 등 제휴 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
 
       <p class="sec-title sp">직통 링크</p>
@@ -661,6 +656,12 @@
       '<rect x="27.6" y="17" width="8.8" height="8" rx="2.6"/></g></svg>';
   }
 
+  function cardDate(it, status) {
+    var d = it.date_label || it.date || "";
+    if (status && d.indexOf(status) === 0) return d.slice(status.length).replace(/^\s*·\s*/, "");
+    return d;
+  }
+
   function cardHTML(it) {
     var dd = ddayInfo(it);
     var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
@@ -676,9 +677,8 @@
       '</div>' +
       '<div class="body">' +
         '<div class="top"><span class="st ' + dd.tone + '">' + esc(ddTxt) + '</span>' +
-          '<span class="dt">' + esc(it.date_label || it.date || "") + '</span></div>' +
+          '<span class="dt">' + esc(cardDate(it, ddTxt)) + '</span></div>' +
         '<h3>' + esc(it.title) + '</h3>' +
-        '<p class="sub">' + esc(it.subtitle || "") + '</p>' +
         '<div class="foot"><span class="' + (it.price ? "price" : "price na") + '">' + esc(it.price || "가격 미확인") + '</span>' +
           '<span class="store">' + esc(it.sale_method || "") + '</span></div>' +
       '</div>' +
@@ -906,8 +906,8 @@
       return '<div class="store-group"><h3>' + esc(title) + '</h3><div class="store-list">' + items + "</div>" +
         (desc ? '<p class="store-note">' + esc(desc) + "</p>" : "") + subs + "</div>";
     }
-    box.innerHTML = block("바로 살 수 있는 제휴몰", g.affiliate, "쿠팡·네이버·올리브영·무신사·크림·29CM·에이블리·카카오 선물하기에서 상품명으로 검색합니다.") +
-      block("재고·예약 확인처", g.stock, "공식몰·다이소·편의점 앱에서 매장 재고와 예약 가능 여부를 확인합니다.");
+    box.innerHTML = block("바로 살 수 있는 제휴몰", g.affiliate, "") +
+      block("재고·예약 확인처", g.stock, "");
   }
 
   function tagTrack(a, it, vendor, kind, label) {
