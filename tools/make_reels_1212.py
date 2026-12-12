@@ -1,0 +1,243 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""12/12 비상품 2편의 9:16 릴스(1080x1920, 9초, H.264+AAC) 생성기.
+
+카드뉴스와 같은 밀크 화이트/핑크 톤을 세로 화면용으로 다시 그린 프레임 5장을
+만들고, 크로스페이드로 이어 9초 MP4 한 편으로 묶는다.
+발행 원본은 assets/reels/2026-12-12/<id>.mp4, 대기실 미리보기용 540x960 압축본은
+projects/kitty-publish-board/reels/<id>.mp4 로 따로 저장한다.
+
+실행
+    python3 tools/make_reels_1212.py
+"""
+
+from __future__ import annotations
+
+import pathlib
+import subprocess
+import sys
+
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import render_cards as rc  # noqa: E402
+import render_story_1212 as story  # noqa: E402
+
+HERE = pathlib.Path(__file__).resolve().parents[1]
+REEL_DIR = HERE / "assets" / "reels" / story.DATE
+BOARD_REEL = pathlib.Path("/workspace/projects/kitty-publish-board/reels")
+WORK = pathlib.Path("/workspace/tmp_work/reelframes")
+
+RW, RH = 1080, 1920
+PAD = 60
+ACCENT = rc.hex_rgb("#E6004C")
+PAL = rc.PAL["milk"]
+
+
+def gradient():
+    img = Image.new("RGB", (RW, RH), (255, 246, 250))
+    draw = ImageDraw.Draw(img)
+    top = (255, 226, 238)
+    bottom = (255, 250, 251)
+    for y in range(RH):
+        t = y / (RH - 1)
+        col = tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3))
+        draw.line([(0, y), (RW, y)], fill=col)
+    draw.rectangle([0, 0, RW, 12], fill=ACCENT)
+    return img
+
+
+def brand(img, draw):
+    mark = rc.logo_mark(64)
+    x = PAD
+    if mark is not None:
+        img.paste(mark, (x, 92), mark)
+        x += mark.width + 18
+    draw.text((x, 112), "오늘의키티", font=rc.get_fonts().get(32, 700), fill=PAL["ink"], anchor="lm",
+              stroke_width=rc.Fonts.stroke_for(32, 700), stroke_fill=PAL["ink"])
+    draw.text((x, 148), "@todaykitty.kr", font=rc.get_fonts().get(22, 600), fill=PAL["muted"], anchor="lm")
+
+
+def frame_cover(title, subtitle, photo, tag, bottom=None):
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    if tag:
+        rc.pill(draw, tag, RW - PAD, 96, size=26, weight=900, fill=ACCENT, color=(255, 255, 255), align="right")
+    y = 250
+    lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 104, 64, 900)
+    y = rc.draw_lines(draw, lines, PAD, y, size * 1.14, PAL["ink"], size, 900, "left")
+    if subtitle:
+        s_lines, s_size = rc.fit_text(draw, subtitle, RW - PAD * 2, 2, 34, 24, 500)
+        y = rc.draw_lines(draw, s_lines, PAD, y + 22, s_size * 1.4, PAL["sub"], s_size, 500, "left")
+    top = int(max(y + 46, 660))
+    box = (PAD, top, RW - PAD, 1560)
+    story.photo_panel(img, draw, photo, box, radius=30, inset=16, fill=(255, 255, 255, 250), fit="cover")
+    draw = ImageDraw.Draw(img, "RGBA")
+    if bottom:
+        draw.text((PAD, 1612), bottom, font=rc.get_fonts().get(44, 900), fill=ACCENT, anchor="la",
+                  stroke_width=rc.Fonts.stroke_for(44, 900), stroke_fill=ACCENT)
+    draw.text((RW / 2, 1800), "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
+              fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_item(photo, name, price, line, label=None):
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    if label:
+        rc.pill(draw, label, RW - PAD, 96, size=24, weight=800,
+                fill=(255, 255, 255, 236), stroke=PAL["line"], color=PAL["muted"], align="right", pad_y=10)
+    box = (PAD, 260, RW - PAD, 1330)
+    story.photo_panel(img, draw, photo, box, radius=30, inset=16, fill=(255, 255, 255, 250), fit="contain")
+    draw = ImageDraw.Draw(img, "RGBA")
+    y = 1380
+    lines, size = rc.fit_multiline(draw, name, RW - PAD * 2, 2, 66, 44, 900)
+    y = rc.draw_lines(draw, lines, PAD, y, size * 1.16, PAL["ink"], size, 900, "left")
+    if price:
+        draw.text((PAD, y + 16), price, font=rc.get_fonts().get(52, 900), fill=ACCENT, anchor="la",
+                  stroke_width=rc.Fonts.stroke_for(52, 900), stroke_fill=ACCENT)
+        y += 16 + 64
+    if line:
+        l_lines, l_size = rc.fit_text(draw, line, RW - PAD * 2, 2, 31, 23, 500)
+        rc.draw_lines(draw, l_lines, PAD, y + 14, l_size * 1.4, PAL["sub"], l_size, 500, "left")
+    draw.text((RW / 2, 1800), "팔로우 + 댓글 [키티] · todaykitty.kr", font=rc.get_fonts().get(25, 700),
+              fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_text(title, items, note=None):
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 92, 56, 900)
+    rc.draw_lines(draw, lines, PAD, 400, size * 1.16, PAL["ink"], size, 900, "left")
+    top, bottom = 660, 1450
+    gap = 26
+    n = max(len(items), 1)
+    card_h = min(250, int((bottom - top - gap * (n - 1)) / n))
+    for i, text in enumerate(items):
+        y = top + i * (card_h + gap)
+        draw.rounded_rectangle([PAD, y, RW - PAD, y + card_h], radius=28, fill=(255, 255, 255, 240),
+                               outline=PAL["line"], width=2)
+        draw.rounded_rectangle([PAD, y, PAD + 10, y + card_h], radius=5, fill=ACCENT if i == 0 else (170, 160, 166))
+        lines, sz = rc.fit_multiline(draw, text, RW - PAD * 2 - 100, 3, 52, 34, 700)
+        block_h = len(lines) * sz * 1.42
+        rc.draw_lines(draw, lines, PAD + 50, y + card_h / 2 - block_h / 2 + sz * 0.1, sz * 1.42,
+                      PAL["ink"], sz, 700, "left")
+    if note:
+        draw.text((RW / 2, 1800), note, font=rc.get_fonts().get(24, 600), fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_cta(line1, lines2, cta="[키티]"):
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    y = 545
+    l1, s1 = rc.fit_text(draw, line1, RW - PAD * 2, 2, 40, 28, 600)
+    y = rc.draw_lines(draw, l1, RW / 2, y, s1 * 1.4, PAL["muted"], s1, 600, "center")
+    big, s2 = rc.fit_text(draw, lines2, RW - PAD * 2, 2, 104, 60, 900)
+    y = rc.draw_lines(draw, big, RW / 2, y + 44, s2 * 1.2, PAL["ink"], s2, 900, "center")
+    tw = rc.text_width(draw, cta, 74, 900)
+    bx = (RW - (tw + 150)) / 2
+    by = y + 96
+    draw.rounded_rectangle([bx, by, bx + tw + 150, by + 150], radius=75,
+                           fill=rc.rgba(ACCENT, 0.10), outline=rc.rgba(ACCENT, 0.55), width=3)
+    draw.text((RW / 2, by + 77), cta, font=rc.get_fonts().get(74, 900), fill=ACCENT, anchor="mm",
+              stroke_width=rc.Fonts.stroke_for(74, 900), stroke_fill=ACCENT)
+    draw.text((RW / 2, by + 236), "→ 링크 DM", font=rc.get_fonts().get(48, 800), fill=PAL["ink"], anchor="mm",
+              stroke_width=rc.Fonts.stroke_for(48, 800), stroke_fill=PAL["ink"])
+    draw.text((RW / 2, by + 400), "@todaykitty.kr", font=rc.get_fonts().get(64, 900), fill=PAL["ink"], anchor="mm",
+              stroke_width=rc.Fonts.stroke_for(64, 900), stroke_fill=PAL["ink"])
+    draw.rounded_rectangle([RW / 2 - 150, by + 446, RW / 2 + 150, by + 502], radius=28, fill=(255, 255, 255, 190))
+    draw.text((RW / 2, by + 474), "todaykitty.kr", font=rc.get_fonts().get(28, 600), fill=PAL["sub"], anchor="mm")
+    draw.text((RW / 2, 1800), "DM이 안 보이면 메시지 요청함 확인", font=rc.get_fonts().get(24, 600),
+              fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frames_meme():
+    return [
+        frame_cover("프사로 돌아온\n반항아 키티", "샤오홍슈 AI 짤, 연말마다 다시 도는 이유",
+                    "assets/items/rebel-kitty-01.jpg", "밈·화제", "2024.12 시작"),
+        frame_text("키티가 하는 일", ["모니터를 망치로 내려친다", "불붙은 화면을 무표정하게 본다", "사무실에 물을 뿌리고 총구를 겨눈다"],
+                   "AI 생성 이미지 · 원작 짤은 샤오홍슈"),
+        frame_text("일본 반응은 갈렸다", ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\""],
+                   "ITmedia · Unseen Japan"),
+        frame_item("assets/items/rebel-kitty-03.jpg", "한국에서는\n'일하기 싫은 키티'", "",
+                   "2025년 1월 HSAD 진 소개 · 연말이면 다시 돕니다", "밈·화제"),
+        frame_cta("마지막 한 가지", "팔로우 + 댓글"),
+    ]
+
+
+def frames_9090():
+    return [
+        frame_cover("까맣게 탄\n갸루 키티", "9090girl X 헬로키티 2차 콜라보 13종",
+                    "assets/items/9090girl-campaign.jpg", "글로벌 화제", "2,300~15,900엔"),
+        frame_item("assets/items/9090girl-logo-hoodie.jpg", "90 로고 집업 후디", "14,900엔",
+                   "후드에 키티 리본 · 지퍼 손잡이도 리본", "9090girl"),
+        frame_item("assets/items/9090girl-big-ribbon.jpg", "빅 리본 후디", "15,900엔",
+                   "앞면에 큰 리본 두 개 · 블랙·핑크", "9090girl"),
+        frame_item("assets/items/9090girl-keychain.jpg", "갸루 디자인 키링", "3,500엔",
+                   "볼에 손을 덴 태닝 키티 인형 3종", "9090girl"),
+        frame_cta("12.18 21:00 온라인 · 12.19 매장", "팔로우 + 댓글"),
+    ]
+
+
+def build(piece_id, frames, seg=2.4, fade=0.75):
+    WORK.mkdir(parents=True, exist_ok=True)
+    REEL_DIR.mkdir(parents=True, exist_ok=True)
+    paths = []
+    for i, img in enumerate(frames):
+        path = WORK / ("%s-%d.png" % (piece_id, i + 1))
+        img.convert("RGB").save(path, "PNG")
+        paths.append(path)
+
+    inputs = []
+    for p in paths:
+        inputs += ["-loop", "1", "-t", "%.2f" % seg, "-i", str(p)]
+    chain = []
+    for i in range(len(paths)):
+        chain.append("[%d:v]scale=%d:%d,setsar=1,fps=30,format=yuv420p[v%d]" % (i, RW, RH, i))
+    last = "v0"
+    for i in range(1, len(paths)):
+        offset = i * (seg - fade)
+        out = "x%d" % i
+        chain.append("[%s][v%d]xfade=transition=fade:duration=%.2f:offset=%.2f[%s]" % (last, i, fade, offset, out))
+        last = out
+    filt = ";".join(chain)
+
+    out_mp4 = REEL_DIR / ("%s.mp4" % piece_id)
+    cmd = ["ffmpeg", "-y", "-v", "error"] + inputs + [
+        "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+        "-filter_complex", filt,
+        "-map", "[%s]" % last, "-map", "%d:a" % len(paths),
+        "-t", "%.2f" % (len(paths) * seg - (len(paths) - 1) * fade),
+        "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out_mp4)]
+    subprocess.run(cmd, check=True)
+
+    # 대기실 미리보기용 압축본(540x960)
+    small = BOARD_REEL / ("%s.mp4" % piece_id)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(out_mp4), "-vf", "scale=540:960",
+                    "-c:v", "libx264", "-preset", "slow", "-crf", "31", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", str(small)], check=True)
+    # 포스터(첫 프레임)
+    poster = BOARD_REEL / ("%s.jpg" % piece_id)
+    frames[0].convert("RGB").save(poster, "JPEG", quality=88)
+    return out_mp4, small, poster
+
+
+def main():
+    for pid, frames in (("pack-1212-rebel-kitty-meme", frames_meme()),
+                        ("pack-1212-9090girl-tan-kitty", frames_9090())):
+        big, small, poster = build(pid, frames)
+        print(pid, big.stat().st_size, small.stat().st_size, poster.stat().st_size)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

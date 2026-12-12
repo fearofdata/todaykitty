@@ -24,6 +24,175 @@
   ],
   "items": [
     {
+      "id": "global-9090girl-kitty-2nd",
+      "date": "2026-12-10",
+      "date_label": "12.18 21:00 온라인 · 12.19 매장",
+      "badge": "해외",
+      "category": "글로벌",
+      "title": "9090girl X 헬로키티 2차 컬렉션",
+      "subtitle": "12.18 21:00 온라인 · 12.19 매장 18곳 · 13종",
+      "image": "./assets/items/9090girl-keyvisual.jpg?v=2026121220",
+      "imageCredit": "yutori",
+      "store": "YZ STORE · 9090 매장",
+      "price": "2,300~15,900엔",
+      "icon": "🇯🇵",
+      "link": "https://prtimes.jp/main/html/rd/p/000000212.000034263.html",
+      "link_label": "발매 안내 (yutori)",
+      "affiliate_links": {},
+      "coupang_keyword": "9090girl 헬로키티",
+      "tags": [
+        "일본",
+        "발매",
+        "Y2K",
+        "갸루"
+      ],
+      "sale_method": "선착순",
+      "sale_note": "일본 현지 판매. 국내 발매·해외 배송은 아직 공지 없음",
+      "channel_type": "both",
+      "dday": {
+        "type": "upcoming",
+        "from": "2026-12-18"
+      },
+      "price_table": [
+        {
+          "name": "90 로고 집업 후디",
+          "released": "12.18",
+          "price": "14,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "90 로고 스웨트 팬츠",
+          "released": "12.18",
+          "price": "12,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "빅 리본 후디",
+          "released": "12.18",
+          "price": "15,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "이어드 집업 후디",
+          "released": "12.18",
+          "price": "12,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "보더 니트 집업 후디",
+          "released": "12.18",
+          "price": "14,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "플러피 룸웨어 (후디·팬츠)",
+          "released": "12.18",
+          "price": "3,900~11,900엔",
+          "channel": "YZ STORE·매장"
+        },
+        {
+          "name": "갸루 디자인 키링",
+          "released": "12.18",
+          "price": "3,500엔",
+          "channel": "YZ STORE·매장"
+        }
+      ],
+      "channels": [
+        {
+          "label": "발매 안내 (yutori PR TIMES)",
+          "url": "https://prtimes.jp/main/html/rd/p/000000212.000034263.html"
+        },
+        {
+          "label": "YZ STORE 9090girl",
+          "url": "https://yz-store.com/collections/9090girl"
+        }
+      ],
+      "stock_guide": {
+        "app": "YZ STORE",
+        "steps": [
+          "12.18(금) 21:00 JST YZ STORE 9090girl 페이지 오픈",
+          "12.19(토)부터 9090 매장 15곳 + 팝업 2곳 + 9090girl 도쿄점",
+          "매장 판매 시작 시간은 각 점포 오픈 시간 기준"
+        ],
+        "tip": "가격은 세금 포함 엔화입니다. 국내 발매와 해외 배송 가능 여부는 아직 공지가 없습니다."
+      },
+      "specs": [
+        [
+          "발매",
+          "온라인 2026.12.18 21:00 (JST) · 매장 12.19"
+        ],
+        [
+          "판매처",
+          "YZ STORE · 9090 매장 15곳 · 팝업 2곳 · 9090girl 도쿄"
+        ],
+        [
+          "품목",
+          "전 13종 (의류·룸웨어·키링·가방·캡·아이마스크·슬리퍼)"
+        ],
+        [
+          "가격",
+          "2,300~15,900엔 (세금 포함)"
+        ],
+        [
+          "비고",
+          "1차는 2026년 1월 10종. 2차에서 홈 아이템 추가"
+        ]
+      ],
+      "card_slides": [
+        {
+          "type": "cover",
+          "layout": "cover",
+          "tag": "일본 신상",
+          "title": "까맣게 탄\n갸루 키티",
+          "subtitle": "9090girl 2차 · 13종"
+        },
+        {
+          "type": "table",
+          "layout": "table",
+          "title": "가격표",
+          "note": "세금 포함 엔화 · 2026.12.10 발표"
+        },
+        {
+          "type": "detail",
+          "layout": "detail",
+          "title": "라인업",
+          "bullets": [
+            [
+              "90 로고 세트업",
+              "후디 14,900엔·팬츠 12,900엔, 4컬러"
+            ],
+            [
+              "빅 리본·이어드 후디",
+              "15,900엔·12,900엔, 리본과 고양이 귀"
+            ],
+            [
+              "룸웨어·소품",
+              "후디 11,900엔·키링 3,500엔·슬리퍼 3,900엔"
+            ]
+          ]
+        },
+        {
+          "type": "guide",
+          "layout": "guide",
+          "title": "구매 순서",
+          "app": "YZ STORE",
+          "steps": [
+            "12.18 21:00 JST 온라인 오픈",
+            "12.19부터 매장 18곳 판매",
+            "일본 현지 가격·배송 조건 확인"
+          ]
+        },
+        {
+          "type": "cta",
+          "layout": "cta",
+          "title": "댓글에 [키티] 남겨주세요",
+          "body": "9090girl 2차 소식 계속 보내드려요 · todaykitty.kr"
+        }
+      ],
+      "note": "yutori PR TIMES(2026.12.10) 발표 기준. 가격은 세금 포함 엔화이며 일본 현지 판매 기준입니다.",
+      "content_type": "global"
+    },
+    {
       "id": "seven-wreath-set",
       "date": "2026-12-09",
       "date_label": "12.09 출시",
