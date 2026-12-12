@@ -85,7 +85,7 @@
   .card:hover{border-color:#FFB3CC}
   .card:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
 
-  .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;
+  .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;
     background:linear-gradient(150deg,var(--tint,#FFF7FA) 0%,#fff 92%);border-bottom:1px solid var(--line)}
   .thumb .wm{position:absolute;right:-4%;bottom:-22%;width:54%;color:var(--rose);opacity:.13}
   .thumb .mono{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:6px}
@@ -94,6 +94,12 @@
   .thumb .mono span{font-size:11px;font-weight:700;color:#5B5965;letter-spacing:-.01em}
   .thumb .cat{position:absolute;right:12px;top:14px;font-size:10px;font-weight:700;letter-spacing:.1em;color:#8E8C99}
   .thumb .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .thumb.hasph{background:#fff}
+  .thumb.hasph .mono,.thumb.hasph .cat{position:absolute;z-index:1}
+  .thumb.hasph .mono{background:rgba(255,255,255,.92);border-radius:7px;padding:3px 6px 3px 3px;border:1px solid rgba(0,0,0,.06)}
+  .mphoto{margin:0 0 20px}
+  .mphoto img{width:100%;max-height:420px;object-fit:cover;border-radius:11px;border:1px solid var(--line);display:block}
+  .mphoto .credit{margin:6px 0 0;font-size:10.5px;color:var(--muted);text-align:right}
 
   .card .body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
   .card .top{display:flex;align-items:center;gap:8px;margin-bottom:7px}
@@ -389,7 +395,7 @@
       <h4>오늘의키티 · 헬로키티 신상 매거진</h4>
       <p>2026년 12월 국내에서 실제 판매 중인 헬로키티·산리오 신상만 골라 정리합니다. 가격·재고·행사 기간은 확인 시점 기준이며, 판매처 사정에 따라 달라질 수 있습니다.</p>
       <p>© 2026 오늘의키티 · 개인이 운영하는 정보 페이지입니다. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.</p>
-      <p class="disc">대가성 고지 · 이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 제휴 링크가 없는 판매처는 일반 검색 링크로 연결됩니다.</p>
+      <p class="disc">대가성 고지 · 이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 제휴 링크가 없는 판매처는 일반 검색 링크로 연결됩니다.<br>상품 이미지 · 코리아세븐·스타벅스 코리아·올리브영·다이소몰·서주 제공. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
     </div>
     <div>
       <h4>바로가기</h4>
@@ -427,6 +433,7 @@
       <button class="modal-close" id="mClose" aria-label="닫기">×</button>
     </div>
     <div class="modal-body">
+      <div id="mPhoto"></div>
       <table class="specs"><tbody id="mSpecs"></tbody></table>
 
       <p class="sec-title">품목별 가격표</p>
@@ -546,7 +553,7 @@
     mIcon: document.getElementById("mIcon"), mMeta: document.getElementById("mMeta"),
     mTitle: document.getElementById("mTitle"), mSub: document.getElementById("mSub"),
     mSpecs: document.getElementById("mSpecs"), mPrices: document.getElementById("mPrices"),
-    mLink: document.getElementById("mLink"), mStores: document.getElementById("mStores"),
+    mLink: document.getElementById("mLink"), mStores: document.getElementById("mStores"), mPhoto: document.getElementById("mPhoto"),
     mChannels: document.getElementById("mChannels"),
     mStock: document.getElementById("mStock"), mNote: document.getElementById("mNote"),
     mTags: document.getElementById("mTags"), mRelated: document.getElementById("mRelated"),
@@ -639,11 +646,12 @@
     var v = (TRACK.vendorForStore ? TRACK.vendorForStore(name) : null);
     var key = v ? v.key : "";
     var c = key ? AFF[key] : null;
+    var m = (CFG.storeMarks || {})[String(name || "")] || null;
     return {
       key: key, label: name || "",
-      brand: (c && c.brandColor) || "#16151A",
-      ink: (c && c.brandInk) || "#FFFFFF",
-      mark: (c && c.mark) || String(name || "K").charAt(0)
+      brand: (m && m.color) || (c && c.brandColor) || "#16151A",
+      ink: (m && m.ink) || (c && c.brandInk) || "#FFFFFF",
+      mark: (m && m.mark) || (c && c.mark) || String(name || "K").charAt(0)
     };
   }
   function ribbonSVG(cls) {
@@ -658,11 +666,12 @@
     var dd = ddayInfo(it);
     var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
     var si = storeInfo(it.store);
-    var media = it.imageUrl
-      ? '<img class="ph" src="' + esc(it.imageUrl) + '" alt="" loading="lazy">'
+    var photo = it.image || it.imageUrl || "";
+    var media = photo
+      ? '<img class="ph" src="' + esc(photo) + '" alt="' + esc(it.title) + '" loading="lazy">'
       : ribbonSVG("wm");
     return '<article class="card" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 상세 보기">' +
-      '<div class="thumb" style="--brand:' + esc(si.brand) + ';--brand-ink:' + esc(si.ink) + ';--tint:' + esc(si.brand) + '14">' + media +
+      '<div class="thumb' + (photo ? " hasph" : "") + '" style="--brand:' + esc(si.brand) + ';--brand-ink:' + esc(si.ink) + ';--tint:' + esc(si.brand) + '14">' + media +
         '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i><span>' + esc(it.store || "") + '</span></div>' +
         '<div class="cat">' + esc(it.category || "") + '</div>' +
       '</div>' +
@@ -1055,13 +1064,24 @@
     el.mIcon.style.setProperty("--brand", si.brand);
     el.mIcon.style.setProperty("--brand-ink", si.ink);
     el.mIcon.style.setProperty("--tint", si.brand + "14");
-    el.mIcon.innerHTML = '<span class="mk" aria-hidden="true">' + esc(si.mark) + "</span>";
+    var headPhoto = it.image || it.imageUrl || "";
+    el.mIcon.innerHTML = headPhoto
+      ? '<img src="' + esc(headPhoto) + '" alt="" style="width:100%;height:100%;object-fit:cover;display:block">'
+      : '<span class="mk" aria-hidden="true">' + esc(si.mark) + "</span>";
     el.mMeta.innerHTML =
       '<span class="st ' + dd.tone + '">' + esc(ddTxt) + "</span>" +
       '<span class="dt">' + esc(it.date_label || it.date || "") + "</span>" +
       (it.sale_method ? '<span class="dt">· ' + esc(it.sale_method) + "</span>" : "");
     el.mTitle.textContent = it.title;
     el.mSub.textContent = it.subtitle || "";
+
+    var photo = it.image || it.imageUrl || "";
+    if (el.mPhoto) {
+      el.mPhoto.innerHTML = photo
+        ? '<div class="mphoto"><img src="' + esc(photo) + '" alt="' + esc(it.title) + '" loading="lazy">' +
+          (it.imageCredit ? '<p class="credit">이미지 ' + esc(it.imageCredit) + '</p>' : "") + '</div>'
+        : "";
+    }
 
     var rows = (it.specs && it.specs.length) ? it.specs : [
       ["가격", it.price || "가격 미확인"], ["출시", it.date_label || it.date || "확인 필요"], ["판매처", it.store || "확인 필요"]

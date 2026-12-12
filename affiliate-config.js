@@ -55,6 +55,20 @@ window.KITTY_CONFIG = {
     stock: { label: "재고·예약 확인처" }
   },
 
+  /* data.json의 store 이름 → 카드 썸네일·배지 색과 머리글자.
+     판매처 검색 버튼이 없는 오프라인 매장도 카드에서는 자기 색을 갖게 합니다. */
+  storeMarks: {
+    "세븐일레븐": { color: "#00873C", ink: "#ffffff", mark: "7" },
+    "스타벅스":   { color: "#006241", ink: "#ffffff", mark: "S" },
+    "올리브영":   { color: "#0B7A45", ink: "#ffffff", mark: "O" },
+    "무신사":     { color: "#101114", ink: "#ffffff", mark: "M" },
+    "크림":       { color: "#101114", ink: "#ffffff", mark: "K" },
+    "다이소":     { color: "#E4002B", ink: "#ffffff", mark: "D" },
+    "CU":         { color: "#5C2D91", ink: "#ffffff", mark: "CU" },
+    "GS25":       { color: "#00A5DE", ink: "#ffffff", mark: "GS" },
+    "이마트24":   { color: "#FFB300", ink: "#3C2A00", mark: "24" }
+  },
+
   affiliate: {
     /* ---------- ① 제휴 수익형 ---------- */
     coupang: {
