@@ -908,12 +908,13 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
              color=(255, 255, 255), align="right")
 
     title = slide.get("title") or item.get("cover_title") or item.get("title") or ""
-    lines, size = fit_multiline(draw, title, 936, 2, 84, 48, 900)
+    inner = W - PAD * 2
+    lines, size = fit_multiline(draw, title, inner, 2, 84, 48, 900)
     after = draw_lines(draw, lines, PAD, 214, size * 1.14, p["ink"], size, 900, "left")
 
     sub = slide.get("subtitle") or item.get("subtitle") or ""
     if sub:
-        s_lines, s_size = fit_text(draw, sub, 900, 2, 30, 22, 500)
+        s_lines, s_size = fit_text(draw, sub, inner, 2, 30, 22, 500)
         after = draw_lines(draw, s_lines, PAD, after + 14, s_size * 1.36, p["sub"], s_size, 500, "left")
 
     top = int(max(after + 36, 496))
@@ -1310,7 +1311,7 @@ def render(item, out_dir: pathlib.Path, opts):
         layout = slide.get("layout") or slide.get("type") or "detail"
         painter = LAYOUTS.get(layout, draw_slide_detail)
 
-        is_cover = layout == "cover"
+        is_cover = layout in ("cover", "bundle")
         with safe_margin(is_cover):
             img = paint_base(theme, accent)
             draw = ImageDraw.Draw(img, "RGBA")
