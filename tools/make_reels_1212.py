@@ -59,7 +59,7 @@ def brand(img, draw):
     draw.text((x, 148), "@todaykitty.kr", font=rc.get_fonts().get(22, 600), fill=PAL["muted"], anchor="lm")
 
 
-def frame_cover(title, subtitle, photo, tag, bottom=None):
+def frame_cover(title, subtitle, photo, tag, bottom=None, fit="cover", note=None):
     img = gradient()
     draw = ImageDraw.Draw(img, "RGBA")
     brand(img, draw)
@@ -73,12 +73,46 @@ def frame_cover(title, subtitle, photo, tag, bottom=None):
         y = rc.draw_lines(draw, s_lines, PAD, y + 22, s_size * 1.4, PAL["sub"], s_size, 500, "left")
     top = int(max(y + 46, 660))
     box = (PAD, top, RW - PAD, 1560)
-    story.photo_panel(img, draw, photo, box, radius=30, inset=16, fill=(255, 255, 255, 250), fit="cover")
+    story.photo_panel(img, draw, photo, box, radius=30, inset=16, fill=(255, 255, 255, 250), fit=fit)
     draw = ImageDraw.Draw(img, "RGBA")
     if bottom:
         draw.text((PAD, 1612), bottom, font=rc.get_fonts().get(44, 900), fill=ACCENT, anchor="la",
                   stroke_width=rc.Fonts.stroke_for(44, 900), stroke_fill=ACCENT)
-    draw.text((RW / 2, 1800), "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
+    draw.text((RW / 2, 1800), note or "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
+              fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_memes(title, photos, items, note=None):
+    """실제 밈 짤 두 장 + 짧은 목록."""
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 96, 60, 900)
+    y = rc.draw_lines(draw, lines, PAD, 262, size * 1.16, PAL["ink"], size, 900, "left")
+    top = int(max(y + 56, 520))
+    gap = 20
+    w = (RW - PAD * 2 - gap) // 2
+    ph = min(560, 1220 - top)
+    for i, path in enumerate(list(photos)[:2]):
+        x1 = PAD + i * (w + gap)
+        story.photo_panel(img, draw, path, (x1, top, x1 + w, top + ph), radius=26, inset=14,
+                          fill=(255, 255, 255, 250), fit="cover")
+        draw = ImageDraw.Draw(img, "RGBA")
+    ty = top + ph + 44
+    n = max(len(items), 1)
+    gap2 = 18
+    card_h = max(96, min(210, int((1640 - ty - gap2 * (n - 1)) / n)))
+    for i, text in enumerate(items):
+        cy = ty + i * (card_h + gap2)
+        draw.rounded_rectangle([PAD, cy, RW - PAD, cy + card_h], radius=26, fill=(255, 255, 255, 240),
+                               outline=PAL["line"], width=2)
+        draw.rounded_rectangle([PAD, cy, PAD + 10, cy + card_h], radius=5, fill=ACCENT if i == 0 else (170, 160, 166))
+        t_lines, t_size = rc.fit_multiline(draw, text, RW - PAD * 2 - 90, 2, 44, 30, 700)
+        block_h = len(t_lines) * t_size * 1.36
+        rc.draw_lines(draw, t_lines, PAD + 46, cy + card_h / 2 - block_h / 2 + t_size * 0.1, t_size * 1.36,
+                      PAL["ink"], t_size, 700, "left")
+    draw.text((RW / 2, 1800), note or "실제 퍼진 짤 · 모두 AI 이미지", font=rc.get_fonts().get(24, 600),
               fill=PAL["muted"], anchor="mm")
     return img
 
@@ -243,21 +277,22 @@ def frame_cta(line1, lines2, cta="[키티]", photos=None):
 def frames_meme():
     return [
         frame_cover("프사로 돌아온\n반항아 키티", "샤오홍슈 AI 짤, 연말마다 다시 도는 이유",
-                    "assets/items/cshop-pillow-body-redclassic-kitty.jpg", "밈·화제", "2024.12 시작"),
-        frame_clip("키티가 하는 일", "assets/items/press-itmedia-241206.png", "ITmedia NEWS · 2024.12.06",
-                   "itmedia.co.jp/news/article/2412/06/1241206132",
-                   ["망치로 모니터를 내려친다", "불붙은 화면을 무표정하게 본다", "담배를 물고 야근을 버틴다"],
-                   "보도 화면 캡처 · ITmedia"),
+                    "assets/items/meme-kitty-hammer.jpg", "밈·화제", "2024.12 시작 · 2026.12 확인",
+                    note="실제로 퍼진 AI 짤 · 샤오홍슈 발"),
+        frame_memes("키티가 하는 일",
+                    ["assets/items/meme-kitty-floor-fire.jpg", "assets/items/meme-kitty-bed-fire.jpg"],
+                    ["사무실이 타도 바닥에 누워 있다", "침대에 불이 붙어도 표정은 그대로",
+                     "장면은 모두 AI 이미지라 끝없이 늘어난다"]),
         frame_reaction("일본의 반응",
                        [{"path": "assets/items/cshop-pillow-round-sanrio.jpg", "label": "공감"},
                         {"path": "assets/items/cshop-doll-sound-blush-kitty.jpg", "label": "반대"}],
                        ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\"", "\"해석이 다르다\"는 반응도"],
                        "사진은 산리오 공식 굿즈 · 출처 · ITmedia · Znews"),
-        frame_clip("한국에서는\n'일하기 싫은 키티'", "assets/items/press-hsad-250109.png", "HSADzine · 2025.01.09",
+        frame_clip("한국에서는\n'일하기 싫은 키티'", "assets/items/press-hsad-section.jpg", "HSADzine · 2025.01.09",
                    "blog.hsad.co.kr/3576",
                    ["2025년 1월 HSADzine이 소개하며 굳었다", "키티짤은 모두 AI 이미지라고 밝혔다",
                     "연말이면 야근·이직 얘기와 함께 다시 돈다"],
-                   "화면 캡처 · HSADzine"),
+                   "포스트 본문 캡처 · HSADzine"),
         frame_cta("마지막 한 가지", "팔로우 + 댓글",
                   photos=["assets/items/cshop-cushion-face-red-classic.jpg",
                           "assets/items/cshop-tumbler-steel-350-kitty.jpg"]),

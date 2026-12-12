@@ -143,15 +143,29 @@ def footer(img, draw, page, total, source):
 # ---------------------------------------------------------------------------
 def lay_cover(img, draw, s):
     badge(draw, s.get("tag"))
-    y, _ = headline(draw, s["title"], 200, 84, 2, 54)
-    y = subline(draw, s.get("subtitle"), y + 18, 30)
+    y, _ = headline(draw, s["title"], 196, 84, 2, 54)
+    y = subline(draw, s.get("subtitle"), y + 16, 30)
+    left = s.get("bottom_left") or ""
+    right = s.get("bottom_right") or ""
+    if s.get("frame"):
+        # 표지에 보도 화면 캡처를 그대로 앉힌다 — 매체·날짜·주소가 함께 보이게.
+        top = int(max(y + 26, 452))
+        ch = clipping_h(s.get("photo"))
+        clipping(img, draw, s.get("photo"), (rc.PAD, top, rc.W - rc.PAD, top + ch),
+                 source=s.get("source"), url=s.get("url"))
+        draw = ImageDraw.Draw(img, "RGBA")
+        cap = s.get("caption") or ""
+        if cap:
+            c_lines, c_size = rc.fit_text(draw, cap, rc.W - rc.PAD * 2, 1, 27, 20, 800)
+            draw.text((rc.PAD, top + ch + 20), c_lines[0], font=rc.get_fonts().get(c_size, 800),
+                      fill=ACCENT, anchor="la",
+                      stroke_width=rc.Fonts.stroke_for(c_size, 800), stroke_fill=ACCENT)
+        return
     top = int(max(y + 24, 470))
     box = (rc.PAD, top, rc.W - rc.PAD, 1128)
     photo_panel(img, draw, s.get("photo"), box, radius=28, inset=14, fill=(255, 246, 249, 255),
                 fit=s.get("fit") or "cover")
     draw = ImageDraw.Draw(img, "RGBA")
-    left = s.get("bottom_left") or ""
-    right = s.get("bottom_right") or ""
     if left:
         size = 44 if len(left) <= 16 else 36
         draw.text((rc.PAD, 1172), left, font=rc.get_fonts().get(size, 900), fill=ACCENT, anchor="la",
@@ -300,6 +314,22 @@ def lay_duo(img, draw, s):
         if i == 0:
             first_label_bottom = ly
     bullet_list(draw, s.get("bullets") or [], max(first_label_bottom + 18, 1000), 1175, size=27, gap_min=14)
+
+
+def lay_memes(img, draw, s):
+    """실제로 퍼진 밈 짤 세 장 + 해설 목록."""
+    y, _ = headline(draw, s["title"], 196, 66, 2, 46)
+    top = int(max(y + 26, 372))
+    h = int(s.get("photo_h") or 320)
+    bottom = photo_row(img, draw, s.get("photos") or [], top, h, credit=s.get("credit") or "")
+    draw = ImageDraw.Draw(img, "RGBA")
+    note = s.get("photo_note") or ""
+    ny = bottom + 16
+    if note:
+        n_lines, n_size = rc.fit_text(draw, note, rc.W - rc.PAD * 2, 1, 21, 17, 600)
+        draw.text((rc.PAD, ny), n_lines[0], font=rc.get_fonts().get(n_size, 600), fill=PAL["muted"], anchor="la")
+        ny += int(n_size * 1.6)
+    bullet_list(draw, s.get("bullets") or [], ny + 20, 1178, size=26, gap_min=10)
 
 
 def lay_bullets(img, draw, s):
@@ -518,6 +548,7 @@ LAYOUTS = {
     "cover": lay_cover, "closing_photos": lay_closing_photos,
     "photo": lay_photo,
     "capture": lay_capture,
+    "memes": lay_memes,
     "duo": lay_duo,
     "bullets": lay_bullets,
     "timeline": lay_timeline,
@@ -539,8 +570,11 @@ def piece_meme():
         "slides": [
             {"layout": "cover", "tag": "밈·화제", "title": "프사로 돌아온\n반항아 키티",
              "subtitle": "샤오홍슈 AI 짤에서 X·글로벌로, 연말마다 다시 도는 밈",
-             "photo": "assets/items/cshop-pillow-body-redclassic-kitty.jpg",
-             "bottom_left": "2024.12 시작 · 2026.12 확인", "bottom_right": "산리오 공식 굿즈 사진"},
+             "frame": True,
+             "photo": "assets/items/press-itmedia-meme-collage.jpg",
+             "source": "ITmedia NEWS · 2024.12.06",
+             "url": "itmedia.co.jp/news/article/2412/06/1241206132",
+             "caption": "기사 본문에 실린 실제 짤 6컷 · 모두 AI 이미지"}, 
             {"layout": "timeline", "title": "어디서 시작됐나",
              "photos": [
                  {"path": "assets/items/cshop-case-iphone16-pro-kitty.jpg"},
@@ -548,7 +582,7 @@ def piece_meme():
                  {"path": "assets/items/cshop-lunchbox-kitty.jpg"},
              ],
              "credit": "산리오 공식 굿즈",
-             "photo_note": "사진은 산리오 공식 굿즈 · 밈 원본 짤은 샤오홍슈 'hellokitty头像'에서",
+             "photo_note": "사진은 산리오 공식 굿즈 · 밈 원본 짤은 샤오홍슈 'hellokitty 프사' 태그에서",
              "rows": [
                  {"date": "2024.12.05", "text": "X에서 눈에 띄기 시작, 가장 퍼진 게시물 리포스트 1.4만·좋아요 12만"},
                  {"date": "2024.12.06", "text": "ITmedia가 '반항아 키티(破天荒キティ)'로 소개, 이미지가 망가진다는 반응도"},
@@ -557,14 +591,18 @@ def piece_meme():
                  {"date": "2025.01.09", "text": "국내 HSADzine이 '일하기 싫은 키티'로 소개"},
              ],
              },
-            {"layout": "capture", "title": "키티가 하는 일", "photo": "assets/items/press-itmedia-241206.png",
-             "source": "ITmedia NEWS · 2024.12.06", "url": "itmedia.co.jp/news/article/2412/06/1241206132",
-             "caption": "기사 화면 캡처 · 원문 제목 그대로",
+            {"layout": "memes", "title": "키티가 하는 일",
+             "photos": [
+                 {"path": "assets/items/meme-kitty-hammer.jpg"},
+                 {"path": "assets/items/meme-kitty-floor-fire.jpg"},
+                 {"path": "assets/items/meme-kitty-bed-fire.jpg"},
+             ],
+             "photo_note": "실제로 퍼진 짤 · HSADzine 2025.01.09 기사 본문에서 발췌 (모두 AI 이미지)",
              "bullets": [
                  "망치로 모니터를 내려친다",
-                 "불붙은 화면을 무표정하게 본다",
-                 "사무실에 물을 뿌리고 카메라·PC에 총구를 겨눈다",
-                 "담배를 물고 야근을 버틴다",
+                 "사무실이 타도 바닥에 누워 있다",
+                 "침대에 불이 붙어도 표정은 그대로",
+                 "물을 뿌리고 카메라·PC에 총구를 겨누기도",
                  "장면은 모두 AI 이미지라 끝없이 늘어난다",
              ]},
             {"layout": "photo", "title": "왜 하필 키티인가",
@@ -573,7 +611,7 @@ def piece_meme():
              "name": "입이 없는 얼굴",
              "bullets": [
                  "감정이 비어 있어 화난 사람을 대신 넣을 수 있다",
-                 "샤오홍슈 'hellokitty头像' 태그 9,100만 뷰",
+                 "샤오홍슈 'hellokitty 프사' 태그 9,100만 뷰",
                  "AI 도구 Recraft로 몇 초 만에 만든다",
              ]},
             {"layout": "compare", "title": "일본의 반응",
@@ -584,13 +622,13 @@ def piece_meme():
              "credit": "산리오 공식 굿즈",
              "summary": "같은 그림을 두고 '내 하루'라고 읽는 쪽과 '내 캐릭터'라고 읽는 쪽으로 나뉘었습니다."},
             {"layout": "capture", "title": "한국에서는 '일하기 싫은 키티'",
-             "photo": "assets/items/press-hsad-250109.png",
+             "photo": "assets/items/press-hsad-section.jpg",
              "source": "HSADzine · 2025.01.09", "url": "blog.hsad.co.kr/3576",
-             "caption": "화면 캡처 · HSAD 공식 블로그",
+             "caption": "포스트 본문 캡처 · 짤은 모두 AI 이미지라고 밝혔다",
              "bullets": [
                  "2025년 1월 HSADzine이 밈으로 소개하며 국내에 굳었다",
-                 "원본은 샤오홍슈 'hellokitty头像'에서 볼 수 있다",
-                 "키티짤은 모두 AI를 활용한 이미지라고 밝혔다",
+                 "원본은 샤오홍슈 'hellokitty 프사' 태그에서 볼 수 있다",
+                 "짤마다 샤오홍슈 계정 워터마크가 그대로 남아 있다",
                  "연말이면 야근·이직 얘기와 함께 다시 돈다",
              ]},
             {"layout": "closing_photos", "title": "공식 굿즈와 별개로\n이런 화제도 모읍니다",
@@ -616,7 +654,7 @@ def piece_meme():
 망치로 모니터를 부수고, 사무실에 물을 뿌리고, 카메라와 PC에 총구를 겨누고, 담배를 물고 야근을 버팁니다. 모두 AI로 만든 이미지라 장면은 끝없이 늘어났어요.
 
 3. 왜 통했나
-키티는 입이 없는 얼굴이라 화난 사람의 감정을 그대로 얹을 수 있어요. 샤오홍슈 'hellokitty头像' 태그는 9,100만 뷰를 넘겼고(南方周末, 2025년 1월), AI 도구 Recraft의 Hard Flash 필터로 누구나 몇 초 만에 짤을 만들 수 있었습니다.
+키티는 입이 없는 얼굴이라 화난 사람의 감정을 그대로 얹을 수 있어요. 샤오홍슈 'hellokitty 프사' 태그는 9,100만 뷰를 넘겼고(南方周末, 2025년 1월), AI 도구 Recraft의 Hard Flash 필터로 누구나 몇 초 만에 짤을 만들 수 있었습니다.
 
 4. 일본의 반응
 "친근하다", "힘 났다"는 쪽과 "해석이 다르다", "캐릭터 이미지가 망가진다"는 쪽이 함께 나왔어요. 과격한 장면이 따라올 수 있다는 지적도 있었습니다(Znews).
@@ -624,7 +662,7 @@ def piece_meme():
 5. 한국에서는
 2025년 1월 9일 HSADzine이 '일하기 싫은 키티'로 소개하며 프사 문화로 굳었어요. 연말이면 야근·이직 얘기와 붙어 다시 돌아옵니다.
 
-카드에 넣은 화면은 ITmedia 기사(2024.12.06)와 HSADzine 포스트(2025.01.09)를 그대로 캡처한 것이고, 사진은 산리오 공식 굿즈입니다. 원본 짤은 샤오홍슈에서 'hellokitty头像'로 검색하면 볼 수 있어요.
+카드에 넣은 짤은 ITmedia 기사(2024.12.06) 본문에 실린 6컷과 HSADzine 포스트(2025.01.09) 본문에서 발췌했고, 기사·포스트 화면도 그대로 캡처했습니다. 사진으로 함께 넣은 산리오 굿즈와는 별개입니다. 원본 짤은 샤오홍슈에서 'hellokitty 프사'로 검색하면 볼 수 있어요.
 
 댓글에 [키티] 남겨주시면 링크를 DM으로 보내드려요.
 프로필 링크: todaykitty.kr
@@ -789,6 +827,7 @@ def render_piece(piece) -> dict:
 def main(argv=None):
     parser = argparse.ArgumentParser()
     parser.add_argument("--only", choices=list(PIECES), help="한 편만 렌더")
+    parser.add_argument("--verify", action="store_true", help="렌더 뒤 규격 검증(기본 동작과 같다)")
     opts = parser.parse_args(argv)
     keys = [opts.only] if opts.only else list(PIECES)
     results = []
