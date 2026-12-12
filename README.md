@@ -248,6 +248,7 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 | `price_table` | `[{name, released, price, channel}]` |
 | `channels` | `[{label, url}]` 판매처 직통 링크 (클릭 시 자동 트래킹) |
 | `affiliate_links` | `{"coupang": "https://…", "naver": "https://…"}` **상품별 개별 제휴 직링크** (링크 우선순위 ①번 · 위 3-1 참고) |
+| `primary_cta` | (선택) `"official"` / `"affiliate"` — 공식몰·팝업 상품은 공식 버튼을, 제휴 주력 상품은 제휴 버튼을 메인 CTA로 고정. 없으면 판매처 규칙으로 자동 판단 |
 | `stock_guide` | `{app, steps[], tip}` |
 | `specs` | `[[라벨, 값]]` |
 | `card_slides` | 발매 당일 5장 문구. `type`은 `cover`·`table`·`detail`·`guide`·`cta` |
@@ -263,6 +264,8 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 | `{"type":"ongoing","from":"2026-12-09"}` | `진행 중 D+3` |
 | `{"type":"upcoming","from":"2026-12-23","label":"2차"}` | `2차 D-11` |
 | `{"type":"always"}` | `상시 판매` |
+
+카드 상태 칩은 `dday`·`badge`·`specs`의 재고 값을 하나로 합쳐 판단합니다(`statusOf`). `일시품절`·`종료`는 뒤로 정렬되고 `판매중만` 토글로 걸러집니다. 목록·캘린더·검색·필터는 모두 같은 모집단(`items` 전체)을 읽으므로 숫자가 어긋나지 않습니다.
 
 D-Day는 **열 때마다 오늘 날짜로 다시 계산**됩니다. 캘린더도 `date`·`dday.from`·`dday.to`를 모두 표시합니다.
 
