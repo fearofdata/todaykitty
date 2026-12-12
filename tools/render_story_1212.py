@@ -169,13 +169,13 @@ def lay_photo(img, draw, s):
     photo_panel(img, draw, s.get("photo"), box, fit=s.get("fit") or "cover")
     draw = ImageDraw.Draw(img, "RGBA")
     name = s.get("name") or ""
-    ny = 940
+    ny = 918
     if name:
         n_lines, n_size = rc.fit_text(draw, name, rc.W - rc.PAD * 2, 1, 42, 28, 900)
         draw.text((rc.PAD, ny), n_lines[0], font=rc.get_fonts().get(n_size, 900), fill=PAL["ink"], anchor="la",
                   stroke_width=rc.Fonts.stroke_for(n_size, 900), stroke_fill=PAL["ink"])
         ny += n_size * 1.25
-    bullet_list(draw, s.get("bullets") or [], ny + 26, 1170, size=28, gap_min=22)
+    bullet_list(draw, s.get("bullets") or [], ny + 18, 1178, size=26, gap_min=14)
 
 
 def lay_duo(img, draw, s):
