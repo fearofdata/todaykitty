@@ -2,4 +2,9 @@
 <html lang="ko"><head><meta charset="utf-8"><title>모바일 확인용 (임시)</title>
 <style>html,body{margin:0;background:#e9e9ee;display:flex;justify-content:center;padding:20px}
 iframe{width:390px;height:844px;border:0;background:#fff}</style></head>
-<body><iframe src="./index.html?v=20261212146" title="모바일 미리보기"></iframe></body></html>
+<body><iframe id="pv" title="모바일 미리보기"></iframe>
+<script>
+  var v = new URLSearchParams(location.search).get("v") || "0";
+  document.getElementById("pv").src = "./index.html?v=" + v;
+</script>
+</body></html>
