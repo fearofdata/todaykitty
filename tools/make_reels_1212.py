@@ -114,10 +114,10 @@ def frame_text(title, items, note=None):
     brand(img, draw)
     lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 92, 56, 900)
     rc.draw_lines(draw, lines, PAD, 400, size * 1.16, PAL["ink"], size, 900, "left")
-    top, bottom = 660, 1450
+    top, bottom = 660, 1600
     gap = 26
     n = max(len(items), 1)
-    card_h = min(250, int((bottom - top - gap * (n - 1)) / n))
+    card_h = min(300, int((bottom - top - gap * (n - 1)) / n))
     for i, text in enumerate(items):
         y = top + i * (card_h + gap)
         draw.rounded_rectangle([PAD, y, RW - PAD, y + card_h], radius=28, fill=(255, 255, 255, 240),
@@ -129,6 +129,36 @@ def frame_text(title, items, note=None):
                       PAL["ink"], sz, 700, "left")
     if note:
         draw.text((RW / 2, 1800), note, font=rc.get_fonts().get(24, 600), fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_clip(title, photo, source, url, items, note=None):
+    """보도 화면 캡처를 브라우저 창에 담고 아래에 짧은 목록을 붙인다."""
+    img = gradient()
+    draw = ImageDraw.Draw(img, "RGBA")
+    brand(img, draw)
+    lines, size = rc.fit_multiline(draw, title, RW - PAD * 2, 2, 88, 52, 900)
+    y = rc.draw_lines(draw, lines, PAD, 268, size * 1.16, PAL["ink"], size, 900, "left")
+    top = int(max(y + 70, 480))
+    ch = story.clipping_h(photo, inner_w=RW - PAD * 2 - 32)
+    story.clipping(img, draw, photo, (PAD, top, RW - PAD, top + ch), source=source, url=url)
+    draw = ImageDraw.Draw(img, "RGBA")
+    ty = top + ch + 52
+    n = max(len(items), 1)
+    bottom = 1580
+    gap = 20
+    card_h = max(96, min(250, int((bottom - ty - gap * (n - 1)) / n)))
+    for i, text in enumerate(items):
+        cy = ty + i * (card_h + gap)
+        draw.rounded_rectangle([PAD, cy, RW - PAD, cy + card_h], radius=26, fill=(255, 255, 255, 240),
+                               outline=PAL["line"], width=2)
+        draw.rounded_rectangle([PAD, cy, PAD + 10, cy + card_h], radius=5, fill=ACCENT if i == 0 else (170, 160, 166))
+        t_lines, t_size = rc.fit_multiline(draw, text, RW - PAD * 2 - 90, 2, 42, 30, 700)
+        block_h = len(t_lines) * t_size * 1.36
+        rc.draw_lines(draw, t_lines, PAD + 46, cy + card_h / 2 - block_h / 2 + t_size * 0.1, t_size * 1.36,
+                      PAL["ink"], t_size, 700, "left")
+    draw.text((RW / 2, 1800), note or "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
+              fill=PAL["muted"], anchor="mm")
     return img
 
 
@@ -162,13 +192,18 @@ def frame_cta(line1, lines2, cta="[키티]"):
 def frames_meme():
     return [
         frame_cover("프사로 돌아온\n반항아 키티", "샤오홍슈 AI 짤, 연말마다 다시 도는 이유",
-                    "assets/items/rebel-kitty-01.jpg", "밈·화제", "2024.12 시작"),
-        frame_text("키티가 하는 일", ["모니터를 망치로 내려친다", "불붙은 화면을 무표정하게 본다", "사무실에 물을 뿌리고 총구를 겨눈다"],
-                   "AI 생성 이미지 · 원작 짤은 샤오홍슈"),
-        frame_text("일본 반응은 갈렸다", ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\""],
-                   "ITmedia · Unseen Japan"),
-        frame_item("assets/items/rebel-kitty-03.jpg", "한국에서는\n'일하기 싫은 키티'", "",
-                   "2025년 1월 HSAD 진 소개 · 연말이면 다시 돕니다", "밈·화제"),
+                    "assets/items/cshop-pillow-body-redclassic-kitty.jpg", "밈·화제", "2024.12 시작"),
+        frame_clip("키티가 하는 일", "assets/items/press-itmedia-241206.png", "ITmedia NEWS · 2024.12.06",
+                   "itmedia.co.jp/news/article/2412/06/1241206132",
+                   ["망치로 모니터를 내려친다", "불붙은 화면을 무표정하게 본다", "담배를 물고 야근을 버틴다"],
+                   "보도 화면 캡처 · ITmedia"),
+        frame_text("일본 반응은 갈렸다", ["\"친근하다, 힘 났다\"", "\"키티는 그런 짓 안 한다\"", "\"해석이 다르다\"는 반응도"],
+                   "출처 · ITmedia · Znews"),
+        frame_clip("한국에서는\n'일하기 싫은 키티'", "assets/items/press-hsad-250109.png", "HSADzine · 2025.01.09",
+                   "blog.hsad.co.kr/3576",
+                   ["2025년 1월 HSADzine이 소개하며 굳었다", "키티짤은 모두 AI 이미지라고 밝혔다",
+                    "연말이면 야근·이직 얘기와 함께 다시 돈다"],
+                   "화면 캡처 · HSADzine"),
         frame_cta("마지막 한 가지", "팔로우 + 댓글"),
     ]
 

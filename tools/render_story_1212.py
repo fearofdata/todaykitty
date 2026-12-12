@@ -162,12 +162,90 @@ def lay_cover(img, draw, s):
         draw.text((rc.W - rc.PAD, 1188), txt, font=rc.get_fonts().get(22, 600), fill=PAL["muted"], anchor="ra")
 
 
+def credit_tag(draw, text, box):
+    """사진 패널 오른쪽 아래에 붙이는 작은 출처 라벨."""
+    if not text:
+        return
+    size = 18
+    w = rc.text_width(draw, text, size, 600)
+    x2 = box[2] - 14
+    y2 = box[3] - 14
+    draw.rounded_rectangle([x2 - w - 26, y2 - 30, x2, y2], radius=15, fill=(255, 255, 255, 236))
+    draw.text((x2 - 13, y2 - 15), text, font=rc.get_fonts().get(size, 600), fill=PAL["muted"], anchor="rm")
+
+
+def clipping(img, draw, path, box, source="", url=""):
+    """보도 기사 화면 캡처를 브라우저 창 모양 액자에 넣는다.
+
+    창 위에 점 3개 + 주소, 오른쪽에 매체·날짜를 적어 '캡처'라는 점이 한눈에 보이게 한다.
+    돌려주는 값은 실제로 그림이 들어간 아래쪽 y 좌표.
+    """
+    photo = rc.load_photo(STATE, path)
+    x1, y1, x2, y2 = [int(v) for v in box]
+    bar_h = 48
+    draw.rounded_rectangle([x1, y1, x2, y2], radius=22, fill=(255, 255, 255, 255),
+                           outline=PAL["line"], width=2)
+    for i, col in enumerate((rc.rgba(ACCENT, 0.85), (30, 20, 25, 46), (30, 20, 25, 46))):
+        cx = x1 + 24 + i * 18
+        draw.ellipse([cx - 5, y1 + 24 - 5, cx + 5, y1 + 24 + 5], fill=col)
+    if url:
+        u_lines, u_size = rc.fit_text(draw, url, (x2 - x1) - 300, 1, 18, 14, 500)
+        draw.text((x1 + 76, y1 + 24), u_lines[0], font=rc.get_fonts().get(u_size, 500),
+                  fill=PAL["muted"], anchor="lm")
+    if source:
+        s_size = 18
+        src = rc.ellipsize(draw, source, 250, s_size, 700)
+        draw.text((x2 - 18, y1 + 24), src, font=rc.get_fonts().get(s_size, 700), fill=ACCENT, anchor="rm")
+    draw.line([(x1 + 1, y1 + bar_h), (x2 - 1, y1 + bar_h)], fill=PAL["line"], width=1)
+    inner = (x1 + 16, y1 + bar_h + 14, x2 - 16, y2 - 16)
+    if photo is None:
+        draw.text(((x1 + x2) / 2, (y1 + y2) / 2), "이미지 준비 중",
+                  font=rc.get_fonts().get(26, 700), fill=PAL["muted"], anchor="mm")
+        return y2
+    iw, ih = inner[2] - inner[0], inner[3] - inner[1]
+    ratio = min(iw / photo.width, ih / photo.height)
+    w, h = max(1, int(photo.width * ratio)), max(1, int(photo.height * ratio))
+    px = inner[0] + (iw - w) // 2
+    py = inner[1] + (ih - h) // 2
+    img.paste(photo.convert("RGB").resize((w, h), Image.LANCZOS), (px, py))
+    draw.rectangle([px, py, px + w - 1, py + h - 1], outline=PAL["line"], width=1)
+    return py + h
+
+
+def clipping_h(photo_path, inner_w=None):
+    """캡처 액자의 높이를 이미지 비율에서 계산한다."""
+    inner_w = inner_w or (rc.W - rc.PAD * 2 - 32)
+    photo = rc.load_photo(STATE, photo_path)
+    if photo is None:
+        return 48 + 30 + 200
+    return int(48 + 14 + inner_w * photo.height / photo.width + 16)
+
+
+def lay_capture(img, draw, s):
+    """보도 캡처 + 해설 목록."""
+    y, _ = headline(draw, s["title"], 200, 62, 2, 44)
+    ch = clipping_h(s.get("photo"))
+    top = int(max(y + 34, 372))
+    bottom = top + ch
+    clipping(img, draw, s.get("photo"), (rc.PAD, top, rc.W - rc.PAD, bottom),
+             source=s.get("source"), url=s.get("url"))
+    draw = ImageDraw.Draw(img, "RGBA")
+    note = s.get("caption") or ""
+    ny = bottom + 22
+    if note:
+        n_lines, n_size = rc.fit_text(draw, note, rc.W - rc.PAD * 2, 1, 22, 18, 600)
+        draw.text((rc.PAD, ny), n_lines[0], font=rc.get_fonts().get(n_size, 600), fill=PAL["muted"], anchor="la")
+        ny += n_size * 1.6
+    bullet_list(draw, s.get("bullets") or [], ny + 14, 1180, size=26, gap_min=12)
+
+
 def lay_photo(img, draw, s):
     y, _ = headline(draw, s["title"], 200, 64, 2, 44)
     top = int(max(y + 18, 380))
     box = (rc.PAD, top, rc.W - rc.PAD, 900)
     photo_panel(img, draw, s.get("photo"), box, fit=s.get("fit") or "cover")
     draw = ImageDraw.Draw(img, "RGBA")
+    credit_tag(draw, s.get("credit") or "", box)
     name = s.get("name") or ""
     ny = 918
     if name:
@@ -351,6 +429,7 @@ def lay_closing(img, draw, s):
 LAYOUTS = {
     "cover": lay_cover,
     "photo": lay_photo,
+    "capture": lay_capture,
     "duo": lay_duo,
     "bullets": lay_bullets,
     "timeline": lay_timeline,
@@ -368,31 +447,35 @@ def piece_meme():
         "id": "pack-1212-rebel-kitty-meme",
         "title": "프사로 돌아온 반항아 키티",
         "category": "밈·화제",
-        "source_footer": "출처 · ITmedia·엘파이스·澎湃·南方周末·HSAD 진 / 2026.12.12 확인",
+        "source_footer": "출처 · ITmedia·엘파이스·澎湃·HSADzine·산리오 공식 굿즈 / 2026.12.12 확인",
         "slides": [
             {"layout": "cover", "tag": "밈·화제", "title": "프사로 돌아온\n반항아 키티",
              "subtitle": "샤오홍슈 AI 짤에서 X·글로벌로, 연말마다 다시 도는 밈",
-             "photo": "assets/items/rebel-kitty-01.jpg",
-             "bottom_left": "2024.12 시작 · 2026.12 확인", "bottom_right": "AI 생성 이미지"},
+             "photo": "assets/items/cshop-pillow-body-redclassic-kitty.jpg",
+             "bottom_left": "2024.12 시작 · 2026.12 확인", "bottom_right": "산리오 공식 굿즈 사진"},
             {"layout": "timeline", "title": "어디서 시작됐나",
              "rows": [
                  {"date": "2024.12.05", "text": "X에서 눈에 띄기 시작, 가장 퍼진 게시물 리포스트 1.4만·좋아요 12만"},
-                 {"date": "2024.12.06", "text": "ITmedia가 '破天荒키티(반항아 키티)'로 소개, 이미지가 망가진다는 반응도"},
+                 {"date": "2024.12.06", "text": "ITmedia가 '반항아 키티(破天荒キティ)'로 소개, 이미지가 망가진다는 반응도"},
                  {"date": "2024.12.10", "text": "스페인 엘파이스가 '번아웃 키티'로 다룸"},
                  {"date": "2024.12.11", "text": "중국 澎湃 \"직장인의 마지막 감정 배출구\""},
-                 {"date": "2025.01.09", "text": "국내 HSAD 진이 '일하기 싫은 키티'로 소개"},
+                 {"date": "2025.01.09", "text": "국내 HSADzine이 '일하기 싫은 키티'로 소개"},
              ],
              },
-            {"layout": "photo", "title": "키티가 하는 일", "photo": "assets/items/rebel-kitty-01.jpg",
-             "name": "무표정 + 과격한 장면",
+            {"layout": "capture", "title": "키티가 하는 일", "photo": "assets/items/press-itmedia-241206.png",
+             "source": "ITmedia NEWS · 2024.12.06", "url": "itmedia.co.jp/news/article/2412/06/1241206132",
+             "caption": "기사 화면 캡처 · 원문 제목 그대로",
              "bullets": [
-                 "모니터를 망치로 내려친다",
+                 "망치로 모니터를 내려친다",
                  "불붙은 화면을 무표정하게 본다",
                  "사무실에 물을 뿌리고 카메라·PC에 총구를 겨눈다",
                  "담배를 물고 야근을 버틴다",
+                 "장면은 모두 AI 이미지라 끝없이 늘어난다",
              ]},
-            {"layout": "photo", "title": "왜 하필 키티인가", "photo": "assets/items/rebel-kitty-02.jpg",
-             "name": "무표정한 얼굴",
+            {"layout": "photo", "title": "왜 하필 키티인가",
+             "photo": "assets/items/cshop-cushion-face-red-classic.jpg",
+             "credit": "산리오 공식 굿즈 사진",
+             "name": "입이 없는 얼굴",
              "bullets": [
                  "감정이 비어 있어 화난 사람을 대신 넣을 수 있다",
                  "샤오홍슈 'hellokitty头像' 태그 9,100만 뷰",
@@ -402,12 +485,14 @@ def piece_meme():
              "left": {"head": "공감", "items": ["직장 고민이 겹쳐 보인다", "보고 있으면 힘이 난다", "프사로 쓴다"]},
              "right": {"head": "반대", "items": ["키티는 그런 짓 안 한다", "캐릭터 이미지가 망가진다", "해석이 다르다는 반응"]},
              "summary": "같은 그림을 두고 '내 하루'라고 읽는 쪽과 '내 캐릭터'라고 읽는 쪽이 갈렸습니다."},
-            {"layout": "photo", "title": "한국에서는 '일하기 싫은 키티'", "photo": "assets/items/rebel-kitty-03.jpg",
-             "name": "프사 하나로 하는 항의",
+            {"layout": "capture", "title": "한국에서는 '일하기 싫은 키티'",
+             "photo": "assets/items/press-hsad-250109.png",
+             "source": "HSADzine · 2025.01.09", "url": "blog.hsad.co.kr/3576",
+             "caption": "화면 캡처 · HSAD 공식 블로그",
              "bullets": [
-                 "2025년 1월 HSAD 진이 밈으로 소개하며 확산",
+                 "2025년 1월 HSADzine이 밈으로 소개하며 국내에 굳었다",
                  "원본은 샤오홍슈 'hellokitty头像'에서 볼 수 있다",
-                 "2026년 12월 11일 밈 백과도 '확산 중'으로 기록",
+                 "키티짤은 모두 AI를 활용한 이미지라고 밝혔다",
                  "연말이면 야근·이직 얘기와 함께 다시 돈다",
              ]},
             {"layout": "closing", "title": "이 밈이 남긴 것",
@@ -434,9 +519,9 @@ def piece_meme():
 "친근하다", "힘 났다"는 쪽과 "해석이 다르다", "캐릭터 이미지가 망가진다"는 쪽이 함께 나왔어요. 과격한 장면이 따라올 수 있다는 지적도 있었습니다(Znews).
 
 5. 한국에서는
-2025년 1월 HSAD 진이 '일하기 싫은 키티'로 소개하며 프사 문화로 굳었어요. 연말이면 야근·이직 얘기와 붙어 다시 돌아옵니다.
+2025년 1월 9일 HSADzine이 '일하기 싫은 키티'로 소개하며 프사 문화로 굳었어요. 연말이면 야근·이직 얘기와 붙어 다시 돌아옵니다.
 
-카드 속 그림은 밈 분위기를 옮겨 직접 만든 일러스트이고 산리오 공식 이미지가 아닙니다. 원본 짤은 샤오홍슈에서 'hellokitty头像'로 검색하면 볼 수 있어요.
+카드에 넣은 화면은 ITmedia 기사(2024.12.06)와 HSADzine 포스트(2025.01.09)를 그대로 캡처한 것이고, 사진은 산리오 공식 굿즈입니다. 원본 짤은 샤오홍슈에서 'hellokitty头像'로 검색하면 볼 수 있어요.
 
 댓글에 [키티] 남겨주시면 링크를 DM으로 보내드려요.
 프로필 링크: todaykitty.kr
