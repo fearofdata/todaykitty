@@ -1,0 +1,163 @@
+{
+  "dry_run": true,
+  "mode": "instagram",
+  "date": "2026-12-12",
+  "item_id": "seven-wreath-set",
+  "title": "헬로키티 리스인형세트",
+  "handle": "@today.kitty.kr",
+  "caption_source": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/caption.txt",
+  "caption_chars": 506,
+  "hashtags": 5,
+  "disclosure_ok": true,
+  "images": [
+    {
+      "file": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/1.jpg",
+      "bytes": 109855
+    },
+    {
+      "file": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/2.jpg",
+      "bytes": 130900
+    },
+    {
+      "file": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/3.jpg",
+      "bytes": 107534
+    },
+    {
+      "file": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/4.jpg",
+      "bytes": 116578
+    },
+    {
+      "file": "/workspace/projects/kitty-drop/assets/cards/2026-12-12/5.jpg",
+      "bytes": 116174
+    }
+  ],
+  "image_urls": [
+    "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/1.jpg",
+    "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/2.jpg",
+    "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/3.jpg",
+    "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/4.jpg",
+    "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/5.jpg"
+  ],
+  "url_checks": [
+    {
+      "url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/1.jpg",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": "109855"
+    },
+    {
+      "url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/2.jpg",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": "130900"
+    },
+    {
+      "url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/3.jpg",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": "107534"
+    },
+    {
+      "url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/4.jpg",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": "116578"
+    },
+    {
+      "url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/5.jpg",
+      "ok": true,
+      "status": 200,
+      "content_type": "image/jpeg",
+      "bytes": "116174"
+    }
+  ],
+  "requests": [
+    {
+      "step": "child_1",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/1.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_2",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/2.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_3",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/3.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_4",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/4.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_5",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://fearofdata.github.io/live-pick/kitty/assets/cards/2026-12-12/5.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "carousel",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "media_type": "CAROUSEL",
+        "children": "{child_ids 5개}",
+        "caption": "헬로키티 리스인형세트 54,900원\n초록 리스 + 자석으로 떼는 헬로키티 얼굴 인형\n\n[가격/구성]\n· 헬로키티 리스인형세트 / 54,900원 / 12.09\n· 헬로키티 트리쿠션세트 / 75,900원 / 12.09\n· 헬로키티 산타 봉제인형 키링 / 19,900원 / 12.09\n· 헬로키티 눈사람 봉제인형 키링 / 19,900원 / 12.09\n\n[재고 확인]\n1. 세븐일레븐 앱 실행 → 메뉴에서 '재고찾기' 선택\n2. '헬로키티 리스' 검색 → 주변 점포별 재고 표시 확인\n3. 표시된 점포에 전화로 남은 수량 확인 후 방문\n\n· 전국 매장, 점포별 입고 수량 한정\n자세한 정보와 판매처 링크: https://fearofdata.github.io/live-pick/kitty/\n\n댓글에 [키티] 남겨주시면 재고 조회 링크를 DM으로 보내드려요.\n\n#헬로키티 #산리오 #신상 #굿즈 #콜라보\n본 게시물은 제휴(어필리에이트) 링크를 포함할 수 있으며, 이를 통한 구매 시 일정 수수료를 받을 수 있습니다.",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "publish",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+      "payload": {
+        "creation_id": "{carousel_id}",
+        "access_token": "***"
+      }
+    }
+  ],
+  "env": {
+    "IG_USER_ID": false,
+    "IG_ACCESS_TOKEN": false,
+    "GITHUB_PAGES_BASE_URL": "https://fearofdata.github.io/live-pick/kitty",
+    "BUFFER_ACCESS_TOKEN": false,
+    "BUFFER_CHANNEL_ID": false
+  },
+  "problems": [],
+  "notes": [
+    "대가성 고지 문구 확인됨",
+    "이미지 URL 5개 모두 200 + image/* 응답"
+  ],
+  "ready": true
+}
