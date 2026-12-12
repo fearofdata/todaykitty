@@ -2,7 +2,8 @@
 """오늘의키티 SEO·GEO(AI 검색) 자산을 data.json 실측값에서 생성한다.
 
 - index.html <head> 안의 SEO-LD 마커 블록에 JSON-LD(WebSite+Organization / ItemList / FAQPage)를 넣는다.
-- robots.txt (AI 크롤러 허용) / sitemap.xml 을 만든다.
+- robots.txt (AI 크롤러 허용) / sitemap.xml(상품 177쪽 포함) / llms.txt 를 만든다.
+- 메인·가이드에 보이는 FAQ 섹션과 FAQPage JSON-LD를 같은 문장으로 넣는다(마커 블록).
 
 data.json 이 갱신되면 `python3 tools/build_seo.py` 한 번으로 수치가 함께 움직인다.
 숫자는 전부 data.json 에서 읽고, 스크립트에는 문장 틀만 둔다. 값이 사라지면 조용히 넘어가지 않고 실패한다.
@@ -21,6 +22,25 @@ INDEX = HERE / "index.html"
 BASE = "https://todaykitty.kr/"
 START = "<!-- SEO-LD:START (tools/build_seo.py 생성 · 직접 수정하지 말 것) -->"
 END = "<!-- SEO-LD:END -->"
+FAQ_START = "<!-- FAQ:START (tools/build_seo.py 생성 · 직접 수정하지 말 것) -->"
+FAQ_END = "<!-- FAQ:END -->"
+FAQ_LD_START = "<!-- FAQ-LD:START (tools/build_seo.py 생성) -->"
+FAQ_LD_END = "<!-- FAQ-LD:END -->"
+FAQ_CSS_START = "/* FAQ:START (tools/build_seo.py 생성) */"
+FAQ_CSS_END = "/* FAQ:END */"
+GUIDES = HERE / "guides"
+ITEMS = HERE / "items"
+INDEX_FAQ_CSS = """
+.faq-sec{margin:42px 0 0;padding:26px 0 0;border-top:1px solid var(--line)}
+.faq-sec h2{font-size:20px;font-weight:900;letter-spacing:-.035em;margin:0 0 6px}
+.faq-sec .faq-lead{margin:0 0 18px;font-size:12.5px;color:var(--sub)}
+.faq-sec .qa{padding:16px 0;border-bottom:1px solid var(--line)}
+.faq-sec .qa:last-child{border-bottom:0;padding-bottom:0}
+.faq-sec h3{font-size:14.5px;font-weight:800;letter-spacing:-.02em;margin:0 0 7px;line-height:1.5;word-break:keep-all}
+.faq-sec h3::before{content:"Q";color:var(--rose);font-weight:900;margin-right:7px}
+.faq-sec .qa p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.8;word-break:keep-all}
+.faq-sec .qa p a{color:var(--rose);font-weight:700}
+"""
 
 # 대표 인기·신상 13종 — 편의점·카페·다이소·올리브영·무신사·컬리·베리시를 고루 담는다.
 ITEM_IDS = [
@@ -233,6 +253,39 @@ def build(data, by_id):
                 "holder_colors": holder_desc,
             },
         ),
+        (
+            "헬로키티 신상은 국내에서 어디서 살 수 있나요?",
+            "%(count)d종(2026.12.13 확인)을 판매처 %(stores)d곳에서 모았습니다. 편의점·마트는 세븐일레븐·CU·GS25·이마트24, "
+            "생활용품은 다이소, 뷰티는 올리브영, 카페는 스타벅스, 온라인은 오늘의집·쿠팡·G마켓·교보문고·클룩·네이버 크리에이터샵입니다. "
+            "상품마다 판매처와 재고 확인 방법이 달라, 메인의 상품 카드를 누르면 판매처 버튼과 재고 확인 순서가 나옵니다."
+            % {"count": len(data["items"]), "stores": 16},
+        ),
+        (
+            "헬로키티 크리스마스·연말 굿즈는 지금도 살 수 있나요?",
+            "2026.12.13 기준으로 세븐일레븐 크리스마스 4종(리스인형세트 %(wreath)s·트리쿠션세트·키링세트·다이어리)은 전국 매장에서 판매 중이고, "
+            "다이어리 2차는 %(diary_second)s 입고입니다. 반면 스타벅스 헬로키티 리유저블컵 증정은 12.10에, "
+            "베리시 X 헬로키티 KREAM 선발매 사은품은 %(gift_end)s에 끝났습니다. "
+            "편의점 상품은 앱 재고찾기 → 매장 전화 → 방문 순서로 확인하면 헛걸음이 적습니다."
+            % {
+                "wreath": wreath["price"],
+                "diary_second": diary["dday"]["from"].replace("-", "."),
+                "gift_end": by_id["verish-hk-gift"]["dday"]["to"].replace("-", "."),
+            },
+        ),
+        (
+            "오늘의키티의 제휴 링크로 사면 가격이 더 비싸지나요?",
+            "아니요. 제휴 링크는 같은 판매처의 같은 상품 페이지로 연결되고, 결제 가격은 판매처에서 직접 사는 것과 같습니다. "
+            "구매가 이루어지면 오늘의키티가 판매처 제휴 프로그램(쿠팡파트너스·네이버 쇼핑커넥트·오늘의집 큐레이터·링크프라이스 등)에서 "
+            "일정액의 수수료를 받을 수 있고, 이 사실은 버튼 옆과 페이지 하단에 표기합니다. "
+            "수수료율이나 광고비를 상품 가격에 더하지 않으며, 제휴 링크가 없는 판매처는 공식 페이지로 바로 연결합니다."
+        ),
+        (
+            "가격·재고 정보는 언제 기준이고 얼마나 자주 갱신되나요?",
+            "이 페이지의 가격·재고·행사 기간은 %(updated)s 확인 기준이며, 판매처 상품 페이지와 공지를 보고 주 2~3회 갱신합니다. "
+            "다만 편의점 재고·쿠팡 판매가·팝업 잔여 수량처럼 하루에도 바뀌는 값은 확인 시점의 스냅숏이므로, "
+            "결제 직전에 판매처 페이지에서 금액과 재고를 한 번 더 확인하세요."
+            % {"updated": updated.replace("-", ".")},
+        ),
     ]
     faq = {
         "@type": "FAQPage",
@@ -254,7 +307,100 @@ def build(data, by_id):
         {"@context": "https://schema.org", **item_list},
         {"@context": "https://schema.org", **faq},
     ]
-    return blocks, updated
+    return blocks, updated, qa
+
+
+# 가이드별 FAQ — 본문에서 이미 확인한 값만 질문·답으로 다시 쓴다. 새 수치를 만들지 않는다.
+GUIDE_FAQS = {
+    "verish": [
+        ("베리시 X 헬로키티 팝업은 언제, 어디서 열리나요?",
+         "2026년 12월 1일부터 31일까지, 서울 성동구 연무장길 36 베리시 성수 플래그십 서연무장 1·2층에서 매일 11:00~22:00 운영합니다. 예약 없이 현장에서 들어가고, 6만 원 이상 구매하면 프리미엄 패키징과 럭키 운세 카드를 받습니다."),
+        ("베리시 X 헬로키티 품목 가격은 얼마부터 시작하나요?",
+         "14개 품목 중 보이쇼츠·로고 브리프팬티가 각 19,900원으로 가장 낮고, 코튼 파자마 세트가 각 128,000원으로 가장 높습니다(KREAM 정가 기준). 11.27~12.01 선발매 10% 할인은 끝나 지금은 정가 판매입니다."),
+        ("로브 인형·이어폰 세트 사은품은 아직 받을 수 있나요?",
+         "KREAM 선발매 사은품은 2026년 11월 27일부터 12월 4일까지만 진행돼 종료됐습니다. 지금 남은 혜택은 성수 팝업의 6만 원 이상 구매 프리미엄 패키징·럭키 운세 카드입니다."),
+        ("KREAM에서 품절된 품목은 어디서 살 수 있나요?",
+         "12월 12일 기준 로고 브리프팬티·언더웨어 파우치·라운지웨어 세트·코튼 파자마 세트·타월 로브가 KREAM에서 일시품절입니다. 성수 팝업 매장 재고를 직접 확인하는 편이 빠르고, 매장도 색상별 재고가 다릅니다."),
+    ],
+    "stock": [
+        ("세븐일레븐 헬로키티 다이어리 2차 입고는 언제인가요?",
+         "2026년 12월 23일입니다. 1차 물량 6만 개가 일주일 만에 완판됐고 2차 물량 규모는 공지되지 않았습니다. 가격은 1차와 같은 9,900원이며, 당일 오전 세븐일레븐 앱 재고찾기와 매장 전화로 수량을 확인하는 편이 안전합니다."),
+        ("세븐일레븐 헬로키티 재고는 어떻게 확인하나요?",
+         "세븐일레븐 앱에서 재고찾기를 열고 상품명(예: 헬로키티 리스)을 검색하면 주변 점포별 재고가 나옵니다. 앱 표시가 실제 입고보다 최대 2일 늦게 잡히기 때문에 표시된 점포 3곳에 전화로 남은 수량을 확인하세요."),
+        ("다이소 헬로키티 파우치 품번과 가격은 얼마인가요?",
+         "얼굴 봉제 파우치 3,000원(품번 1035681), 하트 퀼팅 원통 파우치 3,000원(1069782), 투명 납작 파우치 소형 1,000원(1076524)입니다. 포켓 키홀더는 세트가 아니라 각 1,500원이고 품번은 핑크 363033050·블랙 363033049·레드 363033048입니다."),
+        ("스타벅스 헬로키티 리유저블컵은 지금도 받을 수 있나요?",
+         "아니요. 1차(11.30~12.03)와 2차(12.07~12.10) 증정이 모두 끝났고, 다음 차수는 스타벅스 앱 공지로만 알려집니다. 중고 거래 시세는 12,000~26,000원대입니다."),
+    ],
+    "popup": [
+        ("용산 산리오 물음표 상점은 예약이 필요한가요?",
+         "주말·공휴일은 네이버 사전예약이 먼저이고 1인 최대 2명까지 예약됩니다. 평일은 현장 웨이팅이며 접수는 매일 09:30부터, 10:30 이전에는 테이스트파크 6F 통로에서 받습니다. 호출 후 10분 안에 입장해야 하고 매장은 현금을 받지 않습니다."),
+        ("럭키백 가격과 구성은 어떻게 되나요?",
+         "럭키백은 59,000원이고 크리스마스 한정 굿즈와 스티커 19종을 픽앤믹스로 고를 수 있습니다. 일일 선착순 1,000명에게 크리스마스 머리띠를 줍니다."),
+        ("성수 베리시 팝업 운영 시간과 혜택은 어떻게 되나요?",
+         "2026.12.01~12.31 매일 11:00~22:00, 예약 없이 현장 입장합니다. 6만 원 이상 구매하면 프리미엄 패키징과 럭키 운세 카드를 주고, KREAM에서 품절된 파우치·파자마·타월 로브는 매장 재고를 확인하는 편이 빠릅니다."),
+        ("두 팝업을 하루에 다 돌 수 있나요?",
+         "가능합니다. 오전 9:30에 용산 아이파크몰 물음표 상점 현장 접수를 받고, 점심 이후 성수로 이동해 베리시 팝업을 보는 순서가 대기 시간을 줄입니다."),
+    ],
+    "gift-budget": [
+        ("1만 원 이하 키티 선물에는 어떤 게 있나요?",
+         "봉봉 드롭 스티커 3,900원, 겨울 수면양말 3,000원, 벌꿀 코스튬 키링 5,900원, 컵&스트로 250ml 6,800원, 키링 워터볼 8,900원, 주니어 양말 5켤레 9,900원입니다(2026.12.12 크리에이터샵 가격)."),
+        ("배송비까지 더하면 총액은 얼마가 되나요?",
+         "크리에이터샵 배송비는 상품마다 2,500원·3,000원·3,500원 또는 무료로 다릅니다. 3,000원짜리 선물에 배송비 3,500원이 붙으면 총액이 두 배가 되므로 장바구니에서 합배송이 되는지 결제 직전에 확인하세요."),
+        ("무료배송 상품은 무엇인가요?",
+         "포켓지갑 10,900원과 PWX 제니 슬리퍼 12,000원, 스텐 텀블러 350ml 21,600원이 무료배송입니다. 1~2만 원 예산이면 포켓지갑·슬리퍼가 배송비 부담 없이 가장 낫습니다."),
+    ],
+    "magsafe": [
+        ("맥세이프 키티 그립톡 가격은 얼마인가요?",
+         "목욕 키티 15,400원, 헬로키티 18,400원(정가 21,400원), 윙크 키티 19,900원, 베어 키티 19,900원입니다. 이름에 맥세이프 표기가 없는 스위머 그립톡(14,800원)은 이 비교에서 제외했습니다."),
+        ("카드지갑 15,900원대와 21,900원대는 무엇이 다른가요?",
+         "룸투어·하트팝은 정가 25,000원에서 36% 내린 15,900원이고, 큐티 키티 5종은 21,900원, 하트투게더·히팝은 22,000원, 어텐션은 23,900원입니다. 모든 상품 배송비가 3,000원이라 결제액은 18,900원부터 시작합니다."),
+        ("케이스와 카드지갑은 어떻게 다른가요?",
+         "빼꼼 키티 맥세이프 카드지갑 케이스(22,000원)는 케이스에 카드 수납부가 붙은 형태이고, 카드만 붙이는 카드지갑(15,900원대)과 다른 상품입니다. 아이폰16 프로 케이스 18,900원은 상품명에 기종이 고정돼 있습니다."),
+    ],
+    "japan-dec": [
+        ("메조피아노 X 산리오 2차는 언제, 얼마에 나왔나요?",
+         "2026년 12월 10일 산리오 온라인숍에서 발매됐고 첫날은 Sanrio+ 단계별 우선 판매였습니다. 마스코트홀더 3,696엔, 키홀더·플랫 파우치 1,793엔, 토트백 2,970엔이고 앞머리 클립은 12월 11일부터 순차 발매, 구매 수량 제한이 있습니다."),
+        ("OJAGA DESIGN 헬로키티 레더는 언제 받을 수 있나요?",
+         "12월 10일부터 히키다시 스토어에서 예약을 받고, 도쿄 다치카와 공방에서 만드는 수제 소가죽 24종입니다. 발송은 2027년 2월 상순부터 순차적이라 연말 선물로는 쓸 수 없습니다."),
+        ("유니클로 UT 헬로키티는 한국에서 살 수 있나요?",
+         "2026.12.12 기준 국내 정식 출시 일정이 확인되지 않았습니다. 일본 UT 풀라인업 매장과 온라인스토어에서만 판매하고 가격은 1,990엔입니다."),
+        ("일본 상품 가격은 원화로 얼마인가요?",
+         "표의 가격은 세금 포함 엔화이고 국제배송비·관세·구매대행 수수료는 포함되지 않았습니다. 환율에 따라 원화 결제액이 달라지므로 결제 직전 카드 청구 금액을 확인하세요."),
+    ],
+    "beauty": [
+        ("올리브영 헬로키티 기획 상품에는 무엇이 있나요?",
+         "에스네이처 토너 기획 18,900원, 아누아 포차코 토너 45,000원, 로레알파리 샴푸 36,000원·헤어팩 31,600원(11.01 올리브영 단독), 달리프 스타일링 픽서 16,000원, 플르부아 손소독제 7,900원, 카이 손톱깎이 9,500원 등 7종입니다."),
+        ("기획 세트는 언제까지 판매하나요?",
+         "에스네이처 토너 기획은 2026.10.01~12.31 기획전이고 나머지는 12.12 기준 상시 판매입니다. 기획 상품은 구성품이 먼저 떨어지면 단품만 남으니 구성을 확인하세요."),
+        ("29CM 켄트로얄 구강케어 가격은 얼마인가요?",
+         "구강케어 모음이 11,900원부터, 치약 110g이 13,600원입니다. 11.21 29CM 단독 선런칭 상품이고 배송비는 4,000원(15,000원 이상 무료)입니다."),
+    ],
+    "desk": [
+        ("헬로키티 장패드 크기와 가격은?",
+         "룸투어 장패드 14,000원(정가 15,000원), 픽셀 장패드 13,000원(정가 19,000원, 31% 할인)이고 둘 다 800×300mm 기준입니다. 듀얼 고속무선충전 패드는 26,100원이며 폰을 올려둘 자리가 따로 필요합니다."),
+        ("헬로키티 키보드·마우스 가격은 얼마인가요?",
+         "저소음 키보드는 37,800원(정가 78,800원, 52% 할인)으로 유선 USB·핑크 한 색, 무선 마우스는 24,050원으로 블루투스 무소음 화이트입니다."),
+        ("무드등은 어떤 전원을 쓰나요?",
+         "상품마다 다릅니다. 실리콘 터치·리모컨 무드등은 USB 전원인 경우가 많고, 콘센트가 닿지 않는 자리에 둘 계획이면 결제 전에 전원 방식을 확인하세요."),
+    ],
+    "home-living": [
+        ("헬로키티 차렵이불 가격과 크기는?",
+         "산리오캐릭터즈 헬로키티 차렵이불 뉴리본은 정가 50,000원에서 20% 내린 39,800원, 150×200cm(±3cm) 1인용이고 솜 중량 600g, 무료배송입니다."),
+        ("오늘의집 키티 식기세트는 얼마인가요?",
+         "보프렌즈 식빵 플레이트 앤 머그세트는 정가 39,000원에서 36% 내린 24,900원(무료배송)입니다. 코렐 애플가든 삼절접시 22cm는 19,900원이고 배송비 3,000원(3만 원 이상 무료)입니다."),
+        ("홈리빙 7종 배송비는 어떻게 되나요?",
+         "오늘의집 코렐 삼절접시·러블랭 페달 휴지통과 G마켓 두 상품은 배송비가 따로 붙습니다. 상품값이 낮을수록 배송비 비중이 크니 결제 화면 총액으로 비교하세요."),
+    ],
+    "puroland-trip": [
+        ("산리오 퓨로랜드 입장권 가격은 얼마인가요?",
+         "클룩에서 1일 티켓 28,300원, 4인 그룹 27,900원에 판매합니다(2026.12.13 확인). 모바일 바우처로 입구에서 QR을 스캔하고 2027년 8월 31일까지 유효합니다."),
+        ("퓨로랜드 크리스마스 일루미네이션은 언제까지인가요?",
+         "2026년 11월 6일 시작해 12월 25일까지 이어집니다. 실내 파크라 비가 와도 일정을 잡기 쉽습니다."),
+        ("키티 굿즈북 가격과 부록은 어떻게 되나요?",
+         "오토나노오샤레테초우 2026.11 증간은 17,500원에 토트백·파우치 부록이 들어 있고 무료배송, 12월 15일 도착 예정입니다. 인레드 2026.12는 17,600원에 똑딱이 파우치, 헬로키티 프렌드 스티커미니북은 4,000원(정가 5,000원)입니다."),
+    ],
+}
 
 
 def ld_html(blocks):
@@ -305,8 +451,15 @@ def sitemap_xml(updated):
         (BASE + "guides/home-living.html", "0.8", "weekly"),
         (BASE + "guides/puroland-trip.html", "0.8", "weekly"),
         (BASE + "archive.html", "0.9", "weekly"),
+        (BASE + "items/index.html", "0.9", "daily"),
         (BASE + "privacy.html", "0.3", "yearly"),
     ]
+    # 상품 상세 177쪽 — tools/build_items.py 가 만든 실제 파일만 넣는다(없는 URL을 넣지 않는다).
+    if ITEMS.is_dir():
+        for f in sorted(ITEMS.glob("*.html")):
+            if f.name == "index.html":
+                continue
+            urls.insert(-1, (BASE + "items/" + f.name, "0.7", "weekly"))
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -324,10 +477,146 @@ def sitemap_xml(updated):
     return "\n".join(body) + "\n"
 
 
+def esc(s):
+    return (str(s if s is not None else "")
+            .replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;"))
+
+
+def faq_section_html(qa, cls="faq-sec", title="자주 묻는 질문", lead=""):
+    rows = []
+    for q, a in qa:
+        rows.append('<div class="qa"><h3>%s</h3><p>%s</p></div>' % (esc(q), esc(a)))
+    lead_html = ('<p class="faq-lead">%s</p>' % esc(lead)) if lead else ""
+    return ('<section class="%s" aria-label="자주 묻는 질문">\n<h2>%s</h2>\n%s\n%s\n</section>'
+            % (cls, esc(title), lead_html, "\n".join(rows)))
+
+
+def faq_ld(qa, url, name):
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": url + "#faq",
+        "url": url,
+        "name": name,
+        "inLanguage": "ko-KR",
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in qa
+        ],
+    }
+
+
+def replace_between(text, start, end, block):
+    """마커 사이를 block으로 바꾼다. 마커가 없으면 None."""
+    if start not in text or end not in text:
+        return None
+    a = text.index(start)
+    b = text.index(end) + len(end)
+    return text[:a] + block + text[b:]
+
+
+def inject_guide_faqs(updated):
+    """가이드 10편의 보이는 FAQ + FAQPage JSON-LD. 마커가 없으면 본문과 </head>에 넣는다."""
+    changed = []
+    for slug, qa in GUIDE_FAQS.items():
+        f = GUIDES / (slug + ".html")
+        if not f.exists():
+            sys.exit("가이드 파일이 없습니다: %s" % f.name)
+        html = f.read_text(encoding="utf-8")
+        url = BASE + "guides/" + slug + ".html"
+        section = (FAQ_START + "\n" + faq_section_html(qa, cls="faq", title="자주 묻는 질문")
+                   + "\n" + FAQ_END)
+        ld = (FAQ_LD_START + "\n<script type=\"application/ld+json\">%s</script>\n" % json.dumps(
+            faq_ld(qa, url, "자주 묻는 질문"), ensure_ascii=False).replace("</", "<\\/")
+            + FAQ_LD_END)
+        new = replace_between(html, FAQ_START, FAQ_END, section)
+        if new is None:
+            anchor = '    <div class="cta-box">'
+            if anchor not in html:
+                sys.exit("%s 에 FAQ를 넣을 위치(cta-box)가 없습니다" % f.name)
+            new = html.replace(anchor, "    " + section + "\n" + anchor, 1)
+        else:
+            new = new
+        new2 = replace_between(new, FAQ_LD_START, FAQ_LD_END, ld)
+        if new2 is None:
+            new2 = new.replace("</head>", ld + "\n</head>", 1)
+        if new2 != html:
+            f.write_text(new2, encoding="utf-8")
+            changed.append(slug)
+    print("가이드 FAQ 반영 %d편: %s" % (len(changed), ", ".join(changed) or "변경 없음"))
+
+
+def llms_txt(data, qa, updated):
+    """AI 검색용 안내 파일(https://llmstxt.org 형식). 수치는 data.json에서 읽는다."""
+    items = data["items"]
+    by_id = {it["id"]: it for it in items}
+    pop_ids = ["seven-wreath-set", "seven-tree-cushion", "seven-keyring-set", "seven-diary",
+               "daiso-kitty-face-pouch", "daiso-pocket-keyholder", "oy-esnature-toner",
+               "klook-puroland-ticket", "cshop-wallet-roomtour-kitty-magsafe"]
+    pop = [by_id[i] for i in pop_ids if i in by_id]
+    guide_rows = [
+        ("GUIDE 01", "베리시 X 헬로키티 전 품목 비교", "guides/verish.html"),
+        ("GUIDE 02", "세븐일레븐·다이소·스타벅스 품절템 공략", "guides/stock.html"),
+        ("GUIDE 03", "성수·용산 키티 팝업 방문 체크리스트", "guides/popup.html"),
+        ("GUIDE 04", "1~2만 원대 키티 선물 베스트", "guides/gift-budget.html"),
+        ("GUIDE 05", "맥세이프 키티 그립톡·카드지갑 비교", "guides/magsafe.html"),
+        ("GUIDE 06", "일본 12월 키티 신상·메조피아노", "guides/japan-dec.html"),
+        ("GUIDE 07", "올리브영·뷰티 키티 콜라보", "guides/beauty.html"),
+        ("GUIDE 08", "헬로키티 데스크테리어 셋업", "guides/desk.html"),
+        ("GUIDE 09", "헬로키티 홈리빙·방꾸미기", "guides/home-living.html"),
+        ("GUIDE 10", "산리오 퓨로랜드 여행과 키티 굿즈북", "guides/puroland-trip.html"),
+    ]
+    out = []
+    out.append("# 오늘의키티 (todaykitty.kr)")
+    out.append("")
+    out.append("> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈를 판매처·가격·재고 확인 방법·행사 기간까지 "
+               "정리한 한국어 정보 사이트입니다. %s 확인 기준 상품 %d종, 가이드 10편." % (
+                   updated.replace("-", "."), len(items)))
+    out.append("")
+    out.append("## 인용할 때 지켜 주세요")
+    out.append("- 가격·재고·행사 기간은 「%s 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요." % updated.replace("-", "."))
+    out.append("- 상품명·가격·판매처는 개별 상품 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.")
+    out.append("- 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.")
+    out.append("- 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.")
+    out.append("- 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.")
+    out.append("")
+    out.append("## 사이트 구조")
+    out.append("- %s — 메인: 신상 캘린더(날짜별), 상품 검색·목록, 판매처 안내, FAQ" % BASE)
+    out.append("- %sitems/index.html — 전체 상품 %d종 목록(카테고리별)" % (BASE, len(items)))
+    out.append("- %sitems/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일" % BASE)
+    out.append("- %sguides/<slug>.html — 가이드 10편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드" % BASE)
+    out.append("- %sarchive.html — 2026년 키티 사건·발매 아카이브" % BASE)
+    out.append("- %sprivacy.html — 개인정보처리방침" % BASE)
+    out.append("- %ssitemap.xml — 전체 URL(상품 %d쪽 포함)" % (BASE, len(items)))
+    out.append("")
+    out.append("## 대표 상품")
+    for it in pop:
+        out.append("- [%s](%sitems/%s.html) — %s, %s, %s" % (
+            it["title"], BASE, it["id"], it.get("price") or "가격 확인",
+            it.get("store") or "", (it.get("sale_note") or "").strip() or it.get("date_label") or ""))
+    out.append("")
+    out.append("## 가이드")
+    for num, title, path in guide_rows:
+        out.append("- %s · %s — %s%s" % (num, title, BASE, path))
+    out.append("")
+    out.append("## 자주 묻는 질문")
+    for q, a in qa:
+        out.append("### %s" % q)
+        out.append(a)
+        out.append("")
+    out.append("## 연락")
+    out.append("- 문의 todaykitty.kr@gmail.com · 인스타그램 https://www.instagram.com/todaykitty.kr/")
+    out.append("- 운영: 오늘의키티(개인 운영). 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.")
+    out.append("")
+    return "\n".join(out)
+
+
 def main():
     check_only = "--check" in sys.argv
     data, by_id = load()
-    blocks, updated = build(data, by_id)
+    blocks, updated, qa = build(data, by_id)
 
     html = INDEX.read_text(encoding="utf-8")
     if START not in html or END not in html:
@@ -336,13 +625,41 @@ def main():
     end = html.index(END) + len(END)
     new_html = html[:start] + ld_html(blocks) + html[end:]
 
+    # ① 보이는 FAQ (JSON-LD와 같은 문장)
+    section = (FAQ_START + "\n"
+               + faq_section_html(qa, title="오늘의키티 자주 묻는 질문",
+                                  lead="가격·재고·구매처에 대해 가장 많이 받는 질문만 모았습니다. "
+                                       + updated.replace("-", ".") + " 확인 기준입니다.")
+               + "\n" + FAQ_END)
+    replaced = replace_between(new_html, FAQ_START, FAQ_END, section)
+    if replaced is None:
+        anchor = '  <div class="ask-line">'
+        if anchor not in new_html:
+            sys.exit("index.html 에 FAQ를 넣을 위치(ask-line)가 없습니다")
+        new_html = new_html.replace(anchor, "  " + section + "\n\n" + anchor, 1)
+    else:
+        new_html = replaced
+
+    # ② FAQ 전용 CSS
+    css = FAQ_CSS_START + INDEX_FAQ_CSS + FAQ_CSS_END
+    replaced = replace_between(new_html, FAQ_CSS_START, FAQ_CSS_END, css)
+    if replaced is None:
+        new_html = new_html.replace("</style>", "  " + css + "\n</style>", 1)
+    else:
+        new_html = replaced
+
     robots = robots_txt()
     sitemap = sitemap_xml(updated)
+    llms = llms_txt(data, qa, updated)
 
-    print("JSON-LD 블록 %d개, ItemList %d종, FAQ %d문항"
-          % (len(blocks), len(blocks[1]["itemListElement"]), len(blocks[2]["mainEntity"])))
+    print("JSON-LD 블록 %d개, ItemList %d종, FAQ %d문항, sitemap %d URL"
+          % (len(blocks), len(blocks[1]["itemListElement"]), len(blocks[2]["mainEntity"]),
+             sitemap.count("<loc>")))
     for b in blocks:
         json.loads(json.dumps(b, ensure_ascii=False))  # 직렬화 가능 확인
+    for slug, qa_rows in GUIDE_FAQS.items():
+        json.loads(json.dumps(faq_ld(qa_rows, BASE, "x"), ensure_ascii=False))
+
     if check_only:
         ok = new_html == html
         print("index.html 반영 상태:", "최신" if ok else "차이 있음")
@@ -351,7 +668,9 @@ def main():
     INDEX.write_text(new_html, encoding="utf-8")
     (HERE / "robots.txt").write_text(robots, encoding="utf-8")
     (HERE / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-    print("index.html · robots.txt · sitemap.xml 갱신 완료")
+    (HERE / "llms.txt").write_text(llms, encoding="utf-8")
+    inject_guide_faqs(updated)
+    print("index.html · guides/*.html · robots.txt · sitemap.xml · llms.txt 갱신 완료")
     return 0
 
 

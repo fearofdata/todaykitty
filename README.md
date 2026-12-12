@@ -105,6 +105,24 @@ python3 tools/test_affiliate_links.py                         # 우선순위 고
   같은 id가 다시 들어오면 `preserve_item_fields()`/`guard_existing_items()`가 사람이 넣은 값을 되살립니다.
 - 제휴 직링크 커버리지는 피클 미니앱(발행 대기실 → **[현황판]**)에서 최신 `data.json` 기준으로 바로 볼 수 있습니다.
 
+### 3-2. 정적 상품 페이지·FAQ·llms.txt (2026-12-13 추가)
+
+메인이 `data.json`을 JS로 그리는 구조라, 자바스크립트를 실행하지 않는 검색엔진·AI 크롤러에는 상품명·가격이 보이지 않았다.
+그래서 상품마다 정적 HTML을 만들고, 메인·가이드에 보이는 FAQ와 `FAQPage` JSON-LD를 같은 문장으로 넣는다.
+
+```bash
+python3 tools/build_guides.py     # guides/*.html 본문
+python3 tools/build_items.py      # items/<id>.html 177쪽 · items/index.html · index.html <noscript> 전체 목록
+python3 tools/build_seo.py        # index·가이드 FAQ + JSON-LD + robots.txt + sitemap.xml + llms.txt
+python3 tools/build_items.py --check && python3 tools/build_seo.py --check   # 최신 여부 검사
+```
+
+- `index.html`의 `STATIC-CATALOG`·`FAQ` 마커 블록과 `items/*.html`은 생성물이라 직접 고치지 않는다.
+- 상품을 지우면 `items/<id>.html`도 지운다(생성 표식이 있는 파일만).
+- 상품 상세는 `/items/<id>.html` — 고유 title·description·canonical·OG·`Product` JSON-LD, 판매처(제휴 직링크 우선)·가격표·재고 확인 방법·확인 기준일.
+- 가이드 FAQ 문장은 `tools/build_seo.py`의 `GUIDE_FAQS`. 본문에서 확인한 값만 쓰고 새 수치를 만들지 않는다.
+- `llms.txt`는 data.json 수치로 생성한다(상품 수·확인일·대표 상품·가이드·FAQ·인용 규칙).
+
 ---
 
 ## 4. 클릭 트래킹 (`kitty-track.js`)

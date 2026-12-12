@@ -18,7 +18,7 @@
    · brandColor / brandInk / mark 는 방문자 화면의 판매처 뱃지 색과 글자입니다.
    ========================================================================== */
 window.KITTY_CONFIG = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
 
   site: {
     name: "오늘의키티",
@@ -34,7 +34,7 @@ window.KITTY_CONFIG = {
      email 을 비워 두면 "이메일로 문의" 버튼이 숨겨지고 문의 내용 복사만 남습니다.
      공개해도 되는 연락처(전용 메일/인스타 DM)를 넣으세요. */
   contact: {
-    email: "todaykitty.kr@gmail.com",   // 임시 주소 · 실제 개설한 메일로 바꾸면 그대로 반영됩니다
+    email: "todaykitty.kr@gmail.com",   // 운영 문의 메일(사이트·privacy.html과 같은 주소)
     emailSubject: "[오늘의키티] 광고·제휴·공구 문의",
     instagram: "@todaykitty.kr",
     instagramDm: "https://ig.me/m/todaykitty.kr",
