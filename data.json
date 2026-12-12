@@ -899,7 +899,8 @@
           "body": "기획전 링크와 재고 확인 방법을 DM으로 보내드려요"
         }
       ],
-      "note": "2026-12-12 올리브영 기획전 페이지에 표시된 가격 기준입니다."
+      "note": "2026-12-12 올리브영 기획전 페이지에 표시된 가격 기준입니다.",
+      "primary_cta": "official"
     },
     {
       "id": "daiso-pocket-keyholder",
@@ -4517,7 +4518,7 @@
       },
       "content_type": "sale",
       "id": "verish-hk-loungewear-set",
-      "badge": "라운지웨어",
+      "badge": "일시품절",
       "title": "베리시 X 헬로키티 포인텔 릴렉스드 라운지웨어 세트 차콜",
       "subtitle": "키티 전판 패턴 팬츠 + 프린트 상의, 118,000원",
       "price": "118,000원",
@@ -4679,7 +4680,7 @@
       },
       "content_type": "sale",
       "id": "verish-hk-pajama-set",
-      "badge": "코튼 파자마",
+      "badge": "일시품절",
       "title": "베리시 X 헬로키티 코튼 파자마 세트",
       "subtitle": "핑크 파이핑 + 키티 자수, 차콜·핑크 각 128,000원",
       "price": "각 128,000원",
@@ -5031,7 +5032,7 @@
       },
       "content_type": "sale",
       "id": "verish-hk-towel-robe",
-      "badge": "타월 로브",
+      "badge": "일시품절",
       "title": "베리시 X 헬로키티 타월 로브 아이보리",
       "subtitle": "샤워 후 걸치는 타월 원단 로브, 88,000원",
       "price": "88,000원",
@@ -8929,8 +8930,8 @@
       "date_label": "12.12 등록",
       "badge": "크리에이터샵",
       "category": "크리에이터샵",
-      "title": "산리오 큐티 키티 카드지갑",
-      "subtitle": "배송비 3,000원",
+      "title": "산리오 큐티 키티 마이멜로디·쿠로미 맥세이프 카드지갑 5종",
+      "subtitle": "큐티키티·시나모롤·마이멜로디·포차코·쿠로미 5색 · 배송비 3,000원",
       "image": "./assets/items/cshop-wallet-cutie-kitty-magsafe.jpg?v=2026121220",
       "imageCredit": "네이버 크리에이터샵",
       "store": "크리에이터샵",
@@ -8945,7 +8946,7 @@
       "tags": [
         "카드지갑",
         "큐티키티",
-        "맥세이프"
+        "5종"
       ],
       "sale_method": "온라인 판매",
       "sale_note": "2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크",
@@ -10316,8 +10317,8 @@
       "date_label": "12.12 등록",
       "badge": "크리에이터샵",
       "category": "크리에이터샵",
-      "title": "산리오 큐티 키티 카드지갑",
-      "subtitle": "배송비 3,000원",
+      "title": "산리오 큐티 키티 범퍼 카드지갑 케이스",
+      "subtitle": "큐티 키티 패턴 범퍼형 카드지갑 · 배송비 3,000원",
       "image": "./assets/items/cshop-wallet-card-cutie-kitty.jpg?v=2026121220",
       "imageCredit": "네이버 크리에이터샵",
       "store": "크리에이터샵",

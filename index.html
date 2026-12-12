@@ -88,9 +88,47 @@
   .search:focus-within{border-color:var(--rose-line)}
   .search input{flex:1;background:none;border:0;outline:0;color:var(--ink);font-size:14.5px;padding:13px 0}
   .search input::placeholder{color:var(--muted)}
+  /* 브라우저 기본 검색 지우기 버튼은 끈다 — 직접 만든 × 버튼 하나만 남긴다 */
+  .search input::-webkit-search-cancel-button,
+  .search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
   .search .icon{color:var(--muted);display:flex;align-items:center}
   .search-clear{color:var(--muted);font-size:17px;padding:4px 4px;border-radius:6px;display:none}
   .search-clear:hover{color:var(--ink);background:var(--soft)}
+  .search-status{margin:10px 0 0;font-size:12.5px;color:var(--sub);display:none;align-items:center;gap:6px;flex-wrap:wrap}
+  .search-status.show{display:flex}
+  .search-status b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+  .search-status .sk{color:var(--muted)}
+  .search-status a{color:var(--rose);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+  /* 목록 정렬·판매중 필터 (2026-12-12) */
+  .list-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+  .list-tools .lab{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted);margin-right:2px}
+  .sort-chip{padding:6px 10px;border-radius:7px;border:1px solid var(--line-2);background:#fff;
+    color:var(--sub);font-size:12px;font-weight:700;transition:.14s;white-space:nowrap}
+  .sort-chip:hover{color:var(--ink);border-color:#D3D2D9}
+  .sort-chip[aria-pressed="true"]{background:var(--rose-soft);border-color:var(--rose-line);color:var(--rose)}
+  .toggle-chip{padding:6px 10px;border-radius:7px;border:1px solid var(--line-2);background:#fff;
+    color:var(--sub);font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  .toggle-chip .bx{width:13px;height:13px;border-radius:4px;border:1px solid var(--line-2);background:#fff;
+    display:grid;place-items:center;font-size:9px;line-height:1;color:transparent}
+  .toggle-chip[aria-pressed="true"]{border-color:var(--rose-line);background:var(--rose-soft);color:var(--rose)}
+  .toggle-chip[aria-pressed="true"] .bx{background:var(--rose);border-color:var(--rose);color:#fff}
+  .list-tools .sp{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  .more-wrap{grid-column:1/-1;display:flex;justify-content:center;margin:6px 0 0}
+  .btn.more{min-width:200px;border-color:var(--line-2);font-weight:700}
+  .btn.more small{color:var(--muted);font-weight:600;margin-left:4px}
+
+  /* 사진이 아직 없는 상품 카드 — 빈칸처럼 보이지 않게 안내를 남긴다 */
+  .thumb .ph-note{position:absolute;left:0;right:0;bottom:38px;text-align:center;font-size:10px;
+    font-weight:700;color:#B6B4BE;letter-spacing:-.01em}
+  .thumb .ico{filter:saturate(.9)}
+  .card.sk{pointer-events:none}
+  .card.sk .thumb{background:linear-gradient(100deg,#F4F4F6 30%,#FAFAFB 50%,#F4F4F6 70%);background-size:220% 100%;animation:sk 1.1s linear infinite;border-bottom:1px solid var(--line)}
+  .card.sk .body{gap:8px}
+  .card.sk .b1,.card.sk .b2,.card.sk .b3{display:block;height:10px;border-radius:5px;background:#F1F1F4}
+  .card.sk .b1{width:40%}.card.sk .b2{width:88%}.card.sk .b3{width:58%;margin-top:auto}
+  @keyframes sk{from{background-position:120% 0}to{background-position:-120% 0}}
 
   .filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:30px 0 20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
   .chip{padding:8px 12px;border-radius:8px;border:1px solid var(--line-2);background:#fff;
@@ -141,7 +179,7 @@
   .card .sub{margin:0;font-size:12.5px;color:var(--sub);line-height:1.5;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .card .foot{margin-top:auto;display:flex;align-items:baseline;justify-content:space-between;gap:10px;
-    padding-top:12px}
+    padding-top:12px;min-width:0}
   .price{font-size:15px;font-weight:800;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
   .price.na{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:0}
   .price.meta{font-size:12.5px;color:var(--ink-2);font-weight:650;letter-spacing:-.01em;max-width:64%;
@@ -335,6 +373,18 @@
   .foot a:hover{color:var(--rose)}
   .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
   .foot .disc{margin:16px 0 0;font-size:11px;line-height:1.7;color:#8C8A96;max-width:640px}
+  .foot .op{margin:0 0 4px;font-size:12px;color:var(--ink-2);font-weight:700}
+  .foot .op-mail{font-weight:600;color:var(--sub)}
+  .foot .pv{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--ink-2);
+    border-bottom:1px solid var(--line-2);padding-bottom:1px}
+  .foot .pv:hover{color:var(--rose);border-color:var(--rose-line)}
+  .privacy-body{font-size:13px;line-height:1.78;color:var(--ink-2)}
+  .privacy-body h3{font-size:13.5px;font-weight:800;margin:20px 0 6px;color:var(--ink);letter-spacing:-.02em}
+  .privacy-body h3:first-child{margin-top:0}
+  .privacy-body p{margin:0 0 8px}
+  .privacy-body ul{margin:0 0 10px;padding-left:17px}
+  .privacy-body li{margin:0 0 4px}
+  .privacy-body .meta{margin-top:18px;font-size:11.5px;color:var(--muted)}
 
   .modal-wrap{position:fixed;inset:0;z-index:100;display:none;overflow:hidden}
   .modal-wrap.open{display:block}
@@ -375,16 +425,23 @@
   .actions{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 0}
 
   /* 판매처(모달) — 시안 C · 핑크 크림 CTA + 컴팩트 그레이 칩 (2026-12-12) */
-  .buy-main{display:flex;align-items:center;justify-content:center;width:100%;height:46px;padding:0 16px;
+  .buy-main{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;padding:9px 16px;
     border:1px solid #F7C6D7;border-radius:9px;
     background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);color:#C81450;
-    font-size:14px;font-weight:800;letter-spacing:-.025em;transition:background .15s,border-color .15s}
+    font-size:14px;font-weight:800;letter-spacing:-.025em;text-align:center;line-height:1.35;
+    transition:background .15s,border-color .15s}
   .buy-main:hover{background:linear-gradient(180deg,#FFE8F1 0%,#FFD8E5 100%);border-color:#F2B4C9}
   .buy-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
-  .buy-chip{display:inline-flex;align-items:center;max-width:100%;padding:7px 11px;border-radius:6px;
-    background:#F7F7F7;color:#454349;font-size:11.5px;font-weight:600;letter-spacing:-.015em;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .14s,color .14s}
+  .buy-chip{display:inline-flex;align-items:center;gap:5px;max-width:100%;padding:7px 11px;border-radius:6px;
+    background:#F7F7F7;color:#454349;font-size:11.5px;font-weight:600;letter-spacing:-.015em;line-height:1.35;
+    white-space:normal;word-break:keep-all;transition:background .14s,color .14s}
   .buy-chip:hover{background:#EFEFEF;color:#16151A}
+  .buy-main{flex-wrap:wrap;gap:6px}
+  /* 제휴 링크 표기 — 작고 조용하게, 문구는 명확하게 */
+  .aff-tag{flex:none;font-size:9.5px;font-weight:800;letter-spacing:-.01em;line-height:1.5;
+    color:#8A6A16;background:#FFF6DC;border:1px solid #F0E0AE;border-radius:4px;padding:1px 4px}
+  .buy-main .aff-tag{color:#C81450;background:#fff;border-color:#F7C6D7}
+  .buy-chip .aff-tag{font-size:9px;padding:0 3px}
   .buy-more{margin:9px 0 0}
   .buy-more summary{display:inline-flex;align-items:center;gap:4px;padding:5px 0;list-style:none;cursor:pointer;
     font-size:11.5px;font-weight:600;color:var(--sub)}
@@ -543,6 +600,31 @@
     .buy-main{height:44px;font-size:13.5px;border-radius:8px}
     .buy-chip{font-size:11px;padding:7px 10px}
     .ask-line{padding:18px 18px;gap:12px}
+
+    /* 가이드 3장은 가로 스와이프 1줄 — 세로 높이를 줄여 첫 화면에 상품 카드가 같이 보이게 */
+    .guide-sec{margin:12px 0 14px}
+    .guide-sec .sec-head p{display:none}
+    .guide-grid{display:flex;grid-template-columns:none;gap:9px;margin-top:10px;
+      overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+      scrollbar-width:none;-ms-overflow-style:none;margin-right:-16px;padding:1px 16px 3px 0}
+    .guide-grid::-webkit-scrollbar{display:none}
+    .guide-grid .gcard{flex:0 0 84%;scroll-snap-align:start;padding:12px 13px 11px;border-radius:12px}
+    .guide-grid .gcard .gcov{margin:-12px -13px 9px;aspect-ratio:16/4.4}
+    .guide-grid .gcard .gtop{margin-bottom:7px}
+    .guide-grid .gcard h3{font-size:13px;margin-bottom:0;line-height:1.34}
+    .guide-grid .gcard .gsub{display:none}
+    .guide-grid .gcard .gfoot{margin-top:9px;padding-top:8px}
+    .guide-grid .gcard .gline{font-size:11px}
+    .guide-grid .gcard .gopen{font-size:11px}
+
+    .search-status{font-size:11.5px;margin-top:8px}
+    .list-tools{margin:10px 0 11px;gap:5px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+      margin-right:-16px;padding-right:16px}
+    .list-tools::-webkit-scrollbar{display:none}
+    .list-tools .lab{display:none}
+    .list-tools .sp{display:none}
+    .sort-chip,.toggle-chip{padding:6px 9px;font-size:11.5px;flex:none}
+    .btn.more{min-width:0;width:100%}
   }
   @media (max-width:380px){
     .hero h1{font-size:22px}
@@ -1096,7 +1178,7 @@
 
 <main>
   <section class="hero">
-    <span class="kicker">2026년 12월 · 실물 사진 확인 <span id="kickerCount">41건</span></span>
+    <span class="kicker">2026년 12월 · 확인 상품 <span id="kickerCount">—</span></span>
     <h1>12월 헬로키티 <br><em>신상 · 판매처</em></h1>
     <p class="lead">편의점·뷰티·다이소부터 성수 베리시 키티 20종, 용산 팝업, 일본 발매까지</p>
     <p class="hero-note"><b id="heroNote">2026.12.12</b> 확인 기준</p>
@@ -1107,6 +1189,7 @@
         <button class="search-clear" id="clearQ" aria-label="검색어 지우기">×</button>
       </label>
     </div>
+    <p class="search-status" id="searchStatus" aria-live="polite"></p>
   </section>
 
   <!-- 가이드 3편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
@@ -1147,6 +1230,16 @@
   <div class="date-filter" id="dateFilter" hidden></div>
 
   <div class="filters" id="filters" role="group" aria-label="카테고리 필터"></div>
+
+  <!-- 정렬·판매중 필터 (2026-12-12) -->
+  <div class="list-tools" id="listTools" role="group" aria-label="정렬·판매중 필터">
+    <span class="lab">정렬</span>
+    <button type="button" class="sort-chip" data-sort="reco" aria-pressed="true">추천순</button>
+    <button type="button" class="sort-chip" data-sort="priceAsc" aria-pressed="false">낮은 가격순</button>
+    <button type="button" class="sort-chip" data-sort="priceDesc" aria-pressed="false">높은 가격순</button>
+    <button type="button" class="toggle-chip" id="saleOnly" aria-pressed="false"><span class="bx" aria-hidden="true">✓</span>판매중만</button>
+    <span class="sp" id="toolsCount"></span>
+  </div>
 
   <section class="grid" id="grid" aria-live="polite"></section>
 
@@ -1189,7 +1282,7 @@
       <h4>오늘의키티 · 헬로키티 신상 매거진</h4>
       <p>2026년 12월 국내 헬로키티·산리오 신상 정리 · 가격·재고는 확인 시점 기준</p>
       <p>© 2026 오늘의키티 · 개인이 운영하는 정보 페이지입니다. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.</p>
-      <p class="disc">대가성 고지 · 이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 제휴 링크가 없는 판매처는 일반 검색 링크로 연결됩니다.<br>상품 이미지 · 코리아세븐·스타벅스 코리아·올리브영·다이소몰·서주 제공. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
+      <p class="disc">대가성 고지 · 이 페이지의 버튼 중 <b>제휴</b> 표기가 있는 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로, 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다. 제휴 링크가 없는 판매처는 일반 검색·공식 페이지로 연결됩니다.<br>이미지 출처 · 코리아세븐·이마트24·스타벅스 코리아·올리브영·다이소몰·서주·산리오코리아·산리오 재팬·베리시·KREAM·무신사·컬리·29CM·에이블리·CASETiFY·Urban Sophistication·네이버 크리에이터샵. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
     </div>
     <div>
       <h4>바로가기</h4>
@@ -1204,11 +1297,13 @@
       </ul>
     </div>
     <div>
-      <h4>고지</h4>
+      <h4>운영자·고지</h4>
+      <p class="op">운영자 · 오늘의키티 (개인 운영)</p>
+      <p class="op op-mail"><a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a></p>
+      <p><a href="#" class="pv" id="footPrivacy">개인정보처리방침</a></p>
       <ul>
         <li><a href="https://partners.coupang.com" target="_blank" rel="noopener nofollow sponsored">쿠팡파트너스</a></li>
         <li><a href="https://shell.naver.com/affiliate" target="_blank" rel="noopener nofollow">네이버 쇼핑 커넥트</a></li>
-        <li><a href="data.json" target="_blank">데이터 원본 (data.json)</a></li>
       </ul>
       <p style="margin-top:12px;font-size:11px">가격·재고는 각 판매처 공식 안내가 우선입니다.</p>
     </div>
@@ -1317,12 +1412,59 @@
         <a class="btn" id="cInsta" href="#" target="_blank" rel="noopener">인스타 DM</a>
         <button class="btn" id="cCopy" type="button">문의 내용 복사</button>
       </div>
-      <p class="note" style="margin-top:0">연락처: <b>affiliate-config.js</b>의 <b>contact</b> 항목</p>
+      <p class="note" style="margin-top:0">연락처: <b>todaykitty.kr@gmail.com</b> · 인스타 DM <b>@todaykitty.kr</b></p>
     </div>
   </div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 개인정보처리방침 -->
+<div class="modal-wrap" id="privacyWrap" hidden>
+  <div class="modal-bg" data-pclose="1"></div>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+    <div class="modal-head">
+      <div class="mthumb" aria-hidden="true"><svg viewBox="0 0 64 44" fill="none" aria-hidden="true"><g fill="currentColor"><ellipse cx="17.5" cy="21" rx="13.5" ry="9" transform="rotate(-16 17.5 21)"/><ellipse cx="46.5" cy="21" rx="13.5" ry="9" transform="rotate(16 46.5 21)"/><rect x="27.6" y="17" width="8.8" height="8" rx="2.6"/></g></svg></div>
+      <div style="min-width:0">
+        <div class="modal-meta"><span class="st always">안내</span><span class="dt">2026.12.12 시행</span></div>
+        <h2 id="pvTitle">개인정보처리방침</h2>
+        <p class="sub">오늘의키티(todaykitty.kr)가 받는 정보와 쓰는 방법</p>
+      </div>
+      <button class="modal-close" id="pClose" aria-label="닫기">×</button>
+    </div>
+    <div class="modal-body privacy-body">
+      <p>오늘의키티는 헬로키티·산리오 신상 정보를 정리해 보여주는 개인 운영 정보 페이지입니다. 회원가입·로그인 없이 볼 수 있고, 이름·전화번호 같은 개인정보를 직접 받지 않습니다.</p>
+
+      <h3>1. 자동으로 기록되는 정보</h3>
+      <p>방문 통계를 위해 Google Analytics 4를 사용합니다. 이때 접속 기기·브라우저 정보, 방문 페이지, 머문 시간, 대략적인 지역(도시 수준), 유입 경로가 쿠키를 통해 수집됩니다. 이름·주민번호·전화번호·상세 주소는 수집하지 않습니다.</p>
+
+      <h3>2. 이용 목적</h3>
+      <ul>
+        <li>어떤 상품·가이드가 읽히는지 확인해 목록 순서와 내용을 고칩니다.</li>
+        <li>페이지 오류·느린 구간을 찾아 고칩니다.</li>
+        <li>문의를 보내주신 경우 그 내용에 답장합니다.</li>
+      </ul>
+
+      <h3>3. 제휴 링크와 쿠키</h3>
+      <p>이 페이지의 버튼 중 <b>제휴</b> 표기가 있는 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 링크입니다. 이 링크를 눌러 이동하면 해당 사업자가 쿠키를 두어 구매 여부를 확인하고, 구매가 이루어지면 오늘의키티가 일정액의 수수료를 받습니다. 구매 가격은 같고, 구매자 정보가 오늘의키티로 넘어오지 않습니다. 쿠키는 브라우저 설정에서 거부·삭제할 수 있으며, 이 경우에도 페이지는 그대로 볼 수 있습니다.</p>
+
+      <h3>4. 보관과 위탁</h3>
+      <p>방문 통계는 Google LLC의 Google Analytics 4에 저장되고 보관 기간은 해당 서비스 설정을 따릅니다. 문의 메일은 답장과 기록 확인 목적으로만 보관하며, 목적이 끝나면 지웁니다. 그 밖의 제3자에게 정보를 넘기지 않습니다.</p>
+
+      <h3>5. 문의·열람·삭제</h3>
+      <p>본인이 남긴 정보의 열람·정정·삭제를 원하시면 <b>todaykitty.kr@gmail.com</b> 또는 인스타그램 DM <b>@todaykitty.kr</b>로 알려주세요. 확인 후 지체 없이 처리합니다.</p>
+
+      <h3>6. 운영자</h3>
+      <p>오늘의키티(개인 운영) · 문의 todaykitty.kr@gmail.com · 인스타그램 @todaykitty.kr</p>
+
+      <p class="meta">이 방침은 2026년 12월 12일부터 적용합니다. 내용이 바뀌면 이 페이지에 먼저 적고 시행일을 고칩니다.</p>
+      <div class="actions" style="margin-top:16px">
+        <a class="btn" href="mailto:todaykitty.kr@gmail.com">이메일로 문의</a>
+        <button class="btn" type="button" id="pCloseBtn">닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- 가이드 읽기 모달 (3편 공용) -->
 <div class="modal-wrap" id="gWrap" hidden>
@@ -1354,7 +1496,8 @@
   var FALLBACK = {};
   try { FALLBACK = JSON.parse(document.getElementById("fallback-data").textContent || "{}"); } catch (e) { FALLBACK = {}; }
 
-  var state = { q: "", cat: "전체", date: "", data: null, byId: {} };
+  var state = { q: "", cat: "전체", date: "", sort: "reco", saleOnly: false, page: 1, data: null, byId: {}, ord: {} };
+  var PAGE_SIZE = 24;
 
   /* 수익화·추적 설정 */
   var CFG = window.KITTY_CONFIG || {};
@@ -1424,6 +1567,84 @@
     if (it.channel_type === "both") return "온라인+매장";
     if (it.channel_type === "online") return "온라인";
     return "매장";
+  }
+
+  /* ---------- 상품 상태 1개로 통일 (2026-12-12) ----------
+     dday·badge·specs 재고가 서로 달라 "진행 중"으로 보이던 품절·종료 상품을
+     카드·모달·캘린더·정렬이 모두 같은 판단(statusOf)으로 읽게 한다. */
+  var ENDED_RE = /(종료|판매 종료|증정 종료)/;
+  function stockText(it) {
+    var out = [];
+    ((it && it.specs) || []).forEach(function (r) { if (r && r[0] === "재고") out.push(String(r[1] || "")); });
+    return out.join(" ");
+  }
+  function isSoldOut(it) {
+    var badge = String((it && it.badge) || "");
+    var note = String((it && it.sale_note) || "");
+    if (/일시품절/.test(badge) || /일시품절/.test(stockText(it))) return true;
+    if (/일시품절/.test(note) && !/판매 중/.test(note)) return true;
+    return false;
+  }
+  function isEnded(it) {
+    var d = (it && it.dday) || {};
+    if (!d.to) return false;
+    var to = parseD(d.to);
+    if (!to) return false;
+    return diffDays(to, todayLocal()) < 0;
+  }
+  function statusOf(it) {
+    var d = (it && it.dday) || {};
+    if (isEnded(it)) return { key: "ended", label: "종료", tone: "ended" };
+    if (d.type === "upcoming" && d.from) {
+      var up = ddayInfo(it);
+      if (isSoldOut(it)) return { key: "upcoming", label: up.label, tone: "hot", flag: "일시품절" };
+      return { key: "upcoming", label: up.label, tone: "hot" };
+    }
+    if (isSoldOut(it)) return { key: "soldout", label: "일시품절", tone: "ended" };
+    if (d.type === "always" || (!d.from && !d.to)) return { key: "always", label: "상시 판매", tone: "always" };
+    return { key: "live", label: ddayInfo(it).label, tone: "live" };
+  }
+  function isClosed(it) { var k = statusOf(it).key; return k === "ended" || k === "soldout"; }
+
+  /* 정렬용 날짜: date 가 없으면 date_label(“12.12 등록”)에서 월·일을 읽는다 */
+  function sortDate(it) {
+    if (it && it.date) return String(it.date);
+    var m = /(\d{1,2})\.(\d{1,2})/.exec(String((it && it.date_label) || ""));
+    if (!m) return "";
+    var mm = parseInt(m[1], 10), dd = parseInt(m[2], 10);
+    if (!mm || !dd) return "";
+    return "2026-" + pad2(mm) + "-" + pad2(dd);
+  }
+  function sortPrice(it) {
+    var n = priceNum(it);
+    return n > 0 ? n : null;
+  }
+  function ordOf(it) { var n = state.ord[it.id]; return typeof n === "number" ? n : 9999; }
+  /* 기본 추천순: 판매 중 → 사진 없는 상품 → 종료·품절 순, 그 안에서 최신 날짜, 그다음 데이터 순서 */
+  function recoRank(it) {
+    if (isClosed(it)) return 2;
+    if (!hasPhoto(it)) return 1;
+    return 0;
+  }
+  function cmpReco(a, b) {
+    var r = recoRank(a) - recoRank(b);
+    if (r) return r;
+    var da = sortDate(a), db = sortDate(b);
+    if (da !== db) return String(db).localeCompare(String(da));
+    return ordOf(a) - ordOf(b);
+  }
+  function cmpPrice(a, b) {
+    var pa = sortPrice(a), pb = sortPrice(b), dir = state.sort === "priceDesc" ? -1 : 1;
+    if (pa === null && pb === null) return cmpReco(a, b);
+    if (pa === null) return 1;
+    if (pb === null) return -1;
+    if (pa !== pb) return (pa - pb) * dir;
+    return cmpReco(a, b);
+  }
+  function sortItems(list) {
+    var arr = list.slice();
+    arr.sort(state.sort === "reco" ? cmpReco : cmpPrice);
+    return arr;
   }
 
   /* ---------- D-Day 재방문 훅: 마감·재입고 임박 1줄 바 ---------- */
@@ -1561,33 +1782,46 @@
   function isFav(id) { return !!favs[id]; }
   function favCount() { return Object.keys(favs).filter(function (id) { return !!state.byId[id]; }).length; }
 
+  function haystack(it) {
+    var bag = [it.title, it.subtitle, it.store, it.category, it.badge, it.sale_method, it.sale_note,
+      (it.tags || []).join(" "), it.price, it.date_label, it.date];
+    var sp = [];
+    ((it && it.specs) || []).forEach(function (r) { sp.push(String(r[0] || "") + " " + String(r[1] || "")); });
+    ((it && it.price_table) || []).forEach(function (p) { sp.push(String(p.name || "")); });
+    return bag.concat(sp).join(" ").toLowerCase();
+  }
+
+  /* 기본 그리드·검색·캘린더·필터가 모두 같은 모집단(items 전체)을 읽는다.
+     사진이 없는 상품도 카드로 보여주어 “캘린더에는 있는데 목록에는 없는” 숫자 차이를 없앴다(2026-12-12). */
   function filtered() {
     var q = state.q.trim().toLowerCase();
-    return items().filter(function (it) {
+    var list = items().filter(function (it) {
       if (state.cat === "__fav") {
         if (!isFav(it.id)) return false;
       } else if (state.cat !== "전체" && it.category !== state.cat) return false;
       if (state.date && itemDates(it).indexOf(state.date) === -1) return false;
-      /* 기본 그리드·카테고리 보기 → 100% 실물 사진만. 검색어가 있으면 사진 없는 상품도 보여준다. */
-      if (!q && state.cat !== "__fav" && !hasPhoto(it)) return false;
-      if (!q) return true;
-      var hay = [it.title, it.subtitle, it.store, it.category, it.badge, it.sale_method,
-        (it.tags || []).join(" "), it.price, it.date_label]
-        .join(" ").toLowerCase();
-      return hay.indexOf(q) !== -1;
+      if (state.saleOnly && isClosed(it)) return false;
+      if (q && haystack(it).indexOf(q) === -1) return false;
+      return true;
     });
+    return sortItems(list);
+  }
+
+  function itemsOnDate(date) {
+    if (!date) return [];
+    return items().filter(function (it) { return itemDates(it).indexOf(date) !== -1; });
   }
 
   /* ---------- 렌더 ---------- */
   function renderStats() {
     if (el.heroNote) el.heroNote.textContent = (state.data && state.data.updated) ? state.data.updated.replace(/-/g, ".") : "2026.12.12";
     var kc = document.getElementById("kickerCount");
-    if (kc) kc.textContent = photoCount() + "건";
+    if (kc) kc.textContent = items().length + "건";
   }
 
   function renderFilters() {
     var cats = ["전체"].concat((state.data && state.data.categories) || []);
-    var list = items().filter(hasPhoto);
+    var list = items();
     function chipHTML(c, pressed) {
       var n = c === "전체" ? list.length : list.filter(function (i) { return i.category === c; }).length;
       return '<button class="chip" data-cat="' + esc(c) + '" aria-pressed="' + pressed + '">' +
@@ -1626,53 +1860,107 @@
     return d;
   }
 
-  /* 팝업·팬덤·글로벌은 가격 대신 장소·출처·발매처를 보여준다 */
+  /* 카드 하단: 가격은 가격 자리에, 판매 방식은 짧게. 장소·계정은 가격 자리에 넣지 않는다 */
+  function saleShort(method) {
+    var m = String(method || "");
+    if (!m) return "";
+    if (m === "상시 판매") return "";            /* 상태 칩과 같은 말은 빼기 */
+    if (m === "온·오프라인") return "온라인+매장";
+    if (m === "온라인 판매" || m === "온라인 단독") return "온라인";
+    if (m === "현장 판매" || m === "현장 방문") return "매장";
+    return m;
+  }
+  function cardMeta(it) {
+    if (it.content_type === "popup") return "현장 방문";
+    if (it.content_type === "fandom") return "화제";
+    if (it.store === "크리에이터샵") return "크리에이터샵";
+    return saleShort(it.sale_method);
+  }
   function cardFoot(it) {
-    if (it.price) return { cls: "price", text: it.price };
-    if (it.content_type === "popup") return { cls: "price meta", text: (it.store || "현장 방문").replace(/\s*플래그십$/, "") };
-    if (it.content_type === "fandom") return { cls: "price meta", text: it.store || "화제" };
-    if (it.content_type === "global") return { cls: "price meta", text: it.store || "해외 발매" };
-    return { cls: "price na", text: "가격 미확인" };
+    if (it.price) return { cls: "price", text: it.price, meta: cardMeta(it) };
+    return { cls: "price na", text: "가격 미확인", meta: cardMeta(it) };
   }
 
   function cardHTML(it) {
-    var dd = ddayInfo(it);
-    var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
+    var st = statusOf(it);
     var foot = cardFoot(it);
     var photo = photoOf(it);
+    var showsCat = String(it.category || "") !== String(storeLabel(it) || "");
     var media = photo
       ? '<img class="ph" src="' + esc(photo) + '" alt="' + esc(it.title) + '" loading="lazy" data-pid="' + esc(it.id) + '">'
-      : ribbonSVG("wm") + '<span class="ico" aria-hidden="true">' + esc(it.icon || "🎀") + '</span>';
+      : ribbonSVG("wm") + '<span class="ico" aria-hidden="true">' + esc(it.icon || "🎀") + '</span>' +
+        '<span class="ph-note">이미지 없음</span>';
+    var dateTxt = cardDate(it, st.label);
     return '<article class="card" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 상세 보기">' +
       '<button type="button" class="fav" data-fav="' + esc(it.id) + '" aria-pressed="' + (isFav(it.id) ? "true" : "false") + '" aria-label="' + esc(it.title) + ' 찜하기">' + (isFav(it.id) ? "♥" : "♡") + '</button>' +
-      '<div class="thumb' + (photo ? " hasph" : "") + '">' + media +
+      '<div class="thumb' + (photo ? " hasph" : " noimg") + '">' + media +
         '<div class="mono"><span>' + esc(storeLabel(it)) + '</span></div>' +
-        '<div class="cat">' + esc(it.category || "") + '</div>' +
+        (showsCat ? '<div class="cat">' + esc(it.category || "") + '</div>' : "") +
       '</div>' +
       '<div class="body">' +
-        '<div class="top"><span class="st ' + dd.tone + '">' + esc(ddTxt) + '</span>' +
-          '<span class="dt">' + esc(cardDate(it, ddTxt)) + '</span></div>' +
+        '<div class="top"><span class="st ' + st.tone + '">' + esc(st.label) + '</span>' +
+          '<span class="dt">' + esc(dateTxt) + '</span></div>' +
         '<h3>' + esc(it.title) + '</h3>' +
         '<div class="foot"><span class="' + foot.cls + '">' + esc(foot.text) + '</span>' +
-          '<span class="store">' + esc(it.sale_method || "") + '</span></div>' +
+          (foot.meta ? '<span class="store">' + esc(foot.meta) + '</span>' : "") + '</div>' +
       '</div>' +
       '</article>';
   }
 
   function renderGrid() {
     var list = filtered();
+    var total = items().length;
     var note = document.getElementById("countNote");
-    if (note) note.textContent = list.length + "건";
+    var shown = Math.min(list.length, state.page * PAGE_SIZE);
+    if (note) note.textContent = list.length + "건" + (list.length !== total ? " / 전체 " + total + "건" : "");
+    var tools = document.getElementById("toolsCount");
+    if (tools) tools.textContent = list.length + "건";
     if (!list.length) {
       el.grid.innerHTML = state.cat === "__fav"
         ? '<div class="empty"><b>찜한 상품이 없어요</b>카드 오른쪽 위 ♡ 를 누르면 여기에 모아둘 수 있어요</div>'
         : '<div class="empty"><b>조건에 맞는 신상 없음</b>검색어·카테고리 조정</div>';
       return;
     }
-    el.grid.innerHTML = list.map(cardHTML).join("");
+    var html = list.slice(0, shown).map(cardHTML).join("");
+    if (shown < list.length) {
+      html += '<div class="more-wrap"><button type="button" class="btn more" id="moreBtn">더 보기 <small>남은 ' +
+        (list.length - shown) + '건</small></button></div>';
+    }
+    el.grid.innerHTML = html;
   }
 
-  function render() { renderStats(); renderFilters(); renderCalendar(); renderDateFilter(); renderGrid(); renderDday(); syncFromHash(); }
+  function renderSearchStatus() {
+    var box = document.getElementById("searchStatus");
+    if (!box) return;
+    var q = state.q.trim();
+    var parts = [];
+    if (q) parts.push('“' + esc(q) + '” 검색');
+    if (state.date) parts.push(esc(fmtDate(state.date)) + " 신상");
+    if (state.cat === "__fav") parts.push("찜한 상품");
+    else if (state.cat !== "전체") parts.push(esc(state.cat));
+    if (state.saleOnly) parts.push("판매중");
+    if (!parts.length) { box.className = "search-status"; box.innerHTML = ""; return; }
+    var n = filtered().length;
+    box.className = "search-status show";
+    box.innerHTML = parts.join(" · ") + " <b>" + n + '건</b> <span class="sk">/ 전체 ' + items().length +
+      '건</span> <a href="#grid">목록 보기</a>';
+  }
+
+  /* 검색 중에는 가이드·D-Day 줄을 접어 검색 결과가 검색창 바로 아래에서 이어지게 한다 */
+  function syncSearchLayout() {
+    var searching = !!(state.q.trim() || state.date || state.saleOnly || (state.cat !== "전체" && state.cat !== "__fav"));
+    var g = document.getElementById("guide");
+    if (g) g.style.display = state.q.trim() ? "none" : "";
+    var dd = document.getElementById("ddayBar");
+    if (dd && state.q.trim()) dd.style.display = "none";
+    else if (dd) dd.style.display = "";
+    if (g) g.setAttribute("data-searching", searching ? "1" : "0");
+  }
+
+  function render() {
+    renderStats(); renderFilters(); renderCalendar(); renderDateFilter(); renderGrid(); renderDday();
+    renderSearchStatus(); syncSearchLayout(); syncFromHash();
+  }
 
   /* ---------- 신상 캘린더 ---------- */
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
@@ -1691,11 +1979,15 @@
     if (d.to && out.indexOf(d.to) === -1) out.push(d.to);
     return out;
   }
+  /* 날짜별 모임 — 한 상품이 같은 날짜에 두 줄로 세어지지 않게 날짜·상품 기준으로 한 번만 담는다.
+     캘린더 배지 숫자와 날짜를 눌렀을 때 보이는 건수가 같은 이유. */
   function eventMap() {
     var map = {};
     function push(date, it, label, kind) {
       if (!date) return;
-      (map[date] = map[date] || []).push({ it: it, label: label, kind: kind });
+      var bucket = map[date] = map[date] || [];
+      for (var i = 0; i < bucket.length; i++) { if (bucket[i].it.id === it.id) return; }
+      bucket.push({ it: it, label: label, kind: kind });
     }
     items().forEach(function (it) {
       var d = it.dday || {};
@@ -1760,7 +2052,7 @@
     var box = document.getElementById("dateFilter");
     if (!box) return;
     if (!state.date) { box.hidden = true; box.innerHTML = ""; return; }
-    var n = filtered().length;
+    var n = itemsOnDate(state.date).length;
     box.hidden = false;
     box.innerHTML = '<button type="button" class="date-chip" id="clearDate">' + esc(fmtDate(state.date)) +
       " 신상 <b>" + n + '</b>건 <span class="x" aria-hidden="true">×</span></button>';
@@ -1920,6 +2212,25 @@
   function primaryCtaFor(key, fallbackLabel) {
     return PRIMARY_CTA[key] || ((fallbackLabel || key) + "에서 보기");
   }
+  /* 버튼 문구는 목적지와 맞춘다: 직링크는 “보기”, 검색 결과는 “검색”, 샵 홈은 “전체 보기” */
+  var SHORT_NAME = { coupang: "쿠팡", naver: "네이버", oliveyoung: "올리브영", musinsa: "무신사",
+    kream: "KREAM", "29cm": "29CM", ably: "에이블리", kakaogift: "카카오 선물하기",
+    sanrio: "산리오", tenbyten: "텐바이텐", daiso: "다이소" };
+  function ctaLabelFor(key, it) {
+    var name = SHORT_NAME[key] || CHIP_NAME[key] || key;
+    if (linkKindFor(key, it) === "search_fallback") return name + "에서 검색";
+    return primaryCtaFor(key, name);
+  }
+  /* 공식 판매처·공식 온라인몰이 1순위인 상품인가 (팝업·플래그십·공식몰 직링크 중심)
+     제휴 직링크가 주력인 크리에이터샵·편의점 품절템은 여기서 제외되어 제휴 버튼이 메인으로 남는다. */
+  function preferOfficial(it) {
+    if (!it) return false;
+    if (it.primary_cta === "official") return true;
+    if (it.primary_cta === "affiliate") return false;
+    if (it.content_type === "popup") return true;
+    if (/성수|플래그십|아이파크몰/.test(String(it.store || ""))) return true;
+    return false;
+  }
   function urlHost(u) {
     try { return String(new URL(String(u)).hostname).replace(/^www\./, ""); } catch (e) { return ""; }
   }
@@ -1974,16 +2285,18 @@
       if (!itemAffiliateLink(key, it)) return;
       var c = AFF[key] || {};
       push({ href: affiliateUrl(key, kw, "", it), vendor: key, vendorLabel: c.partner || c.label || key,
-        name: CHIP_NAME[key] || c.label || key, cta: primaryCtaFor(key, c.label),
+        name: CHIP_NAME[key] || c.label || key, cta: ctaLabelFor(key, it),
         note: ROW_NOTE[key] || "", kind: "affiliate", linkKind: "direct_affiliate", sponsored: true, score: 100 });
     });
-    /* ② 그 상품의 실제 판매처 페이지 */
+    /* ② 그 상품의 실제 판매처 페이지 — 공식몰이 1순위인 상품은 제휴 직링크보다 앞에 둔다 */
+    var wantOfficial = preferOfficial(it);
     if (rule) {
       var storeUrl = findStoreUrl(it, rule);
       if (storeUrl) {
         var dv = TRACK.detectVendor(storeUrl);
         push({ href: storeUrl, vendor: rule.vendor || dv.key, vendorLabel: rule.name,
-          name: rule.name, cta: rule.cta, note: rule.note || "", kind: "channel", linkKind: "channel_direct", sponsored: false, score: 90 });
+          name: rule.name, cta: rule.cta, note: rule.note || "", kind: "channel", linkKind: "channel_direct",
+          sponsored: false, official: true, score: wantOfficial ? 130 : 90 });
       }
       if (rule.key && !storeUrl) {
         var cfgUrl = channelHref(rule.key, kw, it);
@@ -1991,8 +2304,9 @@
           var c2 = AFF[rule.key] || {};
           var aff2 = hasAffiliateCode(rule.key, it);
           push({ href: cfgUrl, vendor: rule.key, vendorLabel: c2.partner || rule.name, name: CHIP_NAME[rule.key] || rule.name,
-            cta: primaryCtaFor(rule.key, c2.label), note: ROW_NOTE[rule.key] || rule.note || "",
-            kind: aff2 ? "affiliate" : "channel", linkKind: linkKindFor(rule.key, it), sponsored: aff2, score: 70 });
+            cta: ctaLabelFor(rule.key, it), note: ROW_NOTE[rule.key] || rule.note || "",
+            kind: aff2 ? "affiliate" : "channel", linkKind: linkKindFor(rule.key, it), sponsored: aff2,
+            official: !aff2, score: (!aff2 && wantOfficial) ? 120 : 70 });
         }
       }
     }
@@ -2024,7 +2338,7 @@
       var c3 = AFF[key] || {};
       var aff3 = hasAffiliateCode(key, it);
       push({ href: url, vendor: key, vendorLabel: c3.partner || c3.label || key, name: CHIP_NAME[key] || c3.label || key,
-        cta: primaryCtaFor(key, c3.label), note: ROW_NOTE[key] || "", kind: aff3 ? "affiliate" : "channel",
+        cta: ctaLabelFor(key, it), note: ROW_NOTE[key] || "", kind: aff3 ? "affiliate" : "channel",
         linkKind: linkKindFor(key, it), sponsored: aff3, score: 40 });
     });
     /* ⑤ 원문·공식 안내 */
@@ -2079,7 +2393,8 @@
   }
   function buyChip(o, it) {
     return '<a class="buy-chip" href="' + esc(o.href) + '" target="_blank" rel="noopener nofollow' + (o.sponsored ? " sponsored" : "") + '"' +
-      buyAttrs(o, it) + '>' + esc(buyChipLabel(o)) + '</a>';
+      buyAttrs(o, it) + '>' + esc(buyChipLabel(o)) +
+      (o.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
   }
 
   /* 모달 하단 판매처 — 시안 C: 핑크 크림 CTA 1개 + 컴팩트 그레이 칩 + 접이식 */
@@ -2093,7 +2408,8 @@
       return plan;
     }
     var html = '<a class="buy-main" href="' + esc(p.href) + '" target="_blank" rel="noopener nofollow' + (p.sponsored ? " sponsored" : "") + '"' +
-      buyAttrs(p, it) + '>' + esc(p.cta || p.name) + '</a>';
+      buyAttrs(p, it) + '>' + esc(p.cta || p.name) +
+      (p.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
     if (plan.rows.length) {
       html += '<div class="buy-chips">' + plan.rows.map(function (r) { return buyChip(r, it); }).join("") + "</div>";
     }
@@ -2116,7 +2432,8 @@
           return '<a class="buy-chip" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") + '"' +
             ' data-track="1" data-vendor="' + esc(m.key) + '" data-vendor-label="' + esc(c.partner || c.label || m.key) + '"' +
             ' data-item="' + esc(it.id) + '" data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(m.key, it)) + '">' +
-            esc(buyChipLabel({ vendor: m.key, name: CHIP_NAME[m.key] || c.label || m.key })) + '</a>';
+            esc(buyChipLabel({ vendor: m.key, name: CHIP_NAME[m.key] || c.label || m.key })) +
+            (aff ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
         }).join("") + "</div></details>";
     }
     box.innerHTML = html;
@@ -2287,6 +2604,24 @@
     wrap.hidden = true;
     document.body.classList.remove("modal-open");
   }
+
+  /* ---------- 개인정보처리방침 ---------- */
+  function openPrivacy() {
+    var wrap = document.getElementById("privacyWrap");
+    if (!wrap) return;
+    wrap.hidden = false;
+    wrap.classList.add("open");
+    document.body.classList.add("modal-open");
+    var m = wrap.querySelector(".modal");
+    if (m) m.scrollTop = 0;
+  }
+  function closePrivacy() {
+    var wrap = document.getElementById("privacyWrap");
+    if (!wrap) return;
+    wrap.classList.remove("open");
+    wrap.hidden = true;
+    if (!(el.wrap && el.wrap.classList.contains("open"))) document.body.classList.remove("modal-open");
+  }
   function sendInquiry() {
     var c = CFG.contact || {};
     var txt = contactText();
@@ -2409,17 +2744,18 @@
   function openModal(id) {
     var it = state.byId[id];
     if (!it) return;
+    var stt = statusOf(it);
     var dd = ddayInfo(it);
-    var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
+    var ddTxt = stt.label || (dd.plus ? dd.label + " " + dd.plus : dd.label);
 
     var headPhoto = it.image || it.imageUrl || "";
     el.mIcon.innerHTML = headPhoto
       ? '<img src="' + esc(headPhoto) + '" alt="" style="width:100%;height:100%;object-fit:cover;display:block">'
       : '<span class="mi" aria-hidden="true">' + esc(it.icon || "🎀") + "</span>";
     el.mMeta.innerHTML =
-      '<span class="st ' + dd.tone + '">' + esc(ddTxt) + "</span>" +
+      '<span class="st ' + stt.tone + '">' + esc(ddTxt) + "</span>" +
       '<span class="dt">' + esc(it.date_label || it.date || "") + "</span>" +
-      (it.sale_method ? '<span class="dt">· ' + esc(it.sale_method) + "</span>" : "");
+      (it.sale_method ? '<span class="dt">· ' + esc(saleShort(it.sale_method) || it.sale_method) + "</span>" : "");
     el.mTitle.textContent = it.title;
     el.mSub.textContent = it.subtitle || "";
 
@@ -2450,7 +2786,13 @@
     var plan = renderBuyArea(it);
     if (el.mStores) el.mStores.style.display = showStores ? "" : "none";
     if (el.mStoresTitle) el.mStoresTitle.style.display = showStores ? "" : "none";
-    if (el.mDisclosure) el.mDisclosure.style.display = showStores ? "" : "none";
+    if (el.mDisclosure) {
+      var hasSponsor = (plan.all || []).some(function (o) { return !!o.sponsored; });
+      el.mDisclosure.innerHTML = hasSponsor
+        ? "제휴 표기가 있는 버튼은 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 링크로, 구매 시 오늘의키티가 일정액의 수수료를 받습니다. 구매 가격은 같습니다(가격은 판매처 안내 기준)."
+        : "이 상품의 구매 버튼은 판매처·공식 페이지로 바로 연결됩니다. 2026-12-12 기준 제휴 링크가 없는 상품입니다. 구매 가격은 판매처 안내 기준입니다.";
+      el.mDisclosure.style.display = showStores ? "" : "none";
+    }
 
     /* 상단 고정 CTA: 핵심 구매처 1버튼 + 원문 */
     var tp = plan.primary;
@@ -2458,7 +2800,8 @@
     if (el.mBuyMain) {
       if (tpIsStore) {
         el.mBuyMain.setAttribute("href", tp.href);
-        el.mBuyMain.innerHTML = esc(tp.cta || tp.name);
+        el.mBuyMain.innerHTML = esc(tp.cta || tp.name) +
+          (tp.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "");
         el.mBuyMain.setAttribute("rel", "noopener nofollow" + (tp.sponsored ? " sponsored" : ""));
         el.mBuyMain.title = tp.cta || tp.name;
         tagBuy(el.mBuyMain, it, tp);
@@ -2468,12 +2811,12 @@
       }
     }
     var sameAsMain = !!(tp && it.link && urlKey(tp.href) === urlKey(it.link));
+    var linkLabel = it.link_label || "원문 보기";
+    if (/^cshop\.naver\.com$/.test(urlHost(it.link))) linkLabel = "크리에이터샵 전체 보기";
     el.mLink.className = tpIsStore ? "btn quiet" : "btn main";
     el.mLink.href = it.link || "#";
-    el.mLink.textContent = (it.link_label || "원문 보기") + " ↗";
-    el.mLink.title = it.link_label || "원문 보기";
-    el.mLink.style.display = (it.link && (!sameAsMain || !tpIsStore)) ? "" : "none";
-    tagTrack(el.mLink, it, "official", "source", "원문·공식");
+    el.mLink.textContent = linkLabel + " ↗";
+    el.mLink.title = linkLabel;
 
     var chs = it.channels || [];
     el.mChannels.innerHTML = chs.length ? chs.map(function (c) {
@@ -2482,7 +2825,8 @@
         var sv = TRACK.vendorForStore(it.store);
         if (sv) v = sv;
       }
-      var lbl = esc(c.label).replace(/(\S+)$/, '<span style="white-space:nowrap">$1\u00A0↗</span>');
+      var clabel = /^cshop\.naver\.com$/.test(urlHost(c.url)) ? "크리에이터샵 전체 보기" : c.label;
+      var lbl = esc(clabel).replace(/(\S+)$/, '<span style="white-space:nowrap">$1\u00A0↗</span>');
       return '<a class="btn sm" href="' + esc(c.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="' +
         esc(v.key) + '" data-vendor-label="' + esc(v.label) + '" data-item="' + esc(it.id) + '" data-kind="channel">' +
         lbl + "</a>";
@@ -2511,8 +2855,8 @@
       el.mCtaPrice.className = "p" + (it.price ? "" : " na");
       el.mCtaPrice.textContent = it.price || "가격 미확인";
     }
-    if (el.mCtaDday) { el.mCtaDday.className = "st " + dd.tone; el.mCtaDday.textContent = ddTxt; }
-    if (el.mCtaSub) el.mCtaSub.textContent = [it.store, it.sale_method].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
+    if (el.mCtaDday) { el.mCtaDday.className = "st " + stt.tone; el.mCtaDday.textContent = ddTxt; }
+    if (el.mCtaSub) el.mCtaSub.textContent = [it.store, saleShort(it.sale_method) || it.sale_method].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
     renderCtaExtra(it, tp);
 
     /* 하단 '같이 볼 키티 3선' — related_items 가 비어 있거나 3개 미만이면 사진 있는 항목으로 자동 채움 */
@@ -2539,11 +2883,16 @@
     document.body.classList.remove("modal-open");
   }
 
+  /* 해시 이동: #<상품 id> 는 상품 모달, #guide-<키> 는 가이드 모달이 맡는다.
+     데이터가 아직 로드 전이면 pendingHash 에 기억했다가 boot 직후 다시 열어 준다. */
+  var pendingHash = "";
   function syncFromHash() {
-    var id = "";
-    try { id = decodeURIComponent((location.hash || "").replace(/^#\/?/, "")); } catch (e) { id = ""; }
-    if (id && state.byId[id]) openModal(id);
-    else closeModal();
+    var id = hashId();
+    if (id && /^guide-/.test(id)) { closeModal(); return false; }
+    if (id && state.byId[id]) { openModal(id); pendingHash = ""; return true; }
+    if (id && !state.byId[id]) pendingHash = id;
+    closeModal();
+    return false;
   }
 
   /* ---------- 이벤트 ---------- */
@@ -2551,24 +2900,51 @@
     var had = state.q;
     state.q = el.q.value;
     el.clearQ.style.display = state.q ? "block" : "none";
-    /* 검색을 시작할 때는 카테고리·찜 필터를 풀어 사진 없는 상품도 바로 찾을 수 있게 한다 */
+    /* 검색을 시작할 때는 카테고리·찜 필터를 풀어 원하는 상품이 바로 나오게 한다 */
     if (state.q && !had.trim() && state.cat !== "전체") { state.cat = "전체"; renderFilters(); }
-    renderGrid();
+    state.page = 1;
+    renderGrid(); renderSearchStatus(); syncSearchLayout();
   });
   el.clearQ.addEventListener("click", function () {
-    el.q.value = ""; state.q = ""; el.clearQ.style.display = "none"; el.q.focus(); renderGrid();
+    el.q.value = ""; state.q = ""; state.page = 1;
+    el.clearQ.style.display = "none"; el.q.focus();
+    renderGrid(); renderSearchStatus(); syncSearchLayout();
   });
   el.filters.addEventListener("click", function (e) {
     var b = e.target.closest(".chip");
     if (!b) return;
     state.cat = b.getAttribute("data-cat");
+    state.page = 1;
     /* GA4 kitty_filter_change */
     if (window.KITTY_GA) window.KITTY_GA.filterChange(state.cat);
-    renderFilters(); renderGrid();
+    renderFilters(); renderGrid(); renderSearchStatus(); syncSearchLayout();
+  });
+  var listTools = document.getElementById("listTools");
+  if (listTools) listTools.addEventListener("click", function (e) {
+    var sortBtn = e.target.closest(".sort-chip");
+    if (sortBtn) {
+      state.sort = sortBtn.getAttribute("data-sort") || "reco";
+      state.page = 1;
+      var chips = listTools.querySelectorAll(".sort-chip");
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].setAttribute("aria-pressed", chips[i] === sortBtn ? "true" : "false");
+      }
+      renderGrid();
+      return;
+    }
+    var so = e.target.closest("#saleOnly");
+    if (so) {
+      state.saleOnly = !state.saleOnly;
+      so.setAttribute("aria-pressed", state.saleOnly ? "true" : "false");
+      state.page = 1;
+      renderGrid(); renderSearchStatus(); syncSearchLayout();
+    }
   });
   el.grid.addEventListener("click", function (e) {
     var f = e.target.closest(".fav");
     if (f) { e.stopPropagation(); e.preventDefault(); toggleFav(f.getAttribute("data-fav")); return; }
+    var more = e.target.closest("#moreBtn");
+    if (more) { state.page += 1; renderGrid(); return; }
     var c = e.target.closest(".card");
     if (c) location.hash = c.getAttribute("data-id");
   });
@@ -2613,6 +2989,8 @@
     if (e.key !== "Escape") return;
     var cw = document.getElementById("contactWrap");
     if (cw && cw.classList.contains("open")) { closeContact(); return; }
+    var pw = document.getElementById("privacyWrap");
+    if (pw && pw.classList.contains("open")) { closePrivacy(); return; }
     if (el.wrap.classList.contains("open")) location.hash = "";
   });
   window.addEventListener("hashchange", syncFromHash);
@@ -2637,23 +3015,31 @@
     if (cell) {
       var key = cell.getAttribute("data-date");
       state.date = state.date === key ? "" : key;
+      state.page = 1;
       renderCalendar();
       renderDateFilter();
       renderGrid();
+      renderSearchStatus();
+      syncSearchLayout();
       var df = document.getElementById("dateFilter");
       if (df && state.date && df.scrollIntoView) df.scrollIntoView({ behavior: "smooth", block: "center" });
       return;
     }
     if (t.closest("#clearDate")) {
       state.date = "";
+      state.page = 1;
       renderCalendar();
       renderDateFilter();
       renderGrid();
+      renderSearchStatus();
+      syncSearchLayout();
       return;
     }
 
     var ask = t.closest("#btnContactTop, #btnContactFoot, #btnContactBanner");
     if (ask) { e.preventDefault(); openContact(); return; }
+
+    if (t.closest("#footPrivacy")) { e.preventDefault(); openPrivacy(); return; }
 
     var trackable = t.closest("a[data-track]");
     if (trackable) trackAnchor(trackable);
@@ -2668,6 +3054,17 @@
   }
   var cClose = document.getElementById("cClose");
   if (cClose) cClose.addEventListener("click", closeContact);
+  /* ---------- 개인정보처리방침 이벤트 ---------- */
+  var pWrap = document.getElementById("privacyWrap");
+  if (pWrap) {
+    pWrap.addEventListener("click", function (e) {
+      if (e.target.getAttribute("data-pclose") === "1") closePrivacy();
+    });
+  }
+  var pClose = document.getElementById("pClose");
+  if (pClose) pClose.addEventListener("click", closePrivacy);
+  var pCloseBtn = document.getElementById("pCloseBtn");
+  if (pCloseBtn) pCloseBtn.addEventListener("click", closePrivacy);
   var cMail = document.getElementById("cMail");
   if (cMail) cMail.addEventListener("click", sendInquiry);
   var cCopy = document.getElementById("cCopy");
@@ -3130,25 +3527,48 @@
   });
 
   /* ---------- 시작 ---------- */
+  function renderSkeleton() {
+    if (el.grid && !el.grid.children.length) {
+      var sk = "";
+      for (var i = 0; i < 6; i++) {
+        sk += '<article class="card sk" aria-hidden="true"><div class="thumb"></div>' +
+          '<div class="body"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div></article>';
+      }
+      el.grid.innerHTML = sk;
+    }
+    var note = document.getElementById("countNote");
+    if (note) note.textContent = "불러오는 중";
+  }
+
   function boot(d) {
     state.data = (d && d.items) ? d : { items: [], categories: [], updated: "" };
     if (!state.data.categories || !state.data.categories.length) {
       state.data.categories = ["편의점·마트", "카페·푸드", "뷰티·리빙", "굿즈"];
     }
     state.byId = {};
-    state.data.items.forEach(function (it) { state.byId[it.id] = it; });
+    state.ord = {};
+    state.data.items.forEach(function (it, i) { state.byId[it.id] = it; state.ord[it.id] = i; });
+    state.page = 1;
     render();
     verifyPhotos();
     renderGuideLines();
     renderGuideCovers();
+    if (pendingHash && state.byId[pendingHash]) { openModal(pendingHash); pendingHash = ""; }
     var gq = guideFromQuery();
     if (gq) openGuide(gq, true); else syncGuide(true);
   }
 
   initConfig();
   loadFavs();
-  if (FALLBACK && FALLBACK.items && FALLBACK.items.length) boot(FALLBACK);
-  loadData().then(boot);
+  /* data.json 을 먼저 읽는다 — 예전에는 인라인 폴백(41건)을 먼저 그려서 104건으로 튀었다.
+     로드 전에는 스켈레톤만 보여주고 건수는 쓰지 않는다(2026-12-12). */
+  var canFetchData = !!(window.fetch && location.protocol !== "file:");
+  renderSkeleton();
+  if (!canFetchData) {
+    if (FALLBACK && FALLBACK.items && FALLBACK.items.length) boot(FALLBACK);
+  } else {
+    loadData().then(function (d) { boot(d); });
+  }
 })();
 </script>
 </body>
