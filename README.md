@@ -20,7 +20,7 @@
 | `affiliate-config.js` | **수익화 중앙 설정** — 제휴 링크·수수료 가정값·문의 연락처·브랜드/핸들 |
 | `kitty-track.js` | 클릭 트래킹 공통 모듈 (`localStorage` + `window.trackClick` 훅) |
 | `collect_news.py` | 뉴스·X·쇼핑 자동 수집 → `collected/<날짜>.json` 후보 큐 (+ `--apply`로 `data.json` 병합, `daily/` 초안) |
-| `render_cards.py` | 아이템 1건 → `assets/cards/<날짜>/1~5.jpg` (1080×1350 JPEG) 서버 렌더 · `--verify`로 규격 검사 |
+| `render_cards.py` | 아이템 1건 → `assets/cards/<날짜>/1~5.jpg` (1080×1350 JPEG) 서버 렌더 · 팩(`items[]`)이 있으면 표지+N장+마무리(N+2장) · `--verify`로 규격 검사 |
 | `publish_instagram.py` | 카드 5장 → 인스타그램 캐러셀 발행 (기본 dry-run, `--live`로 실제 발행) |
 | `assets/cards/<날짜>/` | 날짜별 카드 JPEG·`caption.txt`·`meta.json`·발행 미리보기/로그 |
 | `INSTAGRAM_SETUP.md` | 인스타 계정·토큰·GitHub Pages 배포·오류 대응 |
@@ -183,6 +183,21 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 - **PNG 저장**: `현재 장 PNG 저장` / `5장 일괄 다운로드` → `todaykitty_<id>_01_cover.png`
 - 한글 폰트: Pretendard(CDN) 로딩을 기다렸다가 그립니다. 오프라인이면 시스템 폰트로 대체.
 - `←/→` 키로 장 이동.
+
+### 팩 모드 — 1장에 상품 1개 (`render_cards.py`)
+2026-12-12 확정 구성. 편 데이터(`insta-pack-*.json`)의 각 편에 `items[]`를 넣으면 그 수에 맞춰 장수가 늘어납니다(인스타 캐러셀 최대 10장).
+
+| 장 | 내용 |
+|---|---|
+| 1 (표지·번들링) | 이번 편 상품 원본 사진 콜라주(2×2 등) + 태그·총 N건 + 제목/부제/가격대 요약 |
+| 2~N+1 (상품) | 상품 **1개씩**: 원본 사진 크게 + 이름·가격·판매처/일정·한두 줄 소개 |
+| N+2 (마무리) | 오늘 소개한 것 랩업 + todaykitty.kr 소개(전 판매처 비교·베스트·신상) + 댓글/DM CTA |
+
+- `items[]` 항목: `name` `price` `store` `meta` `desc[]` `image` `chip` `fit`(`cover`|`contain`) `focus`/`cover_focus`(0~1, 잘라낼 위치).
+- `closing`: `title` `page_lines[]` `cta`. 없으면 기본 문구.
+- 기본 테마는 **밀크 화이트 라이트**(`--theme milk`, 거의 순수 흰 배경 + 다크 차콜 본문 + 로즈 레드 `#E6004C`). 진한 다크는 `--theme dark`.
+- 팩은 `assets/cards/<날짜>/<편 id>/`로 저장되고, `caption.txt`·`meta.json`(slides 수 포함)이 함께 나옵니다.
+- `card-generator.html`의 5장 프리셋과는 별개 경로입니다(단일 아이템은 기존 5장 구성 유지).
 
 ### 발행 문구 패널 (캔버스 아래)
 | 탭 | 내용 |

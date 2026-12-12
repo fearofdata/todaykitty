@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-헬로키티 허브 카드뉴스 5장 → 1080×1350 JPEG 렌더러
+헬로키티 허브 카드뉴스 → 1080×1350 JPEG 렌더러
 ====================================================
-`data.json` 의 아이템 하나를 골라 인스타그램 캐러셀용 5장 카드를 **서버에서 직접** 그려
-`assets/cards/YYYY-MM-DD/1.jpg ~ 5.jpg` 로 저장한다.
+`data.json` 의 아이템 하나를 골라 인스타그램 캐러셀용 카드를 **서버에서 직접** 그려
+`assets/cards/YYYY-MM-DD/1.jpg …` 로 저장한다.
+
+2026-12-12 확정 구성 — 팩(insta-pack)은 **1상품 1장**
+- 팩 항목에 `items[]` 가 있으면: 표지(1, 상품 사진 콜라주) + 상품 N장 + 마무리(랩업·todaykitty.kr·CTA) = **N+2장**
+- `items[]` 가 없으면: 기존 단일 아이템 5장(cover·table·detail·guide·cta)
+- 기본 테마는 밀크 화이트 라이트(milk): 거의 순수 흰 배경 + 다크 차콜 본문 + 로즈 레드 #E6004C 포인트
 
 왜 굳이 서버 렌더링인가?
 - Instagram Graph API 캐러셀은 **공개 HTTPS JPEG URL** 만 받는다(PNG·로컬 파일 불가).
@@ -16,8 +21,9 @@
 ------
     python3 render_cards.py --id seven-wreath-set
     python3 render_cards.py --latest --date 2026-12-12
+    python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-weekend-new
     python3 render_cards.py --id seven-wreath-set --out assets/cards --quality 92 --json
-    python3 render_cards.py --verify assets/cards/2026-12-12      # 기존 산출물 규격 검사만
+    python3 render_cards.py --verify assets/cards/2026-12-12/pack-1212-weekend-new
 
 옵션
 ----
@@ -27,8 +33,8 @@
     --out DIR          기준 폴더 (기본: 이 폴더의 assets/cards)
     --handle TEXT      카드 우상단 계정 핸들 (기본: @today.kitty.kr)
     --brand TEXT       카드 좌상단 브랜드 문구
-    --accent HEX       강조색 (기본: #ff4d8d)
-    --theme dark|light 배경 테마
+    --accent HEX       강조색 (기본: #E6004C)
+    --theme milk|light|dark  배경 테마 (기본: milk · light는 milk 별칭)
     --hub URL          CTA 카드에 넣을 허브 주소
     --image PATH       표지·디테일 카드에 넣을 실물 컷(직접 찍은 사진/공식 제공 이미지)
     --quality N        JPEG 품질 (기본 92)
@@ -52,7 +58,7 @@ import sys
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 HERE = pathlib.Path(__file__).resolve().parent
 DATA_PATH = HERE / "data.json"
@@ -63,8 +69,9 @@ PAD = 72
 
 DEFAULT_HANDLE = "@today.kitty.kr"
 DEFAULT_BRAND = "HELLO KITTY 신상"
-DEFAULT_ACCENT = "#ff4d8d"
+DEFAULT_ACCENT = "#E6004C"
 DEFAULT_HUB = "https://todaykitty.kr"
+DEFAULT_THEME = "milk"
 
 # 공식 채널 (2026-12-12 확정) — 캡션·CTA 카드에 같은 값으로 들어간다.
 PROFILE_LINK = "https://todaykitty.kr"
@@ -87,18 +94,23 @@ FONT_CANDIDATES_BOLD = [
 ]
 EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
+# 2026-12-12 확정: 기본 테마는 거의 순수 밀크 화이트(#FFFDFD~#FFF9FA) + 다크 차콜 본문 + 로즈 레드 포인트.
 PAL = {
     "dark": {
         "bg": (22, 23, 27), "bg2": (33, 35, 44),
         "ink": (255, 255, 255), "sub": (183, 186, 199), "muted": (127, 132, 147),
         "line": (255, 255, 255, 26), "card": (255, 255, 255, 13), "dot": (255, 255, 255, 13),
+        "glow": 0.42,
     },
-    "light": {
-        "bg": (253, 247, 250), "bg2": (255, 230, 239),
-        "ink": (26, 18, 25), "sub": (95, 88, 102), "muted": (139, 130, 144),
-        "line": (20, 10, 15, 31), "card": (255, 255, 255, 184), "dot": (20, 10, 15, 18),
+    "milk": {
+        "bg": (255, 254, 254), "bg2": (255, 250, 251),
+        "ink": (30, 27, 28), "sub": (94, 88, 90), "muted": (152, 144, 147),
+        "line": (30, 20, 25, 24), "card": (255, 255, 255, 244), "dot": (30, 20, 25, 8),
+        "glow": 0.03,
     },
 }
+# 이전 라이트 테마(진한 핑크 크림)는 폐기 — light 요청도 밀크 화이트로 그린다.
+PAL["light"] = PAL["milk"]
 
 
 # ---------------------------------------------------------------------------
@@ -210,6 +222,36 @@ def fit_text(draw, txt: str, max_w: float, max_lines: int, max_size: int,
     return wrap_text(draw, txt, max_w, min_size, weight)[:max_lines], min_size
 
 
+def wrap_paragraphs(draw, txt: str, max_w: float, size: int, weight: int = 500):
+    """\n 으로 끊은 문단을 각각 줄바꿈해 이어 붙인다(직접 넣은 줄바꿈을 살린다)."""
+    out = []
+    for seg in str(txt or "").split("\n"):
+        out.extend(wrap_text(draw, seg, max_w, size, weight))
+    return out or [""]
+
+
+def fit_multiline(draw, txt: str, max_w: float, max_lines: int, max_size: int,
+                  min_size: int, weight: int = 500):
+    """문단 줄바꿈을 지키면서 폭·줄수에 맞는 가장 큰 글자 크기를 찾는다."""
+    size = max_size
+    while size > min_size:
+        lines = wrap_paragraphs(draw, txt, max_w, size, weight)
+        if len(lines) <= max_lines:
+            return lines, size
+        size -= 2
+    return wrap_paragraphs(draw, txt, max_w, min_size, weight)[:max_lines], min_size
+
+
+def ellipsize(draw, txt: str, max_w: float, size: int, weight: int = 500) -> str:
+    txt = str(txt or "")
+    if text_width(draw, txt, size, weight) <= max_w:
+        return txt
+    cut = txt
+    while cut and text_width(draw, cut + "…", size, weight) > max_w:
+        cut = cut[:-1]
+    return (cut + "…") if cut else ""
+
+
 def draw_lines(draw, lines, x: float, y_top: float, line_h: float, color,
                size: int, weight: int = 500, align: str = "left", max_w: float = 0):
     """줄 목록을 그리고 다음 y 를 돌려준다. align: left|center|right"""
@@ -263,7 +305,8 @@ def paint_base(theme: str, accent):
     # 우상단 강조색 글로우: 반지름에 따라 선형으로 사라지는 마스크(사각 경계 없음)
     cx, cy, radius = int(W * 0.86), -110, 900
     gradient = Image.radial_gradient("L").resize((radius * 2, radius * 2))
-    lut = [max(0, min(255, int(255 * 0.42 * (1 - 1.41421356 * (v / 255))))) for v in range(256)]
+    glow_a = p.get("glow", 0.42)
+    lut = [max(0, min(255, int(255 * glow_a * (1 - 1.41421356 * (v / 255))))) for v in range(256)]
     mask = gradient.point(lut)
     patch = Image.new("RGBA", (radius * 2, radius * 2), rgba(accent, 255))
     patch.putalpha(mask)
@@ -290,11 +333,14 @@ def draw_brand(draw, p, accent, brand: str, handle: str):
     draw.text((W - PAD, 97), handle, font=get_fonts().get(24, 600), fill=p["muted"], anchor="rm")
 
 
-def draw_footer(draw, p, item, page_no: int, total: int):
+def draw_footer(draw, p, item, page_no: int, total: int, source: str | None = None):
     draw.line([(PAD, H - 96), (W - PAD, H - 96)], fill=p["line"], width=1)
-    src = "출처 · " + (item.get("store") or "판매처 확인")
-    if item.get("date_label"):
-        src += " / " + item["date_label"]
+    if source:
+        src = source
+    else:
+        src = "출처 · " + (item.get("store") or "판매처 확인")
+        if item.get("date_label"):
+            src += " / " + item["date_label"]
     draw.text((PAD, H - 58), src, font=get_fonts().get(21, 500), fill=p["muted"], anchor="lm")
     draw.text((W - PAD, H - 58), "%02d / %02d" % (page_no, total), font=get_fonts().get(22, 700),
               fill=p["muted"], anchor="rm")
@@ -350,6 +396,23 @@ def load_item(item_id: str | None, latest: bool, path: str | None = None):
     if latest:
         return max(items, key=lambda it: (it.get("date") or "", it.get("id") or ""))
     return items[0]
+
+
+def build_slides(item):
+    """편의 구성: items[] 가 있으면 표지(1) + 상품 N장 + 마무리(1) = N+2장.
+
+    인스타 캐러셀 한도(10장) 안에서 편별 항목 수에 맞춰 자연스럽게 늘어난다.
+    items[] 가 없는 예전 단일 아이템은 기존 5장 구성(cover·table·detail·guide·cta)을 그대로 쓴다.
+    """
+    prods = [x for x in (item.get("items") or []) if isinstance(x, dict)]
+    if prods:
+        n = len(prods)
+        slides = [{"layout": "bundle", "items": prods}]
+        for i, prod in enumerate(prods):
+            slides.append({"layout": "product", "item": prod, "no": i + 1, "of": n})
+        slides.append({"layout": "closing", "items": prods, "of": n})
+        return slides
+    return [slide_for(item, i) for i in range(5)]
 
 
 def slide_for(item, index):
@@ -620,20 +683,50 @@ def draw_slide_cta(img, draw, item, slide, p, accent, state):
                   fill=p["muted"], anchor="mm")
 
 
-def draw_photo(img, photo, box, radius: int, accent):
+def soft_shadow(img, box, radius: int, blur: int = 18, alpha: int = 26, offset: int = 10):
+    """흰 배경에서 사진이 뜨도록 부드러운 그림자를 깐다."""
+    x1, y1, x2, y2 = [int(v) for v in box]
+    mask = Image.new("L", img.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([x1, y1 + offset, x2, y2 + offset], radius=radius, fill=alpha)
+    mask = mask.filter(ImageFilter.GaussianBlur(blur))
+    overlay = Image.new("RGBA", img.size, (86, 58, 70, 255))
+    overlay.putalpha(mask)
+    img.paste(Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB"), (0, 0))
+
+
+def draw_photo(img, photo, box, radius: int, accent, fit: str = "cover", focus: float = 0.5):
+    """사진을 둥근 박스에 채운다(cover) 또는 흰 카드 안에 넣는다(contain).
+
+    focus는 cover 로 잘라낼 때 어느 쪽을 보여 줄지 정한다(0=왼쪽, 0.5=가운데, 1=오른쪽).
+    """
+    soft_shadow(img, box, radius)
     x1, y1, x2, y2 = [int(v) for v in box]
     bw, bh = x2 - x1, y2 - y1
+    if fit == "contain":
+        layer = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+        ph = photo.copy()
+        ratio = min(bw / ph.width, bh / ph.height)
+        ph = ph.resize((max(1, int(ph.width * ratio)), max(1, int(ph.height * ratio))), Image.LANCZOS)
+        layer.alpha_composite(ph.convert("RGBA"), ((bw - ph.width) // 2, (bh - ph.height) // 2))
+        base = img.crop((x1, y1, x2, y2)).convert("RGBA")
+        merged = Image.alpha_composite(base, layer)
+        mask = Image.new("L", (bw, bh), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, bw - 1, bh - 1], radius=radius, fill=255)
+        img.paste(merged.convert("RGB"), (x1, y1), mask)
+        ImageDraw.Draw(img, "RGBA").rounded_rectangle([x1, y1, x2, y2], radius=radius,
+                                                     outline=rgba(accent, 0.22), width=2)
+        return
     ph = photo.copy()
     ratio = max(bw / ph.width, bh / ph.height)
     ph = ph.resize((max(1, int(ph.width * ratio)), max(1, int(ph.height * ratio))), Image.LANCZOS)
-    left = (ph.width - bw) // 2
-    top = (ph.height - bh) // 2
+    left = int((ph.width - bw) * max(0.0, min(1.0, focus)))
+    top = int((ph.height - bh) * 0.5)
     ph = ph.crop((left, top, left + bw, top + bh)).convert("RGB")
     mask = Image.new("L", (bw, bh), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, bw - 1, bh - 1], radius=radius, fill=255)
     img.paste(ph, (x1, y1), mask)
     ImageDraw.Draw(img, "RGBA").rounded_rectangle([x1, y1, x2, y2], radius=radius,
-                                                 outline=rgba(accent, 0.35), width=2)
+                                                 outline=rgba(accent, 0.28), width=2)
 
 
 def emoji_font(size: int):
@@ -644,7 +737,273 @@ def emoji_font(size: int):
         return get_fonts().get(max(24, size // 2), 900)
 
 
+def load_photo(state, path):
+    """아이템 이미지를 캐시해 불러온다(경로는 저장소 기준 상대 경로)."""
+    if not path:
+        return None
+    cache = state.setdefault("images", {})
+    if path in cache:
+        return cache[path]
+    target = pathlib.Path(path)
+    if not target.is_absolute():
+        target = HERE / path
+    photo = None
+    if target.exists():
+        try:
+            photo = Image.open(target).convert("RGB")
+        except Exception:  # noqa: BLE001 - 깨진 파일은 사진 없는 항목으로 처리
+            photo = None
+    cache[path] = photo
+    return photo
+
+
+def collage_boxes(n: int, top: int, bottom: int, gap: int = 16):
+    """표지 밸들 그리드(2x2 등) 칸 위치를 개수에 맞춰 돌려준다."""
+    full_w = W - PAD * 2
+    height = bottom - top
+    if n <= 1:
+        return [(PAD, top, W - PAD, bottom)]
+    if n == 2:
+        col_w = (full_w - gap) // 2
+        return [(PAD, top, PAD + col_w, bottom), (PAD + col_w + gap, top, W - PAD, bottom)]
+    if n == 3:
+        col_w = (full_w - gap) // 2
+        row_h = (height - gap) // 2
+        return [(PAD, top, PAD + col_w, top + row_h),
+                (PAD + col_w + gap, top, W - PAD, top + row_h),
+                (PAD, top + row_h + gap, W - PAD, bottom)]
+    if n == 4:
+        col_w = (full_w - gap) // 2
+        row_h = (height - gap) // 2
+        return [(PAD, top, PAD + col_w, top + row_h),
+                (PAD + col_w + gap, top, W - PAD, top + row_h),
+                (PAD, top + row_h + gap, PAD + col_w, bottom),
+                (PAD + col_w + gap, top + row_h + gap, W - PAD, bottom)]
+    if n == 5:
+        col_w = (full_w - gap * 2) // 3
+        row_h = (height - gap) // 2
+        half_w = (full_w - gap) // 2
+        return [(PAD, top, PAD + col_w, top + row_h),
+                (PAD + col_w + gap, top, PAD + (col_w + gap) * 2, top + row_h),
+                (PAD + (col_w + gap) * 2, top, W - PAD, top + row_h),
+                (PAD, top + row_h + gap, PAD + half_w, bottom),
+                (PAD + half_w + gap, top + row_h + gap, W - PAD, bottom)]
+    cols = 3
+    col_w = (full_w - gap * (cols - 1)) // cols
+    row_h = (height - gap) // 2
+    boxes = []
+    for i in range(n):
+        row, col = divmod(i, cols)
+        if row > 1:
+            break
+        x1 = PAD + col * (col_w + gap)
+        y1 = top + row * (row_h + gap)
+        boxes.append((x1, y1, x1 + col_w, y1 + row_h))
+    return boxes
+
+
+def tile_chip(draw, img, box, label: str, index: int, p, accent):
+    """사진 위에 상품 이름 칩을 깐다(번호는 포인트 컬러)."""
+    if not label:
+        return
+    x1, _, x2, y2 = box
+    size = 20
+    weight = 800
+    num = str(index)
+    num_face = get_fonts().get(19, 900)
+    name_face = get_fonts().get(size, weight)
+    num_w = draw.textlength(num, font=num_face)
+    max_name = (x2 - x1) - 96 - num_w
+    txt = ellipsize(draw, label, max_name, size, weight)
+    name_w = draw.textlength(txt, font=name_face)
+    chip_h = 42
+    left = x1 + 14
+    top = y2 - 14 - chip_h
+    draw.rounded_rectangle([left, top, left + num_w + name_w + 46, top + chip_h], radius=chip_h / 2,
+                           fill=(255, 255, 255, 240))
+    draw.text((left + 18, top + chip_h / 2 + 1), num, font=num_face, fill=accent, anchor="lm",
+              stroke_width=Fonts.stroke_for(19, 900), stroke_fill=accent)
+    draw.text((left + 18 + num_w + 12, top + chip_h / 2 + 1), txt, font=name_face, fill=p["ink"], anchor="lm",
+              stroke_width=Fonts.stroke_for(size, weight), stroke_fill=p["ink"])
+
+
+def draw_slide_bundle(img, draw, item, slide, p, accent, state):
+    """1장: 이번 편에 소개할 상품 원본 사진을 묶은 표지(전체 번들링)."""
+    prods = slide.get("items") or []
+    n = len(prods)
+    tag = slide.get("tag") or item.get("category") or "정리"
+    unit = item.get("count_unit") or "건"
+    pill(draw, tag, PAD, 150, size=24, weight=800, fill=rgba(accent, 0.07),
+         stroke=rgba(accent, 0.40), color=accent)
+    pill(draw, "총 %d%s" % (n, unit), W - PAD, 150, size=24, weight=900, fill=accent,
+         color=(255, 255, 255), align="right")
+
+    title = slide.get("title") or item.get("cover_title") or item.get("title") or ""
+    lines, size = fit_multiline(draw, title, 936, 2, 84, 48, 900)
+    after = draw_lines(draw, lines, PAD, 214, size * 1.14, p["ink"], size, 900, "left")
+
+    sub = slide.get("subtitle") or item.get("subtitle") or ""
+    if sub:
+        s_lines, s_size = fit_text(draw, sub, 900, 2, 30, 22, 500)
+        after = draw_lines(draw, s_lines, PAD, after + 14, s_size * 1.36, p["sub"], s_size, 500, "left")
+
+    top = int(max(after + 36, 496))
+    bottom = 1148
+    for i, (prod, box) in enumerate(zip(prods, collage_boxes(n, top, bottom))):
+        photo = load_photo(state, prod.get("image"))
+        radius = 22
+        if photo is None:
+            draw.rounded_rectangle(box, radius=radius, fill=(255, 255, 255, 246),
+                                   outline=p["line"], width=2)
+            preview = ellipsize(draw, prod.get("chip") or prod.get("name") or "",
+                                (box[2] - box[0]) - 60, 28, 800)
+            draw.text(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2), preview,
+                      font=get_fonts().get(28, 800), fill=p["sub"], anchor="mm")
+        else:
+            draw_photo(img, photo, box, radius=radius, accent=accent, fit=prod.get("cover_fit") or "cover",
+                       focus=prod.get("cover_focus", 0.5))
+            draw = ImageDraw.Draw(img, "RGBA")
+        if n > 1:
+            tile_chip(draw, img, box, prod.get("chip") or prod.get("name") or "", i + 1, p, accent)
+
+    summary = slide.get("summary") or item.get("summary") or ""
+    if summary:
+        draw.text((PAD, 1176), summary, font=get_fonts().get(23, 600), fill=p["muted"], anchor="lm")
+        if item.get("date_label"):
+            draw.text((W - PAD, 1176), item["date_label"], font=get_fonts().get(21, 500),
+                      fill=p["muted"], anchor="rm")
+
+
+def contain_box(photo, stage):
+    """사진 비율을 지키며 stage 안에 꽉 차게 들어가는 사각형을 돌려준다(빈 테두리 방지)."""
+    x1, y1, x2, y2 = stage
+    bw, bh = x2 - x1, y2 - y1
+    ratio = min(bw / photo.width, bh / photo.height, 1.25)
+    w, h = int(photo.width * ratio), int(photo.height * ratio)
+    left = x1 + (bw - w) // 2
+    top = y1 + (bh - h) // 2
+    return (left, top, left + w, top + h)
+
+
+def draw_slide_product(img, draw, item, slide, p, accent, state):
+    """중간 장: 상품 딱 하나 — 원본 사진 크게 + 짧은 소개."""
+    prod = slide.get("item") or {}
+    no = slide.get("no") or 1
+    of = slide.get("of") or 1
+    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
+              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
+    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
+    store = prod.get("store") or ""
+    if store:
+        pill(draw, ellipsize(draw, store, 420, 21, 700), W - PAD, 146, size=21, weight=700,
+             fill=(255, 255, 255, 236), stroke=p["line"], color=p["muted"], align="right", pad_y=10)
+
+    photo = load_photo(state, prod.get("image"))
+    fit = prod.get("fit") or "cover"
+    stage_top, stage_h = 212, 608
+    box = (PAD, stage_top, W - PAD, stage_top + stage_h)
+    if photo is not None and fit == "contain":
+        box = contain_box(photo, box)
+        fit = "cover"
+    if photo is None:
+        draw.rounded_rectangle(box, radius=26, fill=(255, 255, 255, 246), outline=p["line"], width=2)
+        preview = ellipsize(draw, prod.get("name") or "", 760, 30, 800)
+        draw.text((W / 2, (box[1] + box[3]) / 2), preview, font=get_fonts().get(30, 800),
+                  fill=p["sub"], anchor="mm")
+    else:
+        draw_photo(img, photo, box, radius=26, accent=accent, fit=fit, focus=prod.get("focus", 0.5))
+        draw = ImageDraw.Draw(img, "RGBA")
+
+    y = 864
+    name = prod.get("name") or item.get("title") or ""
+    lines, size = fit_multiline(draw, name, 936, 2, 56, 34, 900)
+    y = draw_lines(draw, lines, PAD, y, size * 1.18, p["ink"], size, 900, "left")
+
+    price = prod.get("price") or ""
+    if price:
+        p_size = 46 if len(price) <= 14 else 38
+        draw.text((PAD, y + 8), price, font=get_fonts().get(p_size, 900), fill=accent, anchor="la",
+                  stroke_width=Fonts.stroke_for(p_size, 900), stroke_fill=accent)
+        y += 8 + p_size * 1.2
+
+    meta = prod.get("meta") or ""
+    if meta:
+        draw.text((PAD, y + 8), ellipsize(draw, meta, 936, 24, 500), font=get_fonts().get(24, 500),
+                  fill=p["muted"], anchor="la")
+        y += 8 + 32
+
+    descs = [d for d in (prod.get("desc") or []) if d][:2]
+    if descs:
+        draw.line([(PAD, y + 18), (PAD + 56, y + 18)], fill=rgba(accent, 0.55), width=3)
+        dy = y + 38
+        for desc in descs:
+            d_lines, d_size = fit_text(draw, desc, 936, 1, 27, 20, 500)
+            draw.text((PAD, dy), d_lines[0], font=get_fonts().get(d_size, 500), fill=p["sub"], anchor="la")
+            dy += 40
+
+
+def draw_slide_closing(img, draw, item, slide, p, accent, state):
+    """마지막 장: 오늘 소개한 것 랩업 + todaykitty.kr 소개 + 댓글/DM CTA."""
+    closing = item.get("closing") or {}
+    prods = slide.get("items") or []
+    n = len(prods)
+    title = closing.get("title") or "오늘 정리한 %d건" % n
+    lines, size = fit_multiline(draw, title, 936, 2, 66, 42, 900)
+    y = draw_lines(draw, lines, PAD, 166, size * 1.16, p["ink"], size, 900, "left")
+
+    rows = [(prod.get("name") or "", prod.get("price") or "") for prod in prods][:6]
+    row_h = 64
+    card_h = 236
+    rows_h = len(rows) * row_h
+    block_h = rows_h + 26 + card_h + 40 + 74 + 36 + 34
+    spare = 1170 - y - block_h
+    row_top = int(y + max(26, spare / 2)) if spare > 0 else int(y + 26)
+
+    for i, (name, price) in enumerate(rows):
+        ry = row_top + i * row_h
+        draw.text((PAD, ry + row_h / 2 - 1), "%02d" % (i + 1), font=get_fonts().get(20, 900),
+                  fill=accent, anchor="lm", stroke_width=Fonts.stroke_for(20, 900), stroke_fill=accent)
+        name_w = 600 if price else 820
+        draw.text((PAD + 44, ry + row_h / 2 - 1), ellipsize(draw, name, name_w, 27, 700),
+                  font=get_fonts().get(27, 700), fill=p["ink"], anchor="lm",
+                  stroke_width=Fonts.stroke_for(27, 700), stroke_fill=p["ink"])
+        if price:
+            p_size = 25 if len(price) <= 14 else 21
+            draw.text((W - PAD, ry + row_h / 2 - 1), price, font=get_fonts().get(p_size, 900),
+                      fill=accent, anchor="rm", stroke_width=Fonts.stroke_for(p_size, 900), stroke_fill=accent)
+        draw.line([(PAD, ry + row_h - 1), (W - PAD, ry + row_h - 1)], fill=p["line"], width=1)
+
+    card_top = row_top + rows_h + 26
+    draw.rounded_rectangle([PAD, card_top, W - PAD, card_top + card_h], radius=24,
+                           fill=(255, 255, 255, 248), outline=p["line"], width=2)
+    draw.text((PAD + 32, card_top + 30), "내 페이지", font=get_fonts().get(20, 800), fill=accent,
+              stroke_width=Fonts.stroke_for(20, 800), stroke_fill=accent)
+    draw.text((PAD + 32, card_top + 62), "todaykitty.kr", font=get_fonts().get(40, 900),
+              fill=p["ink"], stroke_width=Fonts.stroke_for(40, 900), stroke_fill=p["ink"])
+    page_lines = closing.get("page_lines") or ["전 판매처 가격 비교", "상시 베스트 · 신상·팝업 모아보기"]
+    ly = card_top + 126
+    for line in page_lines[:3]:
+        draw.ellipse([PAD + 36, ly + 12 - 3, PAD + 36 + 6, ly + 12 + 3], fill=rgba(accent, 0.65))
+        draw.text((PAD + 52, ly), line, font=get_fonts().get(24, 500), fill=p["sub"], anchor="la")
+        ly += 34
+
+    cta = closing.get("cta") or "댓글에 [키티] 남기면 링크 DM"
+    tw = draw.textlength(cta, font=get_fonts().get(30, 900))
+    cta_h = 74
+    cta_y = card_top + card_h + 40
+    left = (W - (tw + 76)) / 2
+    draw.rounded_rectangle([left, cta_y, left + tw + 76, cta_y + cta_h], radius=cta_h / 2,
+                           fill=rgba(accent, 0.09), outline=rgba(accent, 0.55), width=2)
+    draw.text((W / 2, cta_y + cta_h / 2 + 1), cta, font=get_fonts().get(30, 900), fill=accent, anchor="mm",
+              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
+    draw.text((W / 2, cta_y + cta_h + 36), state["handle"] + " · todaykitty.kr",
+              font=get_fonts().get(25, 600), fill=p["muted"], anchor="mm")
+
+
 LAYOUTS = {
+    "bundle": draw_slide_bundle,
+    "product": draw_slide_product,
+    "closing": draw_slide_closing,
     "cover": draw_slide_cover,
     "table": draw_slide_table,
     "detail": draw_slide_detail,
@@ -724,9 +1083,10 @@ def render(item, out_dir: pathlib.Path, opts):
         state["photo"] = Image.open(path).convert("RGB")
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    slides = build_slides(item)
+    total = len(slides)
     written = []
-    for index in range(5):
-        slide = slide_for(item, index)
+    for index, slide in enumerate(slides):
         layout = slide.get("layout") or slide.get("type") or "detail"
         painter = LAYOUTS.get(layout, draw_slide_detail)
 
@@ -735,7 +1095,13 @@ def render(item, out_dir: pathlib.Path, opts):
         draw_brand(draw, p, accent, opts.brand, opts.handle)
         painter(img, draw, item, slide, p, accent, state)
         draw = ImageDraw.Draw(img, "RGBA")
-        draw_footer(draw, p, item, index + 1, 5)
+        source = None
+        prod = slide.get("item")
+        if isinstance(prod, dict) and prod.get("store"):
+            source = "출처 · " + prod["store"]
+            if item.get("date_label"):
+                source += " / " + item["date_label"]
+        draw_footer(draw, p, item, index + 1, total, source=source)
 
         path = out_dir / ("%d.jpg" % (index + 1))
         img.convert("RGB").save(path, "JPEG", quality=opts.quality, optimize=True,
@@ -749,6 +1115,7 @@ def render(item, out_dir: pathlib.Path, opts):
         "generated_at": datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S"),
         "size": [W, H],
         "format": "JPEG",
+        "slides": total,
         "handle": opts.handle,
         "theme": theme,
         "accent": opts.accent,
@@ -770,10 +1137,18 @@ def rel_path(path: pathlib.Path) -> str:
         return str(path)
 
 
-def verify_dir(target: pathlib.Path):
+def verify_dir(target: pathlib.Path, count: int | None = None):
     report = []
     ok = True
-    for i in range(1, 6):
+    if count is None:
+        present = []
+        for path in target.glob("*.jpg"):
+            try:
+                present.append(int(path.stem))
+            except ValueError:
+                continue
+        count = max(present) if present else 5
+    for i in range(1, count + 1):
         path = target / ("%d.jpg" % i)
         if not path.exists():
             report.append({"file": str(path), "ok": False, "error": "파일 없음"})
@@ -802,7 +1177,7 @@ def main(argv=None):
     parser.add_argument("--handle", default=DEFAULT_HANDLE)
     parser.add_argument("--brand", default=DEFAULT_BRAND)
     parser.add_argument("--accent", default=DEFAULT_ACCENT)
-    parser.add_argument("--theme", default="dark", choices=["dark", "light"])
+    parser.add_argument("--theme", default=DEFAULT_THEME, choices=["milk", "light", "dark"])
     parser.add_argument("--hub", default=DEFAULT_HUB)
     parser.add_argument("--image", help="실물 컷 이미지 경로(선택)")
     parser.add_argument("--quality", type=int, default=92)
@@ -828,9 +1203,15 @@ def main(argv=None):
         opts.hub = os.environ.get("GITHUB_PAGES_BASE_URL", DEFAULT_HUB)
     item = load_item(opts.id or opts.item_id, opts.latest, opts.item_json)
     out_base = pathlib.Path(opts.out)
-    out_dir = out_base if out_base.name == opts.date else out_base / opts.date
+    if out_base.name == opts.date:
+        out_dir = out_base
+    elif item.get("items"):
+        # 팩(1편에 여러 상품)은 날짜 폴더 안에 편 id 폴더로 나눠 저장한다(대기실·발행 경로와 동일).
+        out_dir = out_base / opts.date / str(item.get("id") or "pack")
+    else:
+        out_dir = out_base / opts.date
     written, meta = render(item, out_dir, opts)
-    ok, report = verify_dir(out_dir)
+    ok, report = verify_dir(out_dir, len(written))
 
     if opts.json:
         print(json.dumps({"ok": ok, "item": item.get("id"), "dir": str(out_dir),
@@ -850,7 +1231,7 @@ def main(argv=None):
         print("-" * 74)
         print("출력: %s" % out_dir)
         print("메타: %s · 캡션 %d자" % (out_dir / "meta.json", len(meta["caption"])))
-        print("검증:", "통과 (1080x1350 JPEG × 5)" if ok else "실패")
+        print("검증:", "통과 (1080x1350 JPEG × %d)" % len(written) if ok else "실패")
     return 0 if ok else 1
 
 
