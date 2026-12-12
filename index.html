@@ -1225,7 +1225,8 @@
     var sg = it.stock_guide;
     if (sg) {
       el.mStock.innerHTML =
-        '<div class="stock-head"><span class="app">' + esc(sg.app || "판매처 앱") + '</span><span class="t">매장 재고 조회 방법</span></div>' +
+        '<div class="stock-head"><span class="app">' + esc(sg.app || "판매처 앱") + '</span><span class="t">' +
+        (it.content_type === "popup" ? "방문 안내" : it.content_type === "fandom" ? "확인 방법" : it.content_type === "global" ? "현지 구매 안내" : "매장 재고 조회 방법") + '</span></div>' +
         "<ol>" + (sg.steps || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
         (sg.tip ? '<p class="tip">' + esc(sg.tip) + "</p>" : "");
       el.mStock.style.display = "";
