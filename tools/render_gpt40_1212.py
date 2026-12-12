@@ -113,7 +113,6 @@ def piece_gpt40():
              "title": "나이만 먹고\n취향은 그대로",
              "subtitle": "GPT가 그려준 내 40년 뒤 모습 · 키티 편",
              "photo": "assets/items/prom-pudding-gpt40-walk.jpg",
-             "credit": CREDIT,
              "bottom_left": CREDIT,
              "bottom_right": "인스타 밈 3컷 · 2026.12 확인"},
             # 2 -----------------------------------------------------------------
