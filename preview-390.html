@@ -18,7 +18,8 @@
   var f = document.getElementById("f");
   var item = q.get("h") || "";
   var mode = q.get("m") || "";
-  f.src = item ? "/?v=p#/" + item : "/?v=p#stores";
+  var stamp = Date.now();
+  f.src = item ? "/?v=p" + stamp + "#/" + item : "/?v=p" + stamp + "#stores";
   function run() {
     try {
       var d = f.contentDocument, w = f.contentWindow;
