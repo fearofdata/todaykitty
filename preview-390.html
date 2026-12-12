@@ -34,7 +34,7 @@
             function fit(n) {
               if (n <= 0 || !m || !t) return;
               var off = (head ? head.offsetHeight : 0) + (cta ? cta.offsetHeight : 0);
-              m.scrollTop = Math.max(0, t.offsetTop - off - 10);
+              m.scrollTop = Math.max(0, t.offsetTop - off - 40);
               setTimeout(function () { fit(n - 1); }, 350);
             }
             fit(3);
