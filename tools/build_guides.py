@@ -55,16 +55,25 @@ def credit(it):
 
 
 def is_aff(it):
+    return bool(aff_key(it))
+
+
+# 제휴 프로그램 우선순위 — 상품에 직링크가 있는 첫 벤더를 쓴다(2026-12-13 오늘의집·링크프라이스 추가)
+def aff_key(it):
     aff = it.get("affiliate_links") or {}
-    return bool(aff.get("naver") or aff.get("coupang"))
+    for k in ("naver", "coupang", "ohou", "klook", "kyobo", "gmarket"):
+        if aff.get(k):
+            return k
+    for k, v in aff.items():
+        if v:
+            return k
+    return ""
 
 
 def buy_url(it):
-    aff = it.get("affiliate_links") or {}
-    if aff.get("naver"):
-        return aff["naver"]
-    if aff.get("coupang"):
-        return aff["coupang"]
+    k = aff_key(it)
+    if k:
+        return (it.get("affiliate_links") or {})[k]
     ch = it.get("channels") or []
     if ch:
         return ch[0].get("url") or it.get("link") or "#"

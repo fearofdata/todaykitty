@@ -3632,14 +3632,30 @@
     return "";
   }
   /* 사진이 없어도 줄을 남기는 행 (가이드 7편 뷰티) — 판매처로 바로 이동하는 직링크 */
+  /* 상품 개별 제휴 직링크가 하나라도 있으면 그 벤더로 — 쿠팡 외 오늘의집·클룩·교보문고·G마켓도 같은 규칙 (2026-12-13) */
+  function directAffiliatePick(it) {
+    var links = it && it.affiliate_links;
+    if (!links || typeof links !== "object") return null;
+    var kw = storeKeyword(it);
+    var keys = Object.keys(links);
+    for (var i = 0; i < keys.length; i++) {
+      var k = keys[i];
+      if (!itemAffiliateLink(k, it)) continue;
+      return { key: k, url: affiliateUrl(k, kw, "", it), kind: linkKindFor(k, it) };
+    }
+    return null;
+  }
   function gTrow(it, label, meta, noState) {
     if (!it) return "";
-    var aff4 = hasAffiliateCode("coupang", it);
-    var url = aff4 ? affiliateUrl("coupang", it.coupang_keyword || it.title, "", it)
-      : ((it.channels && it.channels[0] && it.channels[0].url) || it.link || "#");
+    var pick = directAffiliatePick(it);
+    var aff4 = !!pick || hasAffiliateCode("coupang", it);
+    var url = pick ? pick.url
+      : (aff4 ? affiliateUrl("coupang", it.coupang_keyword || it.title, "", it)
+        : ((it.channels && it.channels[0] && it.channels[0].url) || it.link || "#"));
+    var kind = pick ? pick.kind : linkKindFor("coupang", it);
     return '<a class="grow" href="' + esc(url) + '" target="_blank" rel="' + (aff4 ? "noopener sponsored" : "noopener") + '"' +
-      ' data-track="1" data-vendor-label="' + esc(it.store || "") + '" data-kind="' + (aff4 ? "affiliate" : "channel") + '"' +
-      ' data-item-title="' + esc(it.title) + '" data-link-kind="' + esc(linkKindFor("coupang", it)) + '">' +
+      ' data-track="1" data-vendor="' + esc(pick ? pick.key : "") + '" data-vendor-label="' + esc(it.store || "") + '" data-kind="' + (aff4 ? "affiliate" : "channel") + '"' +
+      ' data-item-title="' + esc(it.title) + '" data-link-kind="' + esc(kind) + '">' +
       (hasPhoto(it) ? gThumb(it) : '<span class="gth ph" aria-hidden="true"></span>') +
       '<span class="grow-l"><span class="gnm">' + esc(label || it.title) + "</span>" +
       '<span class="gmeta2">' + (meta ? "<span>" + esc(meta) + "</span>" : "") + (noState ? "" : gState(it)) + "</span></span>" +
