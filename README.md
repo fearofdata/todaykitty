@@ -15,7 +15,7 @@
 | `index.html` | **방문자용** 신상 허브 + **신상 캘린더**. 검색·카테고리 필터·D-Day·판매 방식·품목별 가격표·재고 조회 안내·해시 모달, 판매처별 클릭 트래킹, **광고·제휴·공구 문의** 창구 |
 | `card-generator.html` | **관리자 전용(비공개 URL)** 3단계 생성기. 발매 전(D-N)·발매 당일(D-Day)·발매 후(D+N)로 카드 문구가 바뀌고, 인스타 캡션·댓글/DM 문구·블로그 SEO 원고를 원클릭 복사 |
 | `card.html` | `card-generator.html`과 동일한 사본 (예전 링크 호환용 — 둘을 같이 갱신) |
-| `analytics.html` | **관리자 전용(비공개 URL)** 클릭·추정 수익 현황판. 판매처별/상품별 클릭, 예상 수익 시뮬레이션, 일별 추이, 최근 기록, CSV |
+| ~~`analytics.html`~~ | **삭제됨(2026-12-12)** — 클릭·수익 집계와 제휴 직링크 커버리지는 피클 미니앱 `📸 오늘의키티 발행 대기실`의 **[현황판]** 탭으로 옮겼습니다. 공개 웹에는 올리지 않습니다 |
 | `data.json` | 원본 데이터(아이템 8건). **여기만 고치면** 허브·생성기 둘 다 바뀝니다 |
 | `affiliate-config.js` | **수익화 중앙 설정** — 제휴 링크·수수료 가정값·문의 연락처·브랜드/핸들 |
 | `kitty-track.js` | 클릭 트래킹 공통 모듈 (`localStorage` + `window.trackClick` 훅) |
@@ -32,9 +32,9 @@
 
 ### 방문자 화면과 관리자 화면 분리
 - `index.html`은 **방문자용**입니다. 상단·푸터·모달 어디에도 생성기·현황판 링크가 없습니다.
-- `card-generator.html`·`analytics.html`은 **관리자 전용 URL**로 조용히 두었습니다. `noindex` 메타가 붙어 검색에 노출되지 않습니다.
+- `card-generator.html`은 **관리자 전용 URL**로 조용히 두었습니다. `noindex` 메타가 붙어 검색에 노출되지 않습니다.
   - 생성기: `…/kitty/card-generator.html` (북마크해 두고 쓰세요)
-  - 현황판: `…/kitty/analytics.html`
+  - 현황판은 2026-12-12 레포에서 삭제하고 피클 미니앱(발행 대기실 → 현황판 탭)으로 옮겼습니다. 방문자 화면에는 어떤 관리자 링크도 없습니다.
 - 허브 모달의 “카드뉴스 만들기” 버튼은 방문자 화면에서 제거했습니다. 생성기에서 아이템을 고르거나 `card-generator.html?id=아이템ID`로 직접 엽니다.
 
 ---
@@ -103,7 +103,7 @@ python3 tools/test_affiliate_links.py                         # 우선순위 고
 
 - 수집·병합(`--apply`)은 `affiliate_links`·`image`·`imageCredit`·`price_table`을 **절대 덮어쓰지 않습니다**.
   같은 id가 다시 들어오면 `preserve_item_fields()`/`guard_existing_items()`가 사람이 넣은 값을 되살립니다.
-- `analytics.html`의 **제휴 직링크 커버리지** 패널에서 판매처별 직링크 상품 수·미연결 상품 수를 바로 볼 수 있습니다.
+- 제휴 직링크 커버리지는 피클 미니앱(발행 대기실 → **[현황판]**)에서 최신 `data.json` 기준으로 바로 볼 수 있습니다.
 
 ---
 
@@ -121,7 +121,7 @@ python3 tools/test_affiliate_links.py                         # 우선순위 고
 
 ### GA4 연결 (내장)
 
-`index.html`·`card-generator.html`·`analytics.html` 세 페이지 모두 `<head>` 최상단에 gtag.js 스니펫과 `gtag('config', 'G-Q8MB34WJS9')`가 들어 있습니다. `window.gtag`가 있으면 `kitty-track.js`가 아래 이벤트를 자동 전송합니다(없으면 조용히 건너뜁니다).
+`index.html`·`card-generator.html` 두 페이지 `<head>` 최상단에 gtag.js 스니펫과 `gtag('config', 'G-Q8MB34WJS9')`가 들어 있습니다. `window.gtag`가 있으면 `kitty-track.js`가 아래 이벤트를 자동 전송합니다(없으면 조용히 건너뜁니다).
 
 | 이벤트 | 언제 | 파라미터 |
 |---|---|---|
@@ -212,7 +212,12 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 
 ---
 
-## 6. 클릭·수익 현황판 (`analytics.html`)
+## 6. 클릭·수익 현황판 (피클 미니앱 [현황판] 탭)
+
+`analytics.html`은 2026-12-12 레포에서 삭제했습니다(일반 방문자 접근 차단 목적). 같은 기능을 피클 미니앱 `📸 오늘의키티 발행 대기실`의 **[현황판]** 탭으로 옮겼습니다.
+- 최신 `data.json` 스냅샷 기준 **제휴 직링크 커버리지**(연결/미연결·채널별), **카테고리·판매처 분포**, **상품 56건 인벤토리**를 미니앱 안에서 계산합니다.
+- 실제 유입·클릭 리포트는 **GA4 바로가기** 버튼(측정 ID `G-Q8MB34WJS9`)으로 확인합니다. 미니앱은 외부 네트워크가 없어 GA4 수치를 직접 읽지 않습니다.
+- 예상 수익 계산기는 아래 공식 그대로 미니앱에 들어 있습니다.
 
 - `localStorage`에 쌓인 클릭만 집계합니다(서버·GA4 수치 아님, `noindex`).
 - **판매처·채널별 표**: 클릭·비중·예상 주문·예상 수익. 회색 칸(전환율·객단가·수수료율)을 고치면 즉시 재계산되고 `localStorage["kitty_revenue_model"]`에 저장됩니다.
@@ -300,7 +305,7 @@ python3 publish_instagram.py --date 2026-12-12 --live         # 승인 후 실�
 
 ```bash
 cd projects/web-deploy/live-pick-repo
-cp ../../kitty-drop/{index.html,card-generator.html,analytics.html,data.json,affiliate-config.js,kitty-track.js} kitty/
+cp ../../kitty-drop/{index.html,card-generator.html,data.json,affiliate-config.js,kitty-track.js} kitty/
 cp ../../kitty-drop/{collect_news.py,render_cards.py,publish_instagram.py} kitty/
 cp -r ../../kitty-drop/assets kitty/
 cp kitty/card-generator.html kitty/card.html
@@ -319,7 +324,7 @@ git add kitty && git commit -m "feat: 3-stage generator, click tracking, revenue
 3. **카드**: `card-generator.html?id=<아이템>` → 단계 선택 → 5장 PNG 저장 + 캡션 복사
 4. **발행**: 인스타 카드뉴스 업로드(캡션 첫 부분에 대가성 고지 유지) + 블로그 원고 붙여넣기
 5. **퍼널**: 댓글 키워드(`키티`) 자동 DM(매니챗·리틀리 등)에 허브 링크 연결
-6. **확인**: `analytics.html`에서 판매처별 클릭 확인 → 수수료율·객단가 가정값 보정
+6. **확인**: 피클 미니앱 [현황판]에서 커버리지 확인 · GA4에서 유입·클릭 확인 → 수수료율·객단가 가정값 보정
 7. **문의**: 브랜드 협찬·공구 문의는 `[광고·제휴·공구 문의]` 창구로 받고, `affiliate-config.js`의 `contact`로 연락처 관리
 
 카드 2장(가격표)과 4장(재고 가이드)은 **저장·공유가 잘 되는 장**이라, 캡션에 "2장에 가격표, 4장에 재고 확인법"처럼 안내하면 저장률이 올라갑니다.

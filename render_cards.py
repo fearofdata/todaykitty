@@ -700,11 +700,14 @@ def draw_photo(img, photo, box, radius: int, accent, fit: str = "cover", focus: 
     focus는 cover 로 잘라낼 때 어느 쪽을 보여 줄지 정한다(0=왼쪽, 0.5=가운데, 1=오른쪽).
     """
     soft_shadow(img, box, radius)
+    if photo.mode not in ("RGB", "RGBA"):
+        # 팔레트(P) + transparency 등은 RGBA로 정규화해야 알파가 살아난다.
+        photo = photo.convert("RGBA")
     x1, y1, x2, y2 = [int(v) for v in box]
     bw, bh = x2 - x1, y2 - y1
     if fit == "contain":
         layer = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
-        ph = photo.copy()
+        ph = photo.copy().convert("RGBA") if photo.mode != "RGBA" else photo.copy()
         ratio = min(bw / ph.width, bh / ph.height)
         ph = ph.resize((max(1, int(ph.width * ratio)), max(1, int(ph.height * ratio))), Image.LANCZOS)
         layer.alpha_composite(ph.convert("RGBA"), ((bw - ph.width) // 2, (bh - ph.height) // 2))
@@ -721,10 +724,16 @@ def draw_photo(img, photo, box, radius: int, accent, fit: str = "cover", focus: 
     ph = ph.resize((max(1, int(ph.width * ratio)), max(1, int(ph.height * ratio))), Image.LANCZOS)
     left = int((ph.width - bw) * max(0.0, min(1.0, focus)))
     top = int((ph.height - bh) * 0.5)
-    ph = ph.crop((left, top, left + bw, top + bh)).convert("RGB")
+    ph = ph.crop((left, top, left + bw, top + bh))
     mask = Image.new("L", (bw, bh), 0)
     ImageDraw.Draw(mask).rounded_rectangle([0, 0, bw - 1, bh - 1], radius=radius, fill=255)
-    img.paste(ph, (x1, y1), mask)
+    if ph.mode == "RGBA":
+        # 투명 상품 컷: 박스 뒤 배경에 그대로 합성해야 흰 사각형이 남지 않는다.
+        base = img.crop((x1, y1, x2, y2)).convert("RGBA")
+        merged = Image.alpha_composite(base, ph)
+        img.paste(merged.convert("RGB"), (x1, y1), mask)
+    else:
+        img.paste(ph.convert("RGB"), (x1, y1), mask)
     ImageDraw.Draw(img, "RGBA").rounded_rectangle([x1, y1, x2, y2], radius=radius,
                                                  outline=rgba(accent, 0.28), width=2)
 
@@ -750,7 +759,9 @@ def load_photo(state, path):
     photo = None
     if target.exists():
         try:
-            photo = Image.open(target).convert("RGB")
+            raw = Image.open(target)
+            # 투명 PNG(상품 컷)는 알파를 살려 둔다 — 흰 배경에 합성해 쓴다.
+            photo = raw.convert("RGBA") if (raw.mode in ("RGBA", "LA") or "transparency" in raw.info) else raw.convert("RGB")
         except Exception:  # noqa: BLE001 - 깨진 파일은 사진 없는 항목으로 처리
             photo = None
     cache[path] = photo

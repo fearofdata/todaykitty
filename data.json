@@ -1,12 +1,13 @@
 {
   "title": "헬로키티 신상 허브",
   "updated": "2026-12-12",
-  "notice": "가격·재고·행사 기간은 2026-12-12 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 가격이 확인되지 않은 상품은 가격을 비워 두었습니다.",
+  "notice": "가격·재고·행사 기간은 2026-12-12 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 가격이 확인되지 않은 상품은 가격을 비워 두었습니다. 베리시 X 헬로키티 상품 가격은 KREAM 정가 기준입니다.",
   "categories": [
     "편의점·마트",
     "카페·푸드",
     "뷰티·리빙",
     "굿즈",
+    "패션·언더웨어",
     "팝업·전시",
     "팬덤",
     "글로벌"
@@ -3801,7 +3802,7 @@
       "badge": "팝업",
       "category": "팝업·전시",
       "title": "베리시 X 헬로키티 팝업",
-      "subtitle": "성수 서연무장 1·2층 · 11:00~22:00",
+      "subtitle": "성수 서연무장 1·2층 · 11:00~22:00 · 콜라보 상품 20종",
       "image": "./assets/items/popup-verish-hello-kitty.jpg?v=2026121214",
       "imageCredit": "베리시 / 팝플리",
       "store": "베리시 성수 플래그십",
@@ -3824,7 +3825,50 @@
         "from": "2026-12-01",
         "to": "2026-12-31"
       },
-      "price_table": [],
+      "price_table": [
+        {
+          "name": "트라이앵글 브라렛 (핑크·그레이)",
+          "released": "11.27",
+          "price": "42,900원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "보이쇼츠 / 로고 브리프팬티",
+          "released": "11.27",
+          "price": "19,900원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "슬립 그레이",
+          "released": "11.27",
+          "price": "64,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "포인텔 라운지웨어 세트",
+          "released": "11.27",
+          "price": "118,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "코튼 파자마 세트",
+          "released": "11.27",
+          "price": "128,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "타월 로브 아이보리",
+          "released": "11.27",
+          "price": "88,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "언더웨어 파우치 아이보리",
+          "released": "11.27",
+          "price": "45,000원",
+          "channel": "KREAM"
+        }
+      ],
       "channels": [
         {
           "label": "팝업 상세 (팝플리)",
@@ -3833,16 +3877,24 @@
         {
           "label": "일정·혜택 정리 (팝가)",
           "url": "https://popga.co.kr/popup/19750"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵 (상품 20종)",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        },
+        {
+          "label": "베리시 공식몰",
+          "url": "https://verish.me"
         }
       ],
       "stock_guide": {
         "app": "베리시",
         "steps": [
           "성수 서연무장점 단독 운영 (명동·신제주는 구매 혜택만)",
-          "예약 없이 11:00~22:00 현장 방문",
+          "예약 없이 11:00~22:00 현장 방문 — 옷은 입어 보고 사는 쪽이 확실",
           "당일 구매 영수증으로 패키징 혜택 참여"
         ],
-        "tip": "6만 원 이상 구매 시 프리미엄 패키징과 럭키 운세 카드 추첨. 혜택은 재고 소진 시 조기 종료됩니다."
+        "tip": "6만 원 이상 구매 시 프리미엄 패키징과 럭키 운세 카드 추첨. KREAM에서 품절된 파우치·파자마·타월 로브는 팝업 매장 재고를 직접 확인하는 편이 빠릅니다."
       },
       "specs": [
         [
@@ -3863,7 +3915,11 @@
         ],
         [
           "판매",
-          "헬로키티 패턴 언더웨어·슬립웨어·수영복·파우치"
+          "헬로키티 패턴 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치 20종"
+        ],
+        [
+          "가격",
+          "19,900원(브리프·보이쇼츠) ~ 128,000원(코튼 파자마 세트)"
         ],
         [
           "혜택",
@@ -3912,8 +3968,1294 @@
           "body": "팝업 위치·혜택 링크를 DM으로 보내드려요 · todaykitty.kr"
         }
       ],
-      "note": "팝플리 상세(2026-12-12 확인)와 주최 측 공지 기준. 혜택은 당일 구매 영수증 기준이며 재고 소진 시 조기 종료될 수 있습니다.",
-      "content_type": "popup"
+      "note": "팝플리 상세(2026-12-12 확인)·KREAM 베리시 브랜드샵 기준. 혜택은 당일 구매 영수증 기준이며 재고 소진 시 조기 종료될 수 있습니다. 상품 가격은 KREAM 정가 기준입니다.",
+      "content_type": "popup",
+      "related_items": [
+        "verish-hk-bralette",
+        "verish-hk-pushup-bra",
+        "verish-hk-charm-bralette-set",
+        "verish-hk-boyshort",
+        "verish-hk-brief",
+        "verish-hk-slip",
+        "verish-hk-loungewear-set",
+        "verish-hk-cardigan-set",
+        "verish-hk-pajama-set",
+        "verish-hk-bratop-set",
+        "verish-hk-bratop",
+        "verish-hk-shorts-set",
+        "verish-hk-towel-robe",
+        "verish-hk-pouch"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-bralette",
+      "badge": "언더웨어",
+      "title": "베리시 X 헬로키티 트라이앵글 브라렛",
+      "subtitle": "레이스 트리밍 + 헬로키티 패턴, 핑크·그레이 2색 42,900원",
+      "price": "42,900원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195323",
+      "coupang_keyword": "베리시 헬로키티 브라렛",
+      "tags": [
+        "언더웨어",
+        "브라렛",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "트라이앵글 브라렛 핑크",
+          "released": "11.27",
+          "price": "42,900원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "트라이앵글 브라렛 그레이",
+          "released": "11.27",
+          "price": "42,900원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 브라렛 핑크",
+          "url": "https://kream.co.kr/products/1195323"
+        },
+        {
+          "label": "KREAM · 브라렛 그레이",
+          "url": "https://kream.co.kr/products/1195325"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        },
+        {
+          "label": "성수 팝업 상세 (팝플리)",
+          "url": "https://popply.co.kr/popup/6912"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "브라렛은 핑크·그레이 두 색이고 사이즈는 S·M·L. 컬러별 재고가 따로 움직입니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "42,900원 (핑크·그레이 동일)"
+        ],
+        [
+          "컬러",
+          "핑크 · 그레이"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매 / 12.01 자사몰·팝업"
+        ],
+        [
+          "판매처",
+          "KREAM · 베리시 자사몰 · 성수 팝업"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준. 11.27~12.01 선발매 기간에는 전 품목 10% 할인이 적용됐고, 지금은 정가입니다.",
+      "image": "./assets/items/verish-bralette-pink.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-pushup-bra",
+      "badge": "언더웨어",
+      "title": "베리시 X 헬로키티 로고 푸시업 브라 차콜",
+      "subtitle": "프론트에 키티 로고, 볼륨 잡아 주는 푸시업 브라 42,900원",
+      "price": "42,900원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195496",
+      "coupang_keyword": "베리시 헬로키티 푸시업 브라",
+      "tags": [
+        "언더웨어",
+        "브라",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "로고 푸시업 브라 차콜",
+          "released": "11.27",
+          "price": "42,900원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 푸시업 브라 차콜",
+          "url": "https://kream.co.kr/products/1195496"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "리뷰에 \"편안하고 잘 받쳐 준다\"는 평이 많고, 컵이 크면 한 사이즈 작게 고르는 편이 좋다는 후기가 있습니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "42,900원"
+        ],
+        [
+          "컬러",
+          "차콜"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "판매처",
+          "KREAM · 베리시 자사몰 · 성수 팝업"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-pushup-bra-charcoal.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-charm-bralette-set",
+      "badge": "세트",
+      "title": "베리시 X 헬로키티 참 브라렛 SET 차콜",
+      "subtitle": "브라렛 + 팬티 + 참 장식까지 한 세트 108,000원",
+      "price": "108,000원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195498",
+      "coupang_keyword": "베리시 헬로키티 브라렛 세트",
+      "tags": [
+        "언더웨어",
+        "세트",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "참 브라렛 SET 차콜",
+          "released": "11.27",
+          "price": "108,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 참 브라렛 SET",
+          "url": "https://kream.co.kr/products/1195498"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "세트 구성이라 단품을 따로 사는 것보다 묶음 가격이 낮습니다. 사이즈는 세트 기준으로 선택합니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "108,000원"
+        ],
+        [
+          "컬러",
+          "차콜"
+        ],
+        [
+          "구성",
+          "브라렛 + 팬티 + 참 장식"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-charm-bralette-set.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-boyshort",
+      "badge": "19,900원",
+      "title": "베리시 X 헬로키티 보이쇼츠",
+      "subtitle": "하트·키티 패턴 보이쇼츠, 핑크·그레이 각 19,900원",
+      "price": "각 19,900원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195339",
+      "coupang_keyword": "베리시 헬로키티 보이쇼츠",
+      "tags": [
+        "언더웨어",
+        "보이쇼츠",
+        "가성비"
+      ],
+      "price_table": [
+        {
+          "name": "보이쇼츠 핑크",
+          "released": "11.27",
+          "price": "19,900원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "보이쇼츠 그레이",
+          "released": "11.27",
+          "price": "19,900원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 보이쇼츠 핑크",
+          "url": "https://kream.co.kr/products/1195339"
+        },
+        {
+          "label": "KREAM · 보이쇼츠 그레이",
+          "url": "https://kream.co.kr/products/1195466"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "잠옷 대용으로 한 사이즈 크게 사는 후기가 많습니다. 슬림하게 나온 편이에요."
+      },
+      "specs": [
+        [
+          "가격",
+          "각 19,900원"
+        ],
+        [
+          "컬러",
+          "핑크 · 그레이"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-boyshort-pink.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-brief",
+      "badge": "일시품절",
+      "title": "베리시 X 헬로키티 로고 브리프팬티 차콜",
+      "subtitle": "허리 밴드에 VERISH 로고, 차콜 브리프 19,900원",
+      "price": "19,900원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195497",
+      "coupang_keyword": "베리시 헬로키티 브리프",
+      "tags": [
+        "언더웨어",
+        "브리프",
+        "가성비"
+      ],
+      "price_table": [
+        {
+          "name": "로고 브리프팬티 차콜",
+          "released": "11.27",
+          "price": "19,900원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 로고 브리프팬티",
+          "url": "https://kream.co.kr/products/1195497"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM에서 품절이면 재입고 알림 설정",
+          "성수 팝업 매장 재고를 직접 확인",
+          "자사몰은 12.01부터 판매 중"
+        ],
+        "tip": "19,900원 단품이라 KREAM 배송비(3,000원)가 붙으면 팝업에서 사는 편이 낫습니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "19,900원"
+        ],
+        [
+          "컬러",
+          "차콜"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 일시품절"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준이며, 재고는 판매처 사정에 따라 달라집니다.",
+      "image": "./assets/items/verish-brief-charcoal.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-slip",
+      "badge": "슬립",
+      "title": "베리시 X 헬로키티 슬립 그레이",
+      "subtitle": "촉감 좋은 민소매 슬립, 그레이 64,000원",
+      "price": "64,000원",
+      "icon": "🌙",
+      "link": "https://kream.co.kr/products/1195550",
+      "coupang_keyword": "베리시 헬로키티 슬립",
+      "tags": [
+        "슬립",
+        "파자마",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "슬립 그레이",
+          "released": "11.27",
+          "price": "64,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 슬립 그레이",
+          "url": "https://kream.co.kr/products/1195550"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "리뷰에서 \"면 소재라 편하고 두께감이 얇다\"는 평이 많습니다. 한여름보다는 실내용으로 무난합니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "64,000원"
+        ],
+        [
+          "컬러",
+          "그레이"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "판매처",
+          "KREAM · 베리시 자사몰 · 성수 팝업"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-slip-grey.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-loungewear-set",
+      "badge": "라운지웨어",
+      "title": "베리시 X 헬로키티 포인텔 릴렉스드 라운지웨어 세트 차콜",
+      "subtitle": "키티 전판 패턴 팬츠 + 프린트 상의, 118,000원",
+      "price": "118,000원",
+      "icon": "🛋️",
+      "link": "https://kream.co.kr/products/1195556",
+      "coupang_keyword": "베리시 헬로키티 라운지웨어 세트",
+      "tags": [
+        "라운지웨어",
+        "세트",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "포인텔 릴렉스드 라운지웨어 세트 차콜",
+          "released": "11.27",
+          "price": "118,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 라운지웨어 세트",
+          "url": "https://kream.co.kr/products/1195556"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 품절 시 재입고 알림 설정",
+          "성수 팝업에서 실물 사이즈 확인",
+          "자사몰 재고는 12.01 이후 판매분 기준"
+        ],
+        "tip": "팬츠 패턴이 도톰해 보여도 포인텔 원단이라 얇습니다. 관심 283으로 이번 라인에서 가장 반응이 큰 상품입니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "118,000원"
+        ],
+        [
+          "컬러",
+          "차콜"
+        ],
+        [
+          "구성",
+          "상의 + 팬츠 + 스크런치"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 일시품절"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다. 구성·재고는 판매처에 따라 다를 수 있습니다.",
+      "image": "./assets/items/verish-loungewear-set-charcoal.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-cardigan-set",
+      "badge": "파자마 세트",
+      "title": "베리시 X 헬로키티 포인텔 파자마 가디건 세트 아이보리",
+      "subtitle": "가디건 + 팬츠 + 스크런치 3종, 118,000원",
+      "price": "118,000원",
+      "icon": "🧦",
+      "link": "https://kream.co.kr/products/1195552",
+      "coupang_keyword": "베리시 헬로키티 가디건 세트",
+      "tags": [
+        "파자마",
+        "가디건",
+        "세트"
+      ],
+      "price_table": [
+        {
+          "name": "포인텔 파자마 가디건 세트 아이보리",
+          "released": "11.27",
+          "price": "118,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 가디건 세트 아이보리",
+          "url": "https://kream.co.kr/products/1195552"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "가디건을 여미면 원피스처럼, 열면 상하 분리로 입을 수 있습니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "118,000원"
+        ],
+        [
+          "컬러",
+          "아이보리"
+        ],
+        [
+          "구성",
+          "가디건 + 팬츠 + 스크런치"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-cardigan-set-ivory.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-pajama-set",
+      "badge": "코튼 파자마",
+      "title": "베리시 X 헬로키티 코튼 파자마 세트",
+      "subtitle": "핑크 파이핑 + 키티 자수, 차콜·핑크 각 128,000원",
+      "price": "각 128,000원",
+      "icon": "🛏️",
+      "link": "https://kream.co.kr/products/1195551",
+      "coupang_keyword": "베리시 헬로키티 코튼 파자마",
+      "tags": [
+        "파자마",
+        "코튼",
+        "세트"
+      ],
+      "price_table": [
+        {
+          "name": "코튼 파자마 세트 차콜",
+          "released": "11.27",
+          "price": "128,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "코튼 파자마 세트 핑크",
+          "released": "11.27",
+          "price": "128,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 코튼 파자마 차콜",
+          "url": "https://kream.co.kr/products/1195551"
+        },
+        {
+          "label": "KREAM · 코튼 파자마 핑크",
+          "url": "https://kream.co.kr/products/1195554"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 품절 시 재입고 알림",
+          "성수 팝업에서 실물 확인",
+          "자사몰 판매분 재고 확인"
+        ],
+        "tip": "이번 라인에서 가장 비싼 축(128,000원)입니다. 리뷰에 \"S도 크다\"는 평이 있어 사이즈표를 먼저 확인하세요."
+      },
+      "specs": [
+        [
+          "가격",
+          "각 128,000원"
+        ],
+        [
+          "컬러",
+          "차콜 · 핑크"
+        ],
+        [
+          "구성",
+          "상의 + 팬츠 (가슴 포켓 키티 자수)"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 일시품절"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-pajama-set-charcoal.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-bratop-set",
+      "badge": "브라탑 세트",
+      "title": "베리시 X 헬로키티 포인텔 버튼 파자마 브라탑 세트",
+      "subtitle": "버튼 브라탑 + 쇼츠, 아이보리·차콜 각 88,000원",
+      "price": "각 88,000원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195545",
+      "coupang_keyword": "베리시 헬로키티 브라탑 세트",
+      "tags": [
+        "브라탑",
+        "파자마",
+        "세트"
+      ],
+      "price_table": [
+        {
+          "name": "버튼 파자마 브라탑 세트 아이보리",
+          "released": "11.27",
+          "price": "88,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "버튼 파자마 브라탑 세트 차콜",
+          "released": "11.27",
+          "price": "88,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 브라탑 세트 아이보리",
+          "url": "https://kream.co.kr/products/1195545"
+        },
+        {
+          "label": "KREAM · 브라탑 세트 차콜",
+          "url": "https://kream.co.kr/products/1195547"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "아이보리는 판매 중, 차콜은 12.12 기준 일시품절입니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "각 88,000원"
+        ],
+        [
+          "컬러",
+          "아이보리(판매 중) · 차콜(일시품절)"
+        ],
+        [
+          "구성",
+          "버튼 브라탑 + 쇼츠"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-bratop-set-ivory.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-bratop",
+      "badge": "48,000원",
+      "title": "베리시 X 헬로키티 포인텔 버튼 브라탑",
+      "subtitle": "키티 자수 포인텔 브라탑, 차콜·아이보리 각 48,000원",
+      "price": "각 48,000원",
+      "icon": "🎀",
+      "link": "https://kream.co.kr/products/1195543",
+      "coupang_keyword": "베리시 헬로키티 브라탑",
+      "tags": [
+        "브라탑",
+        "홈웨어",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "포인텔 버튼 브라탑 차콜",
+          "released": "11.27",
+          "price": "48,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "포인텔 버튼 브라탑 아이보리",
+          "released": "11.27",
+          "price": "48,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 브라탑 차콜",
+          "url": "https://kream.co.kr/products/1195543"
+        },
+        {
+          "label": "KREAM · 브라탑 아이보리",
+          "url": "https://kream.co.kr/products/1195542"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "브라탑 단품이라 이미 있는 파자마와 맞춰 입기 좋습니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "각 48,000원"
+        ],
+        [
+          "컬러",
+          "차콜 · 아이보리"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-bratop-charcoal.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-shorts-set",
+      "badge": "48,000원",
+      "title": "베리시 X 헬로키티 코튼 파자마 쇼츠 세트",
+      "subtitle": "키티 패턴 반바지 파자마, 핑크·차콜 각 48,000원",
+      "price": "각 48,000원",
+      "icon": "🩳",
+      "link": "https://kream.co.kr/products/1195548",
+      "coupang_keyword": "베리시 헬로키티 파자마 쇼츠",
+      "tags": [
+        "파자마",
+        "쇼츠",
+        "세트"
+      ],
+      "price_table": [
+        {
+          "name": "코튼 파자마 쇼츠 세트 핑크",
+          "released": "11.27",
+          "price": "48,000원",
+          "channel": "KREAM"
+        },
+        {
+          "name": "코튼 파자마 쇼츠 세트 차콜",
+          "released": "11.27",
+          "price": "48,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 쇼츠 세트 핑크",
+          "url": "https://kream.co.kr/products/1195548"
+        },
+        {
+          "label": "KREAM · 쇼츠 세트 차콜",
+          "url": "https://kream.co.kr/products/1195549"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 앱·웹에서 상품명 검색 후 사이즈 선택 (4만 원 이상 배송비 무료)",
+          "실물 확인은 성수 베리시 플래그십(12.01~12.31, 11:00~22:00)",
+          "품절 표시 상품은 재입고 알림을 걸어 두고 팝업 재고를 함께 확인"
+        ],
+        "tip": "긴 팔 파자마(128,000원)보다 가볍게 입기 좋은 여름형 구성입니다."
+      },
+      "specs": [
+        [
+          "가격",
+          "각 48,000원"
+        ],
+        [
+          "컬러",
+          "핑크 · 차콜"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 판매 중"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-shorts-set-pink.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-towel-robe",
+      "badge": "타월 로브",
+      "title": "베리시 X 헬로키티 타월 로브 아이보리",
+      "subtitle": "샤워 후 걸치는 타월 원단 로브, 88,000원",
+      "price": "88,000원",
+      "icon": "🧖",
+      "link": "https://kream.co.kr/products/1195553",
+      "coupang_keyword": "베리시 헬로키티 타월 로브",
+      "tags": [
+        "로브",
+        "타월",
+        "홈웨어"
+      ],
+      "price_table": [
+        {
+          "name": "타월 로브 아이보리",
+          "released": "11.27",
+          "price": "88,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 타월 로브",
+          "url": "https://kream.co.kr/products/1195553"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM 품절 시 재입고 알림",
+          "성수 팝업에서 실물 확인",
+          "자사몰 판매분 확인"
+        ],
+        "tip": "팝업에서 옷 입어 볼 때 가장 눈에 띄는 아이템입니다. 여름에는 두껍게 느껴질 수 있어요."
+      },
+      "specs": [
+        [
+          "가격",
+          "88,000원"
+        ],
+        [
+          "컬러",
+          "아이보리"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 일시품절"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-towel-robe-ivory.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 상품 (공식)",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매",
+      "channel_type": "both",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-pouch",
+      "badge": "일시품절",
+      "title": "베리시 X 헬로키티 언더웨어 파우치 아이보리",
+      "subtitle": "키티 얼굴 + 리본 손잡이 여행 파우치, 45,000원",
+      "price": "45,000원",
+      "icon": "👝",
+      "link": "https://kream.co.kr/products/1195500",
+      "coupang_keyword": "베리시 헬로키티 파우치",
+      "tags": [
+        "파우치",
+        "여행",
+        "콜라보"
+      ],
+      "price_table": [
+        {
+          "name": "언더웨어 파우치 아이보리 FREE",
+          "released": "11.27",
+          "price": "45,000원",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM · 언더웨어 파우치",
+          "url": "https://kream.co.kr/products/1195500"
+        },
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM은 일시품절, 재입고 알림 설정",
+          "성수 팝업 매장에서 직접 확인",
+          "자사몰 판매분 확인"
+        ],
+        "tip": "관심 416으로 이번 콜라보에서 반응이 가장 큰 상품입니다. 리뷰에 \"생각보다 크고 수납력 좋다\"는 평이 많아요."
+      },
+      "specs": [
+        [
+          "가격",
+          "45,000원"
+        ],
+        [
+          "컬러",
+          "아이보리 (FREE)"
+        ],
+        [
+          "크기",
+          "여행용 속옷 수납 사이즈"
+        ],
+        [
+          "출시",
+          "2026.11.27 KREAM 선발매"
+        ],
+        [
+          "재고",
+          "12.12 KREAM 일시품절"
+        ]
+      ],
+      "note": "KREAM 상품 페이지(2026-12-12 확인) 기준입니다.",
+      "image": "./assets/items/verish-pouch-ivory.png?v=2026121216"
+    },
+    {
+      "date": "2026-11-27",
+      "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+      "category": "패션·언더웨어",
+      "imageCredit": "베리시 / KREAM 상품컷",
+      "store": "KREAM / 베리시",
+      "link_label": "KREAM 베리시 브랜드샵",
+      "affiliate_links": {},
+      "sale_method": "온·오프라인",
+      "sale_note": "KREAM 선발매 이벤트(11.27~12.04) 기준, 조기 종료 가능",
+      "channel_type": "both",
+      "dday": {
+        "type": "always"
+      },
+      "content_type": "sale",
+      "id": "verish-hk-gift",
+      "badge": "사은품",
+      "title": "베리시 X 헬로키티 6만 원 이상 구매 사은품",
+      "subtitle": "로브 인형 또는 이어폰 세트 랜덤, 6만 원 이상 결제 시",
+      "price": "6만 원 이상",
+      "icon": "🎁",
+      "link": "https://kream.co.kr/brand-stores/verish",
+      "coupang_keyword": "베리시 헬로키티 사은품",
+      "tags": [
+        "사은품",
+        "증정",
+        "한정"
+      ],
+      "price_table": [
+        {
+          "name": "사은품 1 · 헬로키티 로브 인형",
+          "released": "11.27~12.04",
+          "price": "랜덤 증정",
+          "channel": "KREAM"
+        },
+        {
+          "name": "사은품 2 · 헬로키티 이어폰 세트",
+          "released": "11.27~12.04",
+          "price": "랜덤 증정",
+          "channel": "KREAM"
+        }
+      ],
+      "channels": [
+        {
+          "label": "KREAM 베리시 브랜드샵",
+          "url": "https://kream.co.kr/brand-stores/verish"
+        },
+        {
+          "label": "성수 팝업 상세 (팝플리)",
+          "url": "https://popply.co.kr/popup/6912"
+        }
+      ],
+      "stock_guide": {
+        "app": "KREAM",
+        "steps": [
+          "KREAM에서 콜라보 상품 6만 원 이상 결제",
+          "사은품 두 종 중 선택 불가, 랜덤 증정",
+          "팝업은 6만 원 이상 구매 시 프리미엄 패키징 + 럭키 운세 카드"
+        ],
+        "tip": "사은품은 디자인을 고를 수 없고 재고 소진 시 조기 종료됩니다. 팝업 혜택은 패키징·카드 추첨으로 내용이 다릅니다."
+      },
+      "specs": [
+        [
+          "조건",
+          "콜라보 상품 6만 원 이상 구매"
+        ],
+        [
+          "구성",
+          "로브 인형 / 이어폰 세트 중 1종 랜덤"
+        ],
+        [
+          "기간",
+          "KREAM 선발매 11.27~12.04"
+        ],
+        [
+          "팝업 혜택",
+          "6만 원 이상 프리미엄 패키징 + 럭키 운세 카드"
+        ]
+      ],
+      "note": "KREAM 이벤트 안내와 팝플리 팝업 상세(2026-12-12 확인) 기준입니다. 사은품은 수량 소진 시 종료됩니다.",
+      "image": ""
     },
     {
       "id": "popup-sanrio-question-shop",
