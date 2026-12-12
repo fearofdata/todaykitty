@@ -150,6 +150,12 @@
   .dir-row .v a{color:#555555;transition:color .14s;white-space:nowrap}
   .dir-row .v a:hover{color:var(--rose)}
   .dir-row .v .sep{color:#D8D7DE;margin:0 5px;font-size:11px}
+  /* 넓은 화면: 카테고리명을 고정 폭으로 두고 몰 목록을 왼쪽 정렬 (표처럼 읽히게) */
+  @media (min-width:721px){
+    .dir-row{gap:24px}
+    .dir-row .k{width:176px}
+    .dir-row .v{margin-left:0;text-align:left}
+  }
 
   .ask-line{margin:40px 0 0;padding:22px 24px;border:1px solid #EAEAEA;border-radius:var(--radius);background:#fff;
     display:flex;align-items:center;gap:18px;flex-wrap:wrap}
