@@ -10,10 +10,11 @@
 </style>
 </head>
 <body>
-<div class="frame"><iframe id="pv" src="/?guide=verish&v=mob4"></iframe></div>
+<div class="frame"><iframe id="pv" src="?"></iframe></div>
 <script>
   var q = location.search.replace(/^\?/, "");
-  if (q) document.getElementById("pv").src = "https://todaykitty.kr/?" + q;
+  var bust = "cb=" + Date.now();
+  document.getElementById("pv").src = "https://todaykitty.kr/" + (q ? "?" + q + "&" + bust : "?" + bust);
 </script>
 </body>
 </html>
