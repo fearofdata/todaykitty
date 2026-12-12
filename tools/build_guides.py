@@ -166,6 +166,17 @@ header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);ba
 nav.top{margin-left:auto;display:flex;align-items:center;gap:15px;font-size:12.5px;color:var(--sub);flex-wrap:wrap}
 nav.top a:hover{color:var(--ink)}
 nav.top a.pv{color:var(--rose);font-weight:700}
+/* 큐레이션 진입 버튼 — 메인 헤더와 같은 진한 로즈 솔리드 (2026-12-12) */
+nav.top a.cur{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--rose);border:1px solid var(--rose);color:#fff;font-weight:800;font-size:12px;letter-spacing:-.02em}
+nav.top a.cur:hover{background:#C90043;border-color:#C90043;color:#fff}
+/* 좁은 화면: 로고 아래 한 줄로 메뉴를 정리해 큐레이션 버튼이 줄바꿈으로 깨지지 않게 (2026-12-12) */
+@media (max-width:640px){
+.bar{flex-wrap:wrap;row-gap:6px;padding:9px 18px}
+nav.top{flex-basis:100%;justify-content:flex-end;flex-wrap:nowrap;gap:12px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+nav.top::-webkit-scrollbar{display:none}
+nav.top a{white-space:nowrap}
+nav.top a.cur{padding:5px 11px;font-size:11.5px}
+}
 main{max-width:820px;margin:0 auto;padding:0 20px 70px}
 .crumb{font-size:11.5px;color:var(--muted);padding:16px 0 0}
 .crumb a:hover{color:var(--ink)}
@@ -325,7 +336,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <a class="logo" href="../index.html" aria-label="오늘의키티 홈">{logo("../")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="../index.html">신상 목록</a>
-      <a href="../index.html#guide">큐레이션 7편</a>
+      <a class="cur" href="../index.html#guide">큐레이션 7편</a>
       <a class="pv" href="../privacy.html">개인정보처리방침</a>
     </nav>
   </div>
@@ -833,7 +844,7 @@ def privacy_page():
     <a class="logo" href="./index.html" aria-label="오늘의키티 홈">{logo("./")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
-      <a href="./index.html#guide">큐레이션 7편</a>
+      <a class="cur" href="./index.html#guide">큐레이션 7편</a>
       <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
     </nav>
   </div>
