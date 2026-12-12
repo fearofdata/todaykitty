@@ -1852,9 +1852,10 @@
         var sv = TRACK.vendorForStore(it.store);
         if (sv) v = sv;
       }
+      var lbl = esc(c.label).replace(/(\S+)$/, '<span style="white-space:nowrap">$1\u00A0↗</span>');
       return '<a class="btn sm" href="' + esc(c.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="' +
         esc(v.key) + '" data-vendor-label="' + esc(v.label) + '" data-item="' + esc(it.id) + '" data-kind="channel">' +
-        esc(c.label) + " ↗</a>";
+        lbl + "</a>";
     }).join("") : '<span style="color:#9B99A5;font-size:12px">직통 링크 없음</span>';
 
     var sg = it.stock_guide;
