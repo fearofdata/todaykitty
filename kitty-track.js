@@ -32,17 +32,25 @@
     { re: /(^|\.)oliveyoung\.co\.kr$/i,                key: "oliveyoung",  label: "올리브영" },
     { re: /(^|\.)musinsa\.com$/i,                      key: "musinsa",     label: "무신사" },
     { re: /(^|\.)kream\.co\.kr$/i,                     key: "kream",       label: "크림(KREAM)" },
+    { re: /(^|\.)29cm\.co\.kr$/i,                      key: "29cm",        label: "29CM" },
+    { re: /(^|\.)a-bly\.com$/i,                        key: "ably",        label: "에이블리" },
+    { re: /(^|\.)gift\.kakao\.com$/i,                  key: "kakaogift",   label: "카카오 선물하기" },
+    { re: /(^|\.)sanriokorea\.co\.kr$/i,               key: "sanrio",      label: "산리오 코리아" },
+    { re: /(^|\.)10x10\.co\.kr$/i,                     key: "tenbyten",    label: "텐바이텐" },
     { re: /(^|\.)7-eleven\.co\.kr$/i,                  key: "seveneleven", label: "세븐일레븐" },
     { re: /(^|\.)starbucks\.co\.kr$/i,                 key: "starbucks",   label: "스타벅스" },
     { re: /(^|\.)daisomall\.co\.kr$/i,                 key: "daiso",       label: "다이소" },
     { re: /(^|\.)bgfretail\.com$/i,                    key: "cu",          label: "CU" },
+    { re: /(^|\.)gs25\.com$/i,                         key: "cvs",         label: "편의점 앱" },
     { re: /(^|\.)instagram\.com$|(^|\.)ig\.me$/i,      key: "instagram",   label: "인스타그램" }
   ];
 
   var STORE_KEYS = {
     "세븐일레븐": "seveneleven", "스타벅스": "starbucks", "올리브영": "oliveyoung",
     "다이소": "daiso", "CU": "cu", "쿠팡": "coupang", "네이버": "naver",
-    "네이버 쇼핑": "naver", "무신사": "musinsa", "크림": "kream", "크림(KREAM)": "kream"
+    "네이버 쇼핑": "naver", "무신사": "musinsa", "크림": "kream", "크림(KREAM)": "kream",
+    "29CM": "29cm", "에이블리": "ably", "카카오 선물하기": "kakaogift",
+    "산리오 코리아": "sanrio", "텐바이텐": "tenbyten", "편의점 앱": "cvs", "GS25": "cvs"
   };
 
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
@@ -156,6 +164,11 @@
       { key: "oliveyoung", label: "올리브영", w: 2 },
       { key: "musinsa", label: "무신사", w: 2 },
       { key: "kream", label: "크림(KREAM)", w: 1 },
+      { key: "29cm", label: "29CM", w: 2 },
+      { key: "ably", label: "에이블리", w: 2 },
+      { key: "kakaogift", label: "카카오 선물하기", w: 2 },
+      { key: "sanrio", label: "산리오 코리아", w: 1 },
+      { key: "tenbyten", label: "텐바이텐", w: 1 },
       { key: "seveneleven", label: "세븐일레븐", w: 2 },
       { key: "starbucks", label: "스타벅스", w: 2 },
       { key: "daiso", label: "다이소", w: 1 },
@@ -177,7 +190,7 @@
       made.push({
         id: String(it.id), item: String(it.title || it.id), store: String(it.store || ""),
         vendor: vv.key, vendorLabel: vv.label,
-        kind: (vv.key === "coupang" || vv.key === "naver" || vv.key === "oliveyoung" || vv.key === "musinsa" || vv.key === "kream") ? "affiliate" : "channel",
+        kind: (vv.key === "coupang" || vv.key === "naver" || vv.key === "oliveyoung" || vv.key === "musinsa" || vv.key === "kream" || vv.key === "29cm" || vv.key === "ably" || vv.key === "kakaogift") ? "affiliate" : "channel",
         page: "index.html", stage: "", url: "", ts: ts, day: ymd(d)
       });
     }
