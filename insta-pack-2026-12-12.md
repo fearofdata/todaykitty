@@ -5,17 +5,24 @@
 - 테마: 밀크 화이트 라이트(`--theme milk`, 기본) · 포인트 `#E6004C`
 - 구성: 표지(1, 상품 사진 번들) + 상품 N장 + 마무리(랩업·todaykitty.kr·CTA) = **N+2장**
 
-| 편 | id | 상품 | 장수 | 카드 폴더 |
-|---|---|---|---|---|
-| 주말 정리 | `pack-1212-weekend-new` | 4 | 6장 | `assets/cards/2026-12-12/pack-1212-weekend-new/` |
-| 주말 팝업 | `pack-1212-weekend-popup` | 2 | 4장 | `assets/cards/2026-12-12/pack-1212-weekend-popup/` |
-| 팬덤 화제 | `pack-1212-starbucks-rush` | 1 | 3장 | `assets/cards/2026-12-12/pack-1212-starbucks-rush/` |
-| 예비 · 글로벌 | `pack-1212-japan-new` | 2 | 4장 | `assets/cards/2026-12-12/pack-1212-japan-new/` |
+| 편 | id | 상품 | 장수 | 추천 발행 | 카드 폴더 |
+|---|---|---|---|---|---|
+| 주말 정리 | `pack-1212-weekend-new` | 4 | 6장 | #4 | `assets/cards/2026-12-12/pack-1212-weekend-new/` |
+| 베리시 특집 ① 언더웨어 | `pack-1212-verish-underwear` | 5 | 7장 | #2 | `assets/cards/2026-12-12/pack-1212-verish-underwear/` |
+| 베리시 특집 ② 파자마·라운지 | `pack-1212-verish-loungewear` | 6 | 8장 | #3 | `assets/cards/2026-12-12/pack-1212-verish-loungewear/` |
+| 주말 팝업 (+ 베리시 상품 3종) | `pack-1212-weekend-popup` | 5 | 7장 | #6 | `assets/cards/2026-12-12/pack-1212-weekend-popup/` |
+| 팬덤 화제 | `pack-1212-starbucks-rush` | 1 | 3장 | #5 | `assets/cards/2026-12-12/pack-1212-starbucks-rush/` |
+| 예비 · 글로벌 | `pack-1212-japan-new` | 2 | 4장 | #1 | `assets/cards/2026-12-12/pack-1212-japan-new/` |
+
+발행 순서(#1→#6)는 `projects/kitty-publish-board/index.html`(피클 미니앱 발행 대기실)에 그대로 들어 있습니다.
+피드에는 마지막에 올린 편이 맨 앞에 오므로, #1부터 차례로 올리면 최상단이 6·5·4로 완성됩니다.
 
 렌더 명령(폴더는 편 id로 자동 분리):
 
 ```bash
 python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-weekend-new --date 2026-12-12
+python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-verish-underwear --date 2026-12-12
+python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-verish-loungewear --date 2026-12-12
 python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-weekend-popup --date 2026-12-12
 python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-starbucks-rush --date 2026-12-12
 python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-1212-japan-new --date 2026-12-12
@@ -213,3 +220,34 @@ python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-12
 ```
 
 ---
+
+---
+
+## 베리시 특집 ① 언더웨어 · `pack-1212-verish-underwear` (7장)
+
+표지 카피: **키티 입는 / 속옷 5종** · 브라렛 42,900원부터 · KREAM·성수 팝업
+
+| 장 | 상품 | 가격 | 사진 |
+|---|---|---|---|
+| 2 | 트라이앵글 브라렛 (핑크) | 42,900원 | `assets/items/verish-bralette-pink.png` |
+| 3 | 로고 푸시업 브라 차콜 | 42,900원 | `assets/items/verish-pushup-bra-charcoal.png` |
+| 4 | 참 브라렛 SET 차콜 | 108,000원 | `assets/items/verish-charm-bralette-set.png` |
+| 5 | 보이쇼츠 (핑크) | 각 19,900원 | `assets/items/verish-boyshort-pink.png` |
+| 6 | 로고 브리프팬티 차콜 (12.12 품절) | 19,900원 | `assets/items/verish-brief-charcoal.png` |
+
+## 베리시 특집 ② 파자마·라운지웨어 · `pack-1212-verish-loungewear` (8장)
+
+표지 카피: **키티 파자마 / 6종 정리** · 슬립 64,000원부터 · 로브·가디건까지
+
+| 장 | 상품 | 가격 | 사진 |
+|---|---|---|---|
+| 2 | 슬립 그레이 | 64,000원 | `assets/items/verish-slip-grey.png` |
+| 3 | 포인텔 릴렉스드 라운지웨어 세트 차콜 (품절) | 118,000원 | `assets/items/verish-loungewear-set-charcoal.png` |
+| 4 | 코튼 파자마 세트 (차콜) (품절) | 각 128,000원 | `assets/items/verish-pajama-set-charcoal.png` |
+| 5 | 포인텔 파자마 가디건 세트 아이보리 | 118,000원 | `assets/items/verish-cardigan-set-ivory.png` |
+| 6 | 포인텔 버튼 파자마 브라탑 세트 아이보리 | 각 88,000원 | `assets/items/verish-bratop-set-ivory.png` |
+| 7 | 타월 로브 아이보리 (품절) | 88,000원 | `assets/items/verish-towel-robe-ivory.png` |
+
+## 주말 팝업 보강 · `pack-1212-weekend-popup` (7장)
+
+팝업 2곳(성수 베리시 · 용산 물음표 상점) + 베리시 대표 상품 3종(브라렛 42,900 / 슬립 64,000 / 파우치 45,000)으로 4장 → 7장으로 늘렸습니다.
