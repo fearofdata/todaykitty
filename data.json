@@ -6034,6 +6034,245 @@
       ],
       "note": "산리오 재팬 발매 안내(2026-12-09 게시, 12-12 확인) 기준. 가격은 공지에 없어 비워 두었습니다.",
       "content_type": "global"
+    },
+    {
+      "id": "casetify-hello-kitty-y2k",
+      "date": "2026-12-08",
+      "date_label": "12.08 발매",
+      "badge": "해외 발매",
+      "category": "글로벌",
+      "title": "CASETiFY X 헬로키티 Y2K 컬렉션",
+      "subtitle": "라인스톤 케이스 · 3D 리본 맥세이프 그립, 세계 동시 발매",
+      "image": "./assets/items/casetify-hello-kitty-y2k.jpg",
+      "imageCredit": "CASETiFY 제공",
+      "store": "CASETiFY",
+      "price": "6,380~16,060엔",
+      "icon": "📱",
+      "link": "https://www.casetify.com/ja_JP/co-lab/hello-kitty-d4",
+      "link_label": "컬렉션 페이지 (CASETiFY)",
+      "coupang_keyword": "케이스티파이 헬로키티 케이스",
+      "tags": [
+        "일본",
+        "글로벌",
+        "케이스"
+      ],
+      "sale_method": "온·오프라인",
+      "sale_note": "12.08 11:00(JST) 온라인 동시 오픈, 일본 10개 매장·국내 15개 매장",
+      "channel_type": "both",
+      "dday": {
+        "type": "ongoing",
+        "from": "2026-12-08"
+      },
+      "price_table": [
+        {
+          "name": "헬로키티 폰 케이스",
+          "released": "12.08",
+          "price": "6,380~15,180엔",
+          "channel": "CASETiFY"
+        },
+        {
+          "name": "테크 액세서리",
+          "released": "12.08",
+          "price": "3,960~16,060엔",
+          "channel": "CASETiFY"
+        }
+      ],
+      "channels": [
+        {
+          "label": "CASETiFY 헬로키티 D4",
+          "url": "https://www.casetify.com/ja_JP/co-lab/hello-kitty-d4"
+        },
+        {
+          "label": "출시 보도 (뉴스와이어)",
+          "url": "https://www.newswire.co.kr/newsRead.php?no=1048856"
+        }
+      ],
+      "stock_guide": {
+        "app": "CASETiFY Co-Lab",
+        "steps": [
+          "CASETiFY 공식 사이트·Co-Lab 앱에서 기종 선택",
+          "국내는 케이스티파이 도산 포함 15개 오프라인 매장",
+          "웨이팅리스트는 12.04 17:00(KST)에 오픈, 발매 알림용"
+        ],
+        "tip": "케이스와 테크 액세서리 가격대가 다릅니다. 기종별 지원 여부를 먼저 확인하세요."
+      },
+      "specs": [
+        [
+          "발매",
+          "2026.12.08 (세계 동시, JST 11:00)"
+        ],
+        [
+          "가격",
+          "케이스 6,380~15,180엔 / 액세서리 3,960~16,060엔 (세금 포함)"
+        ],
+        [
+          "대표작",
+          "리플 케이스 · 라인스톤 케이스 · 3D 리본 맥세이프 그립 스탠드"
+        ],
+        [
+          "판매처",
+          "CASETiFY 온라인·Co-Lab 앱·일본 10개 매장·국내 15개 매장"
+        ]
+      ],
+      "note": "CASETiFY 공식 컬렉션 페이지·뉴스와이어 보도자료(12.07) 기준. 가격은 세금 포함 엔화입니다."
+    },
+    {
+      "id": "urban-sophistication-hello-kitty",
+      "date": "2026-12-11",
+      "date_label": "12.11 발매",
+      "badge": "해외 발매",
+      "category": "글로벌",
+      "title": "Urban Sophistication X 헬로키티 케이스 4종",
+      "subtitle": "파퍼·소프·도 케이스, 라포레 하라주쿠 2F 발매",
+      "image": "./assets/items/urban-sophistication-hello-kitty.jpg",
+      "imageCredit": "산리오 제공",
+      "store": "Urban Sophistication Tokyo",
+      "price": "20,200~28,100엔",
+      "icon": "🎀",
+      "link": "https://www.sanrio.co.jp/news/goods/kt-urban-sophistication-20261211/",
+      "link_label": "발매 안내 (산리오 재팬)",
+      "coupang_keyword": "어반소피스티케이션 헬로키티 케이스",
+      "tags": [
+        "일본",
+        "글로벌",
+        "케이스"
+      ],
+      "sale_method": "온·오프라인",
+      "sale_note": "라포레 하라주쿠 2F·공식 온라인스토어·UNiCASE 공식몰",
+      "channel_type": "both",
+      "dday": {
+        "type": "ongoing",
+        "from": "2026-12-11"
+      },
+      "price_table": [
+        {
+          "name": "The Soap Case 리본스톤 (밀키핑크)",
+          "released": "12.11",
+          "price": "28,100엔",
+          "channel": "공식몰"
+        },
+        {
+          "name": "The Puffer Case 도트 (블랙·아이스핑크)",
+          "released": "12.11",
+          "price": "각 20,200엔",
+          "channel": "공식몰"
+        },
+        {
+          "name": "The Dough Case (화이트)",
+          "released": "12.11",
+          "price": "22,900엔",
+          "channel": "공식몰"
+        }
+      ],
+      "channels": [
+        {
+          "label": "산리오 발매 안내",
+          "url": "https://www.sanrio.co.jp/news/goods/kt-urban-sophistication-20261211/"
+        },
+        {
+          "label": "Urban Sophistication 공식 온라인스토어",
+          "url": "https://www.urban-sophistication.com/"
+        }
+      ],
+      "stock_guide": {
+        "app": "Urban Sophistication",
+        "steps": [
+          "라포레 하라주쿠 2F Urban Sophistication Tokyo 매장",
+          "공식 온라인스토어·UNiCASE 공식몰에서도 판매",
+          "기종별 지원 여부 확인 (Soap은 iPhone Duo까지)"
+        ],
+        "tip": "케이스 4종 모두 아이폰 16~18 Pro Max 대응입니다. 표시 가격은 세금 포함."
+      },
+      "specs": [
+        [
+          "발매",
+          "2026.12.11 판매 중"
+        ],
+        [
+          "가격",
+          "소프 28,100엔 / 도 22,900엔 / 파퍼 각 20,200엔"
+        ],
+        [
+          "판매처",
+          "Urban Sophistication Tokyo(라포레 하라주쿠 2F)·공식몰·UNiCASE"
+        ]
+      ],
+      "note": "산리오 재팬 발매 안내(12.11) 기준. 표시 가격은 세금 포함 엔화입니다."
+    },
+    {
+      "id": "uniqlo-ut-hello-kitty",
+      "date": "2026-12-07",
+      "date_label": "12.07 발매",
+      "badge": "해외 발매",
+      "category": "글로벌",
+      "title": "유니클로 UT X 헬로키티 리본 컬렉션",
+      "subtitle": "박시핏 그래픽 티셔츠 4종, 각 1,990엔",
+      "image": "./assets/items/uniqlo-ut-hello-kitty.jpg",
+      "imageCredit": "산리오 제공",
+      "store": "유니클로",
+      "price": "각 1,990엔",
+      "icon": "👕",
+      "link": "https://www.sanrio.co.jp/news/goods/kt-uniqlo-ut-20261207/",
+      "link_label": "발매 안내 (산리오 재팬)",
+      "coupang_keyword": "유니클로 UT 헬로키티",
+      "tags": [
+        "일본",
+        "글로벌",
+        "티셔츠"
+      ],
+      "sale_method": "온·오프라인",
+      "sale_note": "일본 UT 풀라인업 매장·온라인스토어. 국내 출시 일정은 미확인",
+      "channel_type": "both",
+      "dday": {
+        "type": "ongoing",
+        "from": "2026-12-07"
+      },
+      "price_table": [
+        {
+          "name": "헬로키티 UT 박시핏 (4종)",
+          "released": "12.07",
+          "price": "각 1,990엔",
+          "channel": "유니클로"
+        }
+      ],
+      "channels": [
+        {
+          "label": "유니클로 UT 헬로키티 (일본)",
+          "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/hello-kitty"
+        },
+        {
+          "label": "산리오 발매 안내",
+          "url": "https://www.sanrio.co.jp/news/goods/kt-uniqlo-ut-20261207/"
+        }
+      ],
+      "stock_guide": {
+        "app": "유니클로 앱",
+        "steps": [
+          "일본 UT 풀라인업 매장과 온라인스토어에서 판매",
+          "사이즈 XS·S·M·L·XL·XXL·3XL, XS·XXL·3XL은 온라인만",
+          "국내 출시 여부는 유니클로 코리아 공지 확인"
+        ],
+        "tip": "일부 매장은 판매 시작일이 다를 수 있습니다. 4종 모두 리본을 테마로 한 성인용 디자인입니다."
+      },
+      "specs": [
+        [
+          "발매",
+          "2026.12.07"
+        ],
+        [
+          "가격",
+          "각 1,990엔 (세금 포함)"
+        ],
+        [
+          "사이즈",
+          "XS~3XL (XS·XXL·3XL 온라인 전용)"
+        ],
+        [
+          "판매처",
+          "일본 UT 풀라인업 매장·유니클로 온라인스토어"
+        ]
+      ],
+      "note": "산리오 재팬(12.07)·유니클로 UT 안내 기준. 국내 정식 출시 일정은 확인되지 않았습니다."
     }
   ]
 }

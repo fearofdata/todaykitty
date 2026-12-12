@@ -409,7 +409,8 @@ def build_slides(item):
         n = len(prods)
         slides = [{"layout": "bundle", "items": prods}]
         for i, prod in enumerate(prods):
-            slides.append({"layout": "product", "item": prod, "no": i + 1, "of": n})
+            layout = "checklist" if prod.get("bullets") else "product"
+            slides.append({"layout": layout, "item": prod, "no": i + 1, "of": n})
         slides.append({"layout": "closing", "items": prods, "of": n})
         return slides
     return [slide_for(item, i) for i in range(5)]
@@ -866,10 +867,25 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
         if photo is None:
             draw.rounded_rectangle(box, radius=radius, fill=(255, 255, 255, 246),
                                    outline=p["line"], width=2)
-            preview = ellipsize(draw, prod.get("chip") or prod.get("name") or "",
-                                (box[2] - box[0]) - 60, 28, 800)
-            draw.text(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2), preview,
-                      font=get_fonts().get(28, 800), fill=p["sub"], anchor="mm")
+            bullets = [b for b in (prod.get("bullets") or []) if b]
+            if bullets:
+                # 체크리스트 항목은 빈 카드 대신 체크 목록 미리보기를 그린다.
+                bx1, by1, bx2, by2 = box
+                ly = by1 + 44
+                for j, b in enumerate(bullets[:3]):
+                    label = ellipsize(draw, b, (bx2 - bx1) - 92, 21, 600)
+                    draw.rounded_rectangle([bx1 + 26, ly, bx1 + 40, ly + 14], radius=4,
+                                           outline=rgba(accent, 0.55), width=2)
+                    draw.text((bx1 + 52, ly + 7), label, font=get_fonts().get(21, 600),
+                              fill=p["sub"], anchor="lm")
+                    ly += 40
+                draw.text((bx1 + 26, min(ly + 6, by2 - 28)), "+ %d" % max(0, len(bullets) - 3)
+                          if len(bullets) > 3 else "", font=get_fonts().get(19, 700), fill=p["muted"], anchor="lm")
+            else:
+                preview = ellipsize(draw, prod.get("chip") or prod.get("name") or "",
+                                    (box[2] - box[0]) - 60, 28, 800)
+                draw.text(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2), preview,
+                          font=get_fonts().get(28, 800), fill=p["sub"], anchor="mm")
         else:
             draw_photo(img, photo, box, radius=radius, accent=accent, fit=prod.get("cover_fit") or "cover",
                        focus=prod.get("cover_focus", 0.5))
@@ -953,6 +969,54 @@ def draw_slide_product(img, draw, item, slide, p, accent, state):
             dy += 40
 
 
+def draw_slide_checklist(img, draw, item, slide, p, accent, state):
+    """중간 장: 사진 대신 체크리스트 — 방문 전에 확인할 것들을 번호 목록으로.
+
+    팩 항목에 `bullets` 배열이 있으면 이 레이아웃으로 그린다(사진 없이 글자만).
+    """
+    prod = slide.get("item") or {}
+    no = slide.get("no") or 1
+    of = slide.get("of") or 1
+    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
+              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
+    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
+    store = prod.get("store") or ""
+    if store:
+        pill(draw, ellipsize(draw, store, 460, 21, 700), W - PAD, 146, size=21, weight=700,
+             fill=(255, 255, 255, 236), stroke=p["line"], color=p["muted"], align="right", pad_y=10)
+
+    name = prod.get("name") or item.get("title") or ""
+    lines, size = fit_multiline(draw, name, 936, 2, 64, 40, 900)
+    y = draw_lines(draw, lines, PAD, 214, size * 1.16, p["ink"], size, 900, "left")
+
+    meta = prod.get("meta") or ""
+    if meta:
+        m_lines, m_size = fit_text(draw, meta, 936, 1, 26, 19, 500)
+        draw.text((PAD, y + 10), m_lines[0], font=get_fonts().get(m_size, 500), fill=p["muted"], anchor="la")
+        y += 10 + 32
+
+    bullets = [b for b in (prod.get("bullets") or []) if b][:5]
+    top = int(max(y + 34, 430))
+    avail = 1130 - top
+    row_h = int(min(avail / max(1, len(bullets)), 132))
+    for i, text in enumerate(bullets):
+        ry = top + i * row_h
+        badge = 44
+        draw.rounded_rectangle([PAD, ry + 2, PAD + badge, ry + 2 + badge], radius=14,
+                               fill=rgba(accent, 0.09), outline=rgba(accent, 0.42), width=2)
+        draw.text((PAD + badge / 2, ry + 2 + badge / 2 + 1), str(i + 1), font=get_fonts().get(21, 900),
+                  fill=accent, anchor="mm", stroke_width=Fonts.stroke_for(21, 900), stroke_fill=accent)
+        b_lines, b_size = fit_multiline(draw, text, 830, 2, 29, 22, 600)
+        draw_lines(draw, b_lines, PAD + 66, ry + 6, b_size * 1.34, p["ink"], b_size, 600, "left")
+        if i < len(bullets) - 1:
+            draw.line([(PAD + 66, ry + row_h - 14), (W - PAD, ry + row_h - 14)], fill=p["line"], width=1)
+
+    note = prod.get("note") or ""
+    if note:
+        draw.text((PAD, 1150), ellipsize(draw, note, 936, 21, 500), font=get_fonts().get(21, 500),
+                  fill=p["muted"], anchor="lm")
+
+
 def draw_slide_closing(img, draw, item, slide, p, accent, state):
     """마지막 장: 오늘 소개한 것 랩업 + todaykitty.kr 소개 + 댓글/DM CTA."""
     closing = item.get("closing") or {}
@@ -1014,6 +1078,7 @@ def draw_slide_closing(img, draw, item, slide, p, accent, state):
 LAYOUTS = {
     "bundle": draw_slide_bundle,
     "product": draw_slide_product,
+    "checklist": draw_slide_checklist,
     "closing": draw_slide_closing,
     "cover": draw_slide_cover,
     "table": draw_slide_table,
