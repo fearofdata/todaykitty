@@ -985,7 +985,7 @@
         "type": "until",
         "from": "2026-10-29",
         "to": "2026-12-31",
-        "label": "행사 종료"
+        "label": "종료"
       },
       "price_table": [
         {

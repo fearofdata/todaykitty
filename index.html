@@ -672,7 +672,7 @@
       : ribbonSVG("wm");
     return '<article class="card" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 상세 보기">' +
       '<div class="thumb' + (photo ? " hasph" : "") + '" style="--brand:' + esc(si.brand) + ';--brand-ink:' + esc(si.ink) + ';--tint:' + esc(si.brand) + '14">' + media +
-        '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i><span>' + esc(it.store || "") + '</span></div>' +
+        '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i>' + (String(si.mark) === String(it.store || "") ? "" : '<span>' + esc(it.store || "") + '</span>') + '</div>' +
         '<div class="cat">' + esc(it.category || "") + '</div>' +
       '</div>' +
       '<div class="body">' +
