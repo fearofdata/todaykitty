@@ -54,7 +54,7 @@ python3 tools/make_teaser_1212.py
 python3 render_cards.py --item-json insta-pack-2026-12-12-teaser.json --item-id pack-1212-weekend-new --date 2026-12-12 --handle-left
 ```
 
-릴스: `assets/reels/2026-12-12/pack-1212-weekend-new.mp4`(1080×1920·9초) + 같은 이름 `.jpg` 포스터.
+릴스: `assets/reels/2026-12-12/pack-1212-weekend-new.mp4`(1080×1920·13.5초 · 컷당 2.2~2.5초) + 같은 이름 `.jpg` 포스터.
 
 ---
 

@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""12/12 비상품 2편의 9:16 릴스(1080x1920, 9초, H.264+AAC) 생성기.
+"""12/12 비상품 2편의 9:16 릴스(1080x1920, 12.8초, H.264+AAC) 생성기.
 
 카드뉴스와 같은 밀크 화이트/핑크 톤을 세로 화면용으로 다시 그린 프레임 5장을
-만들고, 크로스페이드로 이어 9초 MP4 한 편으로 묶는다.
+만들고, 크로스페이드로 이어 12.8초 MP4 한 편으로 묶는다.
+
+컷 길이(2026-12-12 사용자 피드백 "화면 전환 너무 빨라"):
+    SEG 3.2초 간격 · FADE 0.8초 → **한 장면이 2.4초씩 화면에 머문다**(5장 · 총 12.8초).
+    1.5~1.8초대 편성은 폐지. SEG - FADE 는 2.2초 미만으로 내리지 않는다.
+
 발행 원본은 assets/reels/2026-12-12/<id>.mp4, 대기실 미리보기용 540x960 압축본은
 projects/kitty-publish-board/reels/<id>.mp4 로 따로 저장한다.
 
@@ -33,6 +38,12 @@ RW, RH = 1080, 1920
 PAD = 60
 ACCENT = rc.hex_rgb("#E6004C")
 PAL = rc.PAL["milk"]
+
+# 컷 길이 — 2026-12-12 확정: 한 장면이 2.4초 화면에 머문다(크로스페이드 0.8초 포함 3.2초 간격)
+SEG = 3.2      # 장면이 시작되는 간격(초)
+FADE = 0.8     # 크로스페이드 길이(초) → 실제 한 장면 표시 = SEG - FADE = 2.4초
+MIN_CUT_SEC = 2.2
+assert SEG - FADE >= MIN_CUT_SEC - 1e-9, "한 장면 표시 시간이 2.2초 미만"
 
 
 def gradient():
@@ -315,7 +326,10 @@ def frames_9090():
     ]
 
 
-def build(piece_id, frames, seg=2.4, fade=0.75):
+def build(piece_id, frames, seg=SEG, fade=FADE):
+    if seg - fade < MIN_CUT_SEC - 1e-9:
+        raise SystemExit("[x] 한 장면 표시 %.2f초 — 최소 %.1f초 이상이어야 합니다"
+                         % (seg - fade, MIN_CUT_SEC))
     WORK.mkdir(parents=True, exist_ok=True)
     REEL_DIR.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -339,11 +353,12 @@ def build(piece_id, frames, seg=2.4, fade=0.75):
     filt = ";".join(chain)
 
     out_mp4 = REEL_DIR / ("%s.mp4" % piece_id)
+    total = len(paths) * seg - (len(paths) - 1) * fade
     cmd = ["ffmpeg", "-y", "-v", "error"] + inputs + [
         "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
         "-filter_complex", filt,
         "-map", "[%s]" % last, "-map", "%d:a" % len(paths),
-        "-t", "%.2f" % (len(paths) * seg - (len(paths) - 1) * fade),
+        "-t", "%.2f" % total,
         "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out_mp4)]
     subprocess.run(cmd, check=True)
@@ -356,6 +371,7 @@ def build(piece_id, frames, seg=2.4, fade=0.75):
     # 포스터(첫 프레임)
     poster = BOARD_REEL / ("%s.jpg" % piece_id)
     frames[0].convert("RGB").save(poster, "JPEG", quality=88)
+    print("%s\n  원본 %s · %.1f초 (컷당 %.1f초 × %d컷)" % (piece_id, out_mp4, total, seg - fade, len(paths)))
     return out_mp4, small, poster
 
 

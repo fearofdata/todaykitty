@@ -2,15 +2,55 @@
   "item": "pack-1212-weekend-new",
   "title": "이번 주말 키티 신상 4건",
   "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new.mp4",
-  "duration": 9.0,
-  "frames": 270,
+  "duration": 13.5,
+  "frames": 405,
   "fps": 30,
   "size": [
     1080,
     1920
   ],
   "cuts": 6,
-  "cut_seconds": 1.5,
+  "cut_seconds": [
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.5
+  ],
+  "cut_seconds_min": 2.2,
+  "timeline": [
+    {
+      "kind": "hook",
+      "start": 0.0,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 2.2,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 4.4,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 6.6,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 8.8,
+      "seconds": 2.2
+    },
+    {
+      "kind": "cta",
+      "start": 11.0,
+      "seconds": 2.5
+    }
+  ],
   "keyword": "키티",
   "hook": {
     "main": "이번 주말 키티 신상\n4종 실물",
@@ -41,14 +81,14 @@
     "pix_fmt": "yuv420p",
     "fps": "30/1",
     "acodec": "aac",
-    "duration": 9.0,
-    "bytes": 3058707,
+    "duration": 13.5,
+    "bytes": 4760395,
     "stills": [
       "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-1-0.5s.jpg",
-      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-2-4.0s.jpg",
-      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-3-8.7s.jpg"
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-2-6.1s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check/frame-3-13.2s.jpg"
     ],
-    "motion_diff_0.4s": 5.41,
+    "motion_diff_0.4s": 4.86,
     "check_dir": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-weekend-new-check"
   }
 }

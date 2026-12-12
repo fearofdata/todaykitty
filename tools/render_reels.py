@@ -8,15 +8,16 @@
 '비팔로워 유입용'이다 — 탐색 탭·릴스 탭 추천을 타기 위한 주력 포맷(주 4~5회).
 
 2026-12-12 확정 구성
-- 1080×1920 · 30fps · H.264(yuv420p) · **7~15초 짧은 루프형**(정지 화면 1장 금지)
-- 컷은 **1.5초 단위** 하드컷: 후킹(1.5s) + 대표 상품 3~4컷(각 1.5s) + CTA(1.5s)
+- 1080×1920 · 30fps · H.264(yuv420p) · **11~13.5초 짧은 루프형**(정지 화면 1장 금지)
+- 컷은 **한 화면 2.2초 이상** 하드컷: 후킹(2.2s) + 대표 상품 3~4컷(각 2.5s) + CTA(2.5s)
+  (12/12 사용자 피드백 "릴스 화면 전환 너무 빨라 2초" → 1.5초 편성 폐지, 컷당 최소 2.2초 고정)
 - 컷마다 캔 번스(느린 줌·팬) + 자막 페이드/라이즈 + 상단 진행 바 → 매 프레임이 실제로 움직인다
 - 좌측 상단 `@todaykitty.kr` 로고 고정 · **우측 상단은 비움**(외부 워터마크 절대 금지)
 - **0.0초 프레임이 곧 인스타 프로필 3열 그리드 썸네일** — 첫 컷(훅)은 페이드인 없이 100% 불투명으로 시작
   (페이드인을 넣으면 그리드에 백지로 보인다 · 2026-12-12 확정)
 - 밀크 화이트(#FFFFFF/#FFF7FA) + 로즈(#E6004C) 브랜드 톤
-- 첫 1.5초 후킹 자막은 아이템 데이터(제목·개수·가격대·판매처·완판/2차 사실)에서만 만든다
-- 마지막 1.5초 CTA: `팔로우 + 댓글 [{키워드}] → 구매처 링크 DM` (기본 `키티`, `dm_keyword` 반영)
+- 첫 2.2초 후킹 자막은 아이템 데이터(제목·개수·가격대·판매처·완판/2차 사실)에서만 만든다
+- 마지막 2.5초 CTA: `팔로우 + 댓글 [{키워드}] → 구매처 링크 DM` (기본 `키티`, `dm_keyword` 반영)
 - 오디오: `--bgm` 있으면 BGM 믹싱, 없으면 **무음 방지용 초저볼륨 앰비언트(AAC)** 트랙을 깐다.
   (오디오 스트림이 없으면 인스타 업로드에서 음소거 영상으로 취급될 수 있다)
 
@@ -43,7 +44,8 @@
     --keyword TEXT     CTA 댓글 키워드 강제 지정(기본: dm_keyword → manychat_keyword → 키티)
     --accent HEX       강조색 (기본 #E6004C)
     --cuts N           대표 상품 컷 수 3~4 (기본 4, 티저 원칙)
-    --per-cut SEC      컷 길이 (기본 1.5초, 총 길이가 7~15초를 벗어나면 거부)
+    --per-cut SEC      컷 길이를 모든 컷에 똑같이 강제(기본: 표지 2.2 · 본문 2.5 · CTA 2.5초,
+                       컷이 많으면 본문을 2.2초까지 줄여 총 13.5초 이하로 맞춘다). 2.2초 미만은 거부
     --bgm PATH         BGM 오디오 파일(루프·페이드 자동 처리)
     --bgm-volume F     BGM 볼륨 (기본 0.5)
     --ambient F        무음 방지 앰비언트 진폭 (기본 0.0040 ≈ -48dBFS)
@@ -63,6 +65,7 @@
 from __future__ import annotations
 
 import argparse
+import bisect
 import json
 import math
 import os
@@ -87,7 +90,14 @@ TZ = ZoneInfo("Asia/Seoul")
 
 W, H = 1080, 1920          # 9:16
 FPS = 30
-PER_CUT = 1.5              # 컷 길이(초)
+# 컷 길이(초) — 2026-12-12 사용자 피드백("전환 너무 빨라")으로 1.5초 편성을 폐지했다.
+# 한 화면이 2.2초 미만이면 읽기 전에 넘어가므로 MIN_CUT_SEC 아래로는 내리지 않는다.
+PER_CUT = 2.5              # 하위 호환용 기본값(본문 컷)
+HOOK_SEC = 2.2             # 표지 컷(0초 썸네일)
+BODY_SEC = 2.5             # 본문 상품 컷
+CTA_SEC = 2.5              # 마무리 CTA 컷
+MIN_CUT_SEC = 2.2          # 한 화면 최소 표시 시간
+MAX_TARGET_SEC = 13.5      # 총 길이 목표 상한(넘으면 본문 컷을 MIN_CUT_SEC까지 줄인다)
 PAD = 64
 RADIUS = 28
 
@@ -194,7 +204,7 @@ def urgency_fact(products):
 
 
 def build_hook(item, products, total_count=None):
-    """첫 1.5초 후킹 자막 — 아이템 데이터만으로 조립한다.
+    """첫 2.2초 후킹 자막 — 아이템 데이터만으로 조립한다.
 
     우선순위: 아이템의 `reel_hook`(손으로 다듬은 문구) > 자동 생성.
     자동 생성은 제목·상품 개수·가격대·판매처·완판/2차 사실만 쓴다.
@@ -516,7 +526,7 @@ def scene_hook(img, cut, u, opts, accent):
         ta = 1.0  # 0초 프레임부터 사진이 그대로 보이게(느린 줌만 남긴다)
         if ta <= 0.01:
             continue
-        zoom = 1.02 + 0.05 * smooth((u - t0) / 0.9)
+        zoom = 1.02 + 0.07 * smooth((u - t0) / 0.9)
         crop = prep.crop(zoom, 0.5, 0.5)
         if ta < 0.99:
             crop = Image.blend(Image.new("RGB", crop.size, WHITE), crop, ta)
@@ -543,7 +553,7 @@ def scene_product(img, cut, u, opts, accent):
     draw_logo(img, d, opts.handle, opts.brand, accent)
 
     # 사진: 캔 번스(살짝 당겨지며 위로 흐른다) — 매 프레임이 실제로 다르다
-    zoom = 1.02 + 0.10 * smooth(u * 0.92)
+    zoom = 1.02 + 0.12 * smooth(u * 0.92)
     crop = cut["prep"].crop(zoom, 0.5, 0.35 + 0.06 * smooth(u))
     paste_photo(img, crop, PRODUCT_BOX, accent, cut["mask"])
 
@@ -721,17 +731,59 @@ def cut_base(cut, accent, cache):
 # ---------------------------------------------------------------------------
 # 프레임 → MP4
 # ---------------------------------------------------------------------------
-def render_frames(cuts, per_cut, opts, accent, frames_dir: pathlib.Path):
+def plan_cut_seconds(cuts, per_cut=None):
+    """컷별 화면 표시 시간(초)을 정한다.
+
+    2026-12-12 확정: 한 화면은 **최소 2.2초** 머문다(사용자 피드백 "화면 전환 너무 빨라").
+    기본 편성은 표지 2.2초 · 본문 2.5초 · CTA 2.5초(4컷 12.2초 · 5컷 12.2초).
+    컷이 많아 총길이가 MAX_TARGET_SEC을 넘으면 본문 컷을 0.1초씩 줄여 맞추되
+    MIN_CUT_SEC(2.2초) 아래로는 내리지 않는다.
+    --per-cut 을 주면 그 길이를 모든 컷에 똑같이 쓰되, MIN_CUT_SEC 미만은 거부한다.
+    """
+    if per_cut is not None:
+        if per_cut < MIN_CUT_SEC - 1e-9:
+            raise SystemExit("[x] --per-cut %.2f초 — 한 화면은 최소 %.1f초 이상이어야 합니다"
+                             % (per_cut, MIN_CUT_SEC))
+        return [round(per_cut, 2)] * len(cuts)
+
+    nbody = sum(1 for c in cuts if c["kind"] == "product")
+    body = BODY_SEC
+    while HOOK_SEC + body * nbody + CTA_SEC > MAX_TARGET_SEC + 1e-9 and body > MIN_CUT_SEC:
+        body = round(max(MIN_CUT_SEC, body - 0.1), 2)
+
+    durations = []
+    for cut in cuts:
+        if cut["kind"] == "hook":
+            durations.append(HOOK_SEC)
+        elif cut["kind"] == "cta":
+            durations.append(CTA_SEC)
+        else:
+            durations.append(body)
+
+    # 아주 짧은 편(단일 아이템·1컷 등)은 7초 이상이 되도록 조금씩 늘린다
+    while sum(durations) < MIN_DURATION - 1e-9:
+        durations = [round(d + 0.1, 2) for d in durations]
+    if sum(durations) > MAX_DURATION + 1e-9:
+        raise SystemExit("[x] 총 길이 %.2f초 — %g~%g초여야 합니다(--cuts/--per-cut 조정)"
+                         % (sum(durations), MIN_DURATION, MAX_DURATION))
+    return durations
+
+
+def render_frames(cuts, durations, opts, accent, frames_dir: pathlib.Path):
+    """컷별 길이(durations)대로 프레임을 그린다 — 표지·본문·CTA의 길이가 다를 수 있다."""
     frames_dir.mkdir(parents=True, exist_ok=True)
-    total_dur = len(cuts) * per_cut
-    total_frames = int(round(total_dur * FPS))
+    cut_frames = [max(1, int(round(d * FPS))) for d in durations]
+    starts = [0]
+    for n in cut_frames[:-1]:
+        starts.append(starts[-1] + n)
+    total_frames = sum(cut_frames)
+    total_dur = total_frames / FPS
     base_cache = {}
     white = Image.new("RGB", (W, H), WHITE)
 
     for f in range(total_frames):
-        t = f / FPS
-        ci = min(int(t / per_cut), len(cuts) - 1)
-        u = clamp((t - ci * per_cut) / per_cut)
+        ci = max(0, bisect.bisect_right(starts, f) - 1)
+        u = clamp((f - starts[ci]) / cut_frames[ci])
         cut = cuts[ci]
         img = cut_base(cut, accent, base_cache).copy()
         if cut["kind"] == "cta":
@@ -743,7 +795,7 @@ def render_frames(cuts, per_cut, opts, accent, frames_dir: pathlib.Path):
         draw_progress(d, (f + 1) / total_frames, accent)
 
         # 컷 전환: 2프레임 화이트 플래시(하드컷이 튀지 않게)
-        local = f - int(round(ci * per_cut * FPS))
+        local = f - starts[ci]
         if ci > 0 and local in (0, 1):
             img = Image.blend(img, white, 0.45 if local == 0 else 0.16)
 
@@ -934,12 +986,10 @@ def main(argv=None):
     accent = rc.hex_rgb(opts.accent)
 
     cuts = prepare_cuts(item, products, all_products, opts, accent, {"images": {}})
-    per_cut = opts.per_cut or PER_CUT
-    if opts.per_cut is None and per_cut * len(cuts) < MIN_DURATION:
-        # 단일 아이템(후킹+1컷+CTA=4.5초)처럼 짧으면 컷 길이를 늘려 7초 이상으로 맞춘다
-        per_cut = math.ceil(MIN_DURATION / len(cuts) * 10) / 10
-    opts.per_cut = per_cut
-    total_dur = len(cuts) * per_cut
+    # 컷별 표시 시간 — 표지 2.2 · 본문 2.5 · CTA 2.5초(한 화면 최소 2.2초)
+    durations = plan_cut_seconds(cuts, opts.per_cut)
+    opts.per_cut = durations
+    total_dur = sum(durations)
     if not (MIN_DURATION <= total_dur <= MAX_DURATION):
         raise SystemExit("[x] 총 길이 %.2f초 — %g~%g초여야 합니다(--cuts/--per-cut 조정)"
                          % (total_dur, MIN_DURATION, MAX_DURATION))
@@ -952,14 +1002,19 @@ def main(argv=None):
         tempfile.mkdtemp(prefix="hk-reel-frames-"))
     frames_dir.mkdir(parents=True, exist_ok=True)
 
-    total_frames, total_dur = render_frames(cuts, opts.per_cut, opts, accent, frames_dir)
+    total_frames, total_dur = render_frames(cuts, durations, opts, accent, frames_dir)
     encode(frames_dir, out_path, total_dur, opts)
     if not opts.keep_frames and not opts.frames:
         shutil.rmtree(frames_dir, ignore_errors=True)
 
+    timeline, t0 = [], 0.0
+    for cut, sec in zip(cuts, durations):
+        timeline.append({"kind": cut["kind"], "start": round(t0, 2), "seconds": round(sec, 2)})
+        t0 += sec
     report = {"item": item.get("id"), "title": item.get("title"), "file": str(out_path),
               "duration": round(total_dur, 3), "frames": total_frames, "fps": FPS,
-              "size": [W, H], "cuts": len(cuts), "cut_seconds": opts.per_cut,
+              "size": [W, H], "cuts": len(cuts), "cut_seconds": [round(d, 2) for d in durations],
+              "cut_seconds_min": min(durations), "timeline": timeline,
               "keyword": opts.keyword, "hook": build_hook(item, products, len(all_products)),
               "products": [p.get("name") for p in products],
               "bgm": str(opts.bgm) if opts.bgm else None,
@@ -978,7 +1033,9 @@ def main(argv=None):
         print("릴스 렌더 · %s · %s" % (item.get("id"), item.get("title")))
         print("=" * 74)
         print("후킹:", report["hook"]["main"], "/", report["hook"]["sub"])
-        print("컷:", " + ".join(c["kind"] for c in cuts), "→ %d컷 · %.2f초" % (len(cuts), total_dur))
+        print("컷:", " + ".join(c["kind"] for c in cuts),
+              "→ %d컷 · %.1f초 (컷당 %s초)" % (len(cuts), total_dur,
+                                                   "/".join("%.1f" % s for s in durations)))
         print("키워드:", opts.keyword)
         print("오디오:", "BGM 믹싱 (%s)" % opts.bgm if opts.bgm else "무음 방지 앰비언트 AAC (약 -48dBFS)")
         print("출력:", out_path)

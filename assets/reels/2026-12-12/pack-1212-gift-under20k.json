@@ -2,15 +2,49 @@
   "item": "pack-1212-gift-under20k",
   "title": "만 원대로 고르는 키티 선물",
   "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k.mp4",
-  "duration": 7.5,
-  "frames": 225,
+  "duration": 12.2,
+  "frames": 366,
   "fps": 30,
   "size": [
     1080,
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 1.5,
+  "cut_seconds": [
+    2.2,
+    2.5,
+    2.5,
+    2.5,
+    2.5
+  ],
+  "cut_seconds_min": 2.2,
+  "timeline": [
+    {
+      "kind": "hook",
+      "start": 0.0,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 2.2,
+      "seconds": 2.5
+    },
+    {
+      "kind": "product",
+      "start": 4.7,
+      "seconds": 2.5
+    },
+    {
+      "kind": "product",
+      "start": 7.2,
+      "seconds": 2.5
+    },
+    {
+      "kind": "cta",
+      "start": 9.7,
+      "seconds": 2.5
+    }
+  ],
   "keyword": "키티",
   "hook": {
     "main": "연말 선물\n만 원대 키티",
@@ -39,14 +73,14 @@
     "pix_fmt": "yuv420p",
     "fps": "30/1",
     "acodec": "aac",
-    "duration": 7.5,
-    "bytes": 1516837,
+    "duration": 12.2,
+    "bytes": 2380628,
     "stills": [
       "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check/frame-1-0.5s.jpg",
-      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check/frame-2-3.4s.jpg",
-      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check/frame-3-7.2s.jpg"
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check/frame-2-5.5s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check/frame-3-11.8s.jpg"
     ],
-    "motion_diff_0.4s": 2.62,
+    "motion_diff_0.4s": 2.37,
     "check_dir": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-12/pack-1212-gift-under20k-check"
   }
 }
