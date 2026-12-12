@@ -483,13 +483,14 @@ def esc(s):
             .replace('"', "&quot;"))
 
 
-def faq_section_html(qa, cls="faq-sec", title="자주 묻는 질문", lead=""):
+def faq_section_html(qa, cls="faq-sec", title="자주 묻는 질문", lead="", anchor=""):
     rows = []
     for q, a in qa:
         rows.append('<div class="qa"><h3>%s</h3><p>%s</p></div>' % (esc(q), esc(a)))
     lead_html = ('<p class="faq-lead">%s</p>' % esc(lead)) if lead else ""
-    return ('<section class="%s" aria-label="자주 묻는 질문">\n<h2>%s</h2>\n%s\n%s\n</section>'
-            % (cls, esc(title), lead_html, "\n".join(rows)))
+    idattr = (' id="%s"' % anchor) if anchor else ""
+    return ('<section class="%s"%s aria-label="자주 묻는 질문">\n<h2>%s</h2>\n%s\n%s\n</section>'
+            % (cls, idattr, esc(title), lead_html, "\n".join(rows)))
 
 
 def faq_ld(qa, url, name):
@@ -627,7 +628,7 @@ def main():
 
     # ① 보이는 FAQ (JSON-LD와 같은 문장)
     section = (FAQ_START + "\n"
-               + faq_section_html(qa, title="오늘의키티 자주 묻는 질문",
+               + faq_section_html(qa, title="오늘의키티 자주 묻는 질문", anchor="faq",
                                   lead="가격·재고·구매처에 대해 가장 많이 받는 질문만 모았습니다. "
                                        + updated.replace("-", ".") + " 확인 기준입니다.")
                + "\n" + FAQ_END)
