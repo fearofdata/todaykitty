@@ -138,26 +138,20 @@
   #grid > .empty{grid-column:1/-1;text-align:center;padding:64px 20px;color:var(--muted);border:1px solid var(--line);border-radius:var(--radius);background:var(--soft)}
   #grid > .empty b{display:block;color:var(--ink-2);margin-bottom:6px;font-size:14.5px;font-weight:700}
 
-  /* 판매처 디렉터리 — 얇은 모노톤 텍스트 칩 (2026-12-12 리디자인) */
+  /* 판매처 디렉터리 — 시안 C · 4행 컴팩트 표 (2026-12-12) */
   .stores-sec{margin:52px 0 0;padding-top:34px;border-top:1px solid var(--line)}
   .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
   .sec-head h2{font-size:19px;font-weight:800;margin:0}
   .sec-head p{margin:0;font-size:12.5px;color:var(--muted)}
-  .shop-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px}
-  .shop-chips .lbl{flex:none;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin-right:2px}
-  .shop-chip{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:1px solid #EAEAEA;border-radius:7px;
-    background:#fff;font-size:12px;font-weight:600;color:var(--ink-2);letter-spacing:-.01em;white-space:nowrap;
-    transition:border-color .14s,color .14s}
-  .shop-chip:hover{border-color:#D6D5DC;color:var(--ink)}
-  .shop-chip .ar{font-size:10px;color:#BFBDC7;line-height:1}
-  .shop-chip:hover .ar{color:var(--rose)}
-  .dir-sub{margin:12px 0 0;font-size:11.5px;color:var(--muted);line-height:1.8}
-  .dir-sub .lbl{font-weight:800;letter-spacing:.06em;color:#A9A7B2;margin-right:7px}
-  .dir-sub a{color:var(--sub);border-bottom:1px solid #E7E7EC;padding-bottom:1px}
-  .dir-sub a:hover{color:var(--rose);border-color:var(--rose-line)}
-  .dir-sub .sep{color:#D8D7DE;margin:0 6px}
+  .dir-table{width:100%;margin-top:12px;border-top:1px solid #F3F3F3}
+  .dir-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;padding:11px 2px;border-bottom:1px solid #F3F3F3}
+  .dir-row .k{flex:none;font-size:13px;font-weight:800;color:#111111;letter-spacing:-.025em}
+  .dir-row .v{margin-left:auto;flex:1 1 auto;min-width:0;font-size:12.5px;color:#555555;text-align:right;line-height:1.75}
+  .dir-row .v a{color:#555555;transition:color .14s;white-space:nowrap}
+  .dir-row .v a:hover{color:var(--rose)}
+  .dir-row .v .sep{color:#D8D7DE;margin:0 5px;font-size:11px}
 
-  .ask-line{margin:40px 0 0;padding:24px 26px;border:1px solid var(--rose-line);border-radius:var(--radius);background:var(--cream);
+  .ask-line{margin:40px 0 0;padding:22px 24px;border:1px solid #EAEAEA;border-radius:var(--radius);background:#fff;
     display:flex;align-items:center;gap:18px;flex-wrap:wrap}
   .ask-line .tx{flex:1;min-width:220px}
   .ask-line b{display:block;font-size:15px;font-weight:800;letter-spacing:-.02em}
@@ -167,6 +161,11 @@
   .btn:hover{border-color:#CFCED6;background:var(--soft)}
   .btn.primary{background:var(--rose);border-color:var(--rose);color:#fff}
   .btn.primary:hover{background:#C90043;border-color:#C90043}
+  /* 시안 C — 핑크 크림 하이라이트 (채움) */
+  .btn.main{background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);border-color:#F7C6D7;color:#C81450}
+  .btn.main:hover{background:linear-gradient(180deg,#FFE8F1 0%,#FFD8E5 100%);border-color:#F2B4C9;color:#C81450}
+  .btn.ask-btn{border-color:#16151A;color:#16151A;background:#fff}
+  .btn.ask-btn:hover{background:#16151A;border-color:#16151A;color:#fff}
   .btn.sm{padding:8px 11px;font-size:12px;font-weight:600;border-radius:8px}
 
   footer.site{border-top:1px solid var(--line);background:var(--cream)}
@@ -200,6 +199,7 @@
   .modal-body{padding:22px 26px 30px}
   .sec-title{font-size:10.5px;font-weight:800;letter-spacing:.13em;color:var(--muted);margin:0 0 10px}
   .sec-title.sp{margin-top:26px}
+  .sec-title.store{margin:26px 0 9px;font-size:13.5px;font-weight:800;letter-spacing:-.025em;color:#111111}
   .specs{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:23px}
   .specs th{text-align:left;color:var(--muted);font-weight:600;padding:9px 0;width:96px;vertical-align:top;border-bottom:1px solid var(--line);white-space:nowrap;font-size:12px}
   .specs td{padding:9px 0;color:var(--ink-2);border-bottom:1px solid var(--line);line-height:1.6}
@@ -216,31 +216,25 @@
 
   .actions{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 0}
 
-  /* 어디서 살 수 있나 — 핵심 1버튼 + 미니멀 1줄 리스트 (2026-12-12 리디자인) */
-  .buy-main{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:13px 16px;border-radius:10px;
-    background:var(--rose);color:#fff;font-size:14px;font-weight:800;letter-spacing:-.02em;transition:background .15s}
-  .buy-main:hover{background:#C90043}
-  .buy-main .ar{font-size:11px;opacity:.85;line-height:1}
-  .buy-list{list-style:none;margin:12px 0 0;padding:0}
-  .buy-list li{margin:0 0 6px;padding:0}
-  .buy-list li:last-child{margin-bottom:0}
-  .buy-row{display:flex;align-items:center;gap:10px;padding:11px 13px;border:1px solid #EAEAEA;border-radius:9px;
-    background:#fff;transition:border-color .14s,background .14s}
-  .buy-row:hover{border-color:#D6D5DC;background:#FDFDFE}
-  .buy-row .bn{flex:none;font-size:12.5px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
-  .buy-row .bs{margin-left:auto;min-width:0;font-size:11px;color:var(--muted);text-align:right;
-    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .buy-row .ar{flex:none;font-size:11px;color:#BFBDC7;line-height:1}
-  .buy-row:hover .ar{color:var(--rose)}
-  .buy-more{margin:10px 0 0}
-  .buy-more summary{display:inline-flex;align-items:center;gap:5px;padding:4px 0;list-style:none;cursor:pointer;
+  /* 판매처(모달) — 시안 C · 핑크 크림 CTA + 컴팩트 그레이 칩 (2026-12-12) */
+  .buy-main{display:flex;align-items:center;justify-content:center;width:100%;height:46px;padding:0 16px;
+    border:1px solid #F7C6D7;border-radius:9px;
+    background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);color:#C81450;
+    font-size:14px;font-weight:800;letter-spacing:-.025em;transition:background .15s,border-color .15s}
+  .buy-main:hover{background:linear-gradient(180deg,#FFE8F1 0%,#FFD8E5 100%);border-color:#F2B4C9}
+  .buy-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+  .buy-chip{display:inline-flex;align-items:center;max-width:100%;padding:7px 11px;border-radius:6px;
+    background:#F7F7F7;color:#454349;font-size:11.5px;font-weight:600;letter-spacing:-.015em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .14s,color .14s}
+  .buy-chip:hover{background:#EFEFEF;color:#16151A}
+  .buy-more{margin:9px 0 0}
+  .buy-more summary{display:inline-flex;align-items:center;gap:4px;padding:5px 0;list-style:none;cursor:pointer;
     font-size:11.5px;font-weight:600;color:var(--sub)}
   .buy-more summary::-webkit-details-marker{display:none}
   .buy-more summary:hover{color:var(--ink)}
-  .buy-more summary .cv{font-size:9px;color:var(--muted);transition:transform .15s}
-  .buy-more[open] summary .cv{transform:rotate(180deg)}
-  .buy-more .shop-chips{margin-top:8px}
-  .buy-more .shop-chip{font-size:11.5px;padding:5px 9px}
+  .buy-more summary .pm{font-size:13px;line-height:1;color:#9B99A5;transition:transform .15s}
+  .buy-more[open] summary .pm{transform:rotate(45deg)}
+  .buy-more .buy-chips{margin-top:9px}
   .buy-note{margin:11px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
   .store-note{margin:10px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
   .disclosure-note{margin:12px 0 26px;font-size:10.5px;color:#93919D;line-height:1.7}
@@ -385,14 +379,11 @@
     .cal-head .s{font-size:11px}
     .cal-cell{min-height:42px;padding:4px 2px}
     .cal-cell .d{font-size:11px}
-    .shop-chips{gap:5px;margin-top:11px}
-    .shop-chips .lbl{font-size:10px;letter-spacing:.08em}
-    .shop-chip{font-size:11px;padding:5px 8px;gap:3px}
-    .dir-sub{font-size:11px}
-    .buy-main{padding:12px 14px;font-size:13.5px}
-    .buy-row{padding:10px 12px}
-    .buy-row .bn{font-size:12px}
-    .buy-row .bs{font-size:10.5px}
+    .dir-row{padding:10px 2px;gap:2px 10px}
+    .dir-row .k{font-size:12.5px}
+    .dir-row .v{font-size:12px}
+    .buy-main{height:44px;font-size:13.5px;border-radius:8px}
+    .buy-chip{font-size:11px;padding:7px 10px}
     .ask-line{padding:18px 18px;gap:12px}
   }
   @media (max-width:380px){
@@ -559,8 +550,7 @@
 
   <section class="stores-sec" id="stores" aria-label="판매처 안내">
     <div class="sec-head">
-      <h2>판매처 바로가기</h2>
-      <p>온라인 쇼핑몰과 공식 사이트만 모았어요. 상품마다 실제로 사는 곳은 다릅니다.</p>
+      <h2>판매처</h2>
     </div>
     <div id="storeDirectory"></div>
   </section>
@@ -570,7 +560,7 @@
       <b>광고·제휴·공구 문의</b>
       <span>제품 협찬, 공동구매, 배너 광고.</span>
     </div>
-    <button class="btn primary" id="btnContactBanner" type="button">문의</button>
+    <button class="btn ask-btn" id="btnContactBanner" type="button">문의</button>
   </div>
 </main>
 
@@ -625,7 +615,7 @@
         <div class="mcta-meta"><span class="p" id="mCtaPrice"></span><span class="st" id="mCtaDday"></span></div>
         <p class="mcta-sub" id="mCtaSub"></p>
         <div class="mcta-btns" id="mCtaBtns">
-          <a class="btn primary main" id="mBuyMain" target="_blank" rel="noopener nofollow">판매처 보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="btn main" id="mBuyMain" target="_blank" rel="noopener nofollow">판매처 보기</a>
           <a class="btn quiet" id="mLink" target="_blank" rel="noopener">원문 · 공식 정보</a>
           <span class="hstack" id="mCtaExtra"></span>
         </div>
@@ -641,7 +631,7 @@
         </table>
       </div>
 
-      <p class="sec-title sp" id="mStoresTitle">어디서 살 수 있나</p>
+      <p class="sec-title store" id="mStoresTitle">판매처</p>
       <div id="mStores" aria-label="구매처 바로가기"></div>
       <p class="disclosure-note" id="mDisclosure">이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트·29CM·에이블리·카카오 선물하기 등 제휴 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
 
@@ -1435,7 +1425,27 @@
     node.setAttribute("data-link-kind", o.linkKind || "");
   }
 
-  /* 모달 하단 ‘어디서 살 수 있나’ — 핵심 1버튼 + 1줄 리스트 + 접이식 */
+  /* 보조 판매처 칩 — 시안 C: 판매처명 + 짧은 라벨 (예: GS25 재고 · 네이버 최저가) */
+  var CHIP_BASE = {
+    coupang: "쿠팡", naver: "네이버", oliveyoung: "올리브영", musinsa: "무신사", kream: "KREAM",
+    "29cm": "29CM", ably: "에이블리", kakaogift: "카카오선물", sanrio: "산리오", tenbyten: "텐바이텐", daiso: "다이소"
+  };
+  var CHIP_TAG = {
+    naver: "최저가", oliveyoung: "매장 재고", kream: "시세", kakaogift: "선물", daiso: "재고", sanrio: "공식", tenbyten: "검색"
+  };
+  function buyChipLabel(o) {
+    var v = String(o.vendor || "");
+    if (v === "seveneleven" || v === "cu" || v === "cvs" || v === "gs25") return o.name + " 재고";
+    var base = CHIP_BASE[v] || o.name;
+    var tag = CHIP_TAG[v];
+    return tag ? base + " " + tag : base;
+  }
+  function buyChip(o, it) {
+    return '<a class="buy-chip" href="' + esc(o.href) + '" target="_blank" rel="noopener nofollow' + (o.sponsored ? " sponsored" : "") + '"' +
+      buyAttrs(o, it) + '>' + esc(buyChipLabel(o)) + '</a>';
+  }
+
+  /* 모달 하단 판매처 — 시안 C: 핑크 크림 CTA 1개 + 컴팩트 그레이 칩 + 접이식 */
   function renderBuyArea(it) {
     var plan = shopPlan(it);
     var box = el.mStores;
@@ -1446,14 +1456,9 @@
       return plan;
     }
     var html = '<a class="buy-main" href="' + esc(p.href) + '" target="_blank" rel="noopener nofollow' + (p.sponsored ? " sponsored" : "") + '"' +
-      buyAttrs(p, it) + '>' + esc(p.cta || p.name) + ' <span class="ar" aria-hidden="true">↗</span></a>';
+      buyAttrs(p, it) + '>' + esc(p.cta || p.name) + '</a>';
     if (plan.rows.length) {
-      html += '<ul class="buy-list">' + plan.rows.map(function (r) {
-        return '<li><a class="buy-row" href="' + esc(r.href) + '" target="_blank" rel="noopener nofollow' + (r.sponsored ? " sponsored" : "") + '"' +
-          buyAttrs(r, it) + '><span class="bn">' + esc(r.name) + '</span>' +
-          (r.note ? '<span class="bs">' + esc(r.note) + '</span>' : "") +
-          '<span class="ar" aria-hidden="true">↗</span></a></li>';
-      }).join("") + "</ul>";
+      html += '<div class="buy-chips">' + plan.rows.map(function (r) { return buyChip(r, it); }).join("") + "</div>";
     }
     /* 나머지 쇼핑몰은 접어 둔다 — 첫 화면이 과밀해지지 않게 */
     var shownUrl = {}, shownVendor = {};
@@ -1467,42 +1472,63 @@
       more.push({ key: key, url: url });
     });
     if (more.length) {
-      html += '<details class="buy-more"><summary>다른 쇼핑몰에서도 찾기 <span class="cv" aria-hidden="true">▾</span></summary><div class="shop-chips">' +
+      html += '<details class="buy-more"><summary>다른 쇼핑몰 <span class="pm" aria-hidden="true">+</span></summary><div class="buy-chips">' +
         more.map(function (m) {
           var c = AFF[m.key] || {};
           var aff = hasAffiliateCode(m.key, it);
-          return '<a class="shop-chip" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") + '"' +
+          return '<a class="buy-chip" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") + '"' +
             ' data-track="1" data-vendor="' + esc(m.key) + '" data-vendor-label="' + esc(c.partner || c.label || m.key) + '"' +
             ' data-item="' + esc(it.id) + '" data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(m.key, it)) + '">' +
-            esc(CHIP_NAME[m.key] || c.label || m.key) + ' <span class="ar" aria-hidden="true">↗</span></a>';
+            esc(buyChipLabel({ vendor: m.key, name: CHIP_NAME[m.key] || c.label || m.key })) + '</a>';
         }).join("") + "</div></details>";
     }
-    html += '<p class="buy-note">가격·재고는 판매처 안내 기준이며, 확인 시점에 따라 달라질 수 있어요.</p>';
     box.innerHTML = html;
     return plan;
   }
 
-  /* 첫 화면 판매처 디렉토리 — 얇은 모노톤 텍스트 칩 */
+  /* 첫 화면 판매처 디렉토리 — 시안 C · 4행 컴팩트 표 */
+  var DIR_NAME = {
+    coupang: "쿠팡", naver: "네이버", oliveyoung: "올리브영", musinsa: "무신사", kream: "KREAM",
+    "29cm": "29CM", ably: "에이블리", kakaogift: "카카오선물", sanrio: "산리오 코리아", tenbyten: "텐바이텐", daiso: "다이소"
+  };
+  var DIR_ROWS = [
+    { label: "온라인 몰", keys: ["coupang", "naver", "oliveyoung", "musinsa"] },
+    { label: "편집 · 패션", keys: ["kream", "29cm", "ably", "kakaogift"] },
+    { label: "공식 · 리빙", keys: ["sanrio", "tenbyten", "daiso"] },
+    { label: "편의점 재고", cvs: true }
+  ];
   function renderStoreDirectory() {
     var box = document.getElementById("storeDirectory");
     if (!box) return;
     var kw = (CFG.site && CFG.site.bannerKeyword) || "헬로키티 굿즈";
-    var g = channelGroups();
-    function chip(key) {
+    function link(key) {
       var c = AFF[key] || {};
       var url = channelHref(key, kw, null);
       if (!url) return "";
       var aff = hasAffiliateCode(key, null);
-      return '<a class="shop-chip" href="' + esc(url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
+      return '<a href="' + esc(url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
         '" data-track="1" data-vendor="' + esc(key) + '" data-vendor-label="' + esc(c.partner || c.label || key) + '"' +
         ' data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(key, null)) + '">' +
-        esc(CHIP_NAME[key] || c.label || key) + ' <span class="ar" aria-hidden="true">↗</span></a>';
+        esc(DIR_NAME[key] || c.label || key) + '</a>';
     }
-    var html = "";
-    if (g.affiliate.length) html += '<div class="shop-chips"><span class="lbl">온라인 쇼핑몰</span>' + g.affiliate.map(chip).join("") + "</div>";
-    if (g.stock.length) html += '<div class="shop-chips"><span class="lbl">공식·오프라인</span>' + g.stock.map(chip).join("") + "</div>";
-    var subs = subLinks("cvs");
-    if (subs) html += '<p class="dir-sub"><span class="lbl">편의점 재고</span>' + subs + "</p>";
+    var html = '<div class="dir-table">';
+    DIR_ROWS.forEach(function (row) {
+      var items = [];
+      if (row.cvs) {
+        ((AFF.cvs || {}).links || []).forEach(function (l) {
+          if (!l || !l.url) return;
+          items.push('<a href="' + esc(l.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="cvs"' +
+            ' data-vendor-label="' + esc(l.label) + '" data-kind="channel" data-link-kind="channel_direct">' +
+            esc(cvsRowName(l.label)) + '</a>');
+        });
+      } else {
+        row.keys.forEach(function (k) { var a = link(k); if (a) items.push(a); });
+      }
+      if (!items.length) return;
+      html += '<div class="dir-row"><span class="k">' + esc(row.label) + '</span><span class="v">' +
+        items.join('<span class="sep" aria-hidden="true">·</span>') + '</span></div>';
+    });
+    html += "</div>";
     box.innerHTML = html;
   }
 
@@ -1795,7 +1821,7 @@
     if (el.mBuyMain) {
       if (tpIsStore) {
         el.mBuyMain.setAttribute("href", tp.href);
-        el.mBuyMain.innerHTML = esc(tp.cta || tp.name) + ' <span class="ar" aria-hidden="true">↗</span>';
+        el.mBuyMain.innerHTML = esc(tp.cta || tp.name);
         el.mBuyMain.setAttribute("rel", "noopener nofollow" + (tp.sponsored ? " sponsored" : ""));
         el.mBuyMain.title = tp.cta || tp.name;
         tagBuy(el.mBuyMain, it, tp);
@@ -1805,7 +1831,7 @@
       }
     }
     var sameAsMain = !!(tp && it.link && urlKey(tp.href) === urlKey(it.link));
-    el.mLink.className = tpIsStore ? "btn quiet" : "btn primary main";
+    el.mLink.className = tpIsStore ? "btn quiet" : "btn main";
     el.mLink.href = it.link || "#";
     el.mLink.textContent = (it.link_label || "원문 보기") + " ↗";
     el.mLink.title = it.link_label || "원문 보기";
