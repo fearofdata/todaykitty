@@ -49,6 +49,13 @@ PROGRAM = {
     "kakaogift": "카카오톡 선어필리에이트",
 }
 
+CHANNEL_LABEL = {
+    "coupang": "쿠팡", "naver": "네이버", "ohou": "오늘의집", "klook": "클룩",
+    "kyobo": "교보문고", "gmarket": "G마켓", "oliveyoung": "올리브영",
+    "musinsa": "무신사", "kream": "KREAM", "29cm": "29CM", "ably": "에이블리",
+    "kakaogift": "카카오 선물하기",
+}
+
 STATUS_ORDER = {"PreOrder": 0, "InStock": 1, "OutOfStock": 2, "SoldOut": 3}
 
 
@@ -156,7 +163,7 @@ CSS = """
 
 PAGE_CSS = """
 :root{--bg:#fff;--ink:#16151A;--ink2:#33323B;--sub:#6C6A77;--muted:#9B99A5;--line:#EFEFF2;--line2:#E3E3E9;
---rose:#E6004C;--soft:#FFF2F6;--roseline:#FFD3E1;--cream:#FFF7FA;--butter:#FFF6DC}
+--rose:#E6004C;--soft:#FFF2F6;--roseline:#FFD3E1;--cream:#FFF7FA;--butter:#FFF6DC;--radius:14px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7;letter-spacing:-.005em;
@@ -232,6 +239,7 @@ nav.top{flex-basis:100%;justify-content:flex-end;flex-wrap:nowrap;gap:12px;overf
 nav.top a{white-space:nowrap}
 }
 """
+PAGE_CSS += CSS
 
 
 def head(title, desc, canonical, og_image, ld, prefix):
@@ -386,14 +394,14 @@ def render_item(it, ref, by_cat):
     if aff:
         key, url = aff
         btns.append('<a class="btn main" href="%s" target="_blank" rel="sponsored nofollow noopener">'
-                    '판매처에서 보기 <span class="tag">제휴</span> <span aria-hidden="true">→</span></a>'
-                    % esc(url))
+                    '%s에서 보기 <span class="tag">제휴</span> <span aria-hidden="true">→</span></a>'
+                    % (esc(url), esc(CHANNEL_LABEL.get(key, "판매처"))))
         if official and official != url:
             btns.append('<a class="btn quiet" href="%s" target="_blank" rel="noopener nofollow">%s</a>'
                         % (esc(official), esc(it.get("link_label") or "공식 상품 페이지")))
-        disc = ("이 버튼의 <b>제휴</b> 링크는 %s 활동의 일환으로, 구매가 이루어지면 오늘의키티가 "
-                "일정액의 수수료를 받을 수 있습니다. 구매 가격은 같습니다."
-                % esc(PROGRAM.get(key, "제휴 프로그램")))
+        disc = ("이 버튼의 <b>제휴</b> 링크는 %s 활동의 일환으로 %s 페이지로 연결되며, 구매가 이루어지면 "
+                "오늘의키티가 일정액의 수수료를 받을 수 있습니다. 구매 가격은 같습니다."
+                % (esc(PROGRAM.get(key, "제휴 프로그램")), esc(CHANNEL_LABEL.get(key, "판매처"))))
     elif official:
         btns.append('<a class="btn main" href="%s" target="_blank" rel="noopener nofollow">%s <span aria-hidden="true">→</span></a>'
                     % (esc(official), esc(it.get("link_label") or "판매처 페이지")))
@@ -480,15 +488,8 @@ def render_item(it, ref, by_cat):
     meta_bits = [ref.replace("-", "."), " 확인 기준"]
     if cat:
         meta_bits = [esc(cat), "dot", "오늘의키티 편집부", "dot"] + meta_bits
-    meta_html = ""
-    if cat:
-        meta_html = ('<p class="meta"><span>%s</span><span class="dot"></span><span>오늘의키티 편집부</span>'
-                     '<span class="dot"></span><span>%s 확인 기준</span><span class="dot"></span>'
-                     '<span>가격·재고는 판매처 공지가 우선</span></p>'
-                     % (esc(cat), ref.replace("-", ".")))
-    else:
-        meta_html = ('<p class="meta"><span>%s 확인 기준</span><span class="dot"></span>'
-                     '<span>가격·재고는 판매처 공지가 우선</span></p>' % ref.replace("-", "."))
+    bits = [cat, "오늘의키티 편집부", ref.replace("-", ".") + " 확인 기준", "가격·재고는 판매처 공지가 우선"]
+    meta_html = '<p class="meta">%s</p>' % " · ".join(esc(b) for b in bits if b)
 
     body = f"""{header("../")}
 <main>
@@ -544,8 +545,8 @@ def render_index(data, cats, ref):
         if not rows:
             continue
         lis = "".join(
-            '<li><a href="./%s.html"><span>%s</span>%s</a> <span class="pr">%s</span> <span class="st">%s</span></li>'
-            % (esc(it["id"]), esc(it.get("price") or "가격 확인"), esc(it["title"]),
+            '<li><a href="./%s.html">%s</a><span class="pr">%s</span><span class="st">%s · %s</span></li>'
+            % (esc(it["id"]), esc(it["title"]), esc(it.get("price") or "가격 확인"),
                esc(it.get("store") or ""), esc(status_of(it, ref)["label"]))
             for it in rows)
         groups.append('<h3 id="%s">%s · %d종</h3><ul>%s</ul>' % (esc(cat), esc(cat), len(rows), lis))
@@ -572,7 +573,7 @@ def render_index(data, cats, ref):
     <p class="kicker">전체 상품 · {ref.replace("-", ".")} 확인</p>
     <h1>헬로키티·산리오 신상 전체 {len(data)}종</h1>
     <p class="lead">국내에서 실제 판매 중인 상품을 카테고리별로 모았습니다. 상품 이름을 누르면 가격·판매처·재고 확인 방법이 있는 상세 페이지로 이동합니다.</p>
-    <p class="meta"><span>{ref.replace("-", ".")} 확인 기준</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·재고는 판매처 공지가 우선</span></p>
+    <p class="meta">{ref.replace("-", ".")} 확인 기준 · 오늘의키티 편집부 · 가격·재고는 판매처 공지가 우선</p>
     <div class="static-cat">{''.join(groups)}</div>
     <div class="note-box" style="margin-top:24px">가격·재고·행사 기간은 {ref.replace("-", ".")} 확인 값이며 판매처 사정에 따라 달라질 수 있습니다. <a href="../index.html#calendar" style="color:var(--rose);font-weight:700">신상 캘린더</a>에서 날짜별로도 볼 수 있습니다.</div>
   </article>
