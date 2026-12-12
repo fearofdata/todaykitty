@@ -59,7 +59,7 @@
   header.site{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
   .bar{max-width:var(--max);margin:0 auto;padding:13px 24px;display:flex;align-items:center;gap:22px}
   .logo{display:flex;align-items:center;gap:9px;flex:none}
-  .logo .mk{width:30px;height:23px;color:var(--rose);flex:none}
+  .logo .mk{width:30px;height:24px;object-fit:contain;flex:none;display:block}
   .logo .tx{display:flex;flex-direction:column;line-height:1.15}
   .logo b{font-size:16px;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
   .logo small{font-size:10.5px;font-weight:600;color:var(--muted);letter-spacing:.01em;white-space:nowrap}
@@ -226,16 +226,21 @@
   .btn.ask-btn:hover{background:#16151A;border-color:#16151A;color:#fff}
   .btn.sm{padding:8px 11px;font-size:12px;font-weight:600;border-radius:8px}
 
-  /* ---------- 가이드 3편 (2026-12-12) ---------- */
+  /* ---------- 가이드 7편 (2026-12-12) · 언제나 가로 스와이프 1줄 ---------- */
   .guide-sec{margin:14px 0 26px}
-  .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
-  @media (max-width:980px){.guide-grid{grid-template-columns:1fr}}
+  .guide-grid{display:flex;gap:12px;margin-top:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:3px}
+  .guide-grid::-webkit-scrollbar{display:none}
+  .guide-grid .gcard{flex:0 0 calc((100% - 24px)/3);scroll-snap-align:start}
+  @media (max-width:980px){.guide-grid .gcard{flex-basis:calc((100% - 12px)/2)}}
   .gcard{display:flex;flex-direction:column;text-align:left;width:100%;padding:19px 19px 16px;
     border:1px solid var(--line);border-radius:var(--radius);background:#fff;cursor:pointer;overflow:hidden;
     transition:border-color .15s,box-shadow .18s}
   .gcard .gcov{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;margin:-19px -19px 13px;
-    aspect-ratio:16/5;background:var(--soft);border-bottom:1px solid var(--line);overflow:hidden}
-  .gcard .gcov img{width:100%;height:100%;object-fit:cover;display:block}
+    aspect-ratio:16/5;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+  .gcard .gcov img{width:100%;height:100%;object-fit:contain;display:block}
+  .gcard .ghead{display:block}
+  .gcard .ghead h3{margin-bottom:8px}
   .gcard:hover{border-color:#FFB3CC;box-shadow:0 12px 26px rgba(230,0,76,.07)}
   .gcard:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
   .gcard .gtop{display:flex;align-items:center;gap:8px;margin-bottom:12px}
@@ -275,6 +280,7 @@
     background:var(--soft);display:block;position:relative}
   .gth img{width:100%;height:100%;object-fit:cover;display:block}
   .grow .gth{width:48px;height:48px}
+  .gth.ph{background:linear-gradient(180deg,#FFF7FA,#FBFBFC);border:1px dashed var(--line-2)}
   .grow .gflag.soon{background:var(--rose-soft);border-color:var(--rose-line);color:#C81450}
   /* 에디터 큐레이션 (추천 픽) */
   .gcur{margin:0 0 16px}
@@ -324,6 +330,23 @@
     font-size:12px;line-height:1.68;color:var(--butter-ink)}
   .gcallout b{color:#6E520E;font-weight:800}
   .gnote{margin:14px 0 0;font-size:11px;line-height:1.7;color:var(--muted)}
+  /* 가이드 비교표 (가이드 4~7편) */
+  .gcmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 2px}
+  .gcmp{width:100%;border-collapse:collapse;font-size:12px}
+  .gcmp th,.gcmp td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+  .gcmp thead th{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line-2);white-space:nowrap}
+  .gcmp td.nm{font-weight:700;color:var(--ink);word-break:keep-all}
+  .gcmp td.pr{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .gcmp td.mu{color:var(--muted);font-size:11px}
+  .gcmp tbody tr:hover{background:#FFFAFB}
+  .gcmp .tag{display:inline-block;margin-top:3px;font-size:9.5px;font-weight:800;color:#C81450;
+    background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);border:1px solid #F7C6D7;border-radius:5px;padding:1px 5px}
+  /* 독립 페이지 안내 */
+  .gpage{margin:18px 0 0;padding:13px 14px;border:1px solid var(--rose-line);background:var(--rose-soft);
+    border-radius:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .gpage b{font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .gpage span{flex:1;min-width:150px;font-size:11px;line-height:1.55;color:var(--sub)}
+  .gpage .btn{flex:none;padding:9px 13px;font-size:12px}
   .gcheck{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}
   .gcheck button{display:flex;align-items:flex-start;gap:9px;width:100%;padding:10px 12px;text-align:left;
     border:1px solid var(--line);border-radius:9px;background:#fff;font-size:12.5px;line-height:1.55;color:var(--ink-2);
@@ -540,7 +563,7 @@
   @media (max-width:640px){
     header.site .bar{height:52px;padding:0 15px;gap:10px;flex-wrap:nowrap}
     .logo{gap:7px}
-    .logo .mk{width:26px;height:20px}
+    .logo .mk{width:26px;height:21px}
     .logo b{font-size:15px}
     .logo small{display:none}
     main{padding:0 16px 52px}
@@ -610,9 +633,14 @@
       scrollbar-width:none;-ms-overflow-style:none;margin-right:-16px;padding:1px 16px 3px 0}
     .guide-grid::-webkit-scrollbar{display:none}
     .guide-grid .gcard{flex:0 0 84%;scroll-snap-align:start;padding:11px 12px 10px;border-radius:12px}
-    .guide-grid .gcard .gcov{margin:-11px -12px 8px;aspect-ratio:16/3}
-    .guide-grid .gcard .gtop{margin-bottom:6px}
-    .guide-grid .gcard h3{font-size:12.5px;margin-bottom:0;line-height:1.32}
+    .guide-grid .gcard .gcov{margin:-11px -12px 8px;aspect-ratio:16/6;background:#fff}
+    /* 배지와 제목을 한 줄로 — 세로 1줄을 아걍 사진 커버에 준다 */
+    .guide-grid .gcard .ghead{display:flex;align-items:center;gap:6px;margin-bottom:0}
+    .guide-grid .gcard .gtop{margin-bottom:0;flex:none;gap:0}
+    .guide-grid .gcard .gnum{display:none}
+    .guide-grid .gcard .gkick{font-size:9.5px;padding:2px 5px;border-radius:5px;white-space:nowrap;letter-spacing:-.02em}
+    .guide-grid .gcard h3{flex:1;min-width:0;font-size:12.5px;margin:0;line-height:1.3;word-break:keep-all;
+      display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
     .guide-grid .gcard .gsub{display:none}
     .guide-grid .gcard .gfoot{margin-top:7px;padding-top:7px}
     .guide-grid .gcard .gline{font-size:11px}
@@ -1163,7 +1191,7 @@
 <header class="site">
   <div class="bar">
     <a class="logo" href="index.html" aria-label="오늘의키티 홈">
-      <svg class="mk" viewBox="0 0 64 44" fill="none" aria-hidden="true"><g fill="currentColor"><ellipse cx="17.5" cy="21" rx="13.5" ry="9" transform="rotate(-16 17.5 21)"/><ellipse cx="46.5" cy="21" rx="13.5" ry="9" transform="rotate(16 46.5 21)"/><rect x="27.6" y="17" width="8.8" height="8" rx="2.6"/></g></svg>
+      <img class="mk" src="./assets/logo/todaykitty-mark-240.png" alt="" width="30" height="24" decoding="async">
       <span class="tx"><b>오늘의키티</b><small>헬로키티 신상 매거진</small></span>
     </a>
     <nav class="top" aria-label="주요 메뉴">
@@ -1193,33 +1221,54 @@
     <p class="search-status" id="searchStatus" aria-live="polite"></p>
   </section>
 
-  <!-- 가이드 3편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
+  <!-- 가이드 7편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
   <section class="guide-sec" id="guide" aria-label="가이드">
     <div class="sec-head">
       <h2>가이드</h2>
-      <p>인스타에서 이어 읽는 실전 정리 3편 · 카드를 누르면 전체가 열립니다</p>
+      <p>인스타에서 이어 읽는 실전 정리 7편 · 카드를 누르면 전체가 열립니다</p>
     </div>
     <div class="guide-grid">
       <article class="gcard" role="button" tabindex="0" data-guide="verish" aria-label="가이드 1편 베리시 X 헬로키티 전 품목 비교표 열기">
         <span class="gcov" data-cov="verish-hk-bralette,verish-hk-boyshort,verish-hk-slip" aria-hidden="true"></span>
-        <span class="gtop"><span class="gnum">01</span><span class="gkick">전 품목 비교표</span></span>
-        <h3>베리시 X 헬로키티 전 품목 비교표</h3>
+        <div class="ghead"><span class="gtop"><span class="gnum">01</span><span class="gkick">전 품목 비교표</span></span><h3>베리시 X 헬로키티 전 품목 비교표</h3></div>
         <p class="gsub">브라렛부터 타월 로브까지, 14개 품목 정가를 한 번에 비교합니다</p>
         <span class="gfoot"><span class="gline" id="gLine1">베리시 언더웨어 전 라인업 · 12.12 확인</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
       </article>
       <article class="gcard" role="button" tabindex="0" data-guide="stock" aria-label="가이드 2편 품절템 실전 공략 열기">
         <span class="gcov" data-cov="seven-tree-cushion,seven-keyring-set,sb-dante-tumbler" aria-hidden="true"></span>
-        <span class="gtop"><span class="gnum">02</span><span class="gkick">품절템 공략</span></span>
-        <h3>세븐일레븐·다이소·스벅 품절템 실전 공략</h3>
+        <div class="ghead"><span class="gtop"><span class="gnum">02</span><span class="gkick">품절템 공략</span></span><h3>세븐일레븐·다이소·스벅 품절템 실전 공략</h3></div>
         <p class="gsub">앱 재고찾기 3단계와 다이소 품번, 리셀 시세까지 정리했습니다</p>
         <span class="gfoot"><span class="gline" id="gLine2">세븐일레븐 4종 · 다이소 4종</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
       </article>
       <article class="gcard" role="button" tabindex="0" data-guide="popup" aria-label="가이드 3편 연말 키티 팝업 2곳 방문 체크리스트 열기">
         <span class="gcov" data-cov="popup-verish-hello-kitty,popup-sanrio-question-shop" aria-hidden="true"></span>
-        <span class="gtop"><span class="gnum">03</span><span class="gkick">팝업 체크리스트</span></span>
-        <h3>성수·용산 키티 팝업 방문 체크리스트</h3>
+        <div class="ghead"><span class="gtop"><span class="gnum">03</span><span class="gkick">팝업 체크리스트</span></span><h3>성수·용산 키티 팝업 방문 체크리스트</h3></div>
         <p class="gsub">성수 베리시와 용산 물음표 상점, 헛걸음 줄이는 준비물만 모았습니다</p>
         <span class="gfoot"><span class="gline" id="gLine3">성수 베리시 · 용산 물음표 상점</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="gift-budget" aria-label="가이드 4편 1~2만 원대 키티 선물 베스트 열기">
+        <span class="gcov" data-cov="cshop-wallet-roomtour-kitty-magsafe,cshop-griptok-bath-kitty-magsafe,cshop-keyring-waterball-kitty" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">04</span><span class="gkick">2만 원 이하 선물</span></span><h3>1~2만 원대 키티 선물 베스트</h3></div>
+        <p class="gsub">카드지갑·그립톡부터 키링·수면양말까지, 배송비까지 더해 비교했습니다</p>
+        <span class="gfoot"><span class="gline" id="gLine4">크리에이터샵 · 12.12 가격 기준</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="magsafe" aria-label="가이드 5편 아이폰 맥세이프 키티 그립톡·카드지갑 비교 열기">
+        <span class="gcov" data-cov="cshop-griptok-magsafe-kitty,cshop-case-card-magsafe-kitty,cshop-wallet-cutie-kitty-magsafe" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">05</span><span class="gkick">맥세이프 비교</span></span><h3>아이폰·맥세이프 키티 그립톡·카드지갑 비교</h3></div>
+        <p class="gsub">그립톡·카드지갑·케이스 12종의 가격과 정가 할인, 배송비를 한 표에</p>
+        <span class="gfoot"><span class="gline" id="gLine5">그립톡 4종 · 카드지갑 6종 · 케이스 2종</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="japan-dec" aria-label="가이드 6편 일본 12월 키티 신상·메조피아노 정리 열기">
+        <span class="gcov" data-cov="global-mezzo-piano-sanrio,casetify-hello-kitty-y2k,uniqlo-ut-hello-kitty" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">06</span><span class="gkick">일본 12월 발매</span></span><h3>일본 12월 키티 신상·메조피아노 정리</h3></div>
+        <p class="gsub">메조피아노 2차부터 오자가·CASETiFY·유니클로 UT까지, 발매일과 엔화 가격</p>
+        <span class="gfoot"><span class="gline" id="gLine6">12.07~12.12 발매 6건</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="beauty" aria-label="가이드 7편 올리브영·뷰티 키티 콜라보 모음 열기">
+        <span class="gcov" data-cov="oy-esnature-toner,cm29-kentroyal-oral-care,cm29-kentroyal-toothpaste" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">07</span><span class="gkick">올리브영·뷰티</span></span><h3>올리브영·뷰티 키티 콜라보 모음</h3></div>
+        <p class="gsub">토너·샴푸·헤어팩부터 손소독제·손톱깎이까지, 기획 구성과 가격 9종</p>
+        <span class="gfoot"><span class="gline" id="gLine7">올리브영 7종 · 29CM 2종</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
       </article>
     </div>
   </section>
@@ -1290,7 +1339,7 @@
       <ul>
         <li><a href="#calendar">신상 캘린더</a></li>
         <li><a href="#grid">신상 목록·가격표</a></li>
-        <li><a href="#guide">가이드 3편</a></li>
+        <li><a href="#guide">가이드 7편</a></li>
         <li><a href="#stores">판매처 안내</a></li>
         <li><a href="#" id="btnContactFoot">광고·제휴·공구 문의</a></li>
         <li><a href="#" id="footInsta" target="_blank" rel="noopener">인스타그램 @todaykitty.kr</a></li>
@@ -1301,7 +1350,7 @@
       <h4>운영자·고지</h4>
       <p class="op">운영자 · 오늘의키티 (개인 운영)</p>
       <p class="op op-mail"><a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a></p>
-      <p><a href="#" class="pv" id="footPrivacy">개인정보처리방침</a></p>
+      <p><a href="./privacy.html" class="pv" id="footPrivacy">개인정보처리방침</a></p>
       <ul>
         <li><a href="https://partners.coupang.com" target="_blank" rel="noopener nofollow sponsored">쿠팡파트너스</a></li>
         <li><a href="https://shell.naver.com/affiliate" target="_blank" rel="noopener nofollow">네이버 쇼핑 커넥트</a></li>
@@ -3065,7 +3114,7 @@
     var ask = t.closest("#btnContactTop, #btnContactFoot, #btnContactBanner");
     if (ask) { e.preventDefault(); openContact(); return; }
 
-    if (t.closest("#footPrivacy")) { e.preventDefault(); openPrivacy(); return; }
+    if (t.closest("#footPrivacy")) { return; }
 
     var trackable = t.closest("a[data-track]");
     if (trackable) trackAnchor(trackable);
@@ -3117,14 +3166,36 @@
   var GUIDE_TITLE = {
     verish: "베리시 X 헬로키티 전 품목 비교",
     stock: "품절템 실전 공략",
-    popup: "연말 키티 팝업 2곳 체크리스트"
+    popup: "연말 키티 팝업 2곳 체크리스트",
+    "gift-budget": "1~2만 원대 키티 선물 베스트",
+    magsafe: "아이폰·맥세이프 키티 그립톡·카드지갑 비교",
+    "japan-dec": "일본 12월 키티 신상·메조피아노 정리",
+    beauty: "올리브영·뷰티 키티 콜라보 모음"
   };
   var GUIDE_SUB = {
     verish: "정가 낮은 순 · 2026.12.12 확인",
     stock: "세븐일레븐 · 다이소 · 스타벅스",
-    popup: "성수 베리시 · 용산 물음표 상점"
+    popup: "성수 베리시 · 용산 물음표 상점",
+    "gift-budget": "크리에이터샵 · 배송비 포함 총액 비교 · 2026.12.12 확인",
+    magsafe: "그립톡 · 카드지갑 · 케이스 12종 · 크리에이터샵",
+    "japan-dec": "메조피아노 · 오자가 · CASETiFY · 유니클로 UT",
+    beauty: "올리브영 7종 · 29CM 2종 · 2026.12.12 확인"
   };
-  var GUIDE_KICK = { verish: ["01", "품목 비교표"], stock: ["02", "품절템 공략"], popup: ["03", "팝업 체크리스트"] };
+  var GUIDE_KICK = {
+    verish: ["01", "품목 비교표"], stock: ["02", "품절템 공략"], popup: ["03", "팝업 체크리스트"],
+    "gift-budget": ["04", "2만 원 이하 선물"], magsafe: ["05", "맥세이프 비교"],
+    "japan-dec": ["06", "일본 12월 발매"], beauty: ["07", "올리브영·뷰티"]
+  };
+  /* 독립 URL 페이지 — 에드센스·검색 유입용. 모달과 같은 데이터로 그렸다. */
+  var GUIDE_PAGE = {
+    verish: { slug: "verish", label: "베리시 X 헬로키티 전 품목 비교" },
+    stock: { slug: "stock", label: "품절템 실전 공략" },
+    popup: { slug: "popup", label: "연말 키티 팝업 2곳 체크리스트" },
+    "gift-budget": { slug: "gift-budget", label: "1~2만 원대 키티 선물 베스트" },
+    magsafe: { slug: "magsafe", label: "아이폰·맥세이프 키티 그립톡·카드지갑 비교" },
+    "japan-dec": { slug: "japan-dec", label: "일본 12월 키티 신상·메조피아노 정리" },
+    beauty: { slug: "beauty", label: "올리브영·뷰티 키티 콜라보 모음" }
+  };
   var VG_CAT = {
     "verish-hk-bralette": "언더웨어", "verish-hk-pushup-bra": "언더웨어",
     "verish-hk-charm-bralette-set": "세트", "verish-hk-boyshort": "언더웨어",
@@ -3167,6 +3238,27 @@
       specs: ["운영 시간", "입장", "혜택"], cta: "팝업 상세 열기" },
     { id: "popup-sanrio-question-shop", name: "용산 물음표 상점", badge: "주말은 사전예약",
       specs: ["기간", "입장", "구성"], cta: "팝업 상세 열기" }
+  ];
+  /* 4편 선물 — 1~2만 원대 크리에이터샵 상품. 가격·배송비는 data.json specs 값 그대로. */
+  var PICK_GIFT = [
+    { id: "cshop-wallet-roomtour-kitty-magsafe", tag: "1만 5천 원대", why: "정가 25,000원 → 15,900원 · 배송비 3,000원" },
+    { id: "cshop-griptok-bath-kitty-magsafe", tag: "그립톡", why: "정가 24,000원 → 15,400원 · 배송비 3,000원" },
+    { id: "cshop-keyring-waterball-kitty", tag: "1만 원 이하", why: "8,900원 (정가 9,900원, 10% 할인) · 배송비 3,500원" }
+  ];
+  var PICK_MAGSAFE = [
+    { id: "cshop-griptok-magsafe-kitty", tag: "그립톡", why: "18,400원 (정가 21,400원, 14% 할인) · 배송비 3,000원" },
+    { id: "cshop-case-card-magsafe-kitty", tag: "카드지갑 케이스", why: "22,000원 · 배송비 3,000원 · 범퍼 카드지갑 일체형" },
+    { id: "cshop-wallet-roomtour-kitty-magsafe", tag: "가장 낮은 카드지갑", why: "15,900원 (정가 25,000원, 36% 할인) · 6종 중 선택" }
+  ];
+  var PICK_JAPAN = [
+    { id: "global-mezzo-piano-sanrio", tag: "12.10 발매", why: "마스코트홀더 3,696엔 · 키홀더·파우치 1,793엔" },
+    { id: "global-ojaga-leather", tag: "12.10 예약", why: "수제 가죽 24종 · 키캡 4,950엔부터 · 2027년 2월 발송" },
+    { id: "casetify-hello-kitty-y2k", tag: "12.08 세계 동시", why: "케이스 6,380~15,180엔 · 액세서리 3,960~16,060엔" }
+  ];
+  var PICK_BEAUTY = [
+    { id: "oy-esnature-toner", tag: "기획전", noState: true, why: "토너 300ml + 크림 30ml + 말랑스티커 · 18,900원 (정가 25,000원)" },
+    { id: "cm29-kentroyal-oral-care", tag: "29CM 단독", noState: true, why: "미스트·치약·칫솔 모음 · 11,900원부터 (정가 15,900원)" },
+    { id: "cm29-kentroyal-toothpaste", tag: "선물용", noState: true, why: "치약 110g 애플향 · 13,600원 (정가 17,000원)" }
   ];
   var checks = {};
   try { checks = JSON.parse(localStorage.getItem(CHK_KEY) || "{}") || {}; } catch (e) { checks = {}; }
@@ -3246,7 +3338,7 @@
   function gPick(p) {
     var it = gItem(p.id);
     if (!it || !hasPhoto(it)) return "";
-    var chip = gState(it);
+    var chip = p.noState ? "" : gState(it);
     return '<button type="button" class="gpick" data-gitem="' + esc(it.id) + '">' + gThumb(it) +
       '<span class="gpick-l"><span class="gline-top">' +
       (p.tag ? '<span class="gtag">' + esc(p.tag) + "</span>" : "") + chip + "</span>" +
@@ -3411,12 +3503,225 @@
       '<span class="m">베리시 성수 플래그십 판매 품목 · 누르면 상세</span></div><div class="gtbl">' + rows + "</div></div>";
   }
 
+  /* ---------- 가이드 4~7편 (2026-12-12) ----------
+     모두 data.json 실측값으로 그리고, 사진이 없는 상품은 이름·가격만 적는다. */
+  function gShip(it) {
+    var s = gSpecVal(it, "배송비");
+    if (!s) return "";
+    return s === "무료배송" ? "무료배송" : "배송비 " + s;
+  }
+  function gWonOrRaw(it) { return (it && it.price) ? it.price : "가격 미확인"; }
+  /* 정가·할인 줄 — specs '가격' 값의 괄호 안만 뽑는다 */
+  function gDiscount(it) {
+    var s = gSpecVal(it, "가격");
+    var a = s.indexOf("("), b = s.lastIndexOf(")");
+    if (a > -1 && b > a) return s.slice(a + 1, b);
+    return "";
+  }
+  /* 사진이 없어도 줄을 남기는 행 (가이드 7편 뷰티) — 판매처로 바로 이동하는 직링크 */
+  function gTrow(it, label, meta, noState) {
+    if (!it) return "";
+    var url = (it.channels && it.channels[0] && it.channels[0].url) || it.link || "#";
+    return '<a class="grow" href="' + esc(url) + '" target="_blank" rel="noopener sponsored"' +
+      ' data-track="1" data-vendor-label="' + esc(it.store || "") + '" data-kind="channel"' +
+      ' data-item-title="' + esc(it.title) + '" data-link-kind="channel_direct">' +
+      (hasPhoto(it) ? gThumb(it) : '<span class="gth ph" aria-hidden="true"></span>') +
+      '<span class="grow-l"><span class="gnm">' + esc(label || it.title) + "</span>" +
+      '<span class="gmeta2">' + (meta ? "<span>" + esc(meta) + "</span>" : "") + (noState ? "" : gState(it)) + "</span></span>" +
+      '<span class="gpr">' + esc(gWonOrRaw(it)) + "</span>" +
+      '<span class="gar" aria-hidden="true">›</span></a>';
+  }
+  /* 비교표 — 셀은 문자열 또는 {cls, html} */
+  function gCmp(head, rows) {
+    if (!rows.length) return "";
+    function cell(c) {
+      if (c && typeof c === "object") return '<td class="' + (c.cls || "") + '">' + (c.html || "") + "</td>";
+      return "<td>" + esc(c == null ? "" : c) + "</td>";
+    }
+    return '<div class="gcmp-wrap"><table class="gcmp"><thead><tr>' +
+      head.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") +
+      "</tr></thead><tbody>" +
+      rows.map(function (r) { return "<tr>" + r.map(cell).join("") + "</tr>"; }).join("") +
+      "</tbody></table></div>";
+  }
+  /* 상품 → 비교표 한 줄 (상품 · 가격 · 정가·할인 · 배송비) */
+  function gCmpRow(it) {
+    if (!it) return null;
+    return [
+      { cls: "nm", html: esc(gShort(it)) },
+      { cls: "pr", html: esc(gWonOrRaw(it)) },
+      { cls: "mu", html: esc(gDiscount(it) || "-") },
+      { cls: "mu", html: esc(gShip(it) || "-") }
+    ];
+  }
+  function gCmpRows(ids) {
+    return ids.map(function (id) { return gCmpRow(gItem(id)); }).filter(Boolean);
+  }
+  /* 가이드 모달 하단 — 독립 URL 페이지 안내 */
+  function gPageBtn(key) {
+    var p = GUIDE_PAGE[key];
+    if (!p) return "";
+    return '<div class="gpage"><b>' + esc(p.label) + '</b><span>같은 내용을 독립 페이지에서 표·사진과 함께 크게 볼 수 있습니다.</span>' +
+      '<a class="btn primary" href="./guides/' + esc(p.slug) + '.html" data-track="1" data-vendor="todaykitty"' +
+      ' data-vendor-label="가이드" data-kind="guide_page">독립 페이지로 크게 보기</a></div>';
+  }
+  function gCshopBar() {
+    return '<div class="buy-chips"><a class="buy-chip" href="https://cshop.naver.com/todaykitty" target="_blank" rel="noopener sponsored"' +
+      ' data-track="1" data-vendor="naver" data-vendor-label="네이버 크리에이터샵" data-kind="channel">네이버 크리에이터샵 (오늘의키티)</a></div>';
+  }
+
+  /* ④ 1~2만 원대 키티 선물 베스트 */
+  var GIFT_BUDGET = {
+    "1만 원 이하": ["cshop-sticker-bongbong-drop", "cshop-socks-winter-bed-sanrio", "cshop-keyring-bee-costume-kitty", "cshop-cup-straw-kitty-250", "cshop-keyring-waterball-kitty", "cshop-socks-junior-5set-sanrio"],
+    "1만~1만 5천 원": ["cshop-wallet-pocket-sanrio", "cshop-lunchbox-kitty", "cshop-comb-folding-mirror-kitty", "cshop-wallet-coin-silicone-kitty", "cshop-pouch-gold-charm-kitty", "cshop-bottle-one-touch-480", "cshop-doll-princess-keyring"],
+    "1만 5천~2만 원": ["cshop-griptok-bath-kitty-magsafe", "cshop-wallet-roomtour-kitty-magsafe", "cshop-wallet-card-heartpop-kitty", "cshop-towel-bath-summer-days", "cshop-griptok-magsafe-kitty", "cshop-bag-mini-strap-ready", "cshop-griptok-wink-kitty-magsafe"]
+  };
+  function gBodyGiftBudget() {
+    var h = gCur("선물 예산 안에서 바로 고르는 3픽", "배송비까지 더한 총액 기준 · 누르면 가격표·판매처", PICK_GIFT,
+      "크리에이터샵은 같은 상품이면 판매처 가격 그대로이고, 링크를 거쳐 구매하면 오늘의키티에 수수료가 적립됩니다.");
+    h += '<p class="gintro">연말 선물로 부담 없는 1~2만 원대 키티 상품만 모았습니다. 대부분 배송비가 따로 붙기 때문에 ' +
+      '<b>상품 가격 + 배송비</b>로 총액을 계산해 예산별로 나눴습니다. 가격은 2026.12.12 크리에이터샵 표시가 기준입니다.</p>';
+    Object.keys(GIFT_BUDGET).forEach(function (k) {
+      var rows = GIFT_BUDGET[k].map(function (id) { var it = gItem(id); return it ? gRow(it, gShort(it), gShip(it)) : ""; }).join("");
+      if (!rows) return;
+      h += '<div class="gsec"><div class="gsec-h"><h3>' + esc(k) + '</h3><span class="m">크리에이터샵 · 상품 가격 기준</span></div><div class="gtbl">' + rows + "</div></div>";
+    });
+    h += '<div class="gsec"><div class="gsec-h"><h3>선물 고르는 순서</h3><span class="m">받는 사람과 예산에 맞춰 3가지만 확인</span></div>';
+    h += '<ol class="gsteps">' +
+      "<li>배송비를 먼저 더합니다. 1만 원 이하 상품 대부분이 배송비 3,000~3,500원이라 <b>총액이 한 단계 올라갑니다</b></li>" +
+      "<li>무료배송 상품을 섞으면 같은 예산에서 한 개 더 고를 수 있습니다 (포켓지갑 10,900원 · 제니 슬리퍼 12,000원 · 스텐 텀블러 21,600원)</li>" +
+      "<li>받는 사람이 쓰는 물건인지 봅니다. 카드지갑·그립톡은 기기와 카드 수납 방식을, 양말은 사이즈를 확인하세요</li>" +
+      "</ol>";
+    h += '<p class="gcallout"><b>배송비 주의</b> — 같은 크리에이터샵이라도 상품마다 배송비가 2,500원·3,000원·3,500원·무료로 다릅니다. 장바구니에서 합배송이 되는지 결제 직전에 확인하는 편이 안전합니다.</p>';
+    h += '<p class="gnote">가격·배송비·할인은 2026.12.12 크리에이터샵 공개 페이지 기준이며 판매처 사정에 따라 달라질 수 있습니다. 2만 원을 넘는 상품(텀블러 21,600원·카드지갑 22,000원대·쿠션 25,000원)은 이 가이드에서 뺐습니다.</p>';
+    h += '<p class="sec-title sp">판매처</p>' + gCshopBar();
+    return h + gPageBtn("gift-budget");
+  }
+
+  /* ⑤ 아이폰·맥세이프 키티 그립톡·카드지갑 비교 */
+  var MAGSAFE_GRIP = ["cshop-griptok-bath-kitty-magsafe", "cshop-griptok-magsafe-kitty", "cshop-griptok-wink-kitty-magsafe", "cshop-griptok-bear-kitty-magsafe"];
+  var MAGSAFE_WALLET = ["cshop-wallet-roomtour-kitty-magsafe", "cshop-wallet-card-heartpop-kitty", "cshop-wallet-cutie-kitty-magsafe", "cshop-wallet-card-hearttogether-kitty", "cshop-wallet-card-hipop-kitty", "cshop-wallet-card-attention-kitty"];
+  var MAGSAFE_CASE = ["cshop-case-card-magsafe-kitty", "cshop-case-iphone16-pro-kitty"];
+  function gBodyMagsafe() {
+    var h = gCur("먼저 볼 3픽", "그립톡 · 카드지갑 · 카드지갑 케이스 · 누르면 가격표", PICK_MAGSAFE,
+      "이 표에 넣은 상품은 이름이나 상품명에 맥세이프 표기가 있는 것만 골랐습니다. 표기가 없는 그립톡은 비교에서 뺐습니다.");
+    h += '<p class="gintro">아이폰 뒤에 붙이는 키티 액세서리를 그립톡·카드지갑·케이스로 나눠 비교했습니다. ' +
+      '같은 크리에이터샵 상품이라도 <b>정가 할인 폭과 배송비가 달라</b> 실제 결제액은 표 순서와 다를 수 있습니다.</p>';
+    function sec(title, meta, ids) {
+      var rows = gCmpRows(ids);
+      if (!rows.length) return "";
+      return '<div class="gsec"><div class="gsec-h"><h3>' + esc(title) + '</h3><span class="m">' + esc(meta) + '</span></div>' +
+        gCmp(["상품", "가격", "정가·할인", "배송비"], rows) + "</div>";
+    }
+    h += sec("맥세이프 그립톡", "4종 · 가격이 낮은 순", MAGSAFE_GRIP);
+    h += sec("맥세이프 카드지갑", "6종 · 가격이 낮은 순", MAGSAFE_WALLET);
+    h += sec("케이스", "2종", MAGSAFE_CASE);
+    h += '<div class="gsec"><div class="gsec-h"><h3>고르는 순서</h3><span class="m">기종 → 붙이는 방식 → 총액</span></div>';
+    h += '<ol class="gsteps">' +
+      "<li><b>기종</b> — 케이스는 상품명에 적힌 기종을 먼저 봅니다. 아이폰16 프로 케이스 18,900원은 이름에 기종이 고정돼 있고, 카드지갑 케이스는 상품명에 아이폰·갤럭시 6종으로 적혀 있습니다</li>" +
+      "<li><b>붙이는 방식</b> — 그립톡과 카드지갑은 이름에 맥세이프가 있는지로 구분합니다. 카드지갑은 15,900원(룸투어·하트팝)과 21,900~23,900원(큐티·하트투게더·히팝·어텐션)으로 두 갈래입니다</li>" +
+      "<li><b>총액</b> — 모든 상품 배송비가 3,000원입니다. 15,900원 카드지갑은 결제액 18,900원, 22,000원 케이스는 25,000원으로 계산하세요</li>" +
+      "<li><b>할인 폭</b> — 정가 25,000원에서 36% 내려온 카드지갑이 이 표에서 할인 폭이 가장 큽니다 (룸투어·하트팝 15,900원)</li>" +
+      "</ol>";
+    h += '<p class="gcallout"><b>카드지갑 케이스와 카드지갑은 다릅니다</b> — 빼꼼 키티 맥세이프 카드지갑 케이스(22,000원)는 케이스에 카드지갑이 붙은 형태로 상품명에 적혀 있습니다. 카드만 붙이는 카드지갑(15,900원대)과 이름을 헷갈리지 마세요.</p>';
+    h += '<p class="gnote">가격·정가·할인·배송비는 2026.12.12 크리에이터샵 공개 페이지 기준입니다. 표시가는 판매처 사정에 따라 바뀔 수 있어 결제 직전 금액을 확인하세요.</p>';
+    h += '<p class="sec-title sp">판매처</p>' + gCshopBar();
+    return h + gPageBtn("magsafe");
+  }
+
+  /* ⑥ 일본 12월 키티 신상·메조피아노 정리 */
+  var JAPAN_ORDER = ["uniqlo-ut-hello-kitty", "casetify-hello-kitty-y2k", "global-mezzo-piano-sanrio", "global-ojaga-leather", "urban-sophistication-hello-kitty", "global-avail-sanrio"];
+  function gBodyJapanDec() {
+    var h = gCur("12월 일본 발매 3픽", "발매일 순 · 누르면 가격표·원문", PICK_JAPAN,
+      "일본 발매 안내는 산리오 재팬·각 브랜드 공지를 2026.12.12에 확인한 값입니다. 가격은 세금 포함 엔화입니다.");
+    h += '<p class="gintro">12월 일본에서 열린 키티 신상 6건을 발매일 순으로 정리했습니다. 국내 정식 출시가 확인된 상품은 없어 ' +
+      '<b>일본 판매처와 엔화 가격</b>을 그대로 적었습니다. 구매대행·직구는 배송비와 관세가 따로 붙습니다.</p>';
+    var cal = JAPAN_ORDER.map(function (id) {
+      var it = gItem(id);
+      if (!it) return null;
+      return [
+        { cls: "pr", html: esc((it.date || "").replace(/-/g, ".").slice(5)) },
+        { cls: "nm", html: esc(it.title) },
+        { cls: "pr", html: esc(gWonOrRaw(it)) },
+        { cls: "mu", html: esc(gSpecVal(it, "판매처") || it.store || "") }
+      ];
+    }).filter(Boolean);
+    h += '<div class="gsec"><div class="gsec-h"><h3>12월 발매 캘린더</h3><span class="m">2026.12.07~12.12 · 일본</span></div>' +
+      gCmp(["발매", "상품", "가격", "판매처"], cal) + "</div>";
+    function block(id, title, meta) {
+      var it = gItem(id);
+      if (!it) return "";
+      var s = '<div class="gsec"><div class="gsec-h"><h3>' + esc(title) + '</h3><span class="m">' + esc(meta) + '</span></div>' + gSpecs(it);
+      if (it.stock_guide && it.stock_guide.tip) s += '<p class="gcallout">' + esc(it.stock_guide.tip) + "</p>";
+      s += '<p class="sec-title sp">원문 · 판매처</p>' + gLinks(it, "source") + gOpenBtn(it.id, "상세 열기") + "</div>";
+      return s;
+    }
+    h += block("global-mezzo-piano-sanrio", "메조피아노 X 산리오캐릭터즈 2차", "12.10 발매 · 3,696엔~");
+    h += block("global-ojaga-leather", "OJAGA DESIGN X 헬로키티 레더 24종", "12.10 예약 · 2027년 2월 발송");
+    h += '<div class="gsec"><div class="gsec-h"><h3>같은 주에 나온 나머지 4건</h3><span class="m">유니클로 · CASETiFY · Urban Sophistication · 아베일</span></div><div class="gtbl">' +
+      ["uniqlo-ut-hello-kitty", "casetify-hello-kitty-y2k", "urban-sophistication-hello-kitty", "global-avail-sanrio"].map(function (id) {
+        var it = gItem(id);
+        return it ? gRow(it, gShort(it), (it.date_label || "") + " · " + (gSpecVal(it, "판매처") || it.store || "")) : "";
+      }).join("") + "</div></div>";
+    h += '<div class="gsec"><div class="gsec-h"><h3>일본 상품 살 때 확인할 것</h3><span class="m">발매일 · 수량 제한 · 배송 시점</span></div>';
+    h += '<ol class="gsteps">' +
+      "<li>메조피아노는 <b>발매 첫날 Sanrio+ 우선 판매</b>이고 수량 제한이 있습니다. 앞머리 클립은 12.11부터 순차 발매입니다</li>" +
+      "<li>오자가 가죽은 <b>12.10부터 예약, 2027년 2월 상순부터 순차 발송</b>입니다. 지금 사도 연말 선물로는 못 씁니다</li>" +
+      "<li>아베일은 산리오 공지에 가격이 없어 현지 점포에서 확인해야 합니다</li>" +
+      "<li>유니클로 UT는 <b>국내 정식 출시 일정이 확인되지 않았습니다</b>. 일본 UT 풀라인업 매장·온라인스토어 판매분입니다</li>" +
+      "</ol>";
+    h += '<p class="gcallout"><b>엔화 표시</b> — 표의 가격은 모두 세금 포함 엔화입니다. 국제배송비·관세·구매대행 수수료는 포함되지 않았고, 환율에 따라 원화 결제액이 달라집니다.</p>';
+    h += '<p class="gnote">산리오 재팬·CASETiFY·유니클로 UT 공지와 PR TIMES 보도자료(2026.12.07~12.12)를 2026.12.12에 정리했습니다. 발매일·가격은 각 판매처 공지가 우선입니다.</p>';
+    return h + gPageBtn("japan-dec");
+  }
+
+  /* ⑦ 올리브영·뷰티 키티 콜라보 모음 */
+  var BEAUTY_OY = ["oy-esnature-toner", "oy-anua-toner-pochacco", "oy-loreal-shampoo-hello-kitty", "oy-loreal-hairpack-hello-kitty", "oy-daleaf-fixer-hello-kitty", "oy-pleuvoir-sanitizer", "oy-kai-nail-clipper"];
+  function gBodyBeauty() {
+    var h = gCur("실물 사진이 있는 3픽", "기획 구성·정가 확인 · 누르면 가격표·판매처", PICK_BEAUTY,
+      "올리브영·29CM 기획 상품은 구성품이 먼저 떨어지면 단품만 남습니다. 결제 전에 구성을 확인하세요.");
+    h += '<p class="gintro">올리브영과 29CM에서 판매 중인 키티·산리오 콜라보 뷰티·리빙 상품 9종입니다. ' +
+      '스킨케어·헤어 4종, 리빙 3종, 구강케어 2종으로 나눠 가격과 기획 구성을 적었습니다.</p>';
+    h += '<div class="gsec"><div class="gsec-h"><h3>올리브영 7종</h3><span class="m">스킨케어 · 헤어 · 리빙 · 누르면 판매처</span></div><div class="gtbl">' +
+      BEAUTY_OY.map(function (id) {
+        var it = gItem(id);
+        if (!it) return "";
+        var bits = [gSpecVal(it, "구성") || gSpecVal(it, "품목") || "", gSpecVal(it, "기간") || ""].filter(Boolean);
+        return gTrow(it, it.title, bits.join(" · "), true);
+      }).join("") +
+      '</div><p class="gnote">일부 올리브영 상품은 판매처가 실물 사진을 제공하지 않아 이름과 가격만 적었습니다. 줄을 누르면 판매처 상품 페이지로 이동합니다.</p></div>';
+    h += '<div class="gsec"><div class="gsec-h"><h3>29CM 구강케어 2종</h3><span class="m">켄트로얄 X 헬로키티 · 리미티드 오더 단독</span></div><div class="gtbl">' +
+      ["cm29-kentroyal-oral-care", "cm29-kentroyal-toothpaste"].map(function (id) {
+        var it = gItem(id);
+        return it ? gRow(it, gShort(it), gDiscount(it) || gShip(it)) : "";
+      }).join("") + "</div>";
+    var oral = gItem("cm29-kentroyal-oral-care");
+    if (oral && gSpecVal(oral, "배송")) h += '<p class="gcallout"><b>29CM 배송</b> — ' + esc(gSpecVal(oral, "배송")) + '. 구강케어 모음은 11,900원부터라 배송비를 더하면 무료배송 기준에 못 미치기 쉽습니다.</p>';
+    h += "</div>";
+    h += '<div class="gsec"><div class="gsec-h"><h3>올리브영에서 찾는 순서</h3><span class="m">앱 재고 → 기획 구성 → 오늘드림</span></div>';
+    h += '<ol class="gsteps">' +
+      "<li>올리브영 앱에서 상품명을 검색하고 상품 페이지의 <b>매장 재고</b>를 확인합니다</li>" +
+      "<li>기획 구성이 품절되면 단품만 남습니다. 토너 기획(크림 30ml + 스티커), 샴푸 기획(카드키링 파우치), 헤어팩 기획(퀼팅 파우치)의 구성품을 먼저 봅니다</li>" +
+      "<li><b>오늘드림</b>이 되는 매장이면 당일 수령이 가능합니다. 매장·온라인 재고는 서로 다릅니다</li>" +
+      "</ol>";
+    h += '<p class="gcallout"><b>기간 상품</b> — 에스네이처 기획전은 2026.12.31까지, 로레알파리 샴푸·헤어팩은 2026.11.01 출시 올리브영 단독입니다. 기간이 지나면 가격·구성이 달라질 수 있습니다.</p>';
+    h += '<p class="gnote">가격·구성은 2026.12.12 올리브영 기획전·상품 페이지와 29CM 상품 페이지 기준입니다. 사진이 없는 상품은 data.json에 실물 이미지가 없어 이름·가격만 표기했습니다.</p>';
+    return h + gPageBtn("beauty");
+  }
+  var GUIDE_BODY = {
+    verish: gBodyVerish, stock: gBodyStock, popup: gBodyPopup,
+    "gift-budget": gBodyGiftBudget, magsafe: gBodyMagsafe,
+    "japan-dec": gBodyJapanDec, beauty: gBodyBeauty
+  };
+
   function openGuide(key, force) {
     if (!gWrap || !GUIDE_TITLE[key]) return;
     var same = (gCurrent === key && gWrap.classList.contains("open"));
     if (same && !force) return;
-    var body = key === "verish" ? gBodyVerish() : key === "stock" ? gBodyStock() : gBodyPopup();
+    var builder = GUIDE_BODY[key];
+    var body = builder ? builder() : "";
     if (!body) return;
+    if (body.indexOf('class="gpage"') === -1) body += gPageBtn(key);
     var kick = GUIDE_KICK[key] || ["", ""];
     gEl.title.textContent = GUIDE_TITLE[key];
     gEl.sub.textContent = GUIDE_SUB[key] || "";
@@ -3443,7 +3748,7 @@
   function syncGuide(force) {
     var h = "";
     try { h = decodeURIComponent((location.hash || "").replace(/^#\/?/, "")); } catch (e) { h = ""; }
-    var m = /^guide-([a-z]+)$/.exec(h || "");
+    var m = /^guide-([a-z-]+)$/.exec(h || "");
     if (m && GUIDE_TITLE[m[1]]) { openGuide(m[1], force); return; }
     closeGuide();
   }
@@ -3453,7 +3758,7 @@
     var q = "";
     try { q = new URLSearchParams(location.search || "").get("guide") || ""; } catch (e) { q = ""; }
     if (!q) {
-      var m = /[?&]guide=([a-z]+)/.exec(location.search || "");
+      var m = /[?&]guide=([a-z-]+)/.exec(location.search || "");
       q = m ? m[1] : "";
     }
     return GUIDE_TITLE[q] ? q : "";
@@ -3475,6 +3780,36 @@
     var l3 = document.getElementById("gLine3");
     var p1 = gItem("popup-verish-hello-kitty"), p2 = gItem("popup-sanrio-question-shop");
     if (l3 && p1 && p2) l3.textContent = (p1.date_label || "") + " · " + (p2.date_label || "");
+    var l4 = document.getElementById("gLine4");
+    if (l4) {
+      var nGift = Object.keys(GIFT_BUDGET).reduce(function (n, k) {
+        return n + GIFT_BUDGET[k].filter(function (id) { return !!gItem(id); }).length;
+      }, 0);
+      l4.textContent = "크리에이터샵 " + nGift + "종 · 배송비 별도";
+    }
+    var l5 = document.getElementById("gLine5");
+    if (l5) {
+      l5.textContent = "그립톡 " + MAGSAFE_GRIP.filter(gItem).length + "종 · 카드지갑 " +
+        MAGSAFE_WALLET.filter(gItem).length + "종 · 케이스 " + MAGSAFE_CASE.filter(gItem).length + "종";
+    }
+    var l6 = document.getElementById("gLine6");
+    if (l6) {
+      var jp = JAPAN_ORDER.filter(gItem);
+      var dMin = "", dMax = "";
+      jp.forEach(function (id) {
+        var dt = (gItem(id).date || "").replace(/-/g, ".").slice(5);
+        if (!dt) return;
+        if (!dMin || dt < dMin) dMin = dt;
+        if (!dMax || dt > dMax) dMax = dt;
+      });
+      l6.textContent = dMin ? dMin + "~" + dMax + " 발매 " + jp.length + "건" : "일본 발매 " + jp.length + "건";
+    }
+    var l7 = document.getElementById("gLine7");
+    if (l7) {
+      var nOy = BEAUTY_OY.filter(gItem).length;
+      var nCm = ["cm29-kentroyal-oral-care", "cm29-kentroyal-toothpaste"].filter(gItem).length;
+      l7.textContent = "올리브영 " + nOy + "종 · 29CM " + nCm + "종";
+    }
   }
 
   /* 메인 가이드 카드 사진 커버 — 카드마다 대표 실물 사진을 data.json 경로 그대로 붙인다.

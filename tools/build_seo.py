@@ -294,9 +294,14 @@ def robots_txt():
 def sitemap_xml(updated):
     urls = [
         (BASE, "1.0", "daily"),
-        (BASE + "?guide=verish", "0.8", "weekly"),
-        (BASE + "?guide=stock", "0.8", "weekly"),
-        (BASE + "?guide=popup", "0.8", "weekly"),
+        (BASE + "guides/verish.html", "0.8", "weekly"),
+        (BASE + "guides/stock.html", "0.8", "weekly"),
+        (BASE + "guides/popup.html", "0.8", "weekly"),
+        (BASE + "guides/gift-budget.html", "0.8", "weekly"),
+        (BASE + "guides/magsafe.html", "0.8", "weekly"),
+        (BASE + "guides/japan-dec.html", "0.8", "weekly"),
+        (BASE + "guides/beauty.html", "0.8", "weekly"),
+        (BASE + "privacy.html", "0.3", "yearly"),
     ]
     body = [
         '<?xml version="1.0" encoding="UTF-8"?>',

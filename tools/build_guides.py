@@ -1,0 +1,903 @@
+#!/usr/bin/env python3
+"""오늘의키티 독립 가이드 페이지를 만든다 — guides/*.html 7편 + privacy.html.
+
+에드센스·검색 유입용 독립 URL. 모달(index.html)과 같은 data.json 실측값을 쓰고,
+숫자·가격·일정은 문장에 복사하지 않고 data.json 에서 읽어 채운다.
+
+    python3 tools/build_guides.py            # guides/ 7편 + privacy.html 생성
+    python3 tools/build_guides.py --check    # 파일을 쓰지 않고 본문 글자수만 검사
+"""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent.parent
+DATA = HERE / "data.json"
+OUT = HERE / "guides"
+BASE = "https://todaykitty.kr/"
+UPD = "2026-12-12"
+
+data = json.loads(DATA.read_text(encoding="utf-8"))
+BY = {it["id"]: it for it in data["items"]}
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def spec(it, key, default=""):
+    for k, v in it.get("specs") or []:
+        if k == key:
+            return str(v)
+    return default
+
+
+def price(it):
+    return it.get("price") or "가격 미확인"
+
+
+def price_int(it):
+    d = re.sub(r"[^0-9]", "", it.get("price") or "")
+    return int(d) if d else 0
+
+
+def img(it):
+    p = (it.get("image") or "").split("?")[0]
+    if not p:
+        return ""
+    return "../" + p.lstrip("./")
+
+
+def credit(it):
+    return it.get("imageCredit") or it.get("store") or "판매처 제공"
+
+
+def is_aff(it):
+    return bool((it.get("affiliate_links") or {}).get("naver"))
+
+
+def buy_url(it):
+    aff = (it.get("affiliate_links") or {}).get("naver")
+    if aff:
+        return aff
+    ch = it.get("channels") or []
+    if ch:
+        return ch[0].get("url") or it.get("link") or "#"
+    return it.get("link") or "#"
+
+
+def buy_label(it):
+    if is_aff(it):
+        return "판매처에서 보기 · 제휴"
+    store = it.get("store") or "판매처"
+    return store + "에서 보기"
+
+
+def rel_attr(it):
+    return 'rel="noopener sponsored nofollow"' if is_aff(it) else 'rel="noopener"'
+
+
+def discount(it):
+    s = spec(it, "가격")
+    a, b = s.find("("), s.rfind(")")
+    return s[a + 1:b] if a > -1 and b > a else ""
+
+
+def ship(it):
+    return spec(it, "배송비")
+
+
+def table(headers, rows, cls="gtbl"):
+    out = ['<div class="tbl-wrap"><table class="%s"><thead><tr>' % cls]
+    out += ["<th>%s</th>" % esc(h) for h in headers]
+    out.append("</tr></thead><tbody>")
+    for r in rows:
+        out.append("<tr>" + "".join(c if isinstance(c, str) and c.startswith("<td") else "<td>%s</td>" % esc(c) for c in r) + "</tr>")
+    out.append("</tbody></table></div>")
+    return "".join(out)
+
+
+def td(text, cls=""):
+    return '<td class="%s">%s</td>' % (cls, esc(text)) if cls else "<td>%s</td>" % esc(text)
+
+
+def tdhtml(html_text, cls=""):
+    return '<td%s>%s</td>' % (' class="%s"' % cls if cls else "", html_text)
+
+
+def pick_card(it, note="", tag=""):
+    if not it:
+        return ""
+    pic = img(it)
+    ph = ('<div class="pick-ph"><img src="%s" alt="%s 실물 사진" loading="lazy" decoding="async"></div>'
+          % (esc(pic), esc(it["title"]))) if pic else '<div class="pick-ph"></div>'
+    disc = discount(it)
+    return (
+        '<div class="pick">' + ph + '<div class="pick-b">'
+        + ('<span class="tag">%s</span>' % esc(tag) if tag else "")
+        + "<h3>%s</h3>" % esc(it["title"])
+        + '<p class="pr">%s%s</p>' % (esc(price(it)), ("<small>%s</small>" % esc(disc)) if disc else "")
+        + '<p class="note">%s</p>' % esc(note or it.get("subtitle") or "")
+        + '<a class="cta" href="%s" target="_blank" %s>%s <span aria-hidden="true">→</span></a>'
+        % (esc(buy_url(it)), rel_attr(it), esc(buy_label(it)))
+        + "</div></div>"
+    )
+
+
+def picks(ids_with_notes):
+    cards = "".join(pick_card(BY.get(i), note, tag) for i, note, tag in ids_with_notes)
+    return '<div class="picks">%s</div>' % cards
+
+
+def steps(items):
+    return '<ol class="steps">' + "".join("<li>%s</li>" % s for s in items) + "</ol>"
+
+
+def callout(text):
+    return '<p class="callout">%s</p>' % text
+
+
+def note_box(text):
+    return '<p class="note-box">%s</p>' % text
+
+
+# ---------------------------------------------------------------- 공통 틀
+def logo(prefix):
+    """헤더 로고 — 인스타 프로필 로고에서 리본 마크만 잘라 쓴 이미지."""
+    return ('<img class="mk" src="%sassets/logo/todaykitty-mark-240.png" alt="" width="27" height="22" decoding="async">'
+            % prefix)
+
+CSS = """
+:root{--bg:#fff;--ink:#16151A;--ink2:#33323B;--sub:#6C6A77;--muted:#9B99A5;--line:#EFEFF2;--line2:#E3E3E9;
+--rose:#E6004C;--soft:#FFF2F6;--roseline:#FFD3E1;--cream:#FFF7FA;--butter:#FFF6DC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7;letter-spacing:-.005em;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:#FFE2EC;color:#A8003A}
+header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{max-width:900px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15.5px;letter-spacing:-.04em;white-space:nowrap}
+.logo .mk{width:27px;height:22px;object-fit:contain;flex:none;display:block}
+nav.top{margin-left:auto;display:flex;align-items:center;gap:15px;font-size:12.5px;color:var(--sub);flex-wrap:wrap}
+nav.top a:hover{color:var(--ink)}
+nav.top a.pv{color:var(--rose);font-weight:700}
+main{max-width:820px;margin:0 auto;padding:0 20px 70px}
+.crumb{font-size:11.5px;color:var(--muted);padding:16px 0 0}
+.crumb a:hover{color:var(--ink)}
+.kicker{margin:20px 0 9px;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--rose)}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.26;font-weight:900;letter-spacing:-.04em;margin:0 0 13px;word-break:keep-all}
+.lead{font-size:15px;color:var(--sub);line-height:1.8;margin:0 0 12px;word-break:keep-all}
+.meta{font-size:11.5px;color:var(--muted);margin:0 0 20px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.meta .dot{width:3px;height:3px;border-radius:50%;background:var(--line2)}
+.hero{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--soft);line-height:0}
+.hero img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+figcaption{font-size:10.5px;color:var(--muted);margin:6px 0 24px;line-height:1.5}
+h2{font-size:18.5px;font-weight:900;letter-spacing:-.03em;margin:36px 0 11px;padding-top:20px;border-top:1px solid var(--line);word-break:keep-all}
+h2.first{border-top:0;padding-top:0;margin-top:26px}
+h3{font-size:15px;font-weight:800;margin:20px 0 7px;letter-spacing:-.02em}
+p{margin:0 0 12px;font-size:14.5px;color:var(--ink2);word-break:keep-all}
+ul,ol{margin:0 0 14px;padding-left:20px;font-size:14px;color:var(--ink2)}
+li{margin:0 0 6px;line-height:1.7;word-break:keep-all}
+b,strong{color:var(--ink)}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 16px}
+.gtbl{width:100%;border-collapse:collapse;font-size:13px}
+.gtbl th,.gtbl td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;line-height:1.55}
+.gtbl thead th{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line2);white-space:nowrap}
+.gtbl td.pr{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gtbl td.nm{font-weight:700;word-break:keep-all}
+.gtbl td.mu{color:var(--sub);font-size:12px}
+.gtbl tbody tr:hover{background:#FFFAFB}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 8px}
+@media(max-width:760px){.picks{grid-template-columns:1fr}}
+.pick{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.pick-ph{aspect-ratio:1/1;background:var(--soft);line-height:0}
+.pick-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pick-b{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pick-b h3{margin:0;font-size:13.5px;line-height:1.42}
+.pick-b .pr{margin:0;color:var(--rose);font-weight:800;font-size:13px;display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+.pick-b .pr small{color:var(--muted);font-weight:600;font-size:10.5px}
+.pick-b .note{margin:0;font-size:11.5px;color:var(--sub);line-height:1.55;flex:1;word-break:keep-all}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:5px;margin-top:4px;background:var(--rose);color:#fff;
+border-radius:8px;padding:9px 10px;font-size:11.5px;font-weight:800}
+.cta:hover{background:#C90043}
+.callout{background:var(--butter);border-radius:10px;padding:13px 15px;font-size:13px;line-height:1.72;margin:14px 0;color:#5C4A12;word-break:keep-all}
+.callout b{color:#6E520E}
+.note-box{background:var(--cream);border:1px solid var(--roseline);border-radius:10px;padding:13px 15px;font-size:12px;color:var(--sub);margin:18px 0;line-height:1.7}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps li{counter-increment:s;position:relative;padding-left:30px;margin-bottom:10px;font-size:13.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;
+background:var(--soft);color:var(--rose);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;border:1px solid var(--roseline)}
+.tag{display:inline-block;font-size:10px;font-weight:800;color:#C81450;background:#FFF0F5;border:1px solid #F7C6D7;border-radius:5px;padding:1px 6px;align-self:flex-start}
+.cta-box{margin:34px 0 0;padding:20px 18px;border-radius:16px;background:linear-gradient(180deg,#FFF0F5,#FFE2EC);border:1px solid #F7C6D7;text-align:center}
+.cta-box b{display:block;font-size:14.5px;margin-bottom:5px;letter-spacing:-.03em}
+.cta-box p{font-size:12px;color:#8A4A5E;margin:0 0 12px}
+.cta-box a{display:inline-flex;align-items:center;gap:6px;background:var(--rose);color:#fff;border-radius:9px;padding:11px 16px;font-size:12.5px;font-weight:800}
+.related{margin-top:38px;padding-top:20px;border-top:1px solid var(--line)}
+.related h2{margin:0 0 10px;padding:0;border:0;font-size:14.5px}
+.related ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:640px){.related ul{grid-template-columns:1fr}}
+.related a{display:block;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:12.5px;font-weight:700;
+line-height:1.45;color:var(--ink2);word-break:keep-all}
+.related a:hover{border-color:#FFB3CC;background:#FFFAFB}
+.related a span{display:block;font-size:10px;color:var(--rose);font-weight:800;margin-bottom:2px;letter-spacing:.05em}
+footer.site{border-top:1px solid var(--line);background:#FAFAFB;margin-top:44px}
+footer .foot{max-width:820px;margin:0 auto;padding:26px 20px 40px;font-size:11.5px;color:var(--muted);line-height:1.8}
+footer .foot p{margin:0 0 8px;font-size:11.5px;color:var(--muted)}
+footer .foot b,footer .foot strong{color:var(--ink2)}
+footer .foot a{text-decoration:underline;text-decoration-color:var(--line2);color:var(--ink2)}
+"""
+
+GUIDES = [
+    ("verish", "01", "품목 비교표", "베리시 X 헬로키티 전 품목 비교"),
+    ("stock", "02", "품절템 공략", "세븐일레븐·다이소·스타벅스 품절템 실전 공략"),
+    ("popup", "03", "팝업 체크리스트", "성수·용산 키티 팝업 방문 체크리스트"),
+    ("gift-budget", "04", "2만 원 이하 선물", "1~2만 원대 키티 선물 베스트"),
+    ("magsafe", "05", "맥세이프 비교", "아이폰·맥세이프 키티 그립톡·카드지갑 비교"),
+    ("japan-dec", "06", "일본 12월 발매", "일본 12월 키티 신상·메조피아노 정리"),
+    ("beauty", "07", "올리브영·뷰티", "올리브영·뷰티 키티 콜라보 모음"),
+]
+
+
+def related_block(slug):
+    rows = []
+    for s, num, kick, title in GUIDES:
+        if s == slug:
+            continue
+        rows.append('<li><a href="./%s.html"><span>GUIDE %s · %s</span>%s</a></li>' % (s, num, esc(kick), esc(title)))
+    return ('<section class="related"><h2>다른 가이드</h2><ul>' + "".join(rows[:4]) + "</ul></section>")
+
+
+def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_credit):
+    url = BASE + "guides/" + slug + ".html"
+    hero_abs = BASE + hero[3:] if hero.startswith("../") else BASE + hero.lstrip("./")
+    art = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": h1,
+        "description": desc,
+        "image": [hero_abs],
+        "datePublished": UPD,
+        "dateModified": UPD,
+        "inLanguage": "ko-KR",
+        "author": {"@type": "Organization", "name": "오늘의키티", "url": BASE},
+        "publisher": {
+            "@type": "Organization",
+            "name": "오늘의키티",
+            "logo": {"@type": "ImageObject", "url": BASE + "assets/logo/todaykitty-ig-profile.png"},
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
+    }
+    crumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "오늘의키티", "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": "가이드", "item": BASE + "#guide"},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": url},
+        ],
+    }
+    ld = ('<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>'
+          % (json.dumps(art, ensure_ascii=False), json.dumps(crumb, ensure_ascii=False)))
+    hero_html = ""
+    if hero:
+        hero_html = ('<figure style="margin:0"><div class="hero"><img src="%s" alt="%s" decoding="async"></div>'
+                     '<figcaption>대표 사진 · %s (2026.12.12 확인)</figcaption></figure>'
+                     % (esc(hero), esc(h1), esc(hero_credit)))
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(seo_title)} · 오늘의키티</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{esc(seo_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:site_name" content="오늘의키티">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{hero_abs}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(seo_title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{hero_abs}">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/logo/favicon-192.png">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>{CSS}</style>
+{ld}
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="../index.html">{logo("../")}<span>오늘의키티</span></a>
+    <nav class="top" aria-label="상단 메뉴">
+      <a href="../index.html">신상 목록</a>
+      <a href="../index.html#guide">가이드 7편</a>
+      <a class="pv" href="../privacy.html">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <a href="../index.html#guide">가이드</a> › <span>{esc(kick)}</span></nav>
+  <article>
+    <p class="kicker">GUIDE {num} · {esc(kick)}</p>
+    <h1>{esc(h1)}</h1>
+    <p class="lead">{lead}</p>
+    <p class="meta"><span>2026.12.12 확인 기준</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·일정은 판매처 공지가 우선</span></p>
+    {hero_html}
+    {body}
+    <div class="cta-box">
+      <b>가격표·재고 확인 링크까지 한 번에</b>
+      <p>오늘의키티 허브에서 12월 키티 신상 전체 목록과 캘린더를 볼 수 있습니다.</p>
+      <a href="../index.html#grid">전체 신상 목록 보기 <span aria-hidden="true">→</span></a>
+    </div>
+    {related_block(slug)}
+  </article>
+</main>
+<footer class="site">
+  <div class="foot">
+    <p><b>오늘의키티</b> · 헬로키티·산리오 신상 매거진 (개인 운영)</p>
+    <p>© 2026 오늘의키티. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다. 가격·재고·행사는 확인 시점 기준이며 판매처 안내가 우선입니다.</p>
+    <p>대가성 고지 · <b>제휴</b> 표기가 있는 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로, 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
+    <p>이미지 출처 · 코리아세븐·이마트24·스타벅스 코리아·올리브영·다이소몰·서주·산리오코리아·산리오 재팬·베리시·KREAM·무신사·컬리·29CM·에이블리·CASETiFY·Urban Sophistication·OJAGA DESIGN·유니클로·네이버 크리에이터샵. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
+    <p>문의 <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a> · 인스타그램 <a href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">@todaykitty.kr</a> · <a href="../privacy.html">개인정보처리방침</a></p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+# ---------------------------------------------------------------- 01 베리시
+def page_verish():
+    ids = [i for i in BY if i.startswith("verish-hk-") and i != "verish-hk-gift"]
+    ids.sort(key=lambda i: price_int(BY[i]))
+    lo, hi = price_int(BY[ids[0]]), price_int(BY[ids[-1]])
+    pop = BY["popup-verish-hello-kitty"]
+    gift = BY["verish-hk-gift"]
+    rows = []
+    for i in ids:
+        it = BY[i]
+        rows.append([
+            td(it["title"].replace("베리시 X 헬로키티 ", ""), "nm"),
+            td(price(it), "pr"),
+            td(spec(it, "컬러") or (spec(it, "구성")[:40] if spec(it, "구성") else "-"), "mu"),
+            td(spec(it, "재고") or "-", "mu"),
+        ])
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — %d개 품목, %s부터 %s까지</h2>" % (len(ids), "{:,}원".format(lo), "{:,}원".format(hi))
+    body += ("<p>베리시 X 헬로키티 콜라보는 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치까지 <b>%d개 품목</b>입니다. "
+             "가격은 KREAM 정가 기준이고, 같은 품목도 색상에 따라 재고가 갈립니다. 표는 정가가 낮은 순서입니다.</p>") % len(ids)
+    body += table(["품목", "정가", "색상·구성", "12.12 재고"], rows)
+    body += note_box("표의 재고는 2026.12.12 KREAM 표시 기준입니다. 일시품절 품목은 성수 팝업 매장 재고를 직접 확인하는 편이 빠릅니다.")
+
+    body += "<h2>어디서 살 수 있나 — KREAM · 베리시 자사몰 · 성수 팝업</h2>"
+    body += ("<p>2026년 11월 27일 KREAM에서 선발매됐고, 12월 1일부터 베리시 자사몰과 성수 플래그십 팝업에서도 판매합니다. "
+             "선발매 기간(11.27~12.01)에는 전 품목 10% 할인이 적용됐지만 지금은 정가 판매입니다. "
+             "KREAM은 4만 원 이상 구매 시 배송비가 무료입니다.</p>")
+    body += callout("<b>사은품은 이미 끝났습니다</b> — KREAM 선발매 사은품(로브 인형·이어폰 세트 중 랜덤)은 %s 기간 한정이었습니다. "
+                    "지금은 성수 팝업에서 6만 원 이상 구매하면 프리미엄 패키징과 럭키 운세 카드를 줍니다." % esc(spec(gift, "기간")))
+
+    body += "<h2>성수 베리시 플래그십 팝업</h2>"
+    body += table(["항목", "내용"], [
+        ["기간", spec(pop, "기간")],
+        ["장소", spec(pop, "장소")],
+        ["운영 시간", spec(pop, "운영 시간")],
+        ["입장", spec(pop, "입장")],
+        ["혜택", spec(pop, "혜택")],
+    ])
+    body += ("<p>성수역에서 가까운 서연무장 1·2층에서 열리고, 예약 없이 바로 들어갈 수 있습니다. "
+             "옷은 입어 보고 사는 쪽이 확실하니 사이즈가 고민되면 팝업을 먼저 가는 편이 좋습니다. "
+             "같은 콜라보라도 명동·신제주 매장은 구매 혜택만 운영합니다.</p>")
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("verish-hk-boyshort", "핑크·그레이 2색 · 라인업에서 가장 낮은 가격대", "부담 없는 입문"),
+        ("verish-hk-bralette", "핑크·그레이 동일가 · 성수 팝업에서 실물 확인 가능", "베스트 브라렛"),
+        ("verish-hk-slip", "그레이 단일 색 · 12.12 KREAM 판매 중", "연말 홈웨어"),
+    ])
+
+    body += "<h2>구매 전 체크 3가지</h2>"
+    body += steps([
+        "정가 기준으로 비교합니다. 선발매 10% 할인은 종료됐고 지금은 표의 정가가 결제 금액입니다.",
+        "재고를 먼저 봅니다. 브리프·라운지웨어·코튼 파자마·타월 로브·파우치는 12.12 기준 KREAM 일시품절입니다.",
+        "코튼 파자마 세트는 리뷰에 “S도 크다”는 평이 있어 사이즈표를 확인하고, 가능하면 팝업에서 입어 봅니다.",
+    ])
+    body += note_box("가격은 KREAM 정가 기준이며 2026.12.12 확인값입니다. 재고·혜택은 판매처 사정에 따라 달라질 수 있습니다.")
+    return dict(
+        slug="verish", num="01", kick="품목 비교표",
+        h1="베리시 X 헬로키티 전 품목 비교 — %d개 정가와 성수 팝업 정보" % len(ids),
+        seo_title="베리시 X 헬로키티 전 품목 비교 (14개 정가·재고·팝업)",
+        desc="베리시 X 헬로키티 콜라보 %d개 품목 정가를 낮은 순으로 비교하고, 성수 플래그십 팝업 기간·운영 시간·혜택과 KREAM 재고를 2026년 12월 12일 기준으로 정리했습니다." % len(ids),
+        lead=("브라렛·보이쇼츠부터 코튼 파자마 세트·타월 로브까지, 2026년 11월 27일 KREAM 선발매로 나온 베리시 X 헬로키티 콜라보 %d개 품목의 정가를 낮은 순으로 정리했습니다. "
+              "성수 플래그십 팝업에서 직접 입어 보고 살 수 있는 기간과 혜택도 함께 적었습니다.") % len(ids),
+        hero=img(BY["verish-hk-bralette"]), hero_credit=credit(BY["verish-hk-bralette"]), body=body)
+
+
+# ---------------------------------------------------------------- 02 품절템
+def page_stock():
+    seven = ["seven-wreath-set", "seven-tree-cushion", "seven-keyring-set", "seven-diary"]
+    daiso = ["daiso-pocket-keyholder", "daiso-kitty-clear-pouch", "daiso-kitty-face-pouch", "daiso-kitty-heart-round-pouch"]
+    sb = BY["fandom-starbucks-openrun-guide"]
+    diary = BY["seven-diary"]
+    rows = []
+    for i in seven:
+        it = BY[i]
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(it.get("date_label") or "", "mu"), td(it.get("sale_note") or "", "mu")])
+    d_rows = []
+    for i in daiso:
+        it = BY[i]
+        d_rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(spec(it, "품번") or "-", "mu")])
+    body = ""
+    body += "<h2 class=\"first\">세븐일레븐 크리스마스 4종</h2>"
+    body += ("<p>12월 9일 출시한 세븐일레븐 크리스마스 기획 굿즈 4종입니다. 전국 매장에서 팔지만 점포별 입고 수량이 적고, "
+             "앱 재고는 실제 입고보다 최대 2일 늦게 반영됩니다.</p>")
+    body += table(["상품", "가격", "출시", "판매 방식"], rows)
+    body += "<h3>앱 재고찾기 3단계</h3>"
+    body += steps([
+        "세븐일레븐 앱 → 메뉴에서 <b>재고찾기</b> → 상품명을 검색해 주변 점포별 재고를 봅니다.",
+        "앱에 없어도 매장에 있는 경우가 있습니다. 표시된 점포 3곳을 추려 전화로 남은 수량을 확인합니다.",
+        "키링 2종처럼 같은 점포에 다 들어오지 않는 상품은 두 곳 이상 확인하세요.",
+    ])
+    body += callout("<b>다이어리 2차는 12월 23일</b> — 1차 6만 개가 일주일 만에 완판됐습니다. 2차도 같은 물량으로 공지되지 않아 "
+                    "당일 오전 앱 재고찾기와 매장 전화가 승부처입니다.")
+
+    body += "<h2>다이소 4종 — 품번으로 찾기</h2>"
+    body += ("<p>다이소는 품번으로 검색해야 정확합니다. 1,000~3,000원 상품이라 온라인 주문은 배송비가 상품값보다 클 수 있어 "
+             "매장 방문이 낫습니다. 매장별 입고가 다릅니다.</p>")
+    body += table(["상품", "가격", "품번"], d_rows)
+    body += callout("<b>포켓 키홀더는 색마다 품번이 다릅니다</b> — 핑크 363033050 · 블랙 363033049 · 레드 363033048. 세트가 아니라 각 1,500원입니다.")
+
+    body += "<h2>스타벅스 리유저블컵 — 증정 종료, 리셀만</h2>"
+    body += ("<p>그란데로 주문하면 주던 헬로키티 리유저블컵은 1차(11.30~12.03)와 2차(12.07~12.10) 증정이 모두 끝났습니다. "
+             "1차는 시작 10분 만에 전국 물량이 소진됐고, 중고 거래는 12,000~26,000원대에 형성돼 있습니다.</p>")
+    body += table(["항목", "내용"], [[k, sb["specs"][i][1]] for i, k in enumerate([r[0] for r in sb["specs"]])])
+    body += ("<p>정가가 없는 증정품이라 시세 변동이 큽니다. 1·2차 컵과 뚜껑은 서로 맞지 않고, 전자레인지·식기세척기·냉동실은 사용할 수 없습니다. "
+             "다음 차수가 열리면 스타벅스 앱 공지로만 안내됩니다.</p>")
+
+    body += "<h2>헛걸음 줄이는 순서</h2>"
+    body += steps([
+        "오프라인 한정 상품은 <b>앱 재고 → 매장 전화 → 방문</b> 순서로 확인합니다.",
+        "다이소는 품번을 메모해 매장에 문의합니다. 1,000~3,000원대는 배송비를 따져 매장 방문이 유리합니다.",
+        "스타벅스처럼 완판된 증정품은 리셀 시세를 확인하고, 필요하면 다음 차수 공지를 기다립니다.",
+    ])
+    body += note_box("가격·일정은 2026.12.12 확인 기준입니다. 세븐일레븐·다이소·스타벅스 공지와 보도(한국경제·뉴시스·이데일리·이투데이·헤럴드경제)를 함께 정리했습니다.")
+    return dict(
+        slug="stock", num="02", kick="품절템 공략",
+        h1="세븐일레븐·다이소·스타벅스 키티 품절템 실전 공략",
+        seo_title="키티 품절템 실전 공략 (세븐일레븐·다이소·스타벅스)",
+        desc="세븐일레븐 키티 다이어리 2차 12월 23일, 다이소 품번 4종, 스타벅스 리유저블컵 증정 종료와 리셀 시세까지 2026년 12월 12일 기준으로 정리했습니다.",
+        lead=("품절·완판이 걸린 키티 상품을 실제로 잡는 순서만 모았습니다. 세븐일레븐 앱 재고찾기 3단계, 다이소 품번 4개, "
+              "스타벅스 리유저블컵 증정 종료와 리셀 시세까지 2026년 12월 12일 확인값으로 적었습니다."),
+        hero=img(BY["seven-tree-cushion"]), hero_credit=credit(BY["seven-tree-cushion"]), body=body)
+
+
+# ---------------------------------------------------------------- 03 팝업
+def page_popup():
+    p1, p2 = BY["popup-verish-hello-kitty"], BY["popup-sanrio-question-shop"]
+    body = ""
+    body += "<h2 class=\"first\">두 팝업 한눈에</h2>"
+    body += table(["항목", "성수 베리시", "용산 물음표 상점"], [
+        ["기간", spec(p1, "기간"), spec(p2, "기간")],
+        ["장소", "성동구 연무장길 36 서연무장 1·2층", "용산 아이파크몰 6층 리빙파크"],
+        ["운영 시간", spec(p1, "운영 시간"), spec(p2, "운영 시간")],
+        ["입장", spec(p1, "입장"), spec(p2, "입장")],
+        ["결제", "카드·현장 결제", "현금 없는 매장"],
+    ])
+    body += ("<p>두 곳 모두 12월에 열리는 키티 팝업이지만 성격이 다릅니다. 성수 베리시는 <b>입어 보고 사는 언더웨어·파자마 팝업</b>이고, "
+             "용산 물음표 상점은 <b>크리스마스 한정 굿즈를 고르는 기프트숍</b>입니다. 하루에 둘 다 도는 일정도 가능합니다.</p>")
+
+    body += "<h2>성수 베리시 X 헬로키티 팝업</h2>"
+    body += table(["항목", "내용"], [[k, spec(p1, k)] for k in ["기간", "장소", "운영 시간", "입장", "판매", "가격", "혜택"]])
+    body += "<h3>방문 전 체크</h3><ul>"
+    body += "<li>예약 없이 현장 입장입니다. 매일 11:00에 열고 22:00에 닫습니다.</li>"
+    body += "<li>KREAM에서 품절된 파우치·파자마·타월 로브는 매장 재고를 직접 확인하는 편이 빠릅니다.</li>"
+    body += "<li>6만 원 이상 구매하면 프리미엄 패키징과 럭키 운세 카드를 줍니다. 당일 구매 영수증 기준입니다.</li>"
+    body += "<li>명동·신제주 매장은 구매 혜택만 운영하고, 팝업은 성수 서연무장점 단독입니다.</li></ul>"
+    body += callout("<b>실물 확인이 핵심</b> — 코튼 파자마 세트는 리뷰에 “S도 크다”는 평이 있습니다. 사이즈가 고민되면 매장에서 입어 보세요.")
+
+    body += "<h2>용산 산리오캐릭터즈 물음표 상점</h2>"
+    body += table(["항목", "내용"], [[k, spec(p2, k)] for k in ["기간", "장소", "운영 시간", "입장", "구성", "증정"]])
+    body += "<h3>방문 전 체크</h3><ul>"
+    body += "<li>주말·공휴일은 네이버 사전예약을 먼저 합니다. 1인 최대 2명까지 예약됩니다.</li>"
+    body += "<li>평일은 현장 웨이팅이고, 접수는 매일 09:30부터입니다. 10:30 이전에는 테이스트파크 6F 통로에서 받습니다.</li>"
+    body += "<li>호출 후 10분 안에 입장해야 하고, 매장은 현금을 받지 않습니다.</li>"
+    body += "<li>크리스마스 한정 굿즈·스티커 19종 픽앤믹스, 럭키백 59,000원, 일일 선착순 1,000명 크리스마스 머리띠가 준비돼 있습니다.</li></ul>"
+
+    body += "<h2>하루에 둘 다 도는 순서</h2>"
+    body += steps([
+        "오전 9:30에 용산 물음표 상점 현장 접수를 받고, 대기 시간에 아이파크몰 안에서 시간을 보냅니다.",
+        "점심 이후 성수로 이동해 베리시 팝업을 봅니다. 예약이 없어 오후에도 입장할 수 있습니다.",
+        "6만 원 이상 구매하면 성수 팝업 혜택을, 용산에서는 한정 굿즈와 머리띠를 챙깁니다.",
+    ])
+    body += note_box("일정·증정은 2026.12.12 확인 기준이며 현장 상황에 따라 조기 종료될 수 있습니다. 품절 안내는 산리오 @sanrio_q_official 공지를 확인하세요.")
+    return dict(
+        slug="popup", num="03", kick="팝업 체크리스트",
+        h1="성수·용산 키티 팝업 2곳 방문 체크리스트",
+        seo_title="성수·용산 키티 팝업 2곳 방문 체크리스트 (기간·예약·혜택)",
+        desc="성수 베리시 X 헬로키티 팝업과 용산 산리오 물음표 상점의 기간·운영 시간·입장 방식·혜택을 2026년 12월 12일 기준으로 비교했습니다.",
+        lead=("성수 베리시 X 헬로키티 팝업과 용산 산리오 물음표 상점. 두 곳의 기간·운영 시간·입장 방식·혜택을 나란히 놓고, "
+              "헛걸음하지 않게 준비물과 방문 순서만 추렸습니다."),
+        hero=img(p2), hero_credit=credit(p2), body=body)
+
+
+# ---------------------------------------------------------------- 04 선물
+GIFT_BUDGET = {
+    "1만 원 이하": ["cshop-sticker-bongbong-drop", "cshop-socks-winter-bed-sanrio", "cshop-keyring-bee-costume-kitty",
+                    "cshop-cup-straw-kitty-250", "cshop-keyring-waterball-kitty", "cshop-socks-junior-5set-sanrio"],
+    "1만~1만 5천 원": ["cshop-wallet-pocket-sanrio", "cshop-lunchbox-kitty", "cshop-comb-folding-mirror-kitty",
+                        "cshop-wallet-coin-silicone-kitty", "cshop-pouch-gold-charm-kitty", "cshop-bottle-one-touch-480",
+                        "cshop-doll-princess-keyring"],
+    "1만 5천~2만 원": ["cshop-griptok-bath-kitty-magsafe", "cshop-wallet-roomtour-kitty-magsafe",
+                        "cshop-wallet-card-heartpop-kitty", "cshop-towel-bath-summer-days", "cshop-griptok-magsafe-kitty",
+                        "cshop-bag-mini-strap-ready", "cshop-griptok-wink-kitty-magsafe"],
+}
+
+
+def page_gift_budget():
+    total = sum(len(v) for v in GIFT_BUDGET.values())
+    body = ""
+    body += "<h2 class=\"first\">예산별로 고르는 %d종</h2>" % total
+    body += ("<p>연말 선물로 부담 없는 1~2만 원대 키티 상품만 모았습니다. 대부분 배송비가 따로 붙기 때문에 "
+             "<b>상품 가격 + 배송비</b>로 총액을 계산해 예산별로 나눴습니다. 가격은 2026.12.12 크리에이터샵 표시가 기준입니다.</p>")
+    for k, ids in GIFT_BUDGET.items():
+        rows = []
+        for i in ids:
+            it = BY[i]
+            rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(ship(it) or "-", "mu"), td(discount(it) or "-", "mu")])
+        body += "<h3>%s · %d종</h3>" % (k, len(rows))
+        body += table(["상품", "가격", "배송비", "정가·할인"], rows)
+    body += callout("<b>배송비 주의</b> — 같은 크리에이터샵이라도 상품마다 배송비가 2,500원·3,000원·3,500원·무료로 다릅니다. "
+                    "장바구니에서 합배송이 되는지 결제 직전에 확인하세요.")
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("cshop-wallet-roomtour-kitty-magsafe", "정가 25,000원 → 15,900원 · 배송비 3,000원", "1만 5천 원대"),
+        ("cshop-griptok-bath-kitty-magsafe", "정가 24,000원 → 15,400원 · 배송비 3,000원", "그립톡"),
+        ("cshop-keyring-waterball-kitty", "8,900원 (정가 9,900원, 10% 할인) · 배송비 3,500원", "1만 원 이하"),
+    ])
+
+    body += "<h2>선물 고르는 순서</h2>"
+    body += steps([
+        "배송비를 먼저 더합니다. 1만 원 이하 상품 대부분이 배송비 3,000~3,500원이라 <b>총액이 한 단계 올라갑니다</b>.",
+        "무료배송 상품을 섞으면 같은 예산에서 한 개 더 고를 수 있습니다. 포켓지갑 10,900원, 제니 슬리퍼 12,000원, 스텐 텀블러 21,600원이 무료배송입니다.",
+        "받는 사람이 쓰는 물건인지 봅니다. 카드지갑·그립톡은 기기와 카드 수납 방식을, 양말은 사이즈를 확인하세요.",
+        "2만 원을 넘는 상품(텀블러 21,600원·카드지갑 22,000원대·얼굴쿠션 25,000원)은 이 가이드에서 뺐습니다. 예산이 늘면 허브 목록에서 고르세요.",
+    ])
+    body += note_box("가격·배송비·할인은 2026.12.12 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. "
+                     "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립되고, 가격은 원래 판매처와 같습니다.")
+    return dict(
+        slug="gift-budget", num="04", kick="2만 원 이하 선물",
+        h1="1~2만 원대 키티 선물 베스트 — 배송비까지 더한 %d종" % total,
+        seo_title="1~2만 원대 키티 선물 베스트 (배송비 포함 총액 비교)",
+        desc="1만 원 이하부터 2만 원까지, 크리에이터샵 키티 선물 %d종을 배송비까지 더한 총액으로 비교했습니다. 카드지갑·그립톡·키링·수면양말 가격과 정가 할인 정리." % total,
+        lead=("연말 선물 예산 1~2만 원. 카드지갑·그립톡부터 키링·수면양말까지 %d종을 골라 상품 가격과 배송비를 함께 적었습니다. "
+              "1만 원짜리 선물도 배송비를 더하면 총액이 달라지니, 결제 전에 표의 배송비 열을 먼저 보세요.") % total,
+        hero=img(BY["cshop-wallet-roomtour-kitty-magsafe"]), hero_credit=credit(BY["cshop-wallet-roomtour-kitty-magsafe"]), body=body)
+
+
+# ---------------------------------------------------------------- 05 맥세이프
+MAGSAFE_GRIP = ["cshop-griptok-bath-kitty-magsafe", "cshop-griptok-magsafe-kitty", "cshop-griptok-wink-kitty-magsafe", "cshop-griptok-bear-kitty-magsafe"]
+MAGSAFE_WALLET = ["cshop-wallet-roomtour-kitty-magsafe", "cshop-wallet-card-heartpop-kitty", "cshop-wallet-cutie-kitty-magsafe",
+                  "cshop-wallet-card-hearttogether-kitty", "cshop-wallet-card-hipop-kitty", "cshop-wallet-card-attention-kitty"]
+MAGSAFE_CASE = ["cshop-case-card-magsafe-kitty", "cshop-case-iphone16-pro-kitty"]
+
+
+def cmp_table(ids):
+    rows = []
+    for i in ids:
+        it = BY[i]
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(discount(it) or "-", "mu"), td(ship(it) or "-", "mu")])
+    return table(["상품", "가격", "정가·할인", "배송비"], rows)
+
+
+def page_magsafe():
+    body = ""
+    body += "<h2 class=\"first\">맥세이프 그립톡 %d종</h2>" % len(MAGSAFE_GRIP)
+    body += ("<p>이름이나 상품명에 <b>맥세이프</b> 표기가 있는 그립톡만 골랐습니다. 표기가 없는 그립톡(스위머 14,800원)은 비교에서 뺐습니다. "
+             "가격이 낮은 순서입니다.</p>")
+    body += cmp_table(MAGSAFE_GRIP)
+    body += "<h2>맥세이프 카드지갑 %d종</h2>" % len(MAGSAFE_WALLET)
+    body += ("<p>카드지갑은 15,900원대와 21,900~23,900원대 두 갈래입니다. 정가 할인 폭이 큰 쪽은 15,900원대(정가 25,000원, 36% 할인)입니다.</p>")
+    body += cmp_table(MAGSAFE_WALLET)
+    body += "<h2>케이스 %d종</h2>" % len(MAGSAFE_CASE)
+    body += ("<p>빼꼼 키티는 카드지갑이 붙은 케이스이고, 아이폰16 프로 케이스는 기종이 이름에 고정돼 있습니다. "
+             "카드만 붙이는 카드지갑과 이름이 비슷하니 상품명을 끝까지 읽으세요.</p>")
+    body += cmp_table(MAGSAFE_CASE)
+    body += callout("<b>카드지갑 케이스 ≠ 카드지갑</b> — 빼꼼 키티 맥세이프 카드지갑 케이스(22,000원)는 케이스에 카드지갑이 붙은 형태입니다. "
+                    "카드만 붙이는 카드지갑(15,900원대)과 다른 상품입니다.")
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("cshop-griptok-magsafe-kitty", "18,400원 (정가 21,400원, 14% 할인) · 배송비 3,000원", "그립톡"),
+        ("cshop-case-card-magsafe-kitty", "22,000원 · 배송비 3,000원 · 범퍼 카드지갑 일체형", "카드지갑 케이스"),
+        ("cshop-wallet-roomtour-kitty-magsafe", "15,900원 (정가 25,000원, 36% 할인) · 6종 중 선택", "가장 낮은 카드지갑"),
+    ])
+
+    body += "<h2>고르는 순서</h2>"
+    body += steps([
+        "<b>기종</b> — 케이스는 상품명에 적힌 기종을 먼저 봅니다. 아이폰16 프로 케이스 18,900원은 이름에 기종이 고정돼 있고, 카드지갑 케이스는 상품명에 아이폰·갤럭시 6종으로 적혀 있습니다.",
+        "<b>붙이는 방식</b> — 그립톡과 카드지갑은 이름에 맥세이프가 있는지로 구분합니다. 카드지갑은 15,900원(룸투어·하트팝)과 21,900~23,900원(큐티·하트투게더·히팝·어텐션)으로 나뉩니다.",
+        "<b>총액</b> — 모든 상품 배송비가 3,000원입니다. 15,900원 카드지갑은 결제액 18,900원, 22,000원 케이스는 25,000원으로 계산하세요.",
+        "<b>할인 폭</b> — 정가 25,000원에서 36% 내려온 카드지갑이 이 표에서 할인 폭이 가장 큽니다.",
+    ])
+    body += note_box("가격·정가·할인·배송비는 2026.12.12 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. 표시가는 판매처 사정에 따라 바뀔 수 있습니다.")
+    return dict(
+        slug="magsafe", num="05", kick="맥세이프 비교",
+        h1="아이폰·맥세이프 키티 그립톡·카드지갑 비교 — 12종 가격표",
+        seo_title="아이폰 맥세이프 키티 그립톡·카드지갑 비교 (12종 가격·배송비)",
+        desc="크리에이터샵에서 판매 중인 맥세이프 키티 그립톡 4종, 카드지갑 6종, 케이스 2종의 가격과 정가 할인, 배송비를 2026년 12월 12일 기준으로 비교했습니다.",
+        lead=("아이폰 뒤에 붙이는 키티 액세서리를 그립톡·카드지갑·케이스로 나눠 비교했습니다. 같은 크리에이터샵 상품이라도 "
+              "정가 할인 폭과 배송비가 달라 실제 결제액은 표 순서와 다를 수 있습니다."),
+        hero=img(BY["cshop-griptok-magsafe-kitty"]), hero_credit=credit(BY["cshop-griptok-magsafe-kitty"]), body=body)
+
+
+# ---------------------------------------------------------------- 06 일본
+JAPAN_ORDER = ["uniqlo-ut-hello-kitty", "casetify-hello-kitty-y2k", "global-mezzo-piano-sanrio",
+               "global-ojaga-leather", "urban-sophistication-hello-kitty", "global-avail-sanrio"]
+
+
+def page_japan_dec():
+    body = ""
+    body += "<h2 class=\"first\">12월 일본 발매 캘린더</h2>"
+    rows = []
+    for i in JAPAN_ORDER:
+        it = BY[i]
+        rows.append([td((it.get("date") or "").replace("-", ".")[5:], "pr"), td(it["title"], "nm"),
+                     td(price(it), "pr"), td(spec(it, "판매처") or it.get("store") or "-", "mu")])
+    body += ("<p>12월 일본에서 열린 키티 신상 6건을 발매일 순으로 정리했습니다. 국내 정식 출시가 확인된 상품은 없어 "
+             "<b>일본 판매처와 엔화 가격</b>을 그대로 적었습니다.</p>")
+    body += table(["발매", "상품", "가격", "판매처"], rows)
+
+    body += "<h2>메조피아노 X 산리오캐릭터즈 2차</h2>"
+    mezzo = BY["global-mezzo-piano-sanrio"]
+    body += table(["항목", "내용"], [[k, v] for k, v in mezzo["specs"]])
+    body += ("<p>12월 10일 산리오 온라인숍에서 발매됐고, 발매 첫날은 Sanrio+ 단계별 우선 판매입니다. "
+             "마스코트홀더 3,696엔, 키홀더·플랫 파우치 1,793엔, 토트백 2,970엔이고 앞머리 클립은 12월 11일부터 순차 발매됩니다. "
+             "구매 수량 제한이 있고 일부 점포·아울렛은 취급하지 않습니다.</p>")
+
+    body += "<h2>OJAGA DESIGN X 헬로키티 레더 24종</h2>"
+    ojaga = BY["global-ojaga-leather"]
+    body += table(["항목", "내용"], [[k, v] for k, v in ojaga["specs"]])
+    body += ("<p>12월 10일부터 히키다시 스토어에서 예약을 받습니다. 도쿄 다치카와 공방에서 만드는 수제 소가죽이라 색상별 수량이 적고, "
+             "발송은 2027년 2월 상순부터 순차적으로 이뤄집니다. 연말 선물로는 쓸 수 없는 일정입니다.</p>")
+
+    body += "<h2>같은 주에 나온 나머지 4건</h2>"
+    rest = []
+    for i in ["uniqlo-ut-hello-kitty", "casetify-hello-kitty-y2k", "urban-sophistication-hello-kitty", "global-avail-sanrio"]:
+        it = BY[i]
+        rest.append([td(it["title"], "nm"), td(price(it), "pr"), td(it.get("date_label") or "", "mu"), td(it.get("subtitle") or "", "mu")])
+    body += table(["상품", "가격", "일정", "특징"], rest)
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("global-mezzo-piano-sanrio", "마스코트홀더 3,696엔 · 키홀더·파우치 1,793엔", "12.10 발매"),
+        ("global-ojaga-leather", "수제 가죽 24종 · 키캡 4,950엔부터 · 2027년 2월 발송", "12.10 예약"),
+        ("casetify-hello-kitty-y2k", "케이스 6,380~15,180엔 · 액세서리 3,960~16,060엔", "12.08 세계 동시"),
+    ])
+
+    body += "<h2>일본 상품 살 때 확인할 것</h2>"
+    body += steps([
+        "메조피아노는 <b>발매 첫날 Sanrio+ 우선 판매</b>이고 수량 제한이 있습니다. 앞머리 클립은 12.11부터 순차 발매입니다.",
+        "오자가 가죽은 <b>12.10부터 예약, 2027년 2월 상순부터 순차 발송</b>입니다. 지금 사도 연말 선물로는 못 씁니다.",
+        "아베일은 산리오 공지에 가격이 없어 현지 점포에서 확인해야 합니다.",
+        "유니클로 UT는 <b>국내 정식 출시 일정이 확인되지 않았습니다</b>. 일본 UT 풀라인업 매장·온라인스토어 판매분입니다.",
+    ])
+    body += callout("<b>엔화 표시</b> — 표의 가격은 모두 세금 포함 엔화입니다. 국제배송비·관세·구매대행 수수료는 포함되지 않았고, "
+                    "환율에 따라 원화 결제액이 달라집니다.")
+    body += note_box("산리오 재팬·CASETiFY·유니클로 UT 공지와 PR TIMES 보도자료(2026.12.07~12.12)를 2026.12.12에 정리했습니다. 발매일·가격은 각 판매처 공지가 우선입니다.")
+    return dict(
+        slug="japan-dec", num="06", kick="일본 12월 발매",
+        h1="일본 12월 키티 신상·메조피아노 정리 — 6건 발매일과 엔화 가격",
+        seo_title="일본 12월 키티 신상 정리 (메조피아노·오자가·CASETiFY·유니클로)",
+        desc="12월 일본에서 발매된 키티 신상 6건. 메조피아노 2차 3,696엔, 오자가 레더 24종 예약, CASETiFY Y2K, 유니클로 UT 1,990엔까지 발매일과 엔화 가격을 정리했습니다.",
+        lead=("12월 일본에서 열린 키티 신상 6건을 발매일 순으로 정리했습니다. 국내 정식 출시가 확인된 상품은 없어 일본 판매처와 "
+              "엔화 가격을 그대로 적었습니다. 구매대행·직구는 배송비와 관세가 따로 붙습니다."),
+        hero=img(BY["global-mezzo-piano-sanrio"]), hero_credit=credit(BY["global-mezzo-piano-sanrio"]), body=body)
+
+
+# ---------------------------------------------------------------- 07 뷰티
+BEAUTY_OY = ["oy-esnature-toner", "oy-anua-toner-pochacco", "oy-loreal-shampoo-hello-kitty", "oy-loreal-hairpack-hello-kitty",
+             "oy-daleaf-fixer-hello-kitty", "oy-pleuvoir-sanitizer", "oy-kai-nail-clipper"]
+BEAUTY_CM = ["cm29-kentroyal-oral-care", "cm29-kentroyal-toothpaste"]
+
+
+def page_beauty():
+    body = ""
+    body += "<h2 class=\"first\">올리브영 %d종</h2>" % len(BEAUTY_OY)
+    rows = []
+    for i in BEAUTY_OY:
+        it = BY[i]
+        comp = spec(it, "구성") or spec(it, "품목") or "-"
+        period = spec(it, "기간") or it.get("date_label") or "-"
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(comp, "mu"), td(period, "mu")])
+    body += ("<p>올리브영에서 판매 중인 키티·산리오 콜라보 스킨케어·헤어·리빙 상품입니다. 기획 상품은 구성품이 먼저 떨어지면 "
+             "단품만 남기 때문에 <b>구성</b>을 먼저 확인해야 합니다.</p>")
+    body += table(["상품", "가격", "구성", "기간·출시"], rows)
+
+    body += "<h2>29CM 구강케어 %d종</h2>" % len(BEAUTY_CM)
+    rows2 = []
+    for i in BEAUTY_CM:
+        it = BY[i]
+        rows2.append([td(it["title"], "nm"), td(price(it), "pr"), td(discount(it) or "-", "mu"), td(spec(it, "배송") or spec(it, "구성") or "-", "mu")])
+    body += ("<p>켄트로얄 X 헬로키티 구강케어는 29CM 리미티드 오더 단독입니다. 오랄케어 미스트·치약·칫솔 모음이 11,900원부터, "
+             "치약 110g 단품이 13,600원입니다.</p>")
+    body += table(["상품", "가격", "정가·할인", "배송·구성"], rows2)
+    body += callout("<b>29CM 배송</b> — %s. 구강케어 모음은 11,900원부터라 배송비를 더하면 무료배송 기준에 못 미치기 쉽습니다." % esc(spec(BY["cm29-kentroyal-oral-care"], "배송")))
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("oy-esnature-toner", "토너 300ml + 크림 30ml + 말랑스티커 · 18,900원 (정가 25,000원)", "기획전"),
+        ("cm29-kentroyal-oral-care", "미스트·치약·칫솔 모음 · 11,900원부터 (정가 15,900원)", "29CM 단독"),
+        ("cm29-kentroyal-toothpaste", "치약 110g 애플향 · 13,600원 (정가 17,000원)", "선물용"),
+    ])
+
+    body += "<h2>올리브영에서 찾는 순서</h2>"
+    body += steps([
+        "올리브영 앱에서 상품명을 검색하고 상품 페이지의 <b>매장 재고</b>를 확인합니다.",
+        "기획 구성이 품절되면 단품만 남습니다. 토너 기획(크림 30ml + 스티커), 샴푸 기획(카드키링 파우치), 헤어팩 기획(퀼팅 파우치)의 구성품을 먼저 봅니다.",
+        "<b>오늘드림</b>이 되는 매장이면 당일 수령이 가능합니다. 매장과 온라인 재고는 서로 다릅니다.",
+        "기간 상품을 확인합니다. 에스네이처 기획전은 2026.12.31까지, 로레알파리 샴푸·헤어팩은 2026.11.01 출시 올리브영 단독입니다.",
+    ])
+    body += note_box("가격·구성은 2026.12.12 올리브영 기획전·상품 페이지와 29CM 상품 페이지 기준입니다. "
+                     "일부 올리브영 상품은 판매처가 실물 사진을 제공하지 않아 이름과 가격만 표기했습니다.")
+    return dict(
+        slug="beauty", num="07", kick="올리브영·뷰티",
+        h1="올리브영·뷰티 키티 콜라보 모음 — 9종 가격과 기획 구성",
+        seo_title="올리브영·뷰티 키티 콜라보 모음 (에스네이처·달리프·켄트로얄)",
+        desc="올리브영과 29CM에서 판매 중인 키티·산리오 콜라보 뷰티·리빙 9종. 토너·샴푸·헤어팩 기획 구성과 손소독제·손톱깎이·구강케어 가격을 2026년 12월 12일 기준으로 정리했습니다.",
+        lead=("올리브영과 29CM에서 판매 중인 키티·산리오 콜라보 뷰티·리빙 상품 9종입니다. 스킨케어·헤어 4종, "
+              "리빙 3종, 구강케어 2종으로 나눠 가격과 기획 구성을 적었습니다."),
+        hero=img(BY["oy-esnature-toner"]), hero_credit=credit(BY["oy-esnature-toner"]), body=body)
+
+
+# ---------------------------------------------------------------- privacy
+def page_privacy():
+    body = """
+<p>오늘의키티(todaykitty.kr)는 헬로키티·산리오 신상 정보를 정리해 보여주는 개인 운영 정보 페이지입니다. 회원가입·로그인 없이 볼 수 있고, 이름·전화번호 같은 개인정보를 직접 받지 않습니다.</p>
+<h2 class="first">1. 자동으로 기록되는 정보</h2>
+<p>방문 통계를 위해 Google Analytics 4를 사용합니다. 이때 접속 기기·브라우저 정보, 방문 페이지, 머문 시간, 대략적인 지역(도시 수준), 유입 경로가 쿠키를 통해 수집됩니다. 이름·주민번호·전화번호·상세 주소는 수집하지 않습니다.</p>
+<h2>2. 이용 목적</h2>
+<ul>
+<li>어떤 상품·가이드가 읽히는지 확인해 목록 순서와 내용을 고칩니다.</li>
+<li>페이지 오류·느린 구간을 찾아 고칩니다.</li>
+<li>문의를 보내주신 경우 그 내용에 답장합니다.</li>
+</ul>
+<h2>3. 제휴 링크와 쿠키</h2>
+<p>이 페이지의 버튼 중 <b>제휴</b> 표기가 있는 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 링크입니다. 이 링크를 눌러 이동하면 해당 사업자가 쿠키를 두어 구매 여부를 확인하고, 구매가 이루어지면 오늘의키티가 일정액의 수수료를 받습니다. 구매 가격은 같고, 구매자 정보가 오늘의키티로 넘어오지 않습니다. 쿠키는 브라우저 설정에서 거부·삭제할 수 있으며, 이 경우에도 페이지는 그대로 볼 수 있습니다.</p>
+<h2>4. 보관과 위탁</h2>
+<p>방문 통계는 Google LLC의 Google Analytics 4에 저장되고 보관 기간은 해당 서비스 설정을 따릅니다. 문의 메일은 답장과 기록 확인 목적으로만 보관하며, 목적이 끝나면 지웁니다. 그 밖의 제3자에게 정보를 넘기지 않습니다.</p>
+<h2>5. 문의·열람·삭제</h2>
+<p>본인이 남긴 정보의 열람·정정·삭제를 원하시면 <b>todaykitty.kr@gmail.com</b> 또는 인스타그램 DM <b>@todaykitty.kr</b>로 알려주세요. 확인 후 지체 없이 처리합니다.</p>
+<h2>6. 운영자</h2>
+<p>오늘의키티(개인 운영) · 문의 todaykitty.kr@gmail.com · 인스타그램 @todaykitty.kr</p>
+<p class="note-box">이 방침은 2026년 12월 12일부터 적용합니다. 내용이 바뀌면 이 페이지에 먼저 적고 시행일을 고칩니다.</p>
+"""
+    return dict(
+        slug="privacy", num="", kick="안내",
+        h1="개인정보처리방침",
+        seo_title="개인정보처리방침",
+        desc="오늘의키티(todaykitty.kr)가 자동으로 기록하는 정보(Google Analytics 4), 제휴 링크 쿠키, 보관과 문의·삭제 방법을 안내합니다.",
+        lead="오늘의키티가 받는 정보와 쓰는 방법을 정리했습니다. 2026년 12월 12일 시행.",
+        hero="", hero_credit="", body=body)
+
+
+def privacy_page():
+    p = page_privacy()
+    url = BASE + "privacy.html"
+    ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
+        "@context": "https://schema.org", "@type": "WebPage", "name": "개인정보처리방침",
+        "url": url, "inLanguage": "ko-KR",
+        "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
+        "dateModified": UPD,
+    }, ensure_ascii=False))
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 오늘의키티</title>
+<meta name="description" content="{esc(p['desc'])}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="개인정보처리방침 · 오늘의키티">
+<meta property="og:description" content="{esc(p['desc'])}">
+<meta property="og:url" content="{url}">
+<meta property="og:site_name" content="오늘의키티">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="./favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/logo/favicon-192.png">
+<link rel="apple-touch-icon" href="./assets/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>{CSS}</style>
+{ld}
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="logo" href="./index.html">{logo("./")}<span>오늘의키티</span></a>
+    <nav class="top" aria-label="상단 메뉴">
+      <a href="./index.html">신상 목록</a>
+      <a href="./index.html#guide">가이드 7편</a>
+      <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <nav class="crumb" aria-label="현재 위치"><a href="./index.html">홈</a> › <span>개인정보처리방침</span></nav>
+  <article>
+    <p class="kicker">안내 · 2026.12.12 시행</p>
+    <h1>개인정보처리방침</h1>
+    <p class="lead">{esc(p['lead'])}</p>
+    {p['body']}
+    <div class="cta-box">
+      <b>문의는 메일로 받습니다</b>
+      <p>정보 열람·정정·삭제, 제휴·광고 문의 모두 같은 주소로 보내주세요.</p>
+      <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a>
+    </div>
+  </article>
+</main>
+<footer class="site">
+  <div class="foot">
+    <p><b>오늘의키티</b> · 헬로키티·산리오 신상 매거진 (개인 운영)</p>
+    <p>© 2026 오늘의키티. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.</p>
+    <p>문의 <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a> · 인스타그램 <a href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">@todaykitty.kr</a></p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+BUILDERS = {
+    "verish": page_verish, "stock": page_stock, "popup": page_popup,
+    "gift-budget": page_gift_budget, "magsafe": page_magsafe,
+    "japan-dec": page_japan_dec, "beauty": page_beauty,
+}
+
+
+def body_text(html_text):
+    t = re.sub(r"<script.*?</script>", " ", html_text, flags=re.S)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = html.unescape(t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def main():
+    check_only = "--check" in sys.argv
+    OUT.mkdir(exist_ok=True)
+    total = 0
+    for slug, builder in BUILDERS.items():
+        meta = builder()
+        page = render_page(meta["slug"], meta["num"], meta["kick"], meta["h1"], meta["seo_title"],
+                           meta["desc"], meta["lead"], meta["hero"], meta["body"], meta["hero_credit"])
+        chars = len(body_text(meta["body"]))
+        total += chars
+        print("guides/%-12s %6d자  %s" % (slug + ".html", chars, meta["h1"]))
+        if chars < 1000:
+            sys.exit("본문이 1,000자 미만: " + slug)
+        if not check_only:
+            (OUT / (slug + ".html")).write_text(page, encoding="utf-8")
+    print("privacy.html")
+    if not check_only:
+        (HERE / "privacy.html").write_text(privacy_page(), encoding="utf-8")
+    print("본문 합계 %d자 · %s" % (total, "검사만" if check_only else "생성 완료"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
