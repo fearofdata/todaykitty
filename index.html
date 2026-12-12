@@ -1621,6 +1621,9 @@
     return "2026-" + pad2(mm) + "-" + pad2(dd);
   }
   function sortPrice(it) {
+    var s = String((it && it.price) || "");
+    /* 엔화 표기 상품은 원화와 직접 비교하지 않고 가격 미확인처럼 뒤로 보낸다 */
+    if (s.indexOf("엔") > -1) return null;
     var n = priceNum(it);
     return n > 0 ? n : null;
   }
