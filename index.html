@@ -662,7 +662,7 @@
     var d = it.dday || {};
     var t = todayLocal();
     var from = parseD(d.from), to = parseD(d.to);
-    var pre = d.label ? d.label + " " : "";
+    var pre = (d.label && d.type !== "until") ? d.label + " " : "";
     if (d.type === "always" || (!from && !to)) {
       return { label: d.type === "always" ? "상시 판매" : "진행 중", tone: "always" };
     }
@@ -770,7 +770,7 @@
       : ribbonSVG("wm");
     return '<article class="card" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 상세 보기">' +
       '<div class="thumb' + (photo ? " hasph" : "") + '" style="--brand:' + esc(si.brand) + ';--brand-ink:' + esc(si.ink) + ';--tint:' + esc(si.brand) + '14">' + media +
-        '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i>' + (String(si.mark) === String(it.store || "") ? "" : '<span>' + esc(it.store || "") + '</span>') + '</div>' +
+        '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i>' + ((it.content_type === "popup" || it.content_type === "fandom" || String(si.mark) === String(it.store || "")) ? "" : '<span>' + esc(it.store || "") + '</span>') + '</div>' +
         '<div class="cat">' + esc(it.category || "") + '</div>' +
       '</div>' +
       '<div class="body">' +
