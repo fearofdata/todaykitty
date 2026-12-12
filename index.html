@@ -1615,8 +1615,11 @@
 
   /* ---------- 이벤트 ---------- */
   el.q.addEventListener("input", function () {
+    var had = state.q;
     state.q = el.q.value;
     el.clearQ.style.display = state.q ? "block" : "none";
+    /* 검색을 시작할 때는 카테고리·찜 필터를 풀어 사진 없는 상품도 바로 찾을 수 있게 한다 */
+    if (state.q && !had.trim() && state.cat !== "전체") { state.cat = "전체"; renderFilters(); }
     renderGrid();
   });
   el.clearQ.addEventListener("click", function () {
