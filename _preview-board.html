@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘의키티 발행 대기실</title>
+<style>
+  :root{
+    --bg:#FFF7FA;
+    --bg-blur:rgba(255,247,250,.96);
+    --paper:#FFFFFF;
+    --ink:#1C1217;
+    --ink2:#6A5560;
+    --muted:#9A858F;
+    --line:#F2DDE6;
+    --line-strong:#E7C4D3;
+    --pink:#E6004C;
+    --pink-ink:#B00039;
+    --pink-soft:#FFEAF1;
+    --pink-tint:#FFF4F8;
+    --done:#7C7480;
+    --done-bg:#F3F1F4;
+    --shadow:0 1px 2px rgba(70,20,40,.05), 0 10px 26px -16px rgba(160,20,70,.28);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#140B10;
+      --bg-blur:rgba(20,11,16,.96);
+      --paper:#1E141A;
+      --ink:#FBEDF3;
+      --ink2:#C9AFBB;
+      --muted:#9C828D;
+      --line:#33222B;
+      --line-strong:#4C2F3C;
+      --pink:#FF4A86;
+      --pink-ink:#FF9BBD;
+      --pink-soft:#3A1626;
+      --pink-tint:#24131B;
+      --done:#A79BA3;
+      --done-bg:#2A2027;
+      --shadow:0 1px 2px rgba(0,0,0,.6), 0 12px 30px -18px rgba(0,0,0,.9);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background-color:var(--bg);
+    background-image:radial-gradient(var(--line) 1px, transparent 1.2px);
+    background-size:22px 22px;
+    background-position:-1px -1px;
+    color:var(--ink);
+    font-family:Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    -webkit-text-size-adjust:100%;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(env(safe-area-inset-bottom) + 34px);
+  }
+  .num{font-family:"Barlow Condensed", Pretendard, sans-serif; font-variant-numeric:tabular-nums}
+
+  /* ---------- masthead ---------- */
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+  header.mast{padding-top:calc(env(safe-area-inset-top) + 26px)}
+  .eyebrow{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--pink)}
+  .eyebrow svg{width:24px;height:16px;flex:0 0 auto}
+  .mast h1{
+    margin:8px 0 0;
+    font-family:Jua, Pretendard, sans-serif;
+    font-size:31px;line-height:1.16;letter-spacing:-.01em;font-weight:400;
+  }
+  .mast h1 em{font-style:normal;color:var(--pink)}
+  .mast .line{margin-top:10px;font-size:12.5px;color:var(--ink2);letter-spacing:-.01em}
+  .mast .line b{color:var(--ink);font-weight:700}
+  .rule{margin-top:16px;height:1px;background:var(--line)}
+
+  /* ---------- filters ---------- */
+  .filters{
+    position:sticky;top:0;z-index:30;
+    margin-top:12px;padding:10px 0 12px;
+    background:var(--bg-blur);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+  }
+  .filters.stuck{border-bottom-color:var(--line)}
+  @media (max-width:759px){
+    .filters{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+  }
+  .fbtns{display:flex;gap:8px;max-width:620px}
+  .f{
+    flex:1 1 0;min-width:0;
+    display:flex;flex-direction:column;align-items:flex-start;gap:1px;
+    padding:9px 12px 10px;border-radius:14px;
+    border:1px solid var(--line);background:var(--paper);color:var(--ink2);
+    font-family:inherit;font-size:11px;font-weight:600;letter-spacing:.02em;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:background .16s, color .16s, border-color .16s;
+  }
+  .f b{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:23px;line-height:1;font-weight:600;color:var(--ink);letter-spacing:.01em}
+  .f.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .f.on b{color:var(--bg)}
+  .f.on.donetab b{color:#FFC2D6}
+  .f:active{transform:scale(.985)}
+
+  /* ---------- piece card ---------- */
+  #list{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
+  @media (min-width:760px){#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+  .piece{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px 16px 16px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;min-width:0;
+  }
+  .piece[hidden]{display:none}
+  .ptop{display:flex;align-items:center;gap:8px;min-width:0}
+  .idx{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:15px;font-weight:600;color:var(--muted);letter-spacing:.04em}
+  .badge{font-size:11px;font-weight:700;letter-spacing:.01em;color:var(--pink-ink);background:var(--pink-soft);border-radius:999px;padding:3px 8px;white-space:nowrap}
+  .stamp{
+    margin-left:auto;flex:0 0 auto;
+    font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.1em;
+    padding:4px 9px 3px;border-radius:6px;border:1.5px solid currentColor;
+    transform:rotate(-4deg);
+  }
+  .stamp.ready{color:var(--pink)}
+  .stamp.done{color:var(--done)}
+  .piece h2{margin:11px 0 0;font-size:21px;line-height:1.3;letter-spacing:-.035em;font-weight:800;word-break:keep-all}
+  .psub{margin:5px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink2);letter-spacing:-.015em;word-break:keep-all}
+  .pmeta{margin-top:9px;font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:0 6px;align-items:center}
+  .pmeta i{font-style:normal;opacity:.55}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+  .tags span{font-size:11px;font-weight:600;color:var(--pink-ink);background:var(--pink-tint);border:1px solid var(--pink-soft);border-radius:6px;padding:3px 7px;letter-spacing:-.01em}
+  .memo{margin:12px 0 0;padding:2px 0 2px 10px;border-left:2px solid var(--line-strong);font-size:12.4px;line-height:1.6;color:var(--ink2);letter-spacing:-.01em;word-break:keep-all}
+  .srcline{display:inline-flex;align-items:center;gap:3px;margin:7px 0 0 10px;font-size:11.5px;font-weight:700;color:var(--pink-ink);text-decoration:none;letter-spacing:-.01em}
+  .srcline:after{content:"↗";font-size:10px;opacity:.7}
+  .srcline:active{opacity:.6}
+
+  /* ---------- slide strip ---------- */
+  .stripwrap{margin-top:14px}
+  .strip{
+    display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+    margin:0 -16px;padding:1px 16px 4px;
+  }
+  .strip::-webkit-scrollbar{display:none}
+  .slide{
+    position:relative;flex:0 0 62%;max-width:246px;min-width:0;
+    aspect-ratio:4/5;border-radius:12px;overflow:hidden;
+    background:#120A0E;border:1px solid var(--line);scroll-snap-align:start;
+    cursor:zoom-in;-webkit-tap-highlight-color:transparent;
+  }
+  .slide img{width:100%;height:100%;object-fit:cover;display:block}
+  .slide .n{
+    position:absolute;right:5px;top:5px;
+    font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.04em;
+    color:#fff;background:rgba(14,6,10,.6);border-radius:5px;padding:3px 6px 2px;
+    -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  }
+  .slide .peek{position:absolute;left:5px;bottom:5px;font-size:10px;color:rgba(255,255,255,.82);background:rgba(14,6,10,.5);border-radius:5px;padding:3px 6px}
+  .striphint{margin-top:7px;display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:var(--muted)}
+
+  /* ---------- caption ---------- */
+  .cap{margin-top:14px;border:1px solid var(--line);border-radius:14px;background:var(--pink-tint);overflow:hidden}
+  .caphead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 11px;border-bottom:1px dashed var(--line-strong)}
+  .caphead .t{font-size:10.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+  .copy{
+    display:inline-flex;align-items:center;gap:4px;
+    font-family:inherit;font-size:11.5px;font-weight:700;color:var(--pink-ink);
+    background:var(--paper);border:1px solid var(--pink-soft);border-radius:8px;
+    padding:5px 9px;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  }
+  .copy:active{transform:scale(.97)}
+  .copy svg{width:12px;height:12px}
+  pre.capbody{
+    margin:0;padding:11px 12px 13px;
+    font-family:inherit;font-size:12.7px;line-height:1.72;letter-spacing:-.005em;
+    color:var(--ink);white-space:pre-wrap;word-break:break-word;
+    -webkit-user-select:text;user-select:text;
+  }
+
+  /* ---------- actions ---------- */
+  .actions{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+  a.publish,button.toggle{
+    display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    font-family:inherit;text-align:center;text-decoration:none;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  a.publish{
+    height:50px;border-radius:14px;border:0;
+    background:var(--pink);color:#fff;font-size:15.5px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 8px 18px -12px rgba(230,0,76,.95);
+  }
+  a.publish:active{transform:scale(.99)}
+  a.publish svg{width:16px;height:16px}
+  button.toggle{
+    height:44px;border-radius:12px;border:1px solid var(--line-strong);background:transparent;
+    color:var(--ink2);font-size:13px;font-weight:700;letter-spacing:-.01em;
+  }
+  button.toggle:active{background:var(--done-bg)}
+  .piece[data-status="done"] .publish{background:var(--paper);color:var(--pink);border:1px solid var(--pink);box-shadow:none}
+  .piece[data-status="done"] h2{color:var(--ink2)}
+
+  /* ---------- empty ---------- */
+  .empty{display:none;padding:44px 16px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.7}
+  .empty.on{display:block}
+
+  footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.8;color:var(--muted);letter-spacing:-.01em}
+  footer b{color:var(--ink2);font-weight:700}
+
+  /* ---------- lightbox ---------- */
+  #lb{
+    position:fixed;inset:0;z-index:200;display:none;
+    background:#0A0508;
+    flex-direction:column;
+    padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 10px);
+  }
+  #lb.on{display:flex}
+  #lb .lbhead{display:flex;align-items:center;justify-content:space-between;padding:6px 14px 10px;color:#fff}
+  #lb .lbsrc{font-size:11.5px;letter-spacing:.02em;opacity:.72;max-width:74%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #lb .lbcount{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:15px;letter-spacing:.06em;opacity:.9}
+  #lb .lbclose{
+    width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.1);color:#fff;font-size:16px;line-height:1;cursor:pointer;
+  }
+  #lb .lbbody{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:0 3px}
+  #lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;display:block}
+  #lb .lbnav{display:flex;gap:10px;justify-content:center;align-items:center;padding:10px 16px 2px;flex:0 0 auto}
+  #lb .lbnav button{
+    flex:0 0 64px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.24);
+    background:rgba(255,255,255,.08);color:#fff;font-size:13px;cursor:pointer;
+  }
+  #lb .lbnav button:disabled{opacity:.3}
+  #lb .dots{display:flex;gap:5px;justify-content:center;align-items:center;flex:1}
+  #lb .dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.32)}
+  #lb .dots i.on{background:#fff;width:14px;border-radius:3px}
+
+  /* ---------- toast ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 22px);
+    transform:translate(-50%,16px);
+    background:var(--ink);color:var(--bg);
+    font-size:12.5px;font-weight:600;letter-spacing:-.01em;
+    padding:11px 15px;border-radius:999px;max-width:calc(100% - 40px);text-align:center;
+    opacity:0;pointer-events:none;transition:opacity .18s, transform .18s;z-index:300;
+    box-shadow:0 10px 24px -12px rgba(0,0,0,.5);
+  }
+  #toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- 탭 (발행 대기실 / 현황판) ---------- */
+  .tabs{display:flex;gap:6px;margin-top:16px;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+  .tabs .tab{
+    flex:1 1 0;height:40px;border:0;border-radius:10px;background:transparent;color:var(--ink2);
+    font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:-.01em;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .tabs .tab.on{background:var(--ink);color:var(--bg)}
+  .tabs .tab:active{transform:scale(.99)}
+  .rec{font-size:11px;font-weight:800;letter-spacing:-.01em;color:#fff;background:var(--pink);border-radius:999px;padding:3px 9px;white-space:nowrap}
+
+  /* ---------- 현황판 ---------- */
+  #tab-board[hidden]{display:none}
+  .bkpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+  @media (min-width:760px){.bkpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .kpi{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:13px 14px 14px;box-shadow:var(--shadow)}
+  .kpi .k{font-size:11px;font-weight:700;letter-spacing:.02em;color:var(--muted)}
+  .kpi .v{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:29px;line-height:1.05;font-weight:600;color:var(--ink);margin-top:5px}
+  .kpi .v em{font-style:normal;font-size:14px;color:var(--muted);margin-left:3px;font-family:inherit;font-weight:700}
+  .bcard{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 16px;box-shadow:var(--shadow)}
+  .bcard h3{margin:0;font-size:15px;letter-spacing:-.02em;font-weight:800}
+  .bcard .h3sub{margin:4px 0 0;font-size:11.5px;color:var(--muted);letter-spacing:-.01em}
+  .bnote{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted);letter-spacing:-.01em}
+  .cov{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+  .cov span{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:var(--ink2);background:var(--pink-tint);border:1px solid var(--pink-soft);border-radius:999px;padding:5px 10px}
+  .cov span i{width:6px;height:6px;border-radius:50%;background:var(--dot,#E6004C);display:block}
+  .cov span b{font-family:"Barlow Condensed",Pretendard,sans-serif;font-weight:600;color:var(--ink)}
+  .bars{margin-top:12px;display:flex;flex-direction:column;gap:9px}
+  .bar{display:grid;grid-template-columns:88px 1fr 46px;align-items:center;gap:9px;font-size:12px;color:var(--ink2)}
+  .bar .nm{font-weight:700;color:var(--ink);letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar .track{height:8px;border-radius:999px;background:var(--pink-tint);overflow:hidden}
+  .bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#FF7FA8,#E6004C)}
+  .bar .n{text-align:right;font-family:"Barlow Condensed",Pretendard,sans-serif;color:var(--ink);font-weight:600}
+  .ga{display:inline-flex;align-items:center;gap:6px;margin-top:11px;height:44px;padding:0 16px;border-radius:12px;background:var(--pink);color:#fff;font-size:13.5px;font-weight:800;text-decoration:none;letter-spacing:-.01em}
+  .ga:active{transform:scale(.99)}
+  .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px}
+  @media (min-width:760px){.fields{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .field label{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.01em}
+  .field input{
+    width:100%;margin-top:5px;height:38px;padding:0 10px;border-radius:10px;
+    border:1px solid var(--line-strong);background:var(--bg);color:var(--ink);
+    font-family:inherit;font-size:14px;font-weight:700;letter-spacing:-.01em;
+  }
+  .calcres{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px}
+  .calcres div{flex:1 1 140px;background:var(--pink-tint);border:1px solid var(--pink-soft);border-radius:12px;padding:11px 12px}
+  .calcres b{display:block;font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:22px;font-weight:600;color:var(--pink-ink);line-height:1.1}
+  .calcres span{font-size:11px;color:var(--muted);font-weight:700}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="mast">
+    <div class="eyebrow">
+      <svg viewBox="0 0 40 26" aria-hidden="true"><path d="M18.6 13.6C15 6.6 7.4 1.6 4 5.2c-2.6 2.8.2 8.6 5.2 9.6 3.1.6 6.4-.3 9.4-1.2Z" fill="currentColor"/><path d="M21.4 13.6C25 6.6 32.6 1.6 36 5.2c2.6 2.8-.2 8.6-5.2 9.6-3.1.6-6.4-.3-9.4-1.2Z" fill="currentColor"/><circle cx="20" cy="13.4" r="3.2" fill="currentColor"/></svg>
+      <span>TODAY KITTY · 발행 대기실</span>
+    </div>
+    <h1>오늘의키티 <em>발행 대기실</em></h1>
+    <div class="line"><b>@today.kitty.kr</b> · 2026.12.12 토요일 · 지금 <b id="topready">4편</b> 발행 대기</div>
+    <div class="rule"></div>
+
+  <nav class="tabs" role="tablist" aria-label="보드 탭">
+    <button class="tab on" data-tab="pieces" role="tab" aria-selected="true">발행 대기실</button>
+    <button class="tab" data-tab="board" role="tab" aria-selected="false">현황판 · GA4</button>
+  </nav>
+  </header>
+
+  <div id="tab-pieces">
+  <div class="filters" id="filters">
+    <div class="fbtns" role="tablist" aria-label="발행 상태 필터">
+      <button class="f on" data-filter="ready" role="tab" aria-selected="true"><b id="c-ready">4</b><span>발행 대기 Ready</span></button>
+      <button class="f donetab" data-filter="done" role="tab" aria-selected="false"><b id="c-done">0</b><span>발행 완료</span></button>
+      <button class="f" data-filter="all" role="tab" aria-selected="false"><b id="c-all">4</b><span>전체</span></button>
+    </div>
+  </div>
+
+  <main id="list"></main>
+  <div class="empty" id="empty">아직 발행 완료로 표시한 편이 없어요.<br>편을 올린 뒤 <b>발행 완료로 표시</b>를 눌러 두면 여기로 모입니다.</div>
+  </div><!-- /tab-pieces -->
+
+  <section id="tab-board" hidden>
+    <div class="bkpis" id="bkpi"></div>
+
+    <div class="bcard">
+      <h3>제휴 직링크 커버리지</h3>
+      <p class="h3sub">최신 data.json 기준 · 상품별 affiliate_links가 붙은 채널</p>
+      <div class="cov" id="bcov"></div>
+      <p class="bnote" id="bnote"></p>
+    </div>
+
+    <div class="bcard">
+      <h3>카테고리 분포</h3>
+      <p class="h3sub">어떤 카테고리로 콘텐츠가 쏠려 있는지</p>
+      <div class="bars" id="bcat"></div>
+    </div>
+
+    <div class="bcard">
+      <h3>판매처 분포</h3>
+      <p class="h3sub">상위 10곳 · 상품 수 기준</p>
+      <div class="bars" id="bstore"></div>
+    </div>
+
+    <div class="bcard">
+      <h3>GA4 리포트</h3>
+      <p class="h3sub">측정 ID <b>G-Q8MB34WJS9</b> · 속성 420154701 / 스트림 569270765</p>
+      <p class="bnote">이 미니앱은 외부 네트워크가 없어 GA4 수치를 직접 읽지 않습니다. 실제 유입·클릭은 GA4 리포트에서 확인하세요.</p>
+      <a class="ga" id="galink" href="https://analytics.google.com/analytics/web/#/a420154701p569270765/reports/intelligenthome" target="_blank" rel="noopener">GA4 리포트 열기 ↗</a>
+    </div>
+
+    <div class="bcard">
+      <h3>예상 제휴 수익 계산기</h3>
+      <p class="h3sub">예상 수익 = 클릭 × 전환율 × 객단가 × 수수료율 (가정값, 실제 정산과 다름)</p>
+      <div class="fields">
+        <div class="field"><label for="calcClicks">월 클릭 수</label><input id="calcClicks" type="number" min="0" step="10" value="1000"></div>
+        <div class="field"><label for="calcConv">전환율 %</label><input id="calcConv" type="number" min="0" step="0.1" value="3"></div>
+        <div class="field"><label for="calcAov">객단가 원</label><input id="calcAov" type="number" min="0" step="1000" value="30000"></div>
+        <div class="field"><label for="calcComm">수수료율 %</label><input id="calcComm" type="number" min="0" step="0.1" value="3"></div>
+      </div>
+      <div class="calcres" id="bcalc"></div>
+      <p class="bnote">기본값은 쿠팡파트너스 가정(전환 3.5%·객단가 32,000원·수수료 3%)보다 보수적으로 잡았습니다. 값을 바꾸면 이 기기에 저장됩니다.</p>
+    </div>
+  </section>
+
+  <footer>
+    <b>발행 버튼</b>을 누르면 이 편의 카드 5장과 캡션을 인스타그램에 올려 달라는 요청이 갓쏘이에게 전달됩니다. 확인 후 실제 발행이 진행됩니다.<br>
+    <b>상태 표시</b>는 이 보드에만 저장되고, 인스타그램 계정과는 따로 관리됩니다.
+  </footer>
+</div>
+
+<div id="lb" aria-hidden="true">
+  <div class="lbhead">
+    <div class="lbsrc" id="lb-src"></div>
+    <div class="lbcount" id="lb-count">1 / 5</div>
+    <button class="lbclose" id="lb-close" aria-label="닫기">✕</button>
+  </div>
+  <div class="lbbody"><img id="lb-img" alt=""></div>
+  <div class="lbnav">
+    <button id="lb-prev">‹ 이전</button>
+    <div class="dots" id="lb-dots"></div>
+    <button id="lb-next">다음 ›</button>
+  </div>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script id="data" type="application/json">[
+ {
+  "id": "pack-1212-japan-new",
+  "rec": 1,
+  "badge": "예비 · 글로벌 · 추천 발행 #1",
+  "title": "일본 키티 신상 2건",
+  "subtitle": "메조피아노 3,696엔 · 오자가 4,950엔",
+  "category": "글로벌",
+  "store": "산리오 재팬 · 히키다시",
+  "tags": [
+   "일본",
+   "발매",
+   "글로벌"
+  ],
+  "memo": "추천 발행 #1 · 해외 희귀 정보. 가장 먼저 올려 피드 맨 아래(아랫줄)에 깔리게 합니다.",
+  "link": "https://www.sanrio.co.jp/news/goods/mx-mezzo-piano-202612/",
+  "linkLabel": "산리오 재팬",
+  "slides": 4,
+  "caption": "일본에서 나온 키티 신상 2건\n\n1. 메조피아노 X 산리오캐릭터즈 2차 (12.10)\n마스코트홀더 3,696엔 / 키홀더·플랫파우치 1,793엔\n토트백 2,970엔 · 산리오 온라인숍 10시 오픈\n\n2. OJAGA DESIGN X 헬로키티 레더 24종 (12.10 예약)\n리본 백참 5,500엔 / 키캡 4,950엔 / 카드케이스 13,200엔\n도쿄 다치카와 공방 수제, 2027년 2월 발송\n\n가격은 세금 포함 엔화이고, 일본 현지 판매 기준이에요.\n구매대행을 쓰면 수수료와 배송비가 더해집니다.\n\n댓글에 [키티] 남겨주시면 링크를 DM으로 보내드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #산리오 #일본신상 #키티굿즈 #해외구매",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '일본 키티 신상 2건' 편(pack-1212-japan-new) 지금 인스타에 발행해줘"
+ },
+ {
+  "id": "pack-1212-verish-underwear",
+  "rec": 2,
+  "badge": "베리시 특집 ① · 추천 발행 #2",
+  "title": "베리시 X 헬로키티 언더웨어 5종",
+  "subtitle": "브라렛 42,900원부터 · KREAM·성수 팝업",
+  "category": "패션·언더웨어",
+  "store": "KREAM · 베리시 성수",
+  "tags": [
+   "언더웨어",
+   "베리시",
+   "특집"
+  ],
+  "memo": "추천 발행 #2 · 베리시 언더웨어 특집. 아랫줄에서 #1과 나란히 놓여 정보 계정처럼 보입니다.",
+  "link": "https://kream.co.kr/brand-stores/verish",
+  "linkLabel": "KREAM 베리시",
+  "slides": 7,
+  "caption": "베리시 X 헬로키티 언더웨어만 5종\n\n1. 트라이앵글 브라렛 · 42,900원\n레이스 트리밍 + 잔잔한 키티 패턴, 핑크·그레이 2색\n\n2. 로고 푸시업 브라 · 42,900원 (차콜)\n프론트에 키티 로고, 볼륨 패드 내장\n\n3. 참 브라렛 SET · 108,000원 (차콜)\n브라렛 + 팬티 + 참 장식 세트\n\n4. 보이쇼츠 · 각 19,900원 (핑크·그레이)\n하트·키티 패턴, 잠옷 대용으로 한 사이즈 크게 사는 편\n\n5. 로고 브리프팬티 · 19,900원 (차콜)\n허리 밴드에 VERISH 로고, 12월 12일 기준 KREAM 품절\n\n가격은 KREAM 정가 기준이고, 11월 27일 선발매 때의 10% 할인은 끝났어요.\n사이즈는 S·M·L, 컬러별 재고가 따로 움직입니다.\n실물은 성수 베리시 팝업(12.31까지)에서 입어볼 수 있어요.\n\n댓글에 [키티] 남겨주시면 상품 링크를 DM으로 보내드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #산리오 #베리시 #키티언더웨어 #콜라보\n(정보 안내: 본 게시물은 제휴 링크를 포함할 수 있습니다)",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '베리시 X 헬로키티 언더웨어 5종' 편(pack-1212-verish-underwear) 지금 인스타에 발행해줘"
+ },
+ {
+  "id": "pack-1212-verish-loungewear",
+  "rec": 3,
+  "badge": "베리시 특집 ② · 추천 발행 #3",
+  "title": "베리시 X 헬로키티 파자마·라운지웨어 6종",
+  "subtitle": "슬립 64,000원부터 · 로브·가디건까지",
+  "category": "패션·언더웨어",
+  "store": "KREAM · 베리시 성수",
+  "tags": [
+   "파자마",
+   "라운지웨어",
+   "특집"
+  ],
+  "memo": "추천 발행 #3 · 파자마·라운지웨어 특집. 아랫줄 마지막 칸을 채웁니다.",
+  "link": "https://kream.co.kr/brand-stores/verish",
+  "linkLabel": "KREAM 베리시",
+  "slides": 8,
+  "caption": "베리시 X 헬로키티 파자마·라운지웨어 6종\n\n1. 슬립 그레이 · 64,000원\n면 소재, 리뷰에 \"촉감 부드럽고 편하다\" 평이 많아요\n\n2. 포인텔 릴렉스드 라운지웨어 세트 · 118,000원\n키티 전판 패턴 팬츠 + 프린트 상의 + 스크런치\n\n3. 포인텔 파자마 가디건 세트 · 118,000원 (아이보리)\n가디건 + 팬츠 + 스크런치, 여미면 원피스처럼\n\n4. 코튼 파자마 세트 · 각 128,000원 (차콜·핑크)\n핑크 파이핑 + 가슴 포켓 키티 자수, 이번 라인 최고가\n\n5. 포인텔 버튼 파자마 브라탑 세트 · 각 88,000원\n브라탑 + 쇼츠, 아이보리 판매 중 / 차콜 품절\n\n6. 타월 로브 아이보리 · 88,000원\n샤워 후 걸치는 타월 원단 로브\n\n가격은 KREAM 정가 기준이에요. 12월 12일 기준 라운지웨어 세트·코튼 파자마·타월 로브는 품절이라\n성수 팝업(12.31까지) 매장 재고를 같이 확인하는 게 좋습니다.\n\n댓글에 [키티] 남겨주시면 상품 링크를 DM으로 보내드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #산리오 #베리시 #키티파자마 #라운지웨어\n(정보 안내: 본 게시물은 제휴 링크를 포함할 수 있습니다)",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '베리시 X 헬로키티 파자마·라운지웨어 6종' 편(pack-1212-verish-loungewear) 지금 인스타에 발행해줘"
+ },
+ {
+  "id": "pack-1212-weekend-new",
+  "rec": 4,
+  "badge": "주말 정리 · 추천 발행 #4",
+  "title": "이번 주말 키티 신상 4건",
+  "subtitle": "GS25 카드부터 29CM 구강케어까지",
+  "category": "굿즈",
+  "store": "여러 판매처",
+  "tags": [
+   "주말",
+   "신상",
+   "가성비"
+  ],
+  "memo": "추천 발행 #4 · 데일리 신상. 올리면 피드 첫 줄 우측에 자리합니다.",
+  "link": "https://www.tmoney.co.kr/aeb/cmnctn/news/readNewsView.dev;?bdSeqNo=4451",
+  "linkLabel": "출시 보도 (티머니 뉴스룸)",
+  "slides": 6,
+  "caption": "이번 주말에 살 만한 키티 신상 4건\n\n1. 티머니 X 산리오 교통카드 5종 · 5,000원 (GS25)\n2. 켄트로얄 X 헬로키티 구강케어 · 11,900원부터 (29CM 단독)\n3. 다이소 키티 파우치 3종 · 1,000~3,000원\n4. 세븐일레븐 키티 다이어리 2차 · 9,900원 (12.23)\n\n가격은 12월 12일 확인 기준이고 판매처 사정에 따라 달라질 수 있어요.\n카드 한 장에 상품 하나씩, 사진과 가격 붙여서 정리했습니다.\n\n댓글에 [키티] 남겨주시면 판매처 링크를 DM으로 보내드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #산리오 #키티신상 #다이소 #GS25\n(대가성 고지: 본 게시물은 제휴 링크를 포함할 수 있습니다)",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '이번 주말 키티 신상 4건' 편(pack-1212-weekend-new) 지금 인스타에 발행해줘"
+ },
+ {
+  "id": "pack-1212-starbucks-rush",
+  "rec": 5,
+  "badge": "팬덤 화제 · 추천 발행 #5",
+  "title": "10분 컷 키티 컵",
+  "subtitle": "그란데 사면 주던 리유저블컵",
+  "category": "팬덤",
+  "store": "X @kuroneko_shasha",
+  "tags": [
+   "오픈런",
+   "완판",
+   "화제"
+  ],
+  "memo": "추천 발행 #5 · 팬덤 화제. 첫 줄 중앙에서 몰입을 잇습니다.",
+  "link": "https://x.com/kuroneko_shasha/status/2129187592210149564",
+  "linkLabel": "원문 게시물 (X)",
+  "slides": 3,
+  "caption": "스타벅스 키티 컵, 10분 만에 끝난 이유\n\n지난주 스타벅스에서 그란데 음료를 사면 헬로키티 리유저블컵을 주는 이벤트가 있었어요.\n오픈 10분 만에 컵이 소진됐고, 중고거래엔 대리 줄서기 알바까지 올라왔습니다.\n\n정리하면\n1. 그란데 사이즈 지정 음료 구매가 조건\n2. 차수별로 물량이 나뉘어 진행\n3. 재입고·차수 안내는 앱 공지로만\n\n팬 커뮤니티 정리 기준이라 매장별 차이가 있을 수 있어요.\n\n댓글에 [키티] 남겨주시면 다음 차수 소식 오면 DM으로 알려드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #스타벅스 #키티굿즈 #오픈런 #산리오",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '10분 컷 키티 컵' 편(pack-1212-starbucks-rush) 지금 인스타에 발행해줘"
+ },
+ {
+  "id": "pack-1212-weekend-popup",
+  "rec": 6,
+  "badge": "주말 팝업 · 추천 발행 #6",
+  "title": "이번 주말 키티 팝업 2곳 + 살 것",
+  "subtitle": "성수 베리시(콜라보 20종) · 용산 물음표 상점",
+  "category": "팝업·전시",
+  "store": "베리시 성수 · 아이파크몰",
+  "tags": [
+   "팝업",
+   "주말",
+   "성수"
+  ],
+  "memo": "추천 발행 #6(마지막) · 이번 주말 실용 정보. 가장 마지막에 올려 최상단 좌측 1번을 차지합니다.",
+  "link": "https://popply.co.kr/popup/6912",
+  "linkLabel": "팝플리",
+  "slides": 7,
+  "caption": "이번 주말 키티 팝업 2곳, 가서 뭐 볼지까지\n\n1. 베리시 X 헬로키티 팝업 (성수)\n서울 성동구 연무장길 36 · 12.01~12.31 · 매일 11:00~22:00\n예약 없이 입장, 콜라보 상품 20종을 직접 입어볼 수 있어요\n대표 상품: 트라이앵글 브라렛 42,900원 / 슬립 64,000원 / 파우치 45,000원\n6만 원 이상 구매 시 프리미엄 패키징 + 럭키 운세 카드\n\n2. 산리오캐릭터즈 물음표 상점 (용산)\n아이파크몰 6층 리빙파크 · 11.25~12.27\n주말·공휴일은 네이버 사전예약, 평일은 현장 접수\n\n베리시 키티 상품은 KREAM에서도 팔아요. 파우치·코튼 파자마·타월 로브는 12월 12일 기준 품절이라\n팝업 매장 재고를 같이 확인하는 게 좋습니다.\n가격·재고는 12월 12일 확인 기준이에요.\n\n댓글에 [키티] 남겨주시면 지도 링크를 DM으로 보내드려요.\n프로필 링크: todaykitty.kr\n\n#헬로키티 #산리오 #키티팝업 #성수팝업 #베리시\n(정보 안내: 본 게시물은 제휴 링크를 포함할 수 있습니다)",
+  "prompt": "prompt:오늘의키티 발행 대기실에서 '이번 주말 키티 팝업 2곳 + 살 것' 편(pack-1212-weekend-popup) 지금 인스타에 발행해줘"
+ }
+]</script>
+<script id="hubdata" type="application/json">{"updated":"2026-12-12","categories":["편의점·마트","카페·푸드","뷰티·리빙","굿즈","패션·언더웨어","팝업·전시","팬덤","글로벌"],"items":[{"i":"seven-wreath-set","t":"헬로키티 리스인형세트","c":"편의점·마트","s":"세븐일레븐","p":"54,900원","ct":"sale","al":[],"d":"2026-12-09"},{"i":"seven-tree-cushion","t":"헬로키티 트리쿠션세트","c":"편의점·마트","s":"세븐일레븐","p":"75,900원","ct":"sale","al":[],"d":"2026-12-09"},{"i":"seven-keyring-set","t":"헬로키티 산타·눈사람 봉제인형 키링","c":"굿즈","s":"세븐일레븐","p":"각 19,900원","ct":"sale","al":[],"d":"2026-12-09"},{"i":"seven-diary","t":"산리오캐릭터즈 헬로키티 다이어리","c":"편의점·마트","s":"세븐일레븐","p":"9,900원","ct":"sale","al":[],"d":"2026-11-28"},{"i":"seven-tiramisu","t":"헬로키티 하트 티라미수 2종","c":"카페·푸드","s":"세븐일레븐","p":"각 16,500원","ct":"sale","al":[],"d":"2026-12-09"},{"i":"sb-dante-tumbler","t":"스위트 헬로키티 단테 텀블러 591ml","c":"카페·푸드","s":"스타벅스","p":"53,000원","ct":"sale","al":[],"d":"2026-12-02"},{"i":"oy-esnature-toner","t":"에스네이처 아쿠아 오아시스 토너 300ml 기획","c":"뷰티·리빙","s":"올리브영","p":"18,900원","ct":"sale","al":[],"d":"2026-10-01"},{"i":"daiso-pocket-keyholder","t":"산리오 헬로키티 포켓 키홀더 3종","c":"굿즈","s":"다이소","p":"1,500원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"cu-star-jelly","t":"서주 산리오별빛젤리","c":"편의점·마트","s":"CU","p":"2,500원","ct":"sale","al":[],"d":"2026-10-29"},{"i":"oy-anua-toner-pochacco","t":"아누아 어성초 77 토너 500ml 포차코 기획","c":"뷰티·리빙","s":"올리브영","p":"45,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"oy-daleaf-fixer-hello-kitty","t":"달리프 글램 스타일링 픽서 헬로키티 기획","c":"뷰티·리빙","s":"올리브영","p":"16,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"oy-pleuvoir-sanitizer","t":"플르부아 X 헬로키티 손소독제","c":"뷰티·리빙","s":"올리브영","p":"7,900원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"oy-kai-nail-clipper","t":"카이 헬로키티 손톱깎이 소","c":"뷰티·리빙","s":"올리브영","p":"9,500원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"oy-loreal-shampoo-hello-kitty","t":"로레알파리 글라이콜릭 글로스 샴푸 헬로키티 기획","c":"뷰티·리빙","s":"올리브영","p":"36,000원","ct":"sale","al":[],"d":"2026-11-01"},{"i":"oy-loreal-hairpack-hello-kitty","t":"로레알파리 글라이콜릭 글로스 헤어팩 헬로키티 기획","c":"뷰티·리빙","s":"올리브영","p":"31,600원","ct":"sale","al":[],"d":"2026-11-01"},{"i":"musinsa-crocs-kitty-jibbitz","t":"크록스 X 산리오 헬로키티 앤 프렌즈 지비츠 5종 세트","c":"굿즈","s":"무신사","p":"25,900원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"musinsa-kitty-umbrella","t":"산리오 헬로키티 50 3단 암막 우양산","c":"굿즈","s":"무신사","p":"17,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"musinsa-converse-keyring","t":"컨버스 X 산리오 척테일러 키링 레드","c":"굿즈","s":"무신사","p":"19,500원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"musinsa-crocs-kuromi-jibbitz","t":"크록스 X 산리오 쿠로미 지비츠 5종 세트","c":"굿즈","s":"무신사","p":"19,900원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"musinsa-fcanyang-keyring","t":"FC안양 X 산리오 메탈키링","c":"굿즈","s":"무신사","p":"9,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"kurly-kitty-heart-umbrella","t":"산리오 헬로키티 60 하트 장우산","c":"굿즈","s":"컬리","p":"22,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"kurly-kitty-bff-umbrella","t":"산리오 헬로키티 55 베프 완전자동우산","c":"굿즈","s":"컬리","p":"21,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"kurly-cinnamoroll-umbrella","t":"산리오 시나모롤 60 시크릿듀오 우산","c":"굿즈","s":"컬리","p":"23,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"cm29-comme-tinycharm-xl","t":"꼬메 헬로키티 타이니참 XL 대형 인형","c":"굿즈","s":"29CM","p":"300,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"cm29-maniere-magnetwork","t":"매니어리틀 헬로키티 마그넷워크","c":"굿즈","s":"29CM","p":"70,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"cm29-kentroyal-oral-care","t":"켄트로얄 X 헬로키티 구강케어 모음","c":"뷰티·리빙","s":"29CM","p":"11,900원~","ct":"sale","al":[],"d":"2026-11-21"},{"i":"cm29-kentroyal-toothpaste","t":"켄트로얄 X 헬로키티 치약 110g","c":"뷰티·리빙","s":"29CM","p":"13,600원","ct":"sale","al":[],"d":"2026-11-21"},{"i":"daiso-kitty-face-pouch","t":"다이소 헬로키티 얼굴 봉제 파우치","c":"굿즈","s":"다이소","p":"3,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"daiso-kitty-clear-pouch","t":"다이소 헬로키티 투명 납작 파우치 소형","c":"굿즈","s":"다이소","p":"1,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"daiso-kitty-heart-round-pouch","t":"다이소 헬로키티 하트 퀼팅 원통 파우치","c":"굿즈","s":"다이소","p":"3,000원","ct":"sale","al":[],"d":"2026-12-12"},{"i":"gs25-tmoney-sanrio-card","t":"티머니 X 산리오 스테인드글라스 교통카드 5종","c":"굿즈","s":"GS25","p":"5,000원","ct":"sale","al":[],"d":"2026-11-30"},{"i":"papajohns-hangyodon-set","t":"파파존스 X 한교동 인형키링 장바구니 세트","c":"카페·푸드","s":"파파존스","p":"29,900원","ct":"sale","al":[],"d":"2026-11-16"},{"i":"ably-thinkaboutchu-keyring","t":"헬로키티 로프블루 레드리본 키링","c":"굿즈","s":"에이블리","p":"","ct":"sale","al":[],"d":"2026-12-12"},{"i":"popup-verish-hello-kitty","t":"베리시 X 헬로키티 팝업","c":"팝업·전시","s":"베리시 성수 플래그십","p":"","ct":"popup","al":[],"d":"2026-12-01"},{"i":"verish-hk-bralette","t":"베리시 X 헬로키티 트라이앵글 브라렛","c":"패션·언더웨어","s":"KREAM / 베리시","p":"42,900원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-pushup-bra","t":"베리시 X 헬로키티 로고 푸시업 브라 차콜","c":"패션·언더웨어","s":"KREAM / 베리시","p":"42,900원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-charm-bralette-set","t":"베리시 X 헬로키티 참 브라렛 SET 차콜","c":"패션·언더웨어","s":"KREAM / 베리시","p":"108,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-boyshort","t":"베리시 X 헬로키티 보이쇼츠","c":"패션·언더웨어","s":"KREAM / 베리시","p":"각 19,900원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-brief","t":"베리시 X 헬로키티 로고 브리프팬티 차콜","c":"패션·언더웨어","s":"KREAM / 베리시","p":"19,900원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-slip","t":"베리시 X 헬로키티 슬립 그레이","c":"패션·언더웨어","s":"KREAM / 베리시","p":"64,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-loungewear-set","t":"베리시 X 헬로키티 포인텔 릴렉스드 라운지웨어 세트 차콜","c":"패션·언더웨어","s":"KREAM / 베리시","p":"118,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-cardigan-set","t":"베리시 X 헬로키티 포인텔 파자마 가디건 세트 아이보리","c":"패션·언더웨어","s":"KREAM / 베리시","p":"118,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-pajama-set","t":"베리시 X 헬로키티 코튼 파자마 세트","c":"패션·언더웨어","s":"KREAM / 베리시","p":"각 128,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-bratop-set","t":"베리시 X 헬로키티 포인텔 버튼 파자마 브라탑 세트","c":"패션·언더웨어","s":"KREAM / 베리시","p":"각 88,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-bratop","t":"베리시 X 헬로키티 포인텔 버튼 브라탑","c":"패션·언더웨어","s":"KREAM / 베리시","p":"각 48,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-shorts-set","t":"베리시 X 헬로키티 코튼 파자마 쇼츠 세트","c":"패션·언더웨어","s":"KREAM / 베리시","p":"각 48,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-towel-robe","t":"베리시 X 헬로키티 타월 로브 아이보리","c":"패션·언더웨어","s":"KREAM / 베리시","p":"88,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-pouch","t":"베리시 X 헬로키티 언더웨어 파우치 아이보리","c":"패션·언더웨어","s":"KREAM / 베리시","p":"45,000원","ct":"sale","al":[],"d":"2026-11-27"},{"i":"verish-hk-gift","t":"베리시 X 헬로키티 6만 원 이상 구매 사은품","c":"패션·언더웨어","s":"KREAM / 베리시","p":"6만 원 이상","ct":"sale","al":[],"d":"2026-11-27"},{"i":"popup-sanrio-question-shop","t":"산리오캐릭터즈 물음표 상점","c":"팝업·전시","s":"용산 아이파크몰","p":"","ct":"popup","al":[],"d":"2026-11-25"},{"i":"fandom-starbucks-cup-rush","t":"스타벅스 키티 컵 대란 3줄 요약","c":"팬덤","s":"X @kuroneko_shasha","p":"","ct":"fandom","al":[],"d":"2026-12-05"},{"i":"fandom-starbucks-openrun-guide","t":"스타벅스 키티 리유저블컵 오픈런","c":"팬덤","s":"X @soxx_i","p":"","ct":"fandom","al":[],"d":"2026-12-05"},{"i":"fandom-seven-diary-restock","t":"세븐일레븐 키티 다이어리 재입고","c":"팬덤","s":"X @Aurora_5100","p":"","ct":"fandom","al":[],"d":"2026-12-11"},{"i":"global-mezzo-piano-sanrio","t":"mezzo piano X 산리오캐릭터즈 2차","c":"글로벌","s":"산리오 재팬","p":"3,696엔~","ct":"global","al":[],"d":"2026-12-10"},{"i":"global-ojaga-leather","t":"OJAGA DESIGN X 헬로키티 레더 24종","c":"글로벌","s":"히키다시 스토어","p":"4,950엔~","ct":"global","al":[],"d":"2026-12-10"},{"i":"global-avail-sanrio","t":"아베일 X 산리오 신작 굿즈","c":"글로벌","s":"산리오 재팬","p":"","ct":"global","al":[],"d":"2026-12-12"}]}</script>
+<script>
+(function(){
+  var DATA = JSON.parse(document.getElementById('data').textContent);
+  var KEY = function(id){ return 'post_status_' + id; };
+  var statusOf = function(id){
+    try { return localStorage.getItem(KEY(id)) === 'done' ? 'done' : 'ready'; } catch(e){ return 'ready'; }
+  };
+  var filter = 'ready';
+  try { filter = sessionStorage.getItem('kitty_board_filter') || 'ready'; } catch(e){}
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function card(p, i){
+    var el = document.createElement('article');
+    el.className = 'piece';
+    el.dataset.id = p.id;
+    el.dataset.status = statusOf(p.id);
+
+    var slides = '';
+    for (var n = 1; n <= p.slides; n++){
+      slides += '<div class="slide" data-i="' + n + '">' +
+                  '<img loading="lazy" src="https://todaykitty.kr/assets/cards/2026-12-12/' + p.id + '/' + n + '.jpg" alt="' + esc(p.title) + ' 카드 ' + n + '">' +
+                  '<span class="n">' + n + '/' + p.slides + '</span>' +
+                '</div>';
+    }
+
+    el.innerHTML =
+      '<div class="ptop">' +
+        '<span class="idx">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<span class="rec">추천 발행 #' + p.rec + '</span>' +
+        '<span class="badge">' + esc(p.badge) + '</span>' +
+        '<span class="stamp ready">READY</span>' +
+      '</div>' +
+      '<h2>' + esc(p.title) + '</h2>' +
+      '<p class="psub">' + esc(p.subtitle) + '</p>' +
+      '<div class="pmeta"><span>' + esc(p.category) + '</span><i>·</i><span>카드 ' + p.slides + '장</span><i>·</i><span>' + esc(p.store) + '</span></div>' +
+      '<div class="tags">' + p.tags.map(function(t){ return '<span>#' + esc(t) + '</span>'; }).join('') + '</div>' +
+      '<p class="memo">' + esc(p.memo) + '</p>' +
+      (p.link ? '<a class="srcline" href="' + esc(p.link) + '">출처 · ' + esc(p.linkLabel || '원문') + '</a>' : '') +
+      '<div class="stripwrap"><div class="strip">' + slides + '</div>' +
+        '<div class="striphint"><span>카드뉴스 ' + p.slides + '장 · 옆으로 넘겨 확인</span><span>탭하면 크게 보기</span></div>' +
+      '</div>' +
+      '<div class="cap">' +
+        '<div class="caphead"><span class="t">캡션 원문 · 길게 눌러 복사</span>' +
+          '<button class="copy" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg>복사</button>' +
+        '</div>' +
+        '<pre class="capbody">' + esc(p.caption) + '</pre>' +
+      '</div>' +
+      '<div class="actions">' +
+        '<a class="publish" href="' + esc(p.prompt) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.4l7.1 2.6L12.6 20 21 3Z"></path><path d="M10.1 13 21 3"></path></svg>이 편 인스타에 발행</a>' +
+        '<button class="toggle" type="button">발행 완료로 표시</button>' +
+      '</div>';
+
+    // 상태 반영
+    apply(el, p);
+
+    // 복사
+    var capBody = el.querySelector('.capbody');
+    el.querySelector('.copy').addEventListener('click', function(){
+      copyText(p.caption, this, capBody);
+    });
+
+    // 발행 대상 기록 + 요청
+    el.querySelector('.publish').addEventListener('click', function(){
+      try { localStorage.setItem('publish_target', p.id); } catch(e){}
+    });
+
+    // 상태 토글
+    el.querySelector('.toggle').addEventListener('click', function(){
+      var now = statusOf(p.id);
+      try {
+        if (now === 'done') localStorage.removeItem(KEY(p.id));
+        else localStorage.setItem(KEY(p.id), 'done');
+      } catch(e){}
+      apply(el, p);
+      counts();
+      toast(now === 'done' ? '발행 대기로 되돌렸습니다' : '발행 완료로 표시했습니다');
+      if (filter !== 'all') setTimeout(applyFilter, 260);
+    });
+
+    // 슬라이드 크게 보기
+    Array.prototype.forEach.call(el.querySelectorAll('.slide'), function(s){
+      s.addEventListener('click', function(){ openLb(p, parseInt(s.dataset.i, 10)); });
+    });
+
+    return el;
+  }
+
+  function apply(el, p){
+    var st = statusOf(p.id);
+    el.dataset.status = st;
+    var stamp = el.querySelector('.stamp');
+    stamp.textContent = st === 'done' ? 'DONE' : 'READY';
+    stamp.className = 'stamp ' + (st === 'done' ? 'done' : 'ready');
+    el.querySelector('.toggle').textContent = st === 'done' ? '발행 대기로 되돌리기' : '발행 완료로 표시';
+  }
+
+  var list = document.getElementById('list');
+  DATA.forEach(function(p, i){ list.appendChild(card(p, i)); });
+
+  function counts(){
+    var ready = 0, done = 0;
+    DATA.forEach(function(p){ statusOf(p.id) === 'done' ? done++ : ready++; });
+    document.getElementById('c-ready').textContent = ready;
+    document.getElementById('c-done').textContent = done;
+    document.getElementById('c-all').textContent = DATA.length;
+    document.getElementById('topready').textContent = ready + '편';
+  }
+
+  function applyFilter(){
+    var shown = 0;
+    Array.prototype.forEach.call(list.children, function(el){
+      var ok = filter === 'all' || el.dataset.status === filter;
+      el.hidden = !ok;
+      if (ok) shown++;
+    });
+    document.getElementById('empty').classList.toggle('on', shown === 0);
+    Array.prototype.forEach.call(document.querySelectorAll('.f'), function(b){
+      var on = b.dataset.filter === filter;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    try { sessionStorage.setItem('kitty_board_filter', filter); } catch(e){}
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.f'), function(b){
+    b.addEventListener('click', function(){ filter = b.dataset.filter; applyFilter(); });
+  });
+
+  counts();
+  applyFilter();
+
+  // 스크롤 시 필터바 경계선
+  var filters = document.getElementById('filters');
+  window.addEventListener('scroll', function(){
+    filters.classList.toggle('stuck', window.scrollY > 8);
+  }, { passive: true });
+
+
+  // ---------- 탭 ----------
+  var tabs = document.querySelectorAll('.tabs .tab');
+  function showTab(name){
+    Array.prototype.forEach.call(tabs, function(b){
+      var on = b.dataset.tab === name;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    document.getElementById('tab-pieces').hidden = name !== 'pieces';
+    document.getElementById('tab-board').hidden = name !== 'board';
+    if (name === 'board') renderBoard();
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'auto' : 'auto' });
+  }
+  Array.prototype.forEach.call(tabs, function(b){
+    b.addEventListener('click', function(){ showTab(b.dataset.tab); });
+  });
+
+  // ---------- 현황판 ----------
+  var CHANNELS = [
+    { key: 'coupang', label: '쿠팡', dot: '#E52528' },
+    { key: 'naver', label: '네이버', dot: '#03C75A' },
+    { key: 'oliveyoung', label: '올리브영', dot: '#0B7A45' },
+    { key: 'musinsa', label: '무신사', dot: '#101114' },
+    { key: 'kream', label: '크림', dot: '#101114' },
+    { key: '29cm', label: '29CM', dot: '#111111' },
+    { key: 'ably', label: '에이블리', dot: '#FF2F6D' },
+    { key: 'kakaogift', label: '카카오선물', dot: '#FEE500' },
+    { key: 'sanrio', label: '산리오', dot: '#F06E9C' },
+    { key: 'tenbyten', label: '텐바이텐', dot: '#FF5A5F' },
+    { key: 'daiso', label: '다이소', dot: '#E4002B' },
+    { key: 'cvs', label: '편의점앱', dot: '#5C2D91' }
+  ];
+
+  function bnum(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function bwon(n){ return bnum(Math.round(n)) + '원'; }
+
+  function bars(target, pairs, total){
+    var max = pairs.reduce(function(a, b){ return Math.max(a, b[1]); }, 1);
+    target.innerHTML = pairs.map(function(p){
+      var w = Math.max(2, Math.round(p[1] / max * 100));
+      return '<div class="bar"><span class="nm">' + esc(p[0]) + '</span>' +
+        '<span class="track"><span class="fill" style="width:' + w + '%"></span></span>' +
+        '<span class="n">' + p[1] + '</span></div>';
+    }).join('');
+  }
+
+  function renderBoard(){
+    var hub = {};
+    try { hub = JSON.parse(document.getElementById('hubdata').textContent); } catch(e){ hub = { items: [] }; }
+    var items = hub.items || [];
+    var total = items.length;
+
+    var perCh = {};
+    CHANNELS.forEach(function(c){ perCh[c.key] = 0; });
+    var linked = 0, links = 0;
+    items.forEach(function(it){
+      var al = it.al || [];
+      if (al.length) linked++;
+      al.forEach(function(k){ links++; if (perCh[k] != null) perCh[k]++; });
+    });
+    var cats = {}, stores = {};
+    items.forEach(function(it){
+      cats[it.c] = (cats[it.c] || 0) + 1;
+      stores[it.s] = (stores[it.s] || 0) + 1;
+    });
+    var catPairs = Object.keys(cats).map(function(k){ return [k, cats[k]]; }).sort(function(a, b){ return b[1] - a[1]; });
+    var storePairs = Object.keys(stores).map(function(k){ return [k, stores[k]]; }).sort(function(a, b){ return b[1] - a[1]; }).slice(0, 10);
+
+    var ready = DATA.filter(function(p){ return statusOf(p.id) !== 'done'; }).length;
+
+    document.getElementById('bkpi').innerHTML =
+      '<div class="kpi"><div class="k">전체 상품</div><div class="v">' + total + '<em>건</em></div></div>' +
+      '<div class="kpi"><div class="k">제휴 직링크 연결</div><div class="v">' + linked + '<em>/ ' + total + '</em></div></div>' +
+      '<div class="kpi"><div class="k">미연결</div><div class="v">' + (total - linked) + '<em>건</em></div></div>' +
+      '<div class="kpi"><div class="k">발행 대기</div><div class="v">' + ready + '<em>/ ' + DATA.length + '편</em></div></div>';
+
+    document.getElementById('bcov').innerHTML = CHANNELS.map(function(c){
+      return '<span style="--dot:' + c.dot + '"><i></i>' + esc(c.label) + ' <b>' + perCh[c.key] + '</b></span>';
+    }).join('');
+    document.getElementById('bnote').textContent = linked
+      ? '직링크 ' + links + '개 · 연결 상품 ' + linked + '/' + total + '건 (' + Math.round(linked / Math.max(1, total) * 100) + '%)'
+      : '아직 실제 제휴 코드가 붙은 상품이 0건입니다. 제휴 프로그램에서 링크를 받아 data.json의 affiliate_links에 넣으면 이 표에 바로 잡힙니다(수수료 0원 상태).';
+
+    bars(document.getElementById('bcat'), catPairs, total);
+    bars(document.getElementById('bstore'), storePairs, total);
+    calc();
+  }
+
+  function calc(){
+    var g = function(id){ return Math.max(0, Number(document.getElementById(id).value) || 0); };
+    var clicks = g('calcClicks'), conv = g('calcConv') / 100, aov = g('calcAov'), comm = g('calcComm') / 100;
+    var orders = clicks * conv;
+    var revenue = orders * aov * comm;
+    document.getElementById('bcalc').innerHTML =
+      '<div><span>예상 주문</span><b>' + orders.toFixed(1) + '건</b></div>' +
+      '<div><span>예상 월 수익</span><b>' + bwon(revenue) + '</b></div>' +
+      '<div><span>주문당 수수료</span><b>' + bwon(aov * comm) + '</b></div>';
+    try { localStorage.setItem('kitty_rev_calc', JSON.stringify({ clicks: clicks, conv: g('calcConv'), aov: aov, comm: g('calcComm') })); } catch(e){}
+  }
+  ['calcClicks', 'calcConv', 'calcAov', 'calcComm'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', calc);
+  });
+  try {
+    var saved = JSON.parse(localStorage.getItem('kitty_rev_calc') || 'null');
+    if (saved) {
+      document.getElementById('calcClicks').value = saved.clicks;
+      document.getElementById('calcConv').value = saved.conv;
+      document.getElementById('calcAov').value = saved.aov;
+      document.getElementById('calcComm').value = saved.comm;
+    }
+  } catch(e){}
+  calc();
+
+  // ---------- 복사 ----------
+  function selectText(el){
+    try {
+      var r = document.createRange();
+      r.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges(); sel.addRange(r);
+    } catch(e){}
+  }
+  function copyText(text, btn, pre){
+    var done = function(msg){ toast(msg); if (btn) flash(btn); };
+    var manual = function(){
+      if (pre) selectText(pre);
+      done('길게 눌러 복사해 주세요');
+    };
+    var fallback = function(){
+      var ok = false;
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select(); ta.setSelectionRange(0, text.length);
+        ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+      } catch(e){ ok = false; }
+      if (ok) done('캡션을 복사했습니다'); else manual();
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done('캡션을 복사했습니다'); }, fallback);
+        return;
+      }
+    } catch(e){}
+    fallback();
+  }
+  function flash(btn){
+    var old = btn.innerHTML;
+    btn.innerHTML = '복사됨';
+    setTimeout(function(){ btn.innerHTML = old; }, 1200);
+  }
+
+  // ---------- 토스트 ----------
+  var toastEl = document.getElementById('toast'), toastT;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastT);
+    toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, 1900);
+  }
+
+  // ---------- 크게 보기 ----------
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'),
+      lbCount = document.getElementById('lb-count'), lbSrc = document.getElementById('lb-src'),
+      lbDots = document.getElementById('lb-dots'), lbPrev = document.getElementById('lb-prev'), lbNext = document.getElementById('lb-next');
+  var cur = null, curN = 1;
+
+  function openLb(p, n){
+    cur = p; curN = n;
+    var d = '';
+    for (var i = 1; i <= p.slides; i++) d += '<i></i>';
+    lbDots.innerHTML = d;
+    lbSrc.textContent = p.title;
+    lbImg.src = 'https://todaykitty.kr/assets/cards/2026-12-12/' + p.id + '/' + curN + '.jpg';
+    lbImg.alt = p.title + ' 카드 ' + curN;
+    paintLb();
+    lb.classList.add('on');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function paintLb(){
+    lbImg.src = 'https://todaykitty.kr/assets/cards/2026-12-12/' + cur.id + '/' + curN + '.jpg';
+    lbCount.textContent = curN + ' / ' + cur.slides;
+    lbPrev.disabled = curN <= 1;
+    lbNext.disabled = curN >= cur.slides;
+    Array.prototype.forEach.call(lbDots.children, function(d, i){
+      d.className = (i + 1 === curN) ? 'on' : '';
+    });
+  }
+  function stepLb(d){
+    var n = curN + d;
+    if (!cur || n < 1 || n > cur.slides) return;
+    curN = n; paintLb();
+  }
+  function closeLb(){
+    lb.classList.remove('on');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  lbPrev.addEventListener('click', function(){ stepLb(-1); });
+  lbNext.addEventListener('click', function(){ stepLb(1); });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.classList.contains('lbbody')) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') stepLb(-1);
+    if (e.key === 'ArrowRight') stepLb(1);
+  });
+  var tx = 0;
+  lb.addEventListener('touchstart', function(e){ tx = e.changedTouches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 44) stepLb(dx < 0 ? 1 : -1);
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
