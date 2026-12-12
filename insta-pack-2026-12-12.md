@@ -7,12 +7,12 @@
 
 | 편 | id | 상품 | 장수 | 추천 발행 | 카드 폴더 |
 |---|---|---|---|---|---|
-| 주말 정리 | `pack-1212-weekend-new` | 4 | 6장 | #4 | `assets/cards/2026-12-12/pack-1212-weekend-new/` |
-| 베리시 특집 ① 언더웨어 | `pack-1212-verish-underwear` | 5 | 7장 | #2 | `assets/cards/2026-12-12/pack-1212-verish-underwear/` |
-| 베리시 특집 ② 파자마·라운지 | `pack-1212-verish-loungewear` | 6 | 8장 | #3 | `assets/cards/2026-12-12/pack-1212-verish-loungewear/` |
-| 주말 팝업 (+ 베리시 상품 3종) | `pack-1212-weekend-popup` | 5 | 7장 | #6 | `assets/cards/2026-12-12/pack-1212-weekend-popup/` |
+| 주말 정리 | `pack-1212-weekend-new` | 4 | 5장* | #4 | `assets/cards/2026-12-12/pack-1212-weekend-new/` |
+| 베리시 특집 ① 언더웨어 | `pack-1212-verish-underwear` | 5 | 5장* | #2 | `assets/cards/2026-12-12/pack-1212-verish-underwear/` |
+| 베리시 특집 ② 파자마·라운지 | `pack-1212-verish-loungewear` | 6 | 5장* | #3 | `assets/cards/2026-12-12/pack-1212-verish-loungewear/` |
+| 주말 팝업 (+ 베리시 상품 3종) | `pack-1212-weekend-popup` | 5 | 5장* | #6 | `assets/cards/2026-12-12/pack-1212-weekend-popup/` |
 | 팬덤 화제 | `pack-1212-starbucks-rush` | 4 | 6장 | #5 | `assets/cards/2026-12-12/pack-1212-starbucks-rush/` |
-| 예비 · 글로벌 | `pack-1212-japan-new` | 2 | 4장 | #1 | `assets/cards/2026-12-12/pack-1212-japan-new/` |
+| 예비 · 글로벌 | `pack-1212-japan-new` | 2 | 5장* | #1 | `assets/cards/2026-12-12/pack-1212-japan-new/` |
 
 발행 순서(#1→#6)는 `projects/kitty-publish-board/index.html`(피클 미니앱 발행 대기실)에 그대로 들어 있습니다.
 피드에는 마지막에 올린 편이 맨 앞에 오므로, #1부터 차례로 올리면 최상단이 6·5·4로 완성됩니다.
@@ -29,6 +29,32 @@ python3 render_cards.py --item-json insta-pack-2026-12-12.json --item-id pack-12
 ```
 
 검증: `python3 render_cards.py --verify assets/cards/2026-12-12/<id>` · 캡션은 각 폴더 `caption.txt`·`meta.json`.
+
+## 티저 퍼널판 (12/12 저녁 교체, 위 표의 `5장*`)
+
+인스타 카드에 전 품목·전 스펙을 다 쏟으면 `todaykitty.kr` 유입이 떨어지므로,
+대기 중인 2~6번 편은 **표지 1 + 맛보기 3 + todaykitty.kr 랩업 1 = 5장**으로 바꿨습니다.
+맛보기 카드는 사진 + 상품명 + 가격 + 핵심 훅 한 줄만 두고, 나머지 품목·가격표·직링크는 사이트로 넘깁니다.
+(`pack-1212-starbucks-rush`는 12/12 이미 발행 완료라 손대지 않았습니다.)
+
+| 편 | 맛보기로 남긴 3개 | 사이트로 넘긴 것 |
+|---|---|---|
+| `pack-1212-weekend-new` | 티머니 교통카드 · 다이소 파우치 3종 · 세븐일레븐 다이어리 2차 | 켄트로얄 구강케어 |
+| `pack-1212-weekend-popup` | 성수 베리시 팝업 · 용산 물음표 상점 · 방문 전 체크 3 | 베리시 픽 2종 + 체크 2개 |
+| `pack-1212-verish-underwear` | 트라이앵글 브라렛 · 로고 푸시업 브라 · 보이쇼츠 | 참 브라렛 SET · 브리프팬티 |
+| `pack-1212-verish-loungewear` | 슬립 그레이 · 포인텔 라운지웨어 세트 · 코튼 파자마 세트 | 가디건 세트 · 브라탑 세트 · 타월 로브 |
+| `pack-1212-japan-new` | 메조피아노 · 케이스티파이 Y2K · 유니클로 UT | 오자가 레더 · 어반소피스티케이션 |
+
+입력 JSON은 `insta-pack-2026-12-12-teaser.json`(=`tools/make_teaser_1212.py`가 원본에서 생성).
+`teaser: true`면 `render_cards.py`가 맛보기 카드를 `teaser` 레이아웃으로 그리고, 표지 핸들은 `--handle-left`로 좌상단에 둡니다
+(인스타 캐러셀 장수 표시가 우상단에 겹치지 않게).
+
+```bash
+python3 tools/make_teaser_1212.py
+python3 render_cards.py --item-json insta-pack-2026-12-12-teaser.json --item-id pack-1212-weekend-new --date 2026-12-12 --handle-left
+```
+
+릴스: `assets/reels/2026-12-12/pack-1212-weekend-new.mp4`(1080×1920·9초) + 같은 이름 `.jpg` 포스터.
 
 ---
 

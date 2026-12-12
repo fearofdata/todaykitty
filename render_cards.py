@@ -327,10 +327,23 @@ def paint_base(theme: str, accent):
     return img
 
 
-def draw_brand(draw, p, accent, brand: str, handle: str):
+def draw_brand(draw, p, accent, brand: str, handle: str, handle_left: bool = False):
+    """좌상단 브랜드 라인. handle_left=True면 핸들도 좌측에 붙인다.
+
+    인스타 캐러셀은 우상단에 장수 표시를 겹쳐 그리므로, 표지에서는 핸들을 좌측으로 옮겨
+    로고가 캐러셀 아이콘과 겹치지 않게 한다.
+    """
     draw.ellipse([80 - 7, 96 - 7, 80 + 7, 96 + 7], fill=accent)
-    draw.text((100, 97), brand, font=get_fonts().get(26, 700), fill=p["sub"], anchor="lm")
-    draw.text((W - PAD, 97), handle, font=get_fonts().get(24, 600), fill=p["muted"], anchor="rm")
+    brand_font = get_fonts().get(26, 700)
+    draw.text((100, 97), brand, font=brand_font, fill=p["sub"], anchor="lm")
+    if not handle:
+        return
+    if handle_left:
+        offset = draw.textlength(brand, font=brand_font)
+        draw.text((100 + offset + 16, 97), handle, font=get_fonts().get(24, 700),
+                  fill=p["muted"], anchor="lm")
+    else:
+        draw.text((W - PAD, 97), handle, font=get_fonts().get(24, 600), fill=p["muted"], anchor="rm")
 
 
 def draw_footer(draw, p, item, page_no: int, total: int, source: str | None = None):
@@ -408,6 +421,13 @@ def build_slides(item):
     if prods:
         n = len(prods)
         slides = [{"layout": "bundle", "items": prods}]
+        if item.get("teaser"):
+            # 티저 퍼널: 표지 1 + 맛보기 N(사진·훅 한 줄, 체크리스트는 3개만) + todaykitty.kr 랩업 1
+            for i, prod in enumerate(prods):
+                layout = "checklist" if prod.get("bullets") else "teaser"
+                slides.append({"layout": layout, "item": prod, "no": i + 1, "of": n})
+            slides.append({"layout": "closing", "items": prods, "of": n})
+            return slides
         for i, prod in enumerate(prods):
             layout = "checklist" if prod.get("bullets") else "product"
             slides.append({"layout": layout, "item": prod, "no": i + 1, "of": n})
@@ -847,7 +867,8 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
     unit = item.get("count_unit") or "건"
     pill(draw, tag, PAD, 150, size=24, weight=800, fill=rgba(accent, 0.07),
          stroke=rgba(accent, 0.40), color=accent)
-    pill(draw, "총 %d%s" % (n, unit), W - PAD, 150, size=24, weight=900, fill=accent,
+    pill(draw, slide.get("pill") or item.get("bundle_pill") or "총 %d%s" % (n, unit),
+         W - PAD, 150, size=24, weight=900, fill=accent,
          color=(255, 255, 255), align="right")
 
     title = slide.get("title") or item.get("cover_title") or item.get("title") or ""
@@ -869,10 +890,12 @@ def draw_slide_bundle(img, draw, item, slide, p, accent, state):
                                    outline=p["line"], width=2)
             bullets = [b for b in (prod.get("bullets") or []) if b]
             if bullets:
-                # 체크리스트 항목은 빈 카드 대신 체크 목록 미리보기를 그린다.
+                # 체크리스트 항목은 빈 카드 대신 체크 목록 미리보기를 그린다(세로 가운데).
                 bx1, by1, bx2, by2 = box
-                ly = by1 + 44
-                for j, b in enumerate(bullets[:3]):
+                shown = bullets[:3]
+                block = len(shown) * 40
+                ly = by1 + int(max(28, (by2 - by1 - 76 - block) / 2))
+                for j, b in enumerate(shown):
                     label = ellipsize(draw, b, (bx2 - bx1) - 92, 21, 600)
                     draw.rounded_rectangle([bx1 + 26, ly, bx1 + 40, ly + 14], radius=4,
                                            outline=rgba(accent, 0.55), width=2)
@@ -969,6 +992,77 @@ def draw_slide_product(img, draw, item, slide, p, accent, state):
             dy += 40
 
 
+def draw_slide_teaser(img, draw, item, slide, p, accent, state):
+    """중간 장(티저): 사진 + 상품명 + 핵심 훅 한 줄만.
+
+    상세 스펙·전 품목 가격표는 인스타 카드에 넣지 않고 todaykitty.kr 로 넘긴다(티저 퍼널).
+    가격은 호기심을 당기는 한 줄이라 함께 둔다.
+    """
+    prod = slide.get("item") or {}
+    no = slide.get("no") or 1
+    of = slide.get("of") or 1
+    draw.text((PAD, 150), "%02d" % no, font=get_fonts().get(30, 900), fill=accent, anchor="la",
+              stroke_width=Fonts.stroke_for(30, 900), stroke_fill=accent)
+    draw.text((PAD + 50, 157), "/ %02d" % of, font=get_fonts().get(20, 700), fill=p["muted"], anchor="la")
+    store = prod.get("store") or ""
+    if store:
+        pill(draw, ellipsize(draw, store, 430, 21, 700), W - PAD, 146, size=21, weight=700,
+             fill=(255, 255, 255, 236), stroke=p["line"], color=p["muted"], align="right", pad_y=10)
+
+    photo = load_photo(state, prod.get("image"))
+    fit = prod.get("fit") or "cover"
+
+    # 사진 높이를 먼저 정한 뒤, 사진+텍스트 묶음을 세로 가운데로 놓는다(가로로 긴 상품컷 대응).
+    max_w, max_h = W - PAD * 2, 664
+    if photo is not None and fit == "contain":
+        ratio = min(max_w / photo.width, max_h / photo.height)
+        photo_w, photo_h = int(photo.width * ratio), int(photo.height * ratio)
+    else:
+        photo_w, photo_h = max_w, max_h
+
+    name = prod.get("name") or item.get("title") or ""
+    lines, size = fit_multiline(draw, name, 936, 2, 52, 34, 900)
+    price = prod.get("price") or ""
+    p_size = 42 if len(price) <= 14 else 34
+    descs = prod.get("desc") or []
+    if isinstance(descs, str):
+        descs = [descs]
+    hook = prod.get("hook") or next((d for d in descs if d), "")
+    h_lines, h_size = fit_text(draw, hook, 936, 1, 30, 21, 500) if hook else ([], 0)
+
+    text_h = len(lines) * size * 1.16
+    if price:
+        text_h += 12 + p_size * 1.05
+    if hook:
+        text_h += 22 + h_size * 1.2
+    block_h = photo_h + 44 + text_h
+    photo_top = 200 + max(0, (1010 - block_h) / 2)
+    box = ((W - photo_w) / 2, photo_top, (W + photo_w) / 2, photo_top + photo_h)
+
+    if photo is None:
+        draw.rounded_rectangle(box, radius=28, fill=(255, 255, 255, 240), outline=p["line"], width=2)
+        preview = ellipsize(draw, name, 760, 30, 800)
+        draw.text((W / 2, (box[1] + box[3]) / 2), preview, font=get_fonts().get(30, 800),
+                  fill=p["sub"], anchor="mm")
+    elif fit == "contain":
+        draw_photo(img, photo, box, radius=22, accent=accent, fit="contain")
+        draw = ImageDraw.Draw(img, "RGBA")
+    else:
+        draw_photo(img, photo, box, radius=28, accent=accent, fit=fit, focus=prod.get("focus", 0.5))
+        draw = ImageDraw.Draw(img, "RGBA")
+
+    y = box[3] + 44
+    y = draw_lines(draw, lines, PAD, y, size * 1.16, p["ink"], size, 900, "left")
+
+    if price:
+        draw.text((PAD, y + 12), price, font=get_fonts().get(p_size, 900), fill=accent, anchor="la",
+                  stroke_width=Fonts.stroke_for(p_size, 900), stroke_fill=accent)
+        y += 12 + p_size * 1.05
+
+    if hook:
+        draw.text((PAD, y + 22), h_lines[0], font=get_fonts().get(h_size, 500), fill=p["sub"], anchor="la")
+
+
 def draw_slide_checklist(img, draw, item, slide, p, accent, state):
     """중간 장: 사진 대신 체크리스트 — 방문 전에 확인할 것들을 번호 목록으로.
 
@@ -998,7 +1092,7 @@ def draw_slide_checklist(img, draw, item, slide, p, accent, state):
     bullets = [b for b in (prod.get("bullets") or []) if b][:5]
     top = int(max(y + 34, 430))
     avail = 1130 - top
-    row_h = int(min(avail / max(1, len(bullets)), 132))
+    row_h = int(min(avail / max(1, len(bullets)), 190))
     for i, text in enumerate(bullets):
         ry = top + i * row_h
         badge = 44
@@ -1078,6 +1172,7 @@ def draw_slide_closing(img, draw, item, slide, p, accent, state):
 LAYOUTS = {
     "bundle": draw_slide_bundle,
     "product": draw_slide_product,
+    "teaser": draw_slide_teaser,
     "checklist": draw_slide_checklist,
     "closing": draw_slide_closing,
     "cover": draw_slide_cover,
@@ -1168,7 +1263,8 @@ def render(item, out_dir: pathlib.Path, opts):
 
         img = paint_base(theme, accent)
         draw = ImageDraw.Draw(img, "RGBA")
-        draw_brand(draw, p, accent, opts.brand, opts.handle)
+        draw_brand(draw, p, accent, opts.brand, opts.handle,
+                   handle_left=getattr(opts, "handle_left", False))
         painter(img, draw, item, slide, p, accent, state)
         draw = ImageDraw.Draw(img, "RGBA")
         source = None
@@ -1257,6 +1353,8 @@ def main(argv=None):
     parser.add_argument("--hub", default=DEFAULT_HUB)
     parser.add_argument("--image", help="실물 컷 이미지 경로(선택)")
     parser.add_argument("--quality", type=int, default=92)
+    parser.add_argument("--handle-left", action="store_true",
+                        help="핸들을 좌상단 브랜드 옆에 붙인다(인스타 우상단 캐러셀 아이콘 회피)")
     parser.add_argument("--verify", help="렌더 없이 해당 폴더 규격 검사")
     parser.add_argument("--json", action="store_true", help="결과 JSON 출력")
     opts = parser.parse_args(argv)
