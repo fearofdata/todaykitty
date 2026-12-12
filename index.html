@@ -385,8 +385,9 @@
     .cal-head .s{font-size:11px}
     .cal-cell{min-height:42px;padding:4px 2px}
     .cal-cell .d{font-size:11px}
-    .shop-chips{gap:5px;margin-top:12px}
-    .shop-chip{font-size:11.5px;padding:5px 9px}
+    .shop-chips{gap:5px;margin-top:11px}
+    .shop-chips .lbl{font-size:10px;letter-spacing:.08em}
+    .shop-chip{font-size:11px;padding:5px 8px;gap:3px}
     .dir-sub{font-size:11px}
     .buy-main{padding:12px 14px;font-size:13.5px}
     .buy-row{padding:10px 12px}
@@ -1682,6 +1683,7 @@
         var c = chans[i];
         if (!c || !c.url || used[urlKey(c.url)]) continue;
         var v = TRACK.detectVendor(c.url) || { key: "official", label: "원문·공식" };
+        if (primary && v.key === primary.vendor) continue;
         var vlabel = CHIP_NAME[v.key] || (/원문/.test(String(v.label || "")) ? "" : v.label);
         if (!vlabel) continue;
         used[urlKey(c.url)] = 1;
