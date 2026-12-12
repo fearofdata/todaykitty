@@ -755,7 +755,7 @@
     mDisclosure: document.getElementById("mDisclosure"),
     mCtaPrice: document.getElementById("mCtaPrice"), mCtaDday: document.getElementById("mCtaDday"),
     mCtaSub: document.getElementById("mCtaSub"), mCtaExtra: document.getElementById("mCtaExtra"),
-    mBuyMain: document.getElementById("mBuyMain")
+    mBuyMain: document.getElementById("mBuyMain"), mCtaBtns: document.getElementById("mCtaBtns")
   };
 
   function esc(s) {
@@ -1727,6 +1727,21 @@
     }).join("");
   }
 
+  /* 구매처 영역이 화면에 들어오면 상단 고정 CTA의 버튼 줄은 겹치지 않게 잠시 감춘다 */
+  var mScrollWired = false;
+  function wireModalScroll() {
+    if (mScrollWired) return;
+    var modalEl = el.wrap ? el.wrap.querySelector(".modal") : null;
+    if (!modalEl || !el.mCtaBtns) return;
+    mScrollWired = true;
+    modalEl.addEventListener("scroll", function () {
+      if (!el.mStores || el.mStores.style.display === "none") { el.mCtaBtns.style.display = ""; return; }
+      var mr = modalEl.getBoundingClientRect(), br = el.mStores.getBoundingClientRect();
+      var seen = br.top < mr.bottom - 60 && br.bottom > mr.top + 40;
+      el.mCtaBtns.style.display = seen ? "none" : "";
+    }, { passive: true });
+  }
+
   /* ---------- 모달 ---------- */
   function openModal(id) {
     var it = state.byId[id];
@@ -1838,6 +1853,9 @@
 
     /* 하단 '같이 볼 키티 3선' — related_items 가 비어 있거나 3개 미만이면 사진 있는 항목으로 자동 채움 */
     el.mRelated.innerHTML = relatedHTML(it);
+
+    if (el.mCtaBtns) el.mCtaBtns.style.display = "";
+    wireModalScroll();
 
     el.wrap.hidden = false;
     el.wrap.classList.add("open");
