@@ -250,6 +250,8 @@ footer .foot a{text-decoration:underline;text-decoration-color:var(--line2);colo
 # 노출 순서 규칙: 최신 편이 맨 앞(08 → 01). 새 가이드는 이 목록 맨 위에, 번호는 다음 차례(09)로 붙인다.
 # index.html 의 .guide-grid 카드 순서도 같은 최신순으로 맞춘다.
 GUIDES = [
+    ("puroland-trip", "10", "퓨로랜드·굿즈북", "산리오 퓨로랜드 여행과 키티 굿즈북"),
+    ("home-living", "09", "홈리빙·방꾸미기", "헬로키티 홈리빙·방꾸미기 7종"),
     ("desk", "08", "데스크테리어", "헬로키티 데스크테리어 셋업"),
     ("beauty", "07", "올리브영·뷰티", "올리브영·뷰티 키티 콜라보 모음"),
     ("japan-dec", "06", "일본 12월 발매", "일본 12월 키티 신상·메조피아노 정리"),
@@ -343,7 +345,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <nav class="top" aria-label="상단 메뉴">
       <a href="../index.html">신상 목록</a>
       <a href="../archive.html">아카이브</a>
-      <a class="cur" href="../index.html#guide">큐레이션 8편</a>
+      <a class="cur" href="../index.html#guide">큐레이션 10편</a>
       <a class="pv" href="../privacy.html">개인정보처리방침</a>
     </nav>
   </div>
@@ -872,6 +874,144 @@ def page_desk():
         hero=img(BY["cp-kitty-roomtour-deskmat"]), hero_credit=credit(BY["cp-kitty-roomtour-deskmat"]), body=body)
 
 
+# ---------------------------------------------------------------- 09 홈리빙
+HOME_LIVING = ["ohou-kitty-bread-plate-mug", "ohou-kitty-coral-tri-plate", "ohou-kitty-blanket-ribbon",
+               "ohou-kitty-keycap-lamp", "ohou-kitty-pedal-bin", "gmarket-kitty-clover-cushion-blanket",
+               "gmarket-kitty-quilt-mini-blanket"]
+
+
+def page_home_living():
+    role = {
+        "ohou-kitty-bread-plate-mug": "식빵 모양 접시 + 270ml 머그",
+        "ohou-kitty-coral-tri-plate": "22cm 삼절접시",
+        "ohou-kitty-blanket-ribbon": "150×200cm 차렵이불",
+        "ohou-kitty-keycap-lamp": "키캡 모양 탁상 무드등",
+        "ohou-kitty-pedal-bin": "페달형 휴지통",
+        "gmarket-kitty-clover-cushion-blanket": "쿠션 겸 담요",
+        "gmarket-kitty-quilt-mini-blanket": "미니 퀼트이불·낮잠 담요",
+    }
+    ids = [i for i in HOME_LIVING if i in BY]
+    rows = []
+    for i in ids:
+        it = BY[i]
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(it.get("store") or "-", "mu"),
+                     td(spec(it, "배송") or "-", "mu"), td(role.get(i, "-"), "mu")])
+    prices = [price_int(BY[i]) for i in ids if price_int(BY[i])]
+    lo, hi = (min(prices), max(prices)) if prices else (0, 0)
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — 방을 바꾸는 7종, %s부터 %s까지</h2>" % ("{:,}원".format(lo), "{:,}원".format(hi))
+    body += ("<p>방 분위기를 바꿀 때는 큰 가구보다 <b>매일 손이 가는 물건</b>부터 갈아끼우는 편이 빠릅니다. "
+             "이번에 모은 7종은 식기 2종, 잠자리 2종, 조명 1종, 수납 1종, 소파 소품 1종입니다. "
+             "가격은 2026년 12월 13일 각 판매처 상품 페이지 기준이고, 오늘의집 상품에는 큐레이터 링크(3%)가 붙어 있습니다.</p>")
+    body += table(["상품", "가격", "판매처", "배송", "역할"], rows)
+    body += callout("<b>배송비를 같이 보세요</b> — 오늘의집 코렐 삼절접시와 러블랭 휴지통, G마켓 두 상품은 배송비가 따로 붙습니다. "
+                    "상품값이 낮을수록 배송비 비중이 커지니 결제 화면의 총액으로 비교하세요.")
+
+    body += "<h2>식기 — 식탁 위에 키티를 한 조각</h2>"
+    body += ("<p>보퀴진 식빵 플레이트 앤 머그세트는 접시가 식빵 모양으로 파여 있어 빵·과일을 올려두기 좋습니다. "
+             "정가 39,000원에서 36% 내려온 24,900원이고 무료배송입니다. 코렐 애플가든 삼절접시는 22cm 한 접시에 세 칸이 나뉘어 "
+             "간식·안주를 담기 좋고, 코렐 특유의 두께라 식기세척기에 넣어도 부담이 적습니다.</p>")
+    body += picks([
+        ("ohou-kitty-bread-plate-mug", "정가 39,000원 → 24,900원 · 무료배송", "식기 1픽"),
+        ("ohou-kitty-coral-tri-plate", "19,900원 · 배송비 3,000원(3만 원 이상 무료)", "찬기"),
+    ])
+
+    body += "<h2>잠자리 — 이불과 담요</h2>"
+    body += ("<p>나라홈데코 차렵이불은 150×200cm 1인용 차렵이불로, 겨울에는 이불 단품으로 쓰고 여름에는 얇게 덮는 식으로 돌려 씁니다. "
+             "G마켓 미니 퀼트이불은 소파에 두고 낮잠용으로 쓰기 좋은 크기이고, 네잎클로버 쿠션 담요는 쿠션 안에 담요가 들어간 형태라 "
+             "손님이 왔을 때 꺼내 쓰기 편합니다.</p>")
+    body += picks([
+        ("ohou-kitty-blanket-ribbon", "정가 50,000원 → 39,800원 · 무료배송", "침구"),
+        ("gmarket-kitty-quilt-mini-blanket", "정가 30,000원 → 27,000원 · 배송비 3,000원", "낮잠"),
+        ("gmarket-kitty-clover-cushion-blanket", "34,000원 · 배송비 3,000원", "소파 소품"),
+    ])
+
+    body += "<h2>조명과 수납 — 분위기를 마무리하는 두 가지</h2>"
+    body += ("<p>로이체 키캡 무드등은 키보드 키캡을 닮은 탁상형 조명입니다. 책상·협탁처럼 좁은 자리에 두기 좋습니다. "
+             "러블랭 페달 휴지통은 발판을 밟아 여는 방식이라 욕실·화장대 옆에 두고 손을 대지 않고 쓰기 좋습니다.</p>")
+    body += picks([
+        ("ohou-kitty-keycap-lamp", "24,900원 · 무료배송", "조명"),
+        ("ohou-kitty-pedal-bin", "정가 22,000원 → 15,600원 · 배송비 3,000원", "수납"),
+    ])
+
+    body += "<h2>방을 바꾸는 순서</h2>"
+    body += steps([
+        "먼저 <b>잠자리</b>를 정합니다. 차렵이불 색을 기준으로 방의 밝기를 잡으면 나머지 소품 고르기가 쉬워집니다.",
+        "다음은 <b>식기</b>입니다. 접시와 머그를 같은 라인으로 맞추면 선반 위가 정리돼 보입니다.",
+        "마지막에 <b>조명·수납</b>을 더합니다. 무드등은 콘센트 위치, 휴지통은 문이 열리는 방향을 먼저 확인하세요.",
+        "배송비가 붙는 상품은 한 주문에 묶어 3만 원·4만 원 무료배송 기준을 넘기는 편이 낫습니다.",
+    ])
+    body += note_box("가격·배송비는 2026.12.13 오늘의집·G마켓 상품 페이지에서 확인한 값입니다. "
+                     "재고·옵션·쿠폰에 따라 결제 금액이 달라질 수 있고, G마켓은 판매자에 따라 출고일이 갈립니다.")
+    return dict(
+        slug="home-living", num="09", kick="홈리빙·방꾸미기",
+        h1="헬로키티 홈리빙·방꾸미기 — 식기·침구·조명 7종 가격표",
+        seo_title="헬로키티 홈리빙·방꾸미기 7종 (오늘의집·G마켓 가격)",
+        desc="헬로키티 홈리빙 7종. 보퀴진 식기세트 24,900원, 코렐 삼절접시 19,900원, 나라홈데코 차렵이불 39,800원, 키캡 무드등·페달 휴지통까지 2026년 12월 13일 가격으로 정리했습니다.",
+        lead=("방 분위기를 바꾸고 싶을 때 바로 쓸 수 있는 키티 홈리빙 7종입니다. 식기 2종, 잠자리 2종, 조명 1종, "
+              "수납 1종, 소파 소품 1종을 오늘의집과 G마켓 가격 그대로 담았습니다."),
+        hero=img(BY["ohou-kitty-bread-plate-mug"]), hero_credit=credit(BY["ohou-kitty-bread-plate-mug"]), body=body)
+
+
+# ---------------------------------------------------------------- 10 퓨로랜드
+TRIP_IDS = ["klook-puroland-ticket", "klook-harmonyland-ticket",
+            "kyobo-osyare-techo-kitty-tote-bag", "kyobo-inred-kitty-pouch",
+            "kyobo-kitty-friend-sticker-minibook"]
+
+
+def page_puroland_trip():
+    tickets = [i for i in ["klook-puroland-ticket", "klook-harmonyland-ticket"] if i in BY]
+    books = [i for i in ["kyobo-osyare-techo-kitty-tote-bag", "kyobo-inred-kitty-pouch",
+                         "kyobo-kitty-friend-sticker-minibook"] if i in BY]
+    rows = []
+    for i in tickets:
+        it = BY[i]
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(spec(it, "배송") or "-", "mu"),
+                     td((it.get("specs") or [["", ""]])[0][1], "mu")])
+    brow = []
+    for i in books:
+        it = BY[i]
+        brow.append([td(it["title"], "nm"), td(price(it), "pr"), td(spec(it, "배송") or "-", "mu"),
+                     td(discount(it) or "-", "mu")])
+    body = ""
+    body += "<h2 class=\"first\">퓨로랜드와 하모니랜드, 겨울에 가면 좋은 이유</h2>"
+    body += ("<p>도쿄 산리오 퓨로랜드에는 12월 25일까지 <b>일루미네이션 크리스마스</b>가 열립니다. 11월 6일에 시작해 크리스마스 당일까지 이어지고, "
+             "실내 파크라 비가 와도 일정을 잡기 쉽습니다. 오이타 하모니랜드는 야외 파크로, 하모니랜드 1일 패스포트 한 장이면 "
+             "어트랙션과 퍼레이드까지 함께 즐길 수 있습니다.</p>")
+    body += table(["입장권", "가격", "이용 방식", "유효 기간"], rows)
+    body += callout("<b>날짜를 정해야 합니다</b> — 클룩 티켓은 결제할 때 방문일을 고르는 상품입니다. 여권 이름과 결제 정보가 같아야 "
+                    "현장에서 막히지 않으니, 예약자 이름을 먼저 확인해 두세요.")
+
+    body += "<h2>굿즈북 — 부록이 본품인 잡지 3종</h2>"
+    body += ("<p>일본 잡지는 겉표지보다 <b>부록</b>으로 사는 경우가 많습니다. 오토나노오샤레테초우 2026.11 증간에는 헬로키티 토트백과 파우치가, "
+             "인레드 2026.12에는 똑딱이 파우치가 들어 있습니다. 둘 다 교보문고가 무료배송으로 보내고, 12월 15일 도착 예정입니다. "
+             "헬로키티 프렌드 스티커미니북은 4,000원으로 부담 없이 선물하기 좋습니다.</p>")
+    body += table(["상품", "가격", "배송", "부록·할인"], brow)
+    body += picks([
+        ("klook-puroland-ticket", "1일 티켓 28,300원 · 4인 그룹 27,900원", "12.25까지 일루미네이션"),
+        ("kyobo-osyare-techo-kitty-tote-bag", "17,500원 · 부록 토트백+파우치 · 무료배송", "굿즈북"),
+        ("kyobo-inred-kitty-pouch", "17,600원 · 부록 똑딱이 파우치", "12/15 도착"),
+    ])
+
+    body += "<h2>예약에서 입장까지</h2>"
+    body += steps([
+        "클룩에서 방문일과 인원을 고르고 결제합니다. 결제 직후 모바일 바우처가 발급됩니다.",
+        "바우처의 QR을 저장해 두세요. 퓨로랜드는 입구에서 QR을 스캔하고 들어갑니다.",
+        "굿즈북은 교보문고 배송 일정(12/15 도착 예정)을 보고 주문합니다. 여행 출발 전에 받으려면 날짜를 먼저 계산하세요.",
+        "현장에서 굿즈를 더 사려면 입장 직후 굿즈숍에 들러 품절 여부를 확인하는 편이 낫습니다.",
+    ])
+    body += note_box("입장권 가격·유효 기간은 2026.12.13 클룩 상품 페이지, 잡지 가격은 같은 날 교보문고 상품 페이지 기준입니다. "
+                     "환율·프로모션에 따라 결제 금액이 달라질 수 있고, 일본 잡지는 재고가 소진되면 예약 판매로 바뀝니다.")
+    return dict(
+        slug="puroland-trip", num="10", kick="퓨로랜드·굿즈북",
+        h1="산리오 퓨로랜드 여행과 키티 굿즈북 — 티켓·잡지 5종",
+        seo_title="산리오 퓨로랜드 티켓·키티 굿즈북 5종 (클룩·교보문고 가격)",
+        desc="도쿄 산리오 퓨로랜드 1일 티켓 28,300원, 오이타 하모니랜드 25,200원, 헬로키티 토트백 굿즈북 17,500원까지. 2026년 12월 13일 클룩·교보문고 가격으로 정리했습니다.",
+        lead=("겨울에 퓨로랜드에 갈 계획이라면 입장권과 굿즈북을 함께 준비하는 편이 좋습니다. "
+              "클룩 입장권 2종과 교보문고 키티 잡지 3종을 실제 판매가로 정리했습니다."),
+        hero=img(BY["klook-puroland-ticket"]), hero_credit=credit(BY["klook-puroland-ticket"]), body=body)
+
+
 # ---------------------------------------------------------------- privacy
 def page_privacy():
     body = """
@@ -942,7 +1082,7 @@ def privacy_page():
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
       <a href="./archive.html">아카이브</a>
-      <a class="cur" href="./index.html#guide">큐레이션 8편</a>
+      <a class="cur" href="./index.html#guide">큐레이션 10편</a>
       <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
     </nav>
   </div>
@@ -977,6 +1117,7 @@ BUILDERS = {
     "verish": page_verish, "stock": page_stock, "popup": page_popup,
     "gift-budget": page_gift_budget, "magsafe": page_magsafe,
     "japan-dec": page_japan_dec, "beauty": page_beauty, "desk": page_desk,
+    "home-living": page_home_living, "puroland-trip": page_puroland_trip,
 }
 
 

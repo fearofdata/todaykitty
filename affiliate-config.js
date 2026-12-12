@@ -48,7 +48,7 @@ window.KITTY_CONFIG = {
      ② 재고·예약 확인형 4곳 : sanrio · tenbyten · daiso · cvs
      index.html 첫 화면의 판매처 안내, 상품 모달의 "어디서 살 수 있나", analytics.html
      집계가 모두 이 목록을 그대로 씁니다. 순서를 바꾸면 화면 순서도 바뀝니다. */
-  stores: ["coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift", "sanrio", "tenbyten", "daiso", "cvs"],
+  stores: ["coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift", "ohou", "klook", "kyobo", "gmarket", "sanrio", "tenbyten", "daiso", "cvs"],
 
   groups: {
     affiliate: { label: "제휴 판매처" },
@@ -77,7 +77,12 @@ window.KITTY_CONFIG = {
     "히키다시 스토어": { color: "#1C1C1C", ink: "#ffffff", mark: "H" },
     "X @kuroneko_shasha": { color: "#0F1419", ink: "#ffffff", mark: "X" },
     "X @soxx_i":  { color: "#0F1419", ink: "#ffffff", mark: "X" },
-    "X @Aurora_5100": { color: "#0F1419", ink: "#ffffff", mark: "X" }
+    "X @Aurora_5100": { color: "#0F1419", ink: "#ffffff", mark: "X" },
+    "오늘의집":   { color: "#00A5AD", ink: "#ffffff", mark: "오" },
+    "클룩":       { color: "#FF5722", ink: "#ffffff", mark: "클" },
+    "클룩(Klook)": { color: "#FF5722", ink: "#ffffff", mark: "클" },
+    "교보문고":   { color: "#1F4E9C", ink: "#ffffff", mark: "교" },
+    "G마켓":      { color: "#00A651", ink: "#ffffff", mark: "G" }
   },
 
   affiliate: {
@@ -204,6 +209,68 @@ window.KITTY_CONFIG = {
       params: {},
       disclosure: "카카오톡 선물하기 어필리에이트 활동으로 일정액의 수수료를 받을 수 있습니다."
     },
+    /* 오늘의집 큐레이터 (2026-12-13 연동) — 이웃 큐레이터 3%(기본 1% + 이벤트 2%) */
+    ohou: {
+      enabled: true,
+      group: "affiliate",
+      label: "오늘의집",
+      partner: "오늘의집 큐레이터",
+      note: "제휴 링크",
+      commissionRate: 0.03,
+      brandColor: "#00A5AD",
+      brandInk: "#ffffff",
+      mark: "오",
+      linkTemplate: "",     // 상품별 큐레이터 링크는 data.json affiliate_links.ohou 에 넣습니다
+      searchTemplate: "https://ohou.se/productions/feed?query={keyword}",
+      params: {},
+      disclosure: "오늘의집 큐레이터 활동으로 구매 시 일정액의 수수료를 받을 수 있습니다."
+    },
+    /* 링크프라이스(사이트 코드 A100711753) — 클룩·교보문고·G마켓 딥링크 */
+    klook: {
+      enabled: true,
+      group: "affiliate",
+      label: "클룩",
+      partner: "링크프라이스 · 클룩",
+      note: "제휴 링크",
+      commissionRate: 0.105,
+      brandColor: "#FF5722",
+      brandInk: "#ffffff",
+      mark: "클",
+      linkTemplate: "",
+      searchTemplate: "https://www.klook.com/ko/search/result/?query={keyword}",
+      params: {},
+      disclosure: "링크프라이스 제휴 활동으로 예약·구매 시 일정액의 수수료를 받을 수 있습니다."
+    },
+    kyobo: {
+      enabled: true,
+      group: "affiliate",
+      label: "교보문고",
+      partner: "링크프라이스 · 교보문고",
+      note: "제휴 링크",
+      commissionRate: 0.035,
+      brandColor: "#1F4E9C",
+      brandInk: "#ffffff",
+      mark: "교",
+      linkTemplate: "",
+      searchTemplate: "https://search.kyobobook.co.kr/search?keyword={keyword}",
+      params: {},
+      disclosure: "링크프라이스 제휴 활동으로 구매 시 일정액의 수수료를 받을 수 있습니다."
+    },
+    gmarket: {
+      enabled: true,
+      group: "affiliate",
+      label: "G마켓",
+      partner: "링크프라이스 · G마켓",
+      note: "제휴 링크",
+      commissionRate: 0.006,
+      brandColor: "#00A651",
+      brandInk: "#ffffff",
+      mark: "G",
+      linkTemplate: "",
+      searchTemplate: "https://browse.gmarket.co.kr/search?keyword={keyword}",
+      params: {},
+      disclosure: "링크프라이스 제휴 활동으로 구매 시 일정액의 수수료를 받을 수 있습니다."
+    },
 
     /* ---------- ② 재고·예약 확인형 ---------- */
     sanrio: {
@@ -285,6 +352,10 @@ window.KITTY_CONFIG = {
     "29cm":      { label: "29CM",           commissionRate: 0.04,  avgOrderValue: 45000, conversionRate: 0.035 },
     ably:        { label: "에이블리",        commissionRate: 0.05,  avgOrderValue: 26000, conversionRate: 0.045 },
     kakaogift:   { label: "카카오 선물하기", commissionRate: 0.02,  avgOrderValue: 30000, conversionRate: 0.04 },
+    ohou:        { label: "오늘의집(큐레이터)", commissionRate: 0.03, avgOrderValue: 32000, conversionRate: 0.035 },
+    klook:       { label: "클룩",            commissionRate: 0.105, avgOrderValue: 65000, conversionRate: 0.02 },
+    kyobo:       { label: "교보문고",        commissionRate: 0.035, avgOrderValue: 18000, conversionRate: 0.03 },
+    gmarket:     { label: "G마켓",           commissionRate: 0.006, avgOrderValue: 30000, conversionRate: 0.03 },
     sanrio:      { label: "산리오 코리아",   commissionRate: 0,     avgOrderValue: 0,     conversionRate: 0 },
     tenbyten:    { label: "텐바이텐",        commissionRate: 0,     avgOrderValue: 0,     conversionRate: 0 },
     daiso:       { label: "다이소",          commissionRate: 0,     avgOrderValue: 5000,  conversionRate: 0.06 },

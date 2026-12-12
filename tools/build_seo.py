@@ -302,6 +302,8 @@ def sitemap_xml(updated):
         (BASE + "guides/japan-dec.html", "0.8", "weekly"),
         (BASE + "guides/beauty.html", "0.8", "weekly"),
         (BASE + "guides/desk.html", "0.8", "weekly"),
+        (BASE + "guides/home-living.html", "0.8", "weekly"),
+        (BASE + "guides/puroland-trip.html", "0.8", "weekly"),
         (BASE + "archive.html", "0.9", "weekly"),
         (BASE + "privacy.html", "0.3", "yearly"),
     ]

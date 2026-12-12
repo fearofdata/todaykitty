@@ -1,7 +1,7 @@
 {
  "title": "헬로키티 신상 허브",
- "updated": "2026-12-12",
- "notice": "가격·재고·행사 기간은 2026-12-12 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 가격이 확인되지 않은 상품은 가격을 비워 두었습니다. 베리시 X 헬로키티 상품 가격은 KREAM 정가 기준입니다. ‘크리에이터샵’ 카테고리 63개는 오늘의키티 네이버 크리에이터샵(cshop.naver.com/todaykitty) 등록 상품입니다.",
+ "updated": "2026-12-13",
+ "notice": "가격·재고·행사 기간은 2026-12-13 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 이번에 추가한 12종은 오늘의집 큐레이터(3%)·링크프라이스(교보문고·클룩 자동 승인 머천트) 제휴 직링크로 연결됩니다.",
  "categories": [
   "편의점·마트",
   "카페·푸드",
@@ -11,7 +11,8 @@
   "팝업·전시",
   "팬덤",
   "글로벌",
-  "크리에이터샵"
+  "크리에이터샵",
+  "여행·티켓"
  ],
  "sale_methods": [
   "현장 판매",
@@ -23,6 +24,1126 @@
   "현장 방문"
  ],
  "items": [
+  {
+   "id": "ohou-kitty-bread-plate-mug",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "36% 할인",
+   "category": "뷰티·리빙",
+   "title": "[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트",
+   "subtitle": "정가 39,000원 → 24,900원 (36% 할인), 접시+머그 2피스",
+   "image": "./assets/items/ohou-kitty-bread-plate-mug.jpg?v=2026121301",
+   "imageCredit": "오늘의집(보퀴진)",
+   "store": "오늘의집",
+   "price": "24,900원",
+   "icon": "🍞",
+   "link": "https://store.ohou.se/goods/3696671",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {
+    "ohou": "https://ozip.me/QPTMsSw?af"
+   },
+   "search_keyword": "[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트",
+   "tags": [
+    "식기",
+    "브런치",
+    "홈리빙"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트",
+     "released": "12.13 확인",
+     "price": "24,900원",
+     "channel": "오늘의집"
+    }
+   ],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/3696671"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "24,900원 (정가 39,000원)"
+    ],
+    [
+     "판매가",
+     "24,900원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "오늘의집 · 보퀴진"
+    ],
+    [
+     "배송",
+     "무료배송"
+    ],
+    [
+     "특징",
+     "접시 160×195×22mm + 머그 270ml"
+    ],
+    [
+     "특징",
+     "식기세척기·전자레인지·오븐 사용 가능"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 오늘의집 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "ohou-kitty-blanket-ribbon",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "20% 할인",
+   "category": "뷰티·리빙",
+   "title": "산리오캐릭터즈 헬로키티 차렵이불 뉴리본",
+   "subtitle": "정가 50,000원 → 39,800원 (20% 할인), 150×200cm",
+   "image": "./assets/items/ohou-kitty-blanket-ribbon.jpg?v=2026121301",
+   "imageCredit": "오늘의집(나라홈데코)",
+   "store": "오늘의집",
+   "price": "39,800원",
+   "icon": "🛏️",
+   "link": "https://store.ohou.se/goods/3262267",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {
+    "ohou": "https://ozip.me/gGSAUwM?af"
+   },
+   "search_keyword": "산리오캐릭터즈 헬로키티 차렵이불 뉴리본",
+   "tags": [
+    "침구",
+    "차렵이불",
+    "겨울"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오캐릭터즈 헬로키티 차렵이불 뉴리본",
+     "released": "12.13 확인",
+     "price": "39,800원",
+     "channel": "오늘의집"
+    }
+   ],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/3262267"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "39,800원 (정가 50,000원)"
+    ],
+    [
+     "판매가",
+     "39,800원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "오늘의집 · 나라홈데코"
+    ],
+    [
+     "배송",
+     "무료배송"
+    ],
+    [
+     "특징",
+     "150×200cm(±3cm)"
+    ],
+    [
+     "특징",
+     "솜 중량 600g 차렵이불"
+    ],
+    [
+     "특징",
+     "리뷰 11개 평점 5.0"
+    ],
+    [
+     "특징",
+     "지금 주문 시 내일 출발"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 오늘의집 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "ohou-kitty-coral-tri-plate",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "정가 판매",
+   "category": "뷰티·리빙",
+   "title": "코렐 헬로키티 애플가든 삼절접시 22cm",
+   "subtitle": "22cm 삼절접시, 배송비 3,000원",
+   "image": "./assets/items/ohou-kitty-coral-tri-plate.jpg?v=2026121301",
+   "imageCredit": "오늘의집(모던하우스)",
+   "store": "오늘의집",
+   "price": "19,900원",
+   "icon": "🍽️",
+   "link": "https://store.ohou.se/goods/4205902",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {
+    "ohou": "https://ozip.me/V07EExv?af"
+   },
+   "search_keyword": "코렐 헬로키티 애플가든 삼절접시 22cm",
+   "tags": [
+    "식기",
+    "코렐",
+    "찬기"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "코렐 헬로키티 애플가든 삼절접시 22cm",
+     "released": "12.13 확인",
+     "price": "19,900원",
+     "channel": "오늘의집"
+    }
+   ],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/4205902"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "19,900원"
+    ],
+    [
+     "판매가",
+     "19,900원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "오늘의집 · 모던하우스"
+    ],
+    [
+     "배송",
+     "3,000원 (30,000원 이상 무료배송)"
+    ],
+    [
+     "특징",
+     "코렐 헬로키티 애플가든 라인 22cm 삼절접시"
+    ],
+    [
+     "특징",
+     "모델명 KI0426012"
+    ],
+    [
+     "특징",
+     "미국 코렐(엠에이치앤코 수입)"
+    ],
+    [
+     "특징",
+     "2026년 8월 출시"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 오늘의집 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "ohou-kitty-keycap-lamp",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "정가 판매",
+   "category": "뷰티·리빙",
+   "title": "산리오 헬로키티 키캡 무드등 조명",
+   "subtitle": "24,900원, 키캡 모양 무드등",
+   "image": "./assets/items/ohou-kitty-keycap-lamp.jpg?v=2026121301",
+   "imageCredit": "오늘의집(로이체)",
+   "store": "오늘의집",
+   "price": "24,900원",
+   "icon": "💡",
+   "link": "https://store.ohou.se/goods/4242718",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {
+    "ohou": "https://ozip.me/7ZYZzRJ?af"
+   },
+   "search_keyword": "산리오 헬로키티 키캡 무드등 조명",
+   "tags": [
+    "조명",
+    "무드등",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 헬로키티 키캡 무드등 조명",
+     "released": "12.13 확인",
+     "price": "24,900원",
+     "channel": "오늘의집"
+    }
+   ],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/4242718"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "24,900원"
+    ],
+    [
+     "판매가",
+     "24,900원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "오늘의집 · 로이체"
+    ],
+    [
+     "배송",
+     "무료배송"
+    ],
+    [
+     "특징",
+     "키캡 모양 무드등(단품)"
+    ],
+    [
+     "특징",
+     "로이체 정품"
+    ],
+    [
+     "특징",
+     "리뷰 0개(신상)"
+    ],
+    [
+     "특징",
+     "12/15 도착 예정"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 오늘의집 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "klook-puroland-ticket",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "4인 그룹 27,900원",
+   "category": "여행·티켓",
+   "title": "도쿄 산리오 퓨로랜드 티켓",
+   "subtitle": "1일 티켓 28,300원, 4인 그룹 27,900원",
+   "image": "./assets/items/klook-puroland-ticket.jpg?v=2026121301",
+   "imageCredit": "Klook",
+   "store": "클룩(Klook)",
+   "price": "28,300원",
+   "icon": "🎡",
+   "link": "https://www.klook.com/ko/activity/2276-sanrio-puroland-tokyo/",
+   "link_label": "클룩(Klook) 상품 페이지",
+   "affiliate_links": {
+    "klook": "https://lpweb.kr/click.php?m=klook&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F2276-sanrio-puroland-tokyo%2F"
+   },
+   "search_keyword": "도쿄 산리오 퓨로랜드 티켓",
+   "tags": [
+    "퓨로랜드",
+    "도쿄",
+    "입장권"
+   ],
+   "sale_method": "온라인 단독",
+   "sale_note": "2026-12-13 클룩(Klook) 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "도쿄 산리오 퓨로랜드 티켓",
+     "released": "12.13 확인",
+     "price": "28,300원",
+     "channel": "클룩(Klook)"
+    }
+   ],
+   "channels": [
+    {
+     "label": "클룩(Klook) 상품 페이지",
+     "url": "https://www.klook.com/ko/activity/2276-sanrio-puroland-tokyo/"
+    }
+   ],
+   "stock_guide": {
+    "app": "클룩(Klook)",
+    "steps": [
+     "클룩(Klook)에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "28,300원"
+    ],
+    [
+     "판매가",
+     "28,300원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "클룩(Klook)"
+    ],
+    [
+     "배송",
+     "모바일 바우처(현장 스캔 입장)"
+    ],
+    [
+     "특징",
+     "2027년 8월 31일까지 유효"
+    ],
+    [
+     "특징",
+     "예약 즉시 확정·취소 불가"
+    ],
+    [
+     "특징",
+     "평점 4.6 · 후기 9.5K · 500K+ 선택"
+    ],
+    [
+     "특징",
+     "12/25까지 퓨로랜드 크리스마스 일루미네이션"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 클룩(Klook) 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "klook-harmonyland-ticket",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "4% 할인",
+   "category": "여행·티켓",
+   "title": "산리오 하모니랜드 입장권 (오이타)",
+   "subtitle": "정가 26,300원 → 25,200원 (4% 할인)",
+   "image": "./assets/items/klook-harmonyland-ticket.jpg?v=2026121301",
+   "imageCredit": "Klook",
+   "store": "클룩(Klook)",
+   "price": "25,200원",
+   "icon": "🎠",
+   "link": "https://www.klook.com/ko/activity/2610-sanrio-puroland-harmonyland-fukuoka/",
+   "link_label": "클룩(Klook) 상품 페이지",
+   "affiliate_links": {
+    "klook": "https://lpweb.kr/click.php?m=klook&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F2610-sanrio-puroland-harmonyland-fukuoka%2F"
+   },
+   "search_keyword": "산리오 하모니랜드 입장권 (오이타)",
+   "tags": [
+    "하모니랜드",
+    "오이타",
+    "입장권"
+   ],
+   "sale_method": "온라인 단독",
+   "sale_note": "2026-12-13 클룩(Klook) 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 하모니랜드 입장권 (오이타)",
+     "released": "12.13 확인",
+     "price": "25,200원",
+     "channel": "클룩(Klook)"
+    }
+   ],
+   "channels": [
+    {
+     "label": "클룩(Klook) 상품 페이지",
+     "url": "https://www.klook.com/ko/activity/2610-sanrio-puroland-harmonyland-fukuoka/"
+    }
+   ],
+   "stock_guide": {
+    "app": "클룩(Klook)",
+    "steps": [
+     "클룩(Klook)에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "25,200원 (정가 26,300원)"
+    ],
+    [
+     "판매가",
+     "25,200원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "클룩(Klook)"
+    ],
+    [
+     "배송",
+     "모바일 바우처(QR 스캔 입장)"
+    ],
+    [
+     "특징",
+     "하모니랜드 1일 패스포트"
+    ],
+    [
+     "특징",
+     "2027년 5월 31일까지 유효"
+    ],
+    [
+     "특징",
+     "평점 4.7 · 후기 1.1K · 40K+ 선택"
+    ],
+    [
+     "특징",
+     "오이타현 하야미군 히지"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 클룩(Klook) 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "kyobo-osyare-techo-kitty-tote-bag",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "부록 토트백·파우치 포함",
+   "category": "글로벌",
+   "title": "오토나노오샤레테초우 大人のおしゃれ手帖 增刊 2026.11 (헬로키티 토트백&파우치)",
+   "subtitle": "17,500원, 부록 토트백+파우치, 무료배송",
+   "image": "./assets/items/kyobo-osyare-techo-kitty-tote-bag.jpg?v=2026121301",
+   "imageCredit": "교보문고",
+   "store": "교보문고",
+   "price": "17,500원",
+   "icon": "📖",
+   "link": "https://product.kyobobook.co.kr/detail/S000221268580",
+   "link_label": "교보문고 상품 페이지",
+   "affiliate_links": {
+    "kyobo": "https://lpweb.kr/click.php?m=kbbook&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fproduct.kyobobook.co.kr%2Fdetail%2FS000221268580"
+   },
+   "search_keyword": "오토나노오샤레테초우 大人のおしゃれ手帖 增刊 2026.11 (헬로키티 토트백&파우치)",
+   "tags": [
+    "굿즈북",
+    "일본잡지",
+    "토트백"
+   ],
+   "sale_method": "온라인 단독",
+   "sale_note": "2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "오토나노오샤레테초우 大人のおしゃれ手帖 增刊 2026.11 (헬로키티 토트백&파우치)",
+     "released": "12.13 확인",
+     "price": "17,500원",
+     "channel": "교보문고"
+    }
+   ],
+   "channels": [
+    {
+     "label": "교보문고 상품 페이지",
+     "url": "https://product.kyobobook.co.kr/detail/S000221268580"
+    }
+   ],
+   "stock_guide": {
+    "app": "교보문고",
+    "steps": [
+     "교보문고에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "17,500원"
+    ],
+    [
+     "판매가",
+     "17,500원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "교보문고"
+    ],
+    [
+     "배송",
+     "무료배송"
+    ],
+    [
+     "특징",
+     "일본도서·잡지(寶島社) 2026년 10월 7일 발행"
+    ],
+    [
+     "특징",
+     "리뷰 9개 평점 8.1"
+    ],
+    [
+     "특징",
+     "12/15(화) 도착"
+    ],
+    [
+     "특징",
+     "상품코드 4912022501167"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 교보문고 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "kyobo-kitty-friend-sticker-minibook",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "20% 할인",
+   "category": "굿즈",
+   "title": "헬로키티 프렌드 스티커미니북",
+   "subtitle": "정가 5,000원 → 4,000원 (20% 할인)",
+   "image": "./assets/items/kyobo-kitty-friend-sticker-minibook.jpg?v=2026121301",
+   "imageCredit": "교보문고",
+   "store": "교보문고",
+   "price": "4,000원",
+   "icon": "✨",
+   "link": "https://product.kyobobook.co.kr/detail/S000221230879",
+   "link_label": "교보문고 상품 페이지",
+   "affiliate_links": {
+    "kyobo": "https://lpweb.kr/click.php?m=kbbook&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fproduct.kyobobook.co.kr%2Fdetail%2FS000221230879"
+   },
+   "search_keyword": "헬로키티 프렌드 스티커미니북",
+   "tags": [
+    "스티커북",
+    "문구",
+    "미니북"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 프렌드 스티커미니북",
+     "released": "12.13 확인",
+     "price": "4,000원",
+     "channel": "교보문고"
+    }
+   ],
+   "channels": [
+    {
+     "label": "교보문고 상품 페이지",
+     "url": "https://product.kyobobook.co.kr/detail/S000221230879"
+    }
+   ],
+   "stock_guide": {
+    "app": "교보문고",
+    "steps": [
+     "교보문고에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "4,000원 (정가 5,000원)"
+    ],
+    [
+     "판매가",
+     "4,000원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "교보문고"
+    ],
+    [
+     "배송",
+     "2,500원 (1만 원 이상 무료)"
+    ],
+    [
+     "특징",
+     "대원씨아이 · 2026년 9월 9일"
+    ],
+    [
+     "특징",
+     "120쪽 미니북"
+    ],
+    [
+     "특징",
+     "평점 10.0 (리뷰 5)"
+    ],
+    [
+     "특징",
+     "ISBN 8809894549457"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 교보문고 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "kyobo-inred-kitty-pouch",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "부록 파우치 포함",
+   "category": "글로벌",
+   "title": "인레드 IN RED 2026.12 (헬로키티 똑딱이 파우치)",
+   "subtitle": "17,600원, 부록 똑딱이 파우치",
+   "image": "./assets/items/kyobo-inred-kitty-pouch.jpg?v=2026121301",
+   "imageCredit": "교보문고",
+   "store": "교보문고",
+   "price": "17,600원",
+   "icon": "👛",
+   "link": "https://product.kyobobook.co.kr/detail/S000221584770",
+   "link_label": "교보문고 상품 페이지",
+   "affiliate_links": {
+    "kyobo": "https://lpweb.kr/click.php?m=kbbook&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fproduct.kyobobook.co.kr%2Fdetail%2FS000221584770"
+   },
+   "search_keyword": "인레드 IN RED 2026.12 (헬로키티 똑딱이 파우치)",
+   "tags": [
+    "굿즈북",
+    "일본잡지",
+    "파우치"
+   ],
+   "sale_method": "온라인 단독",
+   "sale_note": "2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "인레드 IN RED 2026.12 (헬로키티 똑딱이 파우치)",
+     "released": "12.13 확인",
+     "price": "17,600원",
+     "channel": "교보문고"
+    }
+   ],
+   "channels": [
+    {
+     "label": "교보문고 상품 페이지",
+     "url": "https://product.kyobobook.co.kr/detail/S000221584770"
+    }
+   ],
+   "stock_guide": {
+    "app": "교보문고",
+    "steps": [
+     "교보문고에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "17,600원"
+    ],
+    [
+     "판매가",
+     "17,600원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "교보문고"
+    ],
+    [
+     "배송",
+     "2,500원 (1만 원 이상 무료)"
+    ],
+    [
+     "특징",
+     "일본도서·잡지(寶島社)"
+    ],
+    [
+     "특징",
+     "2026년 11월 6일 발매"
+    ],
+    [
+     "특징",
+     "12/15(화) 도착"
+    ],
+    [
+     "특징",
+     "ISBN 4912017631268"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 교보문고 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "ohou-kitty-pedal-bin",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "29% 할인 (쿠폰가 14,664원)",
+   "category": "뷰티·리빙",
+   "title": "헬로키티 페달 휴지통",
+   "subtitle": "정가 22,000원 → 15,600원 (29% 할인), 배송비 3,000원",
+   "image": "./assets/items/ohou-kitty-pedal-bin.jpg?v=2026121301",
+   "imageCredit": "오늘의집(러블랭)",
+   "store": "오늘의집",
+   "price": "15,600원",
+   "icon": "🗑️",
+   "link": "https://store.ohou.se/goods/4290699",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {
+    "ohou": "https://ozip.me/2GLa3e8?af"
+   },
+   "search_keyword": "헬로키티 페달 휴지통",
+   "tags": [
+    "수납",
+    "휴지통",
+    "욕실"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 페달 휴지통",
+     "released": "12.13 확인",
+     "price": "15,600원",
+     "channel": "오늘의집"
+    }
+   ],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/4290699"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "15,600원 (정가 22,000원)"
+    ],
+    [
+     "판매가",
+     "15,600원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "오늘의집 · 러블랭"
+    ],
+    [
+     "배송",
+     "3,000원 선결제"
+    ],
+    [
+     "특징",
+     "러블랭 · 제조국 중국"
+    ],
+    [
+     "특징",
+     "리뷰 0개(신상)"
+    ],
+    [
+     "특징",
+     "지금 주문 시 내일 출발 · 12/15 도착 예정"
+    ],
+    [
+     "특징",
+     "교환·반품 배송비 3,500원(교환 7,000원)"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 오늘의집 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "gmarket-kitty-clover-cushion-blanket",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "정가 판매",
+   "category": "뷰티·리빙",
+   "title": "헬로키티 캐릭터 네잎클로버 쿠션 담요 161564",
+   "subtitle": "34,000원, 쿠션 겸 담요, 배송비 3,000원",
+   "image": "./assets/items/gmarket-kitty-clover-cushion-blanket.jpg?v=2026121301",
+   "imageCredit": "G마켓",
+   "store": "G마켓",
+   "price": "34,000원",
+   "icon": "🛋️",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=4927022293",
+   "link_label": "G마켓 상품 페이지",
+   "affiliate_links": {
+    "gmarket": "https://lpweb.kr/click.php?m=gmarket&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4927022293"
+   },
+   "search_keyword": "헬로키티 캐릭터 네잎클로버 쿠션 담요 161564",
+   "tags": [
+    "쿠션",
+    "담요",
+    "소파"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 G마켓 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 캐릭터 네잎클로버 쿠션 담요 161564",
+     "released": "12.13 확인",
+     "price": "34,000원",
+     "channel": "G마켓"
+    }
+   ],
+   "channels": [
+    {
+     "label": "G마켓 상품 페이지",
+     "url": "https://item.gmarket.co.kr/Item?goodscode=4927022293"
+    }
+   ],
+   "stock_guide": {
+    "app": "G마켓",
+    "steps": [
+     "G마켓에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "34,000원"
+    ],
+    [
+     "판매가",
+     "34,000원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "G마켓 · 글루미_캐릭터몰"
+    ],
+    [
+     "배송",
+     "3,000원 (롯데택배)"
+    ],
+    [
+     "특징",
+     "상품번호 4927022293"
+    ],
+    [
+     "특징",
+     "쿠션 겸 담요(네잎클로버 패턴)"
+    ],
+    [
+     "특징",
+     "원산지 중국"
+    ],
+    [
+     "특징",
+     "오늘출발(주말·공휴일로 12/14 출발 예정)"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 G마켓 상품 페이지에서 확인한 판매가입니다."
+  },
+  {
+   "id": "gmarket-kitty-quilt-mini-blanket",
+   "date": "2026-12-13",
+   "date_label": "상시 판매 · 12.13 확인",
+   "badge": "10% 할인",
+   "category": "뷰티·리빙",
+   "title": "헬로키티 양면 누비 미니 퀼트이불 (여름담요·낮잠이불)",
+   "subtitle": "정가 30,000원 → 27,000원 (10% 할인), 배송비 3,000원",
+   "image": "./assets/items/gmarket-kitty-quilt-mini-blanket.jpg?v=2026121301",
+   "imageCredit": "G마켓",
+   "store": "G마켓",
+   "price": "27,000원",
+   "icon": "🧺",
+   "link": "https://item.gmarket.co.kr/Item?goodscode=959154036",
+   "link_label": "G마켓 상품 페이지",
+   "affiliate_links": {
+    "gmarket": "https://lpweb.kr/click.php?m=gmarket&a=A100711753&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D959154036"
+   },
+   "search_keyword": "헬로키티 양면 누비 미니 퀼트이불 (여름담요·낮잠이불)",
+   "tags": [
+    "이불",
+    "낮잠",
+    "담요"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-13 G마켓 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 양면 누비 미니 퀼트이불 (여름담요·낮잠이불)",
+     "released": "12.13 확인",
+     "price": "27,000원",
+     "channel": "G마켓"
+    }
+   ],
+   "channels": [
+    {
+     "label": "G마켓 상품 페이지",
+     "url": "https://item.gmarket.co.kr/Item?goodscode=959154036"
+    }
+   ],
+   "stock_guide": {
+    "app": "G마켓",
+    "steps": [
+     "G마켓에서 상품 페이지 열기",
+     "옵션·배송 조건 확인 후 결제",
+     "가격·재고는 결제 직전 한 번 더 확인"
+    ],
+    "tip": "가격은 2026-12-13 확인 기준입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "27,000원 (정가 30,000원)"
+    ],
+    [
+     "판매가",
+     "27,000원 (2026.12.13 확인)"
+    ],
+    [
+     "판매처",
+     "G마켓 · 리커버"
+    ],
+    [
+     "배송",
+     "3,000원 (40,000원 이상 무료)"
+    ],
+    [
+     "특징",
+     "상품번호 959154036"
+    ],
+    [
+     "특징",
+     "양면 누비 미니 퀼트(낮잠·소파 담요)"
+    ],
+    [
+     "특징",
+     "원산지 중국"
+    ],
+    [
+     "특징",
+     "롯데택배"
+    ],
+    [
+     "비고",
+     "제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-13 G마켓 상품 페이지에서 확인한 판매가입니다."
+  },
   {
    "id": "cp-kitty-roomtour-deskmat",
    "date": "2026-12-12",

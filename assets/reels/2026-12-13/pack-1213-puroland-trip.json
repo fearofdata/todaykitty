@@ -1,0 +1,93 @@
+{
+  "item": "pack-1213-puroland-trip",
+  "title": "퓨로랜드 겨울 여행과 키티 굿즈북 4종",
+  "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip.mp4",
+  "duration": 13.5,
+  "frames": 405,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": [
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.5
+  ],
+  "cut_seconds_min": 2.2,
+  "timeline": [
+    {
+      "kind": "hook",
+      "start": 0.0,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 2.2,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 4.4,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 6.6,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 8.8,
+      "seconds": 2.2
+    },
+    {
+      "kind": "cta",
+      "start": 11.0,
+      "seconds": 2.5
+    }
+  ],
+  "keyword": "키티",
+  "hook": {
+    "main": "키티 신상\n4종 실물",
+    "sub": "17,500원~28,300원 · 클룩 · 교보문고",
+    "chips": [
+      "겨울 여행"
+    ]
+  },
+  "products": [
+    "도쿄 산리오 퓨로랜드 1일 티켓",
+    "산리오 하모니랜드 1일 패스포트",
+    "오토나노오샤레테초우 2026.11 증간",
+    "인레드 IN RED 2026.12"
+  ],
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 13.5,
+    "bytes": 4698804,
+    "stills": [
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip-check/frame-1-0.5s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip-check/frame-2-6.1s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip-check/frame-3-13.2s.jpg"
+    ],
+    "motion_diff_0.4s": 5.46,
+    "check_dir": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-puroland-trip-check"
+  }
+}

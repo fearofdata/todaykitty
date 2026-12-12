@@ -1,0 +1,93 @@
+{
+  "item": "pack-1213-home-living",
+  "title": "헬로키티로 방 분위기 바꾸기 5종",
+  "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living.mp4",
+  "duration": 13.5,
+  "frames": 405,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": [
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.2,
+    2.5
+  ],
+  "cut_seconds_min": 2.2,
+  "timeline": [
+    {
+      "kind": "hook",
+      "start": 0.0,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 2.2,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 4.4,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 6.6,
+      "seconds": 2.2
+    },
+    {
+      "kind": "product",
+      "start": 8.8,
+      "seconds": 2.2
+    },
+    {
+      "kind": "cta",
+      "start": 11.0,
+      "seconds": 2.5
+    }
+  ],
+  "keyword": "키티",
+  "hook": {
+    "main": "키티 신상\n5종 실물",
+    "sub": "15,600원~39,800원 · 오늘의집",
+    "chips": [
+      "방꾸미기"
+    ]
+  },
+  "products": [
+    "보퀴진 헬로키티 식빵 플레이트 앤 머그세트",
+    "코렐 헬로키티 애플가든 삼절접시 22cm",
+    "나라홈데코 헬로키티 차렵이불 뉴리본",
+    "로이체 헬로키티 키캡 무드등"
+  ],
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 13.5,
+    "bytes": 4363951,
+    "stills": [
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living-check/frame-1-0.5s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living-check/frame-2-6.1s.jpg",
+      "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living-check/frame-3-13.2s.jpg"
+    ],
+    "motion_diff_0.4s": 4.16,
+    "check_dir": "/workspace/projects/todaykitty-repo/assets/reels/2026-12-13/pack-1213-home-living-check"
+  }
+}
