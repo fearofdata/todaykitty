@@ -252,6 +252,7 @@ GUIDES = [
     ("magsafe", "05", "맥세이프 비교", "아이폰·맥세이프 키티 그립톡·카드지갑 비교"),
     ("japan-dec", "06", "일본 12월 발매", "일본 12월 키티 신상·메조피아노 정리"),
     ("beauty", "07", "올리브영·뷰티", "올리브영·뷰티 키티 콜라보 모음"),
+    ("desk", "08", "데스크테리어", "헬로키티 데스크테리어 셋업"),
 ]
 
 
@@ -336,7 +337,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <a class="logo" href="../index.html" aria-label="오늘의키티 홈">{logo("../")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="../index.html">신상 목록</a>
-      <a class="cur" href="../index.html#guide">큐레이션 7편</a>
+      <a class="cur" href="../index.html#guide">큐레이션 8편</a>
       <a class="pv" href="../privacy.html">개인정보처리방침</a>
     </nav>
   </div>
@@ -775,6 +776,96 @@ def page_beauty():
         hero=img(BY["oy-esnature-toner"]), hero_credit=credit(BY["oy-esnature-toner"]), body=body)
 
 
+# ---------------------------------------------------------------- 08 데스크테리어
+DESK_PAD = ["cp-kitty-roomtour-deskmat", "cp-kitty-pixel-deskmat", "cp-sanrio-wireless-charge-pad"]
+DESK_GEAR = ["cp-kitty-keyboard", "cp-kitty-wireless-mouse"]
+DESK_DECO = ["cp-kitty-peekaboo-lamp", "cp-kitty-digital-clock", "cp-kitty-flower-vase-figure", "cp-kitty-memo-holder"]
+DESK_GIFT = ["cp-kitty-heart-doll-gift-set", "cp-kitty-straw-tumbler-500", "cp-kitty-lid-mug",
+             "cp-kitty-hinoki-diffuser", "cp-kitty-wool-muffler", "cp-sanrio-magsafe-powerbank"]
+
+
+def desk_table(ids, role):
+    rows = []
+    for i in ids:
+        it = BY[i]
+        rows.append([td(it["title"], "nm"), td(price(it), "pr"), td(discount(it) or "-", "mu"), td(role.get(i, "-"), "mu")])
+    return table(["상품", "가격", "정가·할인", "역할"], rows)
+
+
+def page_desk():
+    role = {
+        "cp-kitty-roomtour-deskmat": "800×300 기본 장패드",
+        "cp-kitty-pixel-deskmat": "픽셀 도트 패턴",
+        "cp-sanrio-wireless-charge-pad": "패드 위에서 무선충전",
+        "cp-kitty-keyboard": "유선 USB·저소음",
+        "cp-kitty-wireless-mouse": "블루투스 무소음",
+        "cp-kitty-peekaboo-lamp": "터치·리모컨 무드등",
+        "cp-kitty-digital-clock": "무소음 디지털 시계",
+        "cp-kitty-flower-vase-figure": "책상 위 오브제",
+        "cp-kitty-memo-holder": "메모·카드 꽂이",
+        "cp-kitty-heart-doll-gift-set": "선물봉투 포함 인형",
+        "cp-kitty-straw-tumbler-500": "500ml 보온보냉",
+        "cp-kitty-lid-mug": "뚜껑 있는 머그",
+        "cp-kitty-hinoki-diffuser": "히노끼 향 200ml",
+        "cp-kitty-wool-muffler": "울 양모 목도리",
+        "cp-sanrio-magsafe-powerbank": "5000mAh 맥세이프",
+    }
+    desk_ids = DESK_PAD + DESK_GEAR + DESK_DECO
+    lo = min(desk_ids, key=lambda i: price_int(BY[i]))
+    hi = max(desk_ids, key=lambda i: price_int(BY[i]))
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — 책상 위 %d종, %s부터 %s까지</h2>" % (len(desk_ids), price(BY[lo]), price(BY[hi]))
+    body += ("<p>연말에 책상을 한 번 정리할 사람을 위해 키티 제품만 골랐습니다. 장패드·키보드·마우스처럼 매일 손이 가는 물건이 앞에, "
+             "무드등·탁상시계·피규어처럼 눈에 먼저 들어오는 물건이 뒤에 옵니다. 가격은 2026년 12월 12일 쿠팡 판매가 기준입니다.</p>")
+
+    body += "<h2>장패드 3종 — 800×300이 기본, 무선충전 패드는 따로</h2>"
+    body += ("<p>장패드는 키보드와 마우스를 함께 올리는 800×300mm 크기가 기본입니다. 룸투어와 픽셀은 이 크기이고, "
+             "듀얼 고속무선충전 패드는 패드 위에 폰을 올려두면 충전이 되는 물건이라 책상 폭이 넉넉해야 합니다.</p>")
+    body += desk_table(DESK_PAD, role)
+
+    body += "<h2>입력기기 — 키보드와 마우스</h2>"
+    body += ("<p>키보드는 유선 USB 모델이고 핑크 한 가지 색입니다. 정가 78,800원에서 52% 내려온 가격이 이 목록에서 할인 폭이 가장 큽니다. "
+             "마우스는 블루투스로 연결하는 무소음 모델입니다.</p>")
+    body += desk_table(DESK_GEAR, role)
+    body += callout("<b>키보드 배열 확인</b> — 텐키리스와 풀배열은 상품 페이지 옵션에서 갈립니다. 숫자 키패드를 쓰면 풀배열을 고르세요.")
+
+    body += "<h2>조명·시계·소품 4종</h2>"
+    body += ("<p>무드등은 실리콘 재질에 터치와 리모컨을 같이 쓰는 탁상형이고, 시계는 무소음 디지털입니다. "
+             "화병 피규어는 꽃 한두 송이를 꽂아 두는 오브제, 메모꽂이는 카드와 메모를 세워 두는 자리입니다.</p>")
+    body += desk_table(DESK_DECO, role)
+    body += note_box("무드등·시계는 전원 방식(USB·건전지)이 상품마다 다릅니다. 콘센트가 닿지 않는 자리에 둘 생각이라면 결제 전에 전원 방식을 확인하세요.")
+
+    body += "<h2>연말 선물로 같이 담는 6종</h2>"
+    body += ("<p>같은 쿠팡 상품 중에서 선물로 넘길 수 있는 것만 모았습니다. 인형 선물세트는 선물봉투와 보관함이 같이 오고, "
+             "디퓨저와 목도리는 받는 사람의 취향을 덜 타는 쪽입니다. 판매자가 상품마다 달라 도착일은 갈릴 수 있습니다.</p>")
+    body += desk_table(DESK_GIFT, role)
+
+    body += "<h2>에디터 3픽</h2>"
+    body += picks([
+        ("cp-kitty-roomtour-deskmat", "14,000원 (정가 15,000원) · 800×300 기본 크기", "책상 첫 장"),
+        ("cp-kitty-keyboard", "37,800원 (정가 78,800원, 52% 할인) · 유선 USB 핑크", "할인 폭 1위"),
+        ("cp-kitty-heart-doll-gift-set", "26,900원 · 25cm 인형 + 선물봉투 + 보관함", "연말 선물"),
+    ])
+
+    body += "<h2>사는 순서</h2>"
+    body += steps([
+        "장패드 크기부터 정합니다. 800×300은 키보드와 마우스가 들어가는 폭이고, 모니터 받침대까지 올리려면 900×400을 봐야 합니다.",
+        "책상 폭을 재 둡니다. 무선충전 패드는 충전 코일 위치가 정해져 있어 폰을 놓을 자리가 따로 필요합니다.",
+        "키보드·마우스는 연결 방식을 확인합니다. 이 목록의 키보드는 유선 USB, 마우스는 블루투스입니다.",
+        "선물용은 포장이 붙은 상품을 먼저 봅니다. 인형 선물세트만 선물봉투와 보관함이 함께 옵니다.",
+    ])
+    body += note_box("가격·할인·구성은 2026.12.12 쿠팡 상품 페이지 기준입니다. 표시가는 판매자·옵션·쿠폰에 따라 자주 바뀌고, "
+                     "재고와 배송 조건도 상품마다 다릅니다. 결제 직전 금액을 한 번 더 확인하세요.")
+    return dict(
+        slug="desk", num="08", kick="데스크테리어",
+        h1="헬로키티 데스크테리어 셋업 — 책상 위 9종과 연말 선물 6종",
+        seo_title="헬로키티 데스크테리어 셋업 (장패드·키보드·무드등·시계 가격)",
+        desc="헬로키티 데스크테리어 15종. 룸투어·픽셀 장패드 13,000원부터 키보드 37,800원, 무드등·탁상시계·메모꽂이와 연말 선물 6종까지 2026년 12월 12일 쿠팡 판매가로 정리했습니다.",
+        lead=("책상 위에 올릴 키티 제품 9종과 연말 선물로 넘길 6종, 모두 15종입니다. 장패드·키보드·마우스처럼 매일 쓰는 물건부터 "
+              "무드등·피규어까지 가격과 할인, 역할을 한 표에 적었습니다."),
+        hero=img(BY["cp-kitty-roomtour-deskmat"]), hero_credit=credit(BY["cp-kitty-roomtour-deskmat"]), body=body)
+
+
 # ---------------------------------------------------------------- privacy
 def page_privacy():
     body = """
@@ -844,7 +935,7 @@ def privacy_page():
     <a class="logo" href="./index.html" aria-label="오늘의키티 홈">{logo("./")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
-      <a class="cur" href="./index.html#guide">큐레이션 7편</a>
+      <a class="cur" href="./index.html#guide">큐레이션 8편</a>
       <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
     </nav>
   </div>
@@ -878,7 +969,7 @@ def privacy_page():
 BUILDERS = {
     "verish": page_verish, "stock": page_stock, "popup": page_popup,
     "gift-budget": page_gift_budget, "magsafe": page_magsafe,
-    "japan-dec": page_japan_dec, "beauty": page_beauty,
+    "japan-dec": page_japan_dec, "beauty": page_beauty, "desk": page_desk,
 }
 
 

@@ -24,6 +24,1236 @@
  ],
  "items": [
   {
+   "id": "cp-kitty-roomtour-deskmat",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "6% 할인",
+   "category": "굿즈",
+   "title": "헬로키티 룸투어 데스크 장패드",
+   "subtitle": "정가 15,000원 → 14,000원 (6% 할인), 핑크",
+   "image": "./assets/items/cp-kitty-roomtour-deskmat.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "14,000원",
+   "icon": "🖱️",
+   "link": "https://www.coupang.com/vp/products/8160792490",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqkRIQR1Q4"
+   },
+   "coupang_keyword": "산리오 캐릭터즈 헬로키티 룸투어 장패드, 1개, 핑크",
+   "tags": [
+    "장패드",
+    "데스크",
+    "인테리어"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 캐릭터즈 헬로키티 룸투어 장패드, 1개, 핑크",
+     "released": "12.12 확인",
+     "price": "정가 15,000원 → 14,000원 (6% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/8160792490"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 15,000원 → 14,000원 (6% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 15,000원 → 14,000원 (6% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "8160792490 · 산리오 캐릭터즈 헬로키티 룸투어 장패드, 1개, 핑크"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-pixel-deskmat",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "31% 할인",
+   "category": "굿즈",
+   "title": "산리오 픽셀 데스크 장패드 (헬로키티)",
+   "subtitle": "정가 19,000원 → 13,000원 (31% 할인)",
+   "image": "./assets/items/cp-kitty-pixel-deskmat.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "13,000원",
+   "icon": "🖥️",
+   "link": "https://www.coupang.com/vp/products/8982202611",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqkUhbaki4"
+   },
+   "coupang_keyword": "산리오 캐릭터즈 픽셀 데스크 장패드, 헬로키티, 1개",
+   "tags": [
+    "장패드",
+    "픽셀",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 캐릭터즈 픽셀 데스크 장패드, 헬로키티, 1개",
+     "released": "12.12 확인",
+     "price": "정가 19,000원 → 13,000원 (31% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/8982202611"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 19,000원 → 13,000원 (31% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 19,000원 → 13,000원 (31% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "8982202611 · 산리오 캐릭터즈 픽셀 데스크 장패드, 헬로키티, 1개"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-peekaboo-lamp",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "38% 할인",
+   "category": "뷰티·리빙",
+   "title": "헬로키티 빼꼼 탁상 무드등",
+   "subtitle": "정가 40,000원 → 24,600원 (38% 할인), 실리콘 터치·리모컨",
+   "image": "./assets/items/cp-kitty-peekaboo-lamp.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "24,600원",
+   "icon": "💡",
+   "link": "https://www.coupang.com/vp/products/9202631460",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqkXuQuumi"
+   },
+   "coupang_keyword": "산리오 헬로키티 빼꼼 탁상 무드등 실리콘 터치 리모콘",
+   "tags": [
+    "무드등",
+    "조명",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 헬로키티 빼꼼 탁상 무드등 실리콘 터치 리모콘",
+     "released": "12.12 확인",
+     "price": "정가 40,000원 → 24,600원 (38% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9202631460"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 40,000원 → 24,600원 (38% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 40,000원 → 24,600원 (38% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9202631460 · 산리오 헬로키티 빼꼼 탁상 무드등 실리콘 터치 리모콘"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-digital-clock",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "쿠팡",
+   "category": "뷰티·리빙",
+   "title": "산리오 디지털 탁상시계 (헬로키티)",
+   "subtitle": "13,510원, 무소음 디지털",
+   "image": "./assets/items/cp-kitty-digital-clock.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "13,510원",
+   "icon": "⏰",
+   "link": "https://www.coupang.com/vp/products/9621184723",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqkZk6nM8O"
+   },
+   "coupang_keyword": "산리오 디지털 탁상시계 헬로키티 무소음 디지털 탁상시계 인테리어 소품 아이방 선물용, 레드",
+   "tags": [
+    "탁상시계",
+    "시계",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 디지털 탁상시계 헬로키티 무소음 디지털 탁상시계 인테리어 소품 아이방 선물용, 레드",
+     "released": "12.12 확인",
+     "price": "13,510원",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9621184723"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "13,510원"
+    ],
+    [
+     "판매가",
+     "13,510원 (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9621184723 · 산리오 디지털 탁상시계 헬로키티 무소음 디지털 탁상시계 인테리어 소품 아"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-keyboard",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "52% 할인",
+   "category": "굿즈",
+   "title": "산리오 헬로키티 저소음 키보드",
+   "subtitle": "정가 78,800원 → 37,800원 (52% 할인), 유선 USB·핑크",
+   "image": "./assets/items/cp-kitty-keyboard.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "37,800원",
+   "icon": "⌨️",
+   "link": "https://www.coupang.com/vp/products/9817052784",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqlimPiP12"
+   },
+   "coupang_keyword": "산리오 헬로키티 저소음 무선 유선 키보드, KTT저소음블루, USB, 유선 핑크색",
+   "tags": [
+    "키보드",
+    "데스크",
+    "테크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 헬로키티 저소음 무선 유선 키보드, KTT저소음블루, USB, 유선 핑크색",
+     "released": "12.12 확인",
+     "price": "정가 78,800원 → 37,800원 (52% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9817052784"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 78,800원 → 37,800원 (52% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 78,800원 → 37,800원 (52% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9817052784 · 산리오 헬로키티 저소음 무선 유선 키보드, KTT저소음블루, USB, 유"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-sanrio-wireless-charge-pad",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "27% 할인",
+   "category": "굿즈",
+   "title": "산리오 듀얼 고속무선충전 데스크 장패드",
+   "subtitle": "정가 36,000원 → 26,100원 (27% 할인), 마이멜로디",
+   "image": "./assets/items/cp-sanrio-wireless-charge-pad.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "26,100원",
+   "icon": "🔋",
+   "link": "https://www.coupang.com/vp/products/9071470501",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk2KHXyPQ"
+   },
+   "coupang_keyword": "산리오캐릭터즈 듀얼 고속무선 충전 장패드 게이밍 미끄럼방지 데스크매트, 마이멜로디",
+   "tags": [
+    "무선충전",
+    "데스크",
+    "장패드"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오캐릭터즈 듀얼 고속무선 충전 장패드 게이밍 미끄럼방지 데스크매트, 마이멜로디",
+     "released": "12.12 확인",
+     "price": "정가 36,000원 → 26,100원 (27% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9071470501"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 36,000원 → 26,100원 (27% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 36,000원 → 26,100원 (27% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9071470501 · 산리오캐릭터즈 듀얼 고속무선 충전 장패드 게이밍 미끄럼방지 데스크매트, "
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-flower-vase-figure",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "39% 할인",
+   "category": "굿즈",
+   "title": "티류으스 키티 화병 피규어 오브제",
+   "subtitle": "정가 19,500원 → 11,740원 (39% 할인), 고양이 꽃병",
+   "image": "./assets/items/cp-kitty-flower-vase-figure.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "11,740원",
+   "icon": "🐱",
+   "link": "https://www.coupang.com/vp/products/9808463142",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk4xjyIgu"
+   },
+   "coupang_keyword": "티류으스 키티 캐릭터 화병 피규어 오브제, 고양이 꽃병",
+   "tags": [
+    "피규어",
+    "오브제",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "티류으스 키티 캐릭터 화병 피규어 오브제, 고양이 꽃병",
+     "released": "12.12 확인",
+     "price": "정가 19,500원 → 11,740원 (39% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9808463142"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 19,500원 → 11,740원 (39% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 19,500원 → 11,740원 (39% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9808463142 · 티류으스 키티 캐릭터 화병 피규어 오브제, 고양이 꽃병"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-memo-holder",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "30% 할인",
+   "category": "굿즈",
+   "title": "키티 메모꽂이 데스크 소품",
+   "subtitle": "정가 33,000원 → 22,900원 (30% 할인)",
+   "image": "./assets/items/cp-kitty-memo-holder.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "22,900원",
+   "icon": "📎",
+   "link": "https://www.coupang.com/vp/products/8642239757",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk6ItuRRA"
+   },
+   "coupang_keyword": "키티 메모꽂이 헬로키티 인테리어 소품 책상 데스크 피규어 굿즈 산리오, 단품",
+   "tags": [
+    "문구",
+    "메모꽂이",
+    "데스크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "키티 메모꽂이 헬로키티 인테리어 소품 책상 데스크 피규어 굿즈 산리오, 단품",
+     "released": "12.12 확인",
+     "price": "정가 33,000원 → 22,900원 (30% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/8642239757"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 33,000원 → 22,900원 (30% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 33,000원 → 22,900원 (30% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "8642239757 · 키티 메모꽂이 헬로키티 인테리어 소품 책상 데스크 피규어 굿즈 산리오, "
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-wireless-mouse",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "쿠팡",
+   "category": "굿즈",
+   "title": "헬로키티 페이스 무소음 무선 마우스",
+   "subtitle": "24,050원, 화이트·블루투스",
+   "image": "./assets/items/cp-kitty-wireless-mouse.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "24,050원",
+   "icon": "🖲️",
+   "link": "https://www.coupang.com/vp/products/9246200635",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk7Dsia96"
+   },
+   "coupang_keyword": "헬로키티 페이스 무소음 BT 무선 마우스, 화이트, DVT-BTM1",
+   "tags": [
+    "마우스",
+    "데스크",
+    "테크"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 페이스 무소음 BT 무선 마우스, 화이트, DVT-BTM1",
+     "released": "12.12 확인",
+     "price": "24,050원",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9246200635"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "24,050원"
+    ],
+    [
+     "판매가",
+     "24,050원 (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9246200635 · 헬로키티 페이스 무소음 BT 무선 마우스, 화이트, DVT-BTM1"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-sanrio-magsafe-powerbank",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "11% 할인",
+   "category": "굿즈",
+   "title": "산리오 20W 맥세이프 무선 보조배터리 5000mAh",
+   "subtitle": "정가 40,000원 → 35,250원 (11% 할인)",
+   "image": "./assets/items/cp-sanrio-magsafe-powerbank.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "35,250원",
+   "icon": "🔌",
+   "link": "https://www.coupang.com/vp/products/8217269762",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk88V53gi"
+   },
+   "coupang_keyword": "산리오 캐릭터즈 20W 고속충전 맥세이프 무선 보조배터리 5000mAh, PT-MBT5000P",
+   "tags": [
+    "보조배터리",
+    "맥세이프",
+    "선물"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 캐릭터즈 20W 고속충전 맥세이프 무선 보조배터리 5000mAh, PT-MBT5000P",
+     "released": "12.12 확인",
+     "price": "정가 40,000원 → 35,250원 (11% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/8217269762"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 40,000원 → 35,250원 (11% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 40,000원 → 35,250원 (11% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "8217269762 · 산리오 캐릭터즈 20W 고속충전 맥세이프 무선 보조배터리 5000mAh,"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-straw-tumbler-500",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "쿠팡",
+   "category": "굿즈",
+   "title": "산리오 빨대 보온보냉 텀블러 500ml (헬로키티)",
+   "subtitle": "16,750원",
+   "image": "./assets/items/cp-kitty-straw-tumbler-500.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "16,750원",
+   "icon": "🥤",
+   "link": "https://www.coupang.com/vp/products/9632092833",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqk95AtlWm"
+   },
+   "coupang_keyword": "산리오 물통 빨대 보온 보냉 텀블러, 500ml, 헬로키티",
+   "tags": [
+    "텀블러",
+    "빨대",
+    "선물"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 물통 빨대 보온 보냉 텀블러, 500ml, 헬로키티",
+     "released": "12.12 확인",
+     "price": "16,750원",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9632092833"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "16,750원"
+    ],
+    [
+     "판매가",
+     "16,750원 (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9632092833 · 산리오 물통 빨대 보온 보냉 텀블러, 500ml, 헬로키티"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-heart-doll-gift-set",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "쿠팡",
+   "category": "굿즈",
+   "title": "산리오 하트 인형 선물세트 (헬로키티)",
+   "subtitle": "26,900원, 25cm·선물봉투+보관함",
+   "image": "./assets/items/cp-kitty-heart-doll-gift-set.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "26,900원",
+   "icon": "🎁",
+   "link": "https://www.coupang.com/vp/products/9769423003",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqlbmH4UxM"
+   },
+   "coupang_keyword": "산리오 하트 정품 중형 인형 선물세트 (선물봉투+악세사리보관함), 헬로키티, 25cm",
+   "tags": [
+    "인형",
+    "선물세트",
+    "연말"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 하트 정품 중형 인형 선물세트 (선물봉투+악세사리보관함), 헬로키티, 25cm",
+     "released": "12.12 확인",
+     "price": "26,900원",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9769423003"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "26,900원"
+    ],
+    [
+     "판매가",
+     "26,900원 (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9769423003 · 산리오 하트 정품 중형 인형 선물세트 (선물봉투+악세사리보관함), 헬로키"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-wool-muffler",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "9% 할인",
+   "category": "패션·언더웨어",
+   "title": "헬로키티 울 양모 목도리",
+   "subtitle": "정가 22,000원 → 19,900원 (9% 할인)",
+   "image": "./assets/items/cp-kitty-wool-muffler.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "19,900원",
+   "icon": "🧣",
+   "link": "https://www.coupang.com/vp/products/9227483678",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqlcQXaf6q"
+   },
+   "coupang_keyword": "헬로키티 울 양모 목도리 머플러 스카프",
+   "tags": [
+    "목도리",
+    "겨울",
+    "선물"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 울 양모 목도리 머플러 스카프",
+     "released": "12.12 확인",
+     "price": "정가 22,000원 → 19,900원 (9% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9227483678"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 22,000원 → 19,900원 (9% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 22,000원 → 19,900원 (9% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9227483678 · 헬로키티 울 양모 목도리 머플러 스카프"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-hinoki-diffuser",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "10% 할인",
+   "category": "뷰티·리빙",
+   "title": "플르부아 헬로키티 히노끼 레더 디퓨저 200ml",
+   "subtitle": "정가 33,000원 → 29,700원 (10% 할인), 공식 판매처",
+   "image": "./assets/items/cp-kitty-hinoki-diffuser.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "29,700원",
+   "icon": "🕯️",
+   "link": "https://www.coupang.com/vp/products/9796424616",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqlelVCSLQ"
+   },
+   "coupang_keyword": "[공식 판매처] 플르부아 헬로키티 히노끼 레더 디퓨저, 200ml",
+   "tags": [
+    "디퓨저",
+    "방향제",
+    "선물"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "[공식 판매처] 플르부아 헬로키티 히노끼 레더 디퓨저, 200ml",
+     "released": "12.12 확인",
+     "price": "정가 33,000원 → 29,700원 (10% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9796424616"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 33,000원 → 29,700원 (10% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 33,000원 → 29,700원 (10% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9796424616 · [공식 판매처] 플르부아 헬로키티 히노끼 레더 디퓨저, 200ml"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
+   "id": "cp-kitty-lid-mug",
+   "date": "2026-12-12",
+   "date_label": "상시 판매 · 12.12 확인",
+   "badge": "30% 할인",
+   "category": "굿즈",
+   "title": "헬로키티 하트 손잡이 뚜껑 머그컵",
+   "subtitle": "정가 18,500원 → 12,900원 (30% 할인), 레드",
+   "image": "./assets/items/cp-kitty-lid-mug.jpg?v=2026121222",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "12,900원",
+   "icon": "☕",
+   "link": "https://www.coupang.com/vp/products/9830715807",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/jqlfvZcNP2"
+   },
+   "coupang_keyword": "헬로키티 하트 손잡이 세라믹 뚜껑 머그컵, 1개, 레드",
+   "tags": [
+    "머그컵",
+    "뚜껑",
+    "선물"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 하트 손잡이 세라믹 뚜껑 머그컵, 1개, 레드",
+     "released": "12.12 확인",
+     "price": "정가 18,500원 → 12,900원 (30% 할인)",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9830715807"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "정가 18,500원 → 12,900원 (30% 할인)"
+    ],
+    [
+     "판매가",
+     "정가 18,500원 → 12,900원 (30% 할인) (2026.12.12 쿠팡 기준)"
+    ],
+    [
+     "판매처",
+     "쿠팡"
+    ],
+    [
+     "상품번호",
+     "9830715807 · 헬로키티 하트 손잡이 세라믹 뚜껑 머그컵, 1개, 레드"
+    ],
+    [
+     "배송",
+     "쿠팡 판매자·상품별 배송 정책"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-12 쿠팡파트너스 상품 검색에서 확인한 판매가입니다. 쿠팡 판매가·재고·배송 조건은 수시로 바뀝니다."
+  },
+  {
    "id": "cp-kitty-balloon-party",
    "date": "2026-12-12",
    "date_label": "상시 판매 · 12.12 확인",
@@ -7388,17 +8618,19 @@
   },
   {
    "date": "2026-11-27",
-   "date_label": "11.27 KREAM 선발매 · 12.01 자사몰·팝업",
+   "date_label": "11.27~12.04 사은품 종료",
    "category": "패션·언더웨어",
    "imageCredit": "베리시 / KREAM 상품컷",
    "store": "KREAM / 베리시",
    "link_label": "KREAM 베리시 브랜드샵",
    "affiliate_links": {},
    "sale_method": "온·오프라인",
-   "sale_note": "KREAM 선발매 이벤트(11.27~12.04) 기준, 조기 종료 가능",
+   "sale_note": "KREAM 선발매 사은품 이벤트 종료(11.27~12.04), 대체 증정 없음",
    "channel_type": "both",
    "dday": {
-    "type": "always"
+    "type": "until",
+    "from": "2026-11-27",
+    "to": "2026-12-04"
    },
    "content_type": "sale",
    "id": "verish-hk-gift",
