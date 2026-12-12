@@ -215,6 +215,45 @@
   .grow .gpr{flex:none;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--rose);
     text-align:right;font-variant-numeric:tabular-nums}
   .grow .gar{flex:none;font-size:12px;color:#D8D7DE}
+  /* 실물 썸네일 (가이드 상품 줄 · 큐레이션 카드 공용) */
+  .gth{flex:none;width:48px;height:48px;border-radius:10px;overflow:hidden;border:1px solid var(--line);
+    background:var(--soft);display:block;position:relative}
+  .gth img{width:100%;height:100%;object-fit:cover;display:block}
+  .grow .gth{width:48px;height:48px}
+  .grow .gflag.soon{background:var(--rose-soft);border-color:var(--rose-line);color:#C81450}
+  /* 에디터 큐레이션 (추천 픽) */
+  .gcur{margin:0 0 16px}
+  .gcur-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 9px}
+  .gcur-h b{font-size:10.5px;font-weight:900;letter-spacing:.07em;color:#C81450;
+    background:linear-gradient(180deg,#FFF0F5 0%,#FFE2EC 100%);border:1px solid #F7C6D7;border-radius:6px;padding:3px 7px}
+  .gcur-h span{font-size:11px;font-weight:600;color:var(--muted)}
+  .gpick{display:flex;align-items:center;gap:11px;width:100%;padding:9px 10px 9px 9px;margin-bottom:7px;text-align:left;
+    border:1px solid var(--line);border-radius:11px;background:#fff;
+    transition:border-color .13s,background .13s,box-shadow .16s}
+  .gpick:hover{border-color:#FFB3CC;background:#FFFAFB;box-shadow:0 6px 16px rgba(230,0,76,.06)}
+  .gpick .gth{width:52px;height:52px;border-radius:11px}
+  .gpick-l{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
+  .gpick .gtag{align-self:flex-start;font-size:9.5px;font-weight:800;letter-spacing:-.01em;color:#C81450;
+    background:var(--rose-soft);border:1px solid var(--rose-line);border-radius:5px;padding:1px 5px;line-height:1.5}
+  .gpick .gnm{font-size:12.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--ink)}
+  .gpick .gwhy{font-size:11px;line-height:1.5;color:var(--sub)}
+  .gpick .gpr{flex:none;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--rose);
+    text-align:right;font-variant-numeric:tabular-nums}
+  .gpick .gar{flex:none;font-size:12px;color:#D8D7DE}
+  .gcur-foot{margin:2px 0 0;font-size:11px;line-height:1.65;color:var(--muted)}
+  /* 팝업 2곳 비교 카드 */
+  .gpop{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 6px}
+  .gbite{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);border-radius:12px;
+    overflow:hidden;background:#fff;transition:border-color .13s,box-shadow .16s}
+  .gbite:hover{border-color:#FFB3CC;box-shadow:0 8px 20px rgba(230,0,76,.07)}
+  .gbite .gph{display:block;position:relative;aspect-ratio:16/10;background:var(--soft);overflow:hidden}
+  .gbite .gph img{width:100%;height:100%;object-fit:cover;display:block}
+  .gbite .gph .bd{position:absolute;left:8px;top:8px;font-size:9.5px;font-weight:800;color:#fff;
+    background:rgba(22,21,26,.6);border-radius:5px;padding:2px 6px;letter-spacing:-.01em}
+  .gbite .gpc{padding:10px 11px 11px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .gbite .gpc b{font-size:12.5px;font-weight:800;letter-spacing:-.03em;line-height:1.35;color:var(--ink)}
+  .gbite .gpc p{margin:0;font-size:11px;line-height:1.55;color:var(--sub)}
+  .gbite .gpcta{margin-top:auto;padding-top:7px;font-size:10.5px;font-weight:800;color:var(--rose)}
   .gsteps{list-style:none;counter-reset:gs;margin:14px 0 0;padding:0;display:grid;gap:9px}
   .gsteps li{position:relative;padding-left:24px;font-size:12.5px;line-height:1.68;color:var(--sub)}
   .gsteps li::before{counter-increment:gs;content:counter(gs);position:absolute;left:0;top:1px;
@@ -251,6 +290,14 @@
     .grow{gap:9px;padding:10px 1px}
     .grow .gnm{font-size:12.5px}
     .grow .gpr{font-size:12px}
+    .gth{width:44px;height:44px;border-radius:9px}
+    .grow .gth{width:44px;height:44px}
+    .gpick{padding:8px 9px 8px 8px;gap:9px}
+    .gpick .gth{width:48px;height:48px}
+    .gpick .gnm{font-size:12px}
+    .gpick .gpr{font-size:12px}
+    .gpop{grid-template-columns:1fr;gap:8px}
+    .gbite .gph{aspect-ratio:16/9}
     .gsec{margin-top:22px;padding-top:20px}
     .gintro{font-size:12px}
     .gsteps li{font-size:12px}
@@ -2227,6 +2274,23 @@
     ]
   };
   var CHK_KEY = "kitty_guide_checks";
+  /* 에디터 큐레이션 픽 — 전부 data.json 품목 ID. 가격·재고 문구는 data 값 그대로다. */
+  var PICK_VERISH = [
+    { id: "verish-hk-boyshort", tag: "부담 없는 입문", name: "보이쇼츠", why: "19,900원 · 핑크·그레이 2색, 12.12 KREAM 판매 중" },
+    { id: "verish-hk-bralette", tag: "베스트 브라렛", name: "트라이앵글 브라렛", why: "42,900원 · 핑크·그레이 동일가, 12.12 KREAM 판매 중" },
+    { id: "verish-hk-slip", tag: "연말 홈웨어", name: "슬립 그레이", why: "64,000원 · 그레이 단일 색, 12.12 KREAM 판매 중" }
+  ];
+  var PICK_STOCK = [
+    { id: "seven-wreath-set", tag: "크리스마스 홈데코", why: "리스에 키티 인형이 자석 탈부착 · 점포별 입고 수량 한정" },
+    { id: "seven-diary", tag: "2차 대기", why: "1차 6만 개 완판 · 2차 물량 12.23 입고 예정" },
+    { id: "daiso-kitty-face-pouch", tag: "1,000~3,000원대", why: "품번 1035681 · 매장별 입고 상이, 다이소몰 품번 검색" }
+  ];
+  var PICK_POPUP = [
+    { id: "popup-verish-hello-kitty", name: "성수 베리시 팝업", badge: "예약 없이 방문",
+      specs: ["운영 시간", "입장", "혜택"], cta: "팝업 상세 열기" },
+    { id: "popup-sanrio-question-shop", name: "용산 물음표 상점", badge: "주말은 사전예약",
+      specs: ["기간", "입장", "구성"], cta: "팝업 상세 열기" }
+  ];
   var checks = {};
   try { checks = JSON.parse(localStorage.getItem(CHK_KEY) || "{}") || {}; } catch (e) { checks = {}; }
   var gCurrent = "";
@@ -2263,18 +2327,73 @@
     if (!short) return "옵션 " + names.length + "개";
     return tails.join(" · ");
   }
-  function gRow(it, label, meta) {
+  /* 실물 사진 썸네일 · 재고 상태 칩 — 사진이 없거나 로드에 실패한 상품은 가이드에서도 빼버린다 */
+  function gThumb(it) {
+    if (!it || !hasPhoto(it)) return "";
+    return '<span class="gth" aria-hidden="true"><img src="' + esc(photoOf(it)) + '" alt="" loading="lazy" decoding="async"></span>';
+  }
+  function gState(it) {
     if (!it) return "";
+    var bad = it.badge === "일시품절";
+    ((it && it.specs) || []).forEach(function (r) {
+      if (r[0] === "재고" && String(r[1]).indexOf("일시품절") > -1) bad = true;
+    });
+    if (bad) return '<span class="gflag">일시품절</span>';
+    var d = (it && it.dday) || {};
+    if (d.type === "upcoming" && d.from) {
+      var p = String(d.from).split("-");
+      return '<span class="gflag soon">' + (d.label ? esc(d.label) + " " : "") +
+        (p[1] ? parseInt(p[1], 10) + "." + p[2] : "") + " 예정</span>";
+    }
+    if (d.type === "always") return '<span class="gflag">상시 판매</span>';
+    return "";
+  }
+  function gRow(it, label, meta) {
+    if (!it || !hasPhoto(it)) return "";
     var bits = [];
     if (meta) bits.push(meta);
     var v = gVariants(it);
     if (v) bits.push(v);
-    var flag = it.badge === "일시품절" ? '<span class="gflag">일시품절</span>' : "";
-    return '<button type="button" class="grow" data-gitem="' + esc(it.id) + '">' +
+    return '<button type="button" class="grow" data-gitem="' + esc(it.id) + '">' + gThumb(it) +
       '<span class="grow-l"><span class="gnm">' + esc(label || gShort(it)) + "</span>" +
-      '<span class="gmeta2">' + (bits.length ? "<span>" + esc(bits.join(" · ")) + "</span>" : "") + flag + "</span></span>" +
+      '<span class="gmeta2">' + (bits.length ? "<span>" + esc(bits.join(" · ")) + "</span>" : "") + gState(it) + "</span></span>" +
       '<span class="gpr">' + esc(it.price || "가격 미확인") + "</span>" +
       '<span class="gar" aria-hidden="true">›</span></button>';
+  }
+  /* 에디터 큐레이션 픽 카드 — 썸네일 + 한 줄 이유 + 가격, 누르면 상품 모달 직행 */
+  function gPick(p) {
+    var it = gItem(p.id);
+    if (!it || !hasPhoto(it)) return "";
+    return '<button type="button" class="gpick" data-gitem="' + esc(it.id) + '">' + gThumb(it) +
+      '<span class="gpick-l">' + (p.tag ? '<span class="gtag">' + esc(p.tag) + "</span>" : "") +
+      '<span class="gnm">' + esc(p.name || gShort(it)) + "</span>" +
+      '<span class="gwhy">' + esc(p.why) + "</span></span>" +
+      '<span class="gpr">' + esc(it.price || "가격 미확인") + "</span>" +
+      '<span class="gar" aria-hidden="true">›</span></button>';
+  }
+  function gCur(title, meta, picks, foot) {
+    var cards = (picks || []).map(gPick).join("");
+    if (!cards) return "";
+    return '<div class="gcur"><div class="gcur-h"><b>' + esc(title) + "</b>" +
+      (meta ? "<span>" + esc(meta) + "</span>" : "") + "</div>" + cards +
+      (foot ? '<p class="gcur-foot">' + esc(foot) + "</p>" : "") + "</div>";
+  }
+  function gSpecVal(it, key) {
+    var rows = (it && it.specs) || [];
+    for (var i = 0; i < rows.length; i++) { if (rows[i][0] === key) return String(rows[i][1]); }
+    return "";
+  }
+  /* 팝업 비교 카드 — 대표 이미지 + 핵심 포인트(data.json specs 값) */
+  function gBite(p) {
+    var it = gItem(p.id);
+    if (!it) return "";
+    var pts = (p.specs || []).map(function (k) { return gSpecVal(it, k); }).filter(Boolean);
+    return '<button type="button" class="gbite" data-gitem="' + esc(it.id) + '">' +
+      '<span class="gph">' + (hasPhoto(it) ? '<img src="' + esc(photoOf(it)) + '" alt="" loading="lazy" decoding="async">' : "") +
+      '<span class="bd">' + esc(p.badge || "") + "</span></span>" +
+      '<span class="gpc"><b>' + esc(p.name) + "</b>" +
+      pts.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
+      '<span class="gpcta">' + esc(p.cta || "상세 열기") + " ›</span></span></button>";
   }
   function gSpecs(it, skip) {
     var rows = ((it && it.specs) || []).filter(function (r) { return !skip || skip.indexOf(r[0]) === -1; });
@@ -2298,15 +2417,15 @@
 
   /* ① 베리시 X 헬로키티 전 품목 */
   function gBodyVerish() {
-    var list = items().filter(function (it) { return /^verish-hk-/.test(it.id) && it.id !== "verish-hk-gift"; });
+    var list = items().filter(function (it) { return /^verish-hk-/.test(it.id) && it.id !== "verish-hk-gift" && hasPhoto(it); });
     list.sort(function (a, b) { return gPriceNum(a) - gPriceNum(b); });
     var opt = list.reduce(function (n, it) { return n + Math.max(1, ((it.price_table) || []).length); }, 0);
-    var gift = gItem("verish-hk-gift");
     var popup = gItem("popup-verish-hello-kitty");
-    var h = '<p class="gintro">베리시 X 헬로키티 콜라보 정가 비교입니다. 품목 <b>' + list.length +
+    var h = gCur("에디터 큐레이션", "지금 사도 되는 3픽 · 누르면 가격표·판매처", PICK_VERISH,
+      "6만 원 이상 구매 사은품(로브 인형·이어폰 세트 중 1종 랜덤)은 KREAM 선발매 11.27~12.04 기간 한정이었습니다. 지금은 성수 팝업에서 6만 원 이상 구매 시 프리미엄 패키징·럭키 운세 카드로 대신합니다.");
+    h += '<p class="gintro">베리시 X 헬로키티 콜라보 정가 비교입니다. 품목 <b>' + list.length +
       "개</b> · 색상까지 세면 <b>" + opt + "개 옵션</b>. 정가 낮은 순으로 놓았고, 줄을 누르면 그 상품의 가격표·판매처가 바로 열립니다.</p>";
-    h += '<div class="gtbl">' + list.map(function (it) { return gRow(it, gShort(it), VG_CAT[it.id] || it.category); }).join("") +
-      (gift ? gRow(gift, "6만 원 이상 구매 사은품", "사은품") : "") + "</div>";
+    h += '<div class="gtbl">' + list.map(function (it) { return gRow(it, gShort(it), VG_CAT[it.id] || it.category); }).join("") + "</div>";
     if (popup && popup.stock_guide && popup.stock_guide.tip) {
       h += '<p class="gcallout">' + esc(popup.stock_guide.tip) + "</p>";
     }
@@ -2323,7 +2442,8 @@
     var ds = ["daiso-pocket-keyholder", "daiso-kitty-clear-pouch", "daiso-kitty-face-pouch", "daiso-kitty-heart-round-pouch"];
     var diary = gItem("seven-diary");
     var sb = gItem("fandom-starbucks-openrun-guide");
-    var h = "";
+    var h = gCur("지금 체크할 핵심 품절템", "오늘 기준 재고·일정이 걸린 3개 · 누르면 상세", PICK_STOCK,
+      "세븐일레븐 앱 재고찾기는 실제 입고보다 최대 2일 늦게 반영됩니다. 방문 전 매장 전화가 가장 정확합니다.");
 
     h += '<div class="gsec"><div class="gsec-h"><h3>세븐일레븐</h3><span class="m">크리스마스 4종 · 재고 확인 3단계</span></div>';
     h += '<div class="gtbl">' + sv.map(function (id) {
@@ -2373,7 +2493,10 @@
   /* ③ 팝업 2곳 방문 체크리스트 */
   function gBodyPopup() {
     var ids = ["popup-verish-hello-kitty", "popup-sanrio-question-shop"];
-    return ids.map(function (id) {
+    var cards = PICK_POPUP.map(gBite).join("");
+    var head = cards ? '<div class="gcur"><div class="gcur-h"><b>팝업 2곳 한눈에</b><span>누르면 방문 정보·원문 링크</span></div>' +
+      '<div class="gpop">' + cards + "</div></div>" : "";
+    return head + ids.map(function (id) {
       var it = gItem(id);
       if (!it) return "";
       var list = GCHECK[id] || [];
@@ -2390,7 +2513,18 @@
       if (it.stock_guide && it.stock_guide.tip) h += '<p class="gcallout">' + esc(it.stock_guide.tip) + "</p>";
       h += '<p class="sec-title sp">원문 · 예약</p>' + gLinks(it, "source") + gOpenBtn(it.id, "팝업 상세 열기");
       return h + "</div>";
+    }).join("") + gPopupItems();
+  }
+
+  /* 팝업 3편 끝 — 성수 팝업에서 같이 보는 언더웨어 라인 (썸네일 + 가격) */
+  function gPopupItems() {
+    var rows = ["verish-hk-bralette", "verish-hk-boyshort", "verish-hk-slip"].map(function (id) {
+      var it = gItem(id);
+      return it ? gRow(it, gShort(it), "성수 팝업 판매") : "";
     }).join("");
+    if (!rows) return "";
+    return '<div class="gsec"><div class="gsec-h"><h3>팝업에서 같이 보는 상품</h3>' +
+      '<span class="m">베리시 성수 플래그십 판매 품목 · 누르면 상세</span></div><div class="gtbl">' + rows + "</div></div>";
   }
 
   function openGuide(key, force) {
@@ -2480,6 +2614,19 @@
         location.hash = gid;
       }
     });
+    /* 썸네일 로드가 실패하면 그 상품 줄·카드를 통째로 감춘다 (사진 없는 항목 제외) */
+    gWrap.addEventListener("error", function (e) {
+      var img = e.target;
+      if (!img || img.tagName !== "IMG") return;
+      var host = img.closest ? img.closest("[data-gitem]") : null;
+      if (host) {
+        var bid = host.getAttribute("data-gitem");
+        if (bid && !broken[bid]) broken[bid] = 1;
+        if (host.parentNode) host.parentNode.removeChild(host);
+      } else if (img.parentNode) {
+        img.parentNode.removeChild(img);
+      }
+    }, true);
   }
   if (gEl.close) gEl.close.addEventListener("click", function () { location.hash = ""; });
 
