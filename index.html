@@ -1581,7 +1581,11 @@
   function isSoldOut(it) {
     var badge = String((it && it.badge) || "");
     var note = String((it && it.sale_note) || "");
-    if (/일시품절/.test(badge) || /일시품절/.test(stockText(it))) return true;
+    var stock = stockText(it);
+    /* "일부 품목 일시품절"은 상품 전체 품절이 아니다 (예: 올리브영 기획전) */
+    var partial = /일부/.test(stock);
+    if (/일시품절/.test(badge)) return true;
+    if (!partial && /일시품절/.test(stock)) return true;
     if (/일시품절/.test(note) && !/판매 중/.test(note)) return true;
     return false;
   }
