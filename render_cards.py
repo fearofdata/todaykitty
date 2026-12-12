@@ -64,7 +64,7 @@ PAD = 72
 DEFAULT_HANDLE = "@today.kitty.kr"
 DEFAULT_BRAND = "HELLO KITTY 신상"
 DEFAULT_ACCENT = "#ff4d8d"
-DEFAULT_HUB = ""
+DEFAULT_HUB = "https://todaykitty.kr"
 
 # 공식 채널 (2026-12-12 확정) — 캡션·CTA 카드에 같은 값으로 들어간다.
 PROFILE_LINK = "https://todaykitty.kr"
@@ -334,17 +334,22 @@ def channel_text(item):
     return "온라인+매장" if ct == "both" else "온라인" if ct == "online" else "매장"
 
 
-def load_item(item_id: str | None, latest: bool):
-    data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    items = data.get("items") or []
-    if latest or not item_id:
-        if not items:
-            raise SystemExit("[x] data.json items 가 비어 있습니다")
+def load_item(item_id: str | None, latest: bool, path: str | None = None):
+    source = pathlib.Path(path) if path else DATA_PATH
+    if not source.exists():
+        raise SystemExit("[x] 아이템 파일 없음: %s" % source)
+    data = json.loads(source.read_text(encoding="utf-8"))
+    items = data.get("items") or data.get("pieces") or ([data] if data.get("id") else [])
+    if not items:
+        raise SystemExit("[x] items/pieces 가 비어 있습니다: %s" % source)
+    if item_id:
+        for item in items:
+            if item.get("id") == item_id:
+                return item
+        raise SystemExit("[x] %s 에 id=%s 아이템이 없습니다" % (source.name, item_id))
+    if latest:
         return max(items, key=lambda it: (it.get("date") or "", it.get("id") or ""))
-    for item in items:
-        if item.get("id") == item_id:
-            return item
-    raise SystemExit("[x] data.json 에 id=%s 아이템이 없습니다" % item_id)
+    return items[0]
 
 
 def slide_for(item, index):
@@ -399,7 +404,12 @@ def draw_slide_cover(img, draw, item, slide, p, accent, state):
         s_lines, s_size = fit_text(draw, sub, 900, 2, 32, 24, 500)
         draw_lines(draw, s_lines, PAD, after + 20, s_size * 1.36, p["sub"], s_size, 500, "left")
 
-    price = item.get("price") or "가격 미확인"
+    price = item.get("price") or ""
+    if not price and item.get("content_type") in ("popup", "fandom"):
+        # 팝업·팬덤 항목은 가격이 아니라 일정을 큰 글씨로 보여 준다.
+        price = item.get("date_label") or "일정 확인"
+    if not price:
+        price = "가격 미확인"
     draw.text((PAD, 1132), price, font=get_fonts().get(58, 900), fill=accent, anchor="la",
               stroke_width=Fonts.stroke_for(58, 900), stroke_fill=accent)
     if item.get("store"):
@@ -426,7 +436,7 @@ def draw_slide_table(img, draw, item, slide, p, accent, state):
     top = 386
     col_x = [PAD, 492, 648, 836]
     col_w = [400, 140, 172, 172]
-    for label, x in zip(["품명", "발매일", "정가", "온·오프라인"], col_x):
+    for label, x in zip(["품명", "발매일", "가격", "온·오프라인"], col_x):
         draw.text((x, top), label, font=get_fonts().get(21, 700), fill=p["muted"], anchor="lm")
 
     draw.line([(PAD, top + 30), (W - PAD, top + 30)], fill=p["line"], width=2)
@@ -651,6 +661,9 @@ DISCLOSURE = ("본 게시물은 제휴(어필리에이트) 링크를 포함할 �
 
 
 def build_caption(item, hub: str = ""):
+    if item.get("caption"):
+        # 팩(insta-pack)처럼 캡션을 직접 쓴 항목은 그 문구를 그대로 쓴다.
+        return item["caption"][:2200]
     lines = []
     title = item.get("title") or ""
     price = item.get("price") or ""
@@ -782,6 +795,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="헬로키티 카드뉴스 5장 JPEG 렌더러")
     parser.add_argument("--id", help="data.json 아이템 id")
     parser.add_argument("--latest", action="store_true", help="가장 최근 date 아이템 사용")
+    parser.add_argument("--item-json", help="data.json 대신 읽을 JSON 파일(items/pieces 배열 또는 단일 아이템)")
+    parser.add_argument("--item-id", help="--item-json 안에서 고를 아이템 id")
     parser.add_argument("--date", help="출력 폴더 날짜 (기본: 오늘)")
     parser.add_argument("--out", default=str(HERE / "assets" / "cards"), help="기준 폴더")
     parser.add_argument("--handle", default=DEFAULT_HANDLE)
@@ -810,9 +825,10 @@ def main(argv=None):
 
     opts.date = opts.date or datetime.now(TZ).date().isoformat()
     if not opts.hub:
-        opts.hub = os.environ.get("GITHUB_PAGES_BASE_URL", "")
-    item = load_item(opts.id, opts.latest)
-    out_dir = pathlib.Path(opts.out) / opts.date
+        opts.hub = os.environ.get("GITHUB_PAGES_BASE_URL", DEFAULT_HUB)
+    item = load_item(opts.id or opts.item_id, opts.latest, opts.item_json)
+    out_base = pathlib.Path(opts.out)
+    out_dir = out_base if out_base.name == opts.date else out_base / opts.date
     written, meta = render(item, out_dir, opts)
     ok, report = verify_dir(out_dir)
 

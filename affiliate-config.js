@@ -66,7 +66,18 @@ window.KITTY_CONFIG = {
     "다이소":     { color: "#E4002B", ink: "#ffffff", mark: "D" },
     "CU":         { color: "#5C2D91", ink: "#ffffff", mark: "CU" },
     "GS25":       { color: "#00A5DE", ink: "#ffffff", mark: "GS" },
-    "이마트24":   { color: "#FFB300", ink: "#3C2A00", mark: "24" }
+    "이마트24":   { color: "#FFB300", ink: "#3C2A00", mark: "24" },
+    "컬리":       { color: "#5F0080", ink: "#ffffff", mark: "K" },
+    "29CM":       { color: "#101114", ink: "#ffffff", mark: "29" },
+    "에이블리":   { color: "#FF2E63", ink: "#ffffff", mark: "A" },
+    "파파존스":   { color: "#00703C", ink: "#ffffff", mark: "P" },
+    "베리시 성수 플래그십": { color: "#B4123C", ink: "#ffffff", mark: "V" },
+    "용산 아이파크몰": { color: "#1F3B73", ink: "#ffffff", mark: "I" },
+    "산리오 재팬": { color: "#F0558E", ink: "#ffffff", mark: "S" },
+    "히키다시 스토어": { color: "#1C1C1C", ink: "#ffffff", mark: "H" },
+    "X @kuroneko_shasha": { color: "#0F1419", ink: "#ffffff", mark: "X" },
+    "X @soxx_i":  { color: "#0F1419", ink: "#ffffff", mark: "X" },
+    "X @Aurora_5100": { color: "#0F1419", ink: "#ffffff", mark: "X" }
   },
 
   affiliate: {

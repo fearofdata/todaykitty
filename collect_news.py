@@ -27,6 +27,8 @@ build.py(index.html·card-generator.html 인라인 폴백 갱신)와 daily/YYYY-
     --keep-duplicates   data.json 중복 제거를 끄고 전부 후보로 남김(디버깅용)
     --timeout S         HTTP 타임아웃 초 (기본 15)
     --quiet             요약 표를 줄임
+    --domains LIST      수집 영역 (기본: sale,popup,fandom,global)
+    --popup-scan N      팝플리 최신 팝업 상세 스캔 건수 (기본 40, 최대 120)
 
 판매처 수집 보완 (2026-12-12 추가)
 ----------------------------------
@@ -36,9 +38,43 @@ build.py(index.html·card-generator.html 인라인 폴백 갱신)와 daily/YYYY-
 
     naver_shopping_store  네이버 쇼핑에서 '판매처명 + 상품' 쿼리로 검색해,
                           결과의 **몰 이름(mallName)이 해당 판매처인 상품만** 남긴다.
-                          (다이소몰·무신사·컬리·올리브영은 네이버 쇼핑에 자사 몰 상품이 노출됨)
-    google_news_store     구글 뉴스 RSS 에 판매처별 쿼리 + 기간 필터(when:30d/90d/180d)
+                          (다이소몰·무신사·컬리·올리브영·29CM·ABLY 몰 상품이 노출됨)
+    google_news_store     구글 뉴스 RSS 에 판매처별 쿼리 + 기간 필터(when:30d/90d/180d/365d)
     naver_news_store      네이버 뉴스에 판매처별 쿼리
+
+확장 판매처 10곳(2026-12-12 확정 운영 설계)
+--------------------------------------------
+    제휴 수익형   29CM(큐레이터) · 에이블리(셀렉샵) · 카카오톡 선물하기(톡어필리에이트)
+    트래픽·단독유입형  산리오 코리아(공식) · 텐바이텐(10x10)
+    기존            올리브영 · 다이소 · 무신사 · 컬리 · 세븐일레븐 · 스타벅스 · GS25 · CU · KREAM
+
+    공개 페이지 실측(2026-12-12, 우회 없음):
+      29CM        검색 페이지 404 → 네이버 쇼핑 몰명 '29CM' + 뉴스 쿼리로 수집
+      에이블리      자사 사이트 403(봇 차단) → 네이버 쇼핑 몰명 'ABLY' + 뉴스 쿼리로 수집
+      카카오톡 선물하기 gift.kakao.com 200이지만 SPA 셸(상품 없음) → 뉴스 쿼리만
+      산리오 코리아   sanriokorea.co.kr 200(기업 사이트·온라인 판매 없음) → 뉴스 쿼리만
+      텐바이텐       검색 200이지만 SPA 셸(상품 없음) → 뉴스 쿼리만
+
+비(非)세일 3개 영역 수집 (2026-12-12 추가)
+------------------------------------------
+세일·신상 상품만 모으면 계정이 '세일 계정'처럼 보인다. 그래서 아래 3개 영역을 같은 큐에
+`content_type` 으로 태깅해 함께 누적한다(허브 items 에도 `content_type` 필드가 그대로 실린다).
+
+    content_type  수집 경로
+    ------------  ---------------------------------------------------------------
+    popup         popup_news   구글·네이버 뉴스 '헬로키티 팝업·산리오 전시' 쿼리
+                  popup_popply 팝플리(popply.co.kr) sitemap → 최신 팝업 상세 og:title·기간·주소
+                  popup_popga  팝가(popga.co.kr) 공개 목록(JS 셸) 상태만 기록
+    fandom        fandom_x     X(xsearch) 밈·짤·덕질·실물 후기 쿼리
+    global        global_sanrio  산리오 재팬(sanrio.co.jp/news) 신상 뉴스
+                  global_news    구글 뉴스 일본어 쿼리(ハローキティ 新商品 등)
+                  global_prtimes PR TIMES RSS(index.rdf) 상태·기사 확인
+
+- 팝플리 상세 페이지는 서버 렌더 HTML 이라 og:title·소개·기간(26.12.01 - 26.12.31)·주소·
+  운영시간을 그대로 읽을 수 있다. 상세 스캔은 `--popup-scan` 건수만큼만(호스트당 1.2초 간격).
+- 팝가는 공개 목록이 JS 셸(200·상품 없음)이라 우회하지 않고 상태만 남긴다.
+- 산리오 Place·산리오코리아 매장 팝업은 별도 크롤러 없이 뉴스 쿼리('헬로키티 팝업'·'산리오 팝업')와
+  산리오 코리아 판매처 뉴스 쿼리로 포착한다(공개 기사 원문 링크 유지).
 
 원칙
 ----
@@ -95,19 +131,41 @@ HEADERS = {
 # ---------------------------------------------------------------------------
 NAVER_NEWS_QUERIES = ["헬로키티 출시", "산리오 콜라보", "헬로키티 재입고", "헬로키티 사전예약"]
 GOOGLE_NEWS_QUERIES = ["헬로키티 굿즈", "산리오 신상", "헬로키티 출시 예정"]
-SHOPPING_QUERIES = ["헬로키티 굿즈", "산리오 굿즈"]
+SHOPPING_QUERIES = ["헬로키티 굿즈", "산리오 굿즈", "필리밀리 헬로키티", "올리브영 산리오"]
 X_QUERY = "헬로키티 OR 산리오 신상 OR 재고 OR 후기"
+
+# 비(非)세일 3개 영역 쿼리 (2026-12-12 추가)
+POPUP_NEWS_QUERIES = ["헬로키티 팝업", "산리오 팝업", "헬로키티 팝업스토어", "산리오 전시"]
+POPUP_POPPLY_SITEMAP = "https://popply.co.kr/sitemap.xml"
+POPUP_POPPLY_URL = "https://popply.co.kr/popup/%d"
+POPUP_POPGA_URL = "https://popga.co.kr/list/popup"
+FANDOM_X_QUERY = "헬로키티 (득템 OR 오픈런 OR 웨이팅 OR 대란)"
+GLOBAL_NEWS_QUERIES = ["ハローキティ 新商品", "サンリオ 新作 グッズ"]
+SANRIO_NEWS_URL = "https://www.sanrio.co.jp/news/"
+PRTIMES_RSS_URL = "https://prtimes.jp/index.rdf"
+
+# content_type (수집 영역) — 허브 아이템·후보 큐에 그대로 실린다.
+CONTENT_TYPES = ("sale", "popup", "fandom", "global")
+CONTENT_TYPE_CATEGORY = {"popup": "팝업·전시", "fandom": "팬덤", "global": "글로벌"}
+CONTENT_TYPE_BADGE = {"popup": "팝업", "fandom": "화제", "global": "해외"}
 
 # 판매처별 보완 검색.
 #  - STORE_SHOPPING: 네이버 쇼핑 몰 검색 (자사 몰 상품이 노출되는 판매처만)
 #  - STORE_NEWS: (판매처, 구글 뉴스 검색어, 기간 필터, 네이버 뉴스 검색어)
 #  구글은 검색어에 when: 필터를 붙여 오래된 기사가 후보를 덮지 않게 했다.
 #  KREAM 은 "크림"만으로 찾으면 화장품·디저트 기사가 몰리므로 KREAM 을 직접 넣는다.
+#  네이버 쇼핑에 자사 몰이 노출되지 않는 판매처(카카오톡 선물하기·산리오 코리아·텐바이텐)는
+#  STORE_SHOPPING 에 넣지 않는다. 2026-12-12 실측: '텐바이텐'·'산리오코리아' 몰명은 노출 0건,
+#  카카오톡 선물하기는 애초에 네이버 쇼핑 몰이 아니다(공개 검색·뉴스 경로만 사용).
 STORE_SHOPPING = [
-    ("올리브영", ["올리브영 헬로키티 기획", "올리브영 산리오 콜라보", "올리브영 헬로키티"]),
+    ("올리브영", ["올리브영 헬로키티 기획", "올리브영 산리오 콜라보", "올리브영 헬로키티",
+                  "올리브영 산리오", "필리밀리 헬로키티"]),
     ("다이소", ["다이소 헬로키티", "다이소 산리오"]),
     ("무신사", ["무신사 산리오", "무신사 헬로키티"]),
     ("컬리", ["컬리 산리오", "컬리 헬로키티"]),
+    # 2026-12-12 확장: 몰명 '29CM' · 'ABLY' 노출 확인
+    ("29CM", ["29CM 헬로키티"]),
+    ("에이블리", ["에이블리 헬로키티", "에이블리 산리오"]),
 ]
 
 STORE_NEWS = [
@@ -120,6 +178,15 @@ STORE_NEWS = [
     ("CU", "CU (헬로키티 OR 산리오)", "when:90d", "CU 헬로키티"),
     ("GS25", "GS25 (헬로키티 OR 산리오)", "when:90d", "GS25 산리오"),
     ("KREAM", "KREAM 헬로키티", "when:365d", "KREAM 헬로키티"),
+    # 2026-12-12 확장 5곳 (구글은 판매처명을 따옴표로 묶어 무관 기사 유입을 줄인다)
+    ("29CM", '"29CM" (헬로키티 OR 산리오)', "when:180d", "29CM 헬로키티"),
+    ("에이블리", '"에이블리" (헬로키티 OR 산리오)', "when:180d", "에이블리 헬로키티"),
+    ("카카오톡 선물하기", '"카카오톡 선물하기" 헬로키티', "when:90d", "카카오톡 선물하기 헬로키티"),
+    ("산리오 코리아", '"산리오코리아" (헬로키티 OR 산리오)', "when:90d", "산리오코리아 헬로키티"),
+    ("산리오 코리아", '"산리오코리아" 공식몰', "when:90d", "산리오 공식몰 헬로키티"),
+    ("텐바이텐", '"텐바이텐" (헬로키티 OR 산리오)', "when:180d", "텐바이텐 헬로키티"),
+    ("텐바이텐", '"텐바이텐" 산리오', "when:180d", "텐바이텐 산리오"),
+    ("올리브영", '"필리밀리" (헬로키티 OR 산리오)', "when:180d", "필리밀리 헬로키티"),
 ]
 
 # 허브·인스타·문의 공식 채널 (2026-12-12 확정)
@@ -133,6 +200,7 @@ CORE_TERMS = [
     "헬로키티", "헬로 키티", "hello kitty", "hellokitty", "산리오", "sanrio",
     "쿠로미", "마이멜로디", "시나모롤", "포챠코", "폼폼푸린", "리틀트윈스타",
     "배드바츠마루", "구데타마", "요시킷티", "키티",
+    "ハローキティ", "サンリオ",
 ]
 # 마켓 상품(price)은 '키티' 만으로 거르면 키티포터리·챠미키티 같은 동명 패션 브랜드가 섞인다.
 # 상품에는 산리오/헬로키티를 직접 가리키는 말이 있을 때만 통과시킨다.
@@ -140,6 +208,7 @@ STRONG_CORE_TERMS = [
     "헬로키티", "헬 로 키티", "hello kitty", "hellokitty", "산리오", "sanrio",
     "쿠로미", "마이멜로디", "시나모롤", "포챠코", "폼폼푸린", "리틀트윈스타",
     "배드바츠마루", "구데타마", "요시킷티", "한교동", "치이카와",
+    "ハローキティ", "サンリオ",
 ]
 # 신상/재고/발매 신호
 SIGNAL_TERMS = [
@@ -165,6 +234,21 @@ STORE_HINTS = [
                r"크림\s?(?:거래|최저가|경매|리셀|앱|에서|마켓)",
                r"크림\s?\(?kream"]),
     ("컬리", [r"컬리", r"kurly"]),
+    # 2026-12-12 확장 5곳(확정 운영 설계). 오탐 방지 규칙은 기존과 동일하게 정규식으로 좁혔다.
+    #  - 29CM: 소문자 '29cm'는 인형 키·가로 길이 같은 치수 표기라 대문자 표기만 인정
+    #    (국내 보도는 모두 '29CM'). STORE_HINT_GUARDS 가 치수 문맥을 한 번 더 거른다.
+    #  - 에이블리: 플랫폼명이 상품명에 그대로 붙어 제목에서 잡힌다.
+    #  - 카카오톡 선물하기: '선물하기'만으로 찾으면 네이버·쿠팡 선물하기·'선물하기 좋은'까지
+    #    걸리므로 카카오/카톡/톡 표기가 붙은 형태만 인정.
+    #  - 산리오 코리아: 공식 사업 주체명('산리오코리아' 붙여쓰기도 인정).
+    #  - 텐바이텐: '10x10'은 격자·치수 표기와 겹쳐서 STORE_HINT_GUARDS 로 거른다.
+    ("29CM", [r"(?<![0-9A-Za-z])(?-i:29\s?CM)(?![A-Za-z0-9])"]),
+    ("에이블리", [r"에이블리", r"(?<![a-z])ably(?![a-z])"]),
+    ("카카오톡 선물하기", [r"카카오톡\s?선물하기", r"카카오\s?선물하기", r"카톡\s?선물하기",
+                          r"톡선물하기", r"톡\s?어필리에이트"]),
+    ("산리오 코리아", [r"산리오\s?코리아", r"sanrio\s?korea"]),
+    ("텐바이텐", [r"텐바이텐", r"tenbyten",
+                  r"(?<![0-9A-Za-z])10\s?[xX×]\s?10(?![0-9A-Za-z])"]),
     ("파파존스", [r"파파존스", r"papa\s?john"]),
     ("도미노피자", [r"도미노"]),
     ("던킨", [r"던킨", r"dunkin"]),
@@ -181,7 +265,7 @@ STORE_HINTS = [
 ]
 
 # 네이버 쇼핑의 '몰 이름(mallName)' → 판매처. 실제 응답으로 확인한 몰 이름만 넣는다.
-# (네이버 쇼핑에 자사 몰 상품이 노출되는 판매처: 올리브영 · 다이소몰 · 무신사 · 컬리)
+# (네이버 쇼핑에 자사 몰 상품이 노출되는 판매처: 올리브영 · 다이소몰 · 무신사 · 컬리 · 29CM · ABLY)
 STORE_MALL_ALIASES = [
     ("올리브영", "올리브영"),
     ("올리브영온라인몰", "올리브영"),
@@ -192,6 +276,8 @@ STORE_MALL_ALIASES = [
     ("컬리", "컬리"),
     ("마켓컬리", "컬리"),
     ("뷰티컬리", "컬리"),
+    ("29cm", "29CM"),        # 2026-12-12 네이버 쇼핑 응답에서 몰명 '29CM' 확인
+    ("ably", "에이블리"),      # 같은 응답에서 에이블리 몰명 'ABLY' 확인
     ("스타벅스", "스타벅스"),
     ("세븐일레븐", "세븐일레븐"),
     ("gs25", "GS25"),
@@ -199,6 +285,37 @@ STORE_MALL_ALIASES = [
     ("kream", "KREAM"),
     ("크림", "KREAM"),
 ]
+
+# 판매처명과 치수 표기가 같은 문자열인 경우(29cm·10x10)를 가르는 문맥.
+#  - '높이 29cm', '크기 10x10', '29cm × 20cm' 같은 표기는 판매처가 아니다.
+_MEASURE_WORDS = ("높이", "가로", "세로", "폭", "길이", "지름", "사이즈", "크기",
+                  "두께", "무게", "용량", "면적")
+
+
+def looks_like_measure(text: str, match) -> bool:
+    """정규식이 잡은 문자열이 치수 표기인지 본다(True = 판매처명으로 보지 않음)."""
+    before = text[max(0, match.start() - 8):match.start()]
+    if any(word in before for word in _MEASURE_WORDS):
+        return True
+    after = text[match.end():match.end() + 4]
+    return bool(re.match(r"\s*[×xX*]\s*\d", after))
+
+
+STORE_HINT_GUARDS = {
+    "29CM": looks_like_measure,
+    "텐바이텐": looks_like_measure,
+}
+
+
+def hint_in(name: str, patterns, text: str) -> bool:
+    """판매처 별칭 정규식이 텍스트에 있는지(오탐 가드 포함)."""
+    guard = STORE_HINT_GUARDS.get(name)
+    for pat in patterns:
+        for match in re.finditer(pat, text, re.I):
+            if guard and guard(text, match):
+                continue
+            return True
+    return False
 
 CATEGORY_RULES = [
     ("카페·푸드", ["스타벅스", "카페", "디저트", "케이크", "커피", "빵", "베이커리",
@@ -366,9 +483,8 @@ def guess_store(*texts) -> str:
     if not texts:
         return ""
     for name, patterns in STORE_HINTS:
-        for pat in patterns:
-            if re.search(pat, texts[0], re.I):
-                return name
+        if hint_in(name, patterns, texts[0]):
+            return name
     body = " ".join(texts[1:])
     if not body:
         return ""
@@ -377,7 +493,7 @@ def guess_store(*texts) -> str:
     for name, patterns in STORE_HINTS:
         hits = 0
         for sentence in sentences:
-            if not any(re.search(pat, sentence, re.I) for pat in patterns):
+            if not hint_in(name, patterns, sentence):
                 continue
             low = sentence.lower()
             if not any(term.lower() in low for term in STRONG_CORE_TERMS):
@@ -972,6 +1088,263 @@ def fetch_naver_news_stores(ctx, limit: int):
 
 
 # ---------------------------------------------------------------------------
+# 비(非)세일 3개 영역: popup · fandom · global
+# ---------------------------------------------------------------------------
+GOOGLE_NEWS_JP_URL = "https://news.google.com/rss/search?hl=ja&gl=JP&ceid=JP:ja&q={q}"
+POPUP_PERIOD_RE = re.compile(r"(\d{2})\.(\d{2})\.(\d{2})\s*[-~〜]\s*(\d{2})\.(\d{2})\.(\d{2})")
+POPUP_HOURS_RE = re.compile(r"(\d{1,2}:\d{2})\s*[-~]\s*(\d{1,2}:\d{2})")
+ADDRESS_RE = re.compile(
+    r"^(서울|경기|인천|부산|대구|광주|대전|울산|세종|강원|충북|충남|전북|전남|경북|경남|제주)"
+)
+SANRIO_NEWS_RE = re.compile(
+    r'<a[^>]+href="(https://www\.sanrio\.co\.jp/news/[^"]+)"[^>]*>(.*?)</a>', re.S
+)
+
+
+def html_to_lines(html_text: str):
+    """태그를 떼고 사람이 읽는 줄 단위로 나눈다(팝플리 상세의 주소·시간·기간 추출용)."""
+    text = re.sub(r"<script.*?</script>", " ", html_text or "", flags=re.S | re.I)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", "\n", text)
+    text = html_lib.unescape(text)
+    return [re.sub(r"\s+", " ", line).strip() for line in text.split("\n") if line.strip()]
+
+
+def parse_popply_popup(html_text: str, url: str):
+    """팝플리 상세 페이지 → 팝업 1건(제목·소개·기간·주소·운영시간)."""
+    m = re.search(r'<meta property="og:title" content="([^"]*)"', html_text or "")
+    title = clean_text(m.group(1)) if m else ""
+    if not title:
+        return None
+    d = re.search(r'<meta name="description" content="([^"]*)"', html_text or "")
+    desc = clean_text(d.group(1)) if d else ""
+    lines = html_to_lines(html_text)
+    period = POPUP_PERIOD_RE.search(" ".join(lines[:80]))
+    start = end = None
+    if period:
+        try:
+            start = date(2000 + int(period.group(1)), int(period.group(2)), int(period.group(3)))
+            end = date(2000 + int(period.group(4)), int(period.group(5)), int(period.group(6)))
+        except ValueError:
+            start = end = None
+    address, hours = "", ""
+    for line in lines[:80]:
+        if not address and ADDRESS_RE.match(line) and len(line) <= 60:
+            address = line
+        if not hours and POPUP_HOURS_RE.search(line) and len(line) <= 30:
+            hours = POPUP_HOURS_RE.search(line).group(0)
+    return {
+        "title": title,
+        "link": url,
+        "press": "팝플리",
+        "published": start.isoformat() if start else None,
+        "published_raw": period.group(0) if period else "",
+        "summary": desc,
+        "kind": "popup",
+        "content_type": "popup",
+        "venue": address,
+        "hours": hours,
+        "period_end": end.isoformat() if end else None,
+    }
+
+
+def fetch_popup_news(ctx, limit: int):
+    """팝업·전시 소식: 구글 뉴스 RSS + 네이버 뉴스 검색."""
+    base = ctx["base_date"]
+    collected, http_status, err = [], 200, None
+    failed, total = 0, 0
+    seen: set = set()
+    for query in POPUP_NEWS_QUERIES:
+        for label, template, locale in (("google", GOOGLE_NEWS_URL, "ko"),
+                                        ("naver", NAVER_NEWS_URL, "ko")):
+            total += 1
+            url = template.format(q=urllib.parse.quote_plus(query))
+            status, text, error = google_rss_get(url, ctx["timeout"]) if label == "google" \
+                else http_get(url, timeout=ctx["timeout"])
+            http_status = status
+            if status != 200 or not text:
+                failed += 1
+                err = error or "HTTP %s" % status
+                continue
+            parsed = parse_google_rss(text, base) if label == "google" else parse_naver_news(text, base)
+            for item in parsed:
+                item["query"] = query
+                item["content_type"] = "popup"
+            collected.extend(dedupe_raw(parsed[: max(limit, 10)], seen))
+    return {
+        "source": "popup_news",
+        "label": "뉴스 · 팝업/전시",
+        "http_status": http_status,
+        "raw_items": collected,
+        "error": err,
+        "queries_total": total,
+        "queries_failed": failed,
+        "endpoint": NAVER_NEWS_URL.format(q="…") + " / " + GOOGLE_NEWS_URL.format(q="…"),
+    }
+
+
+def fetch_popup_popply(ctx, limit: int):
+    """팝플리 sitemap → 최신 팝업 상세를 읽어 산리오/헬로키티 팝업만 남긴다."""
+    scan = max(1, min(int(ctx.get("popup_scan") or 40), 120))
+    status, text, error = http_get(POPUP_POPPLY_SITEMAP, timeout=ctx["timeout"])
+    if status != 200 or not text:
+        return {"source": "popup_popply", "label": "팝플리 · 최신 팝업", "http_status": status,
+                "raw_items": [], "error": error or "HTTP %s" % status,
+                "endpoint": POPUP_POPPLY_SITEMAP}
+    ids = sorted({int(x) for x in re.findall(r"popply\.co\.kr/popup/(\d+)", text)})
+    items, failed, checked = [], 0, 0
+    for pid in reversed(ids[-scan:]):
+        checked += 1
+        url = POPUP_POPPLY_URL % pid
+        st, html, _err = http_get(url, timeout=min(10.0, ctx["timeout"]), retries=0)
+        if st != 200 or not html:
+            failed += 1
+            continue
+        item = parse_popply_popup(html, url)
+        if not item:
+            continue
+        blob = item["title"] + " " + item["summary"]
+        if not any(term.lower() in blob.lower() for term in CORE_TERMS):
+            continue
+        item["query"] = "팝플리 최신 %d건 스캔" % scan
+        items.append(item)
+        if len(items) >= max(limit, 10):
+            break
+    return {
+        "source": "popup_popply",
+        "label": "팝플리 · 최신 팝업",
+        "http_status": 200,
+        "raw_items": items,
+        "error": ("상세 %d건 중 %d건 실패" % (checked, failed)) if failed else None,
+        "scanned": checked,
+        "endpoint": POPUP_POPPLY_SITEMAP,
+    }
+
+
+def fetch_popup_popga(ctx, limit: int):
+    """팝가 공개 목록: JS 셸(200·상품 없음)이라 우회하지 않고 상태만 남긴다."""
+    status, text, error = http_get(POPUP_POPGA_URL, timeout=min(10.0, ctx["timeout"]), retries=0)
+    state = "no_public_endpoint" if status == 200 else None
+    note = "공개 목록이 JS 셸(200·상품 없음) — 우회하지 않고 상태만 기록" if status == 200 else (error or "HTTP %s" % status)
+    return {"source": "popup_popga", "label": "팝가 · 공개 목록", "http_status": status,
+            "raw_items": [], "error": note, "force_state": state, "endpoint": POPUP_POPGA_URL}
+
+
+def fetch_fandom_x(ctx, limit: int):
+    """X 밈·짤·덕질 화제: xsearch 로 공개 게시물만 읽는다."""
+    query = FANDOM_X_QUERY
+    started = time.time()
+    cmd = ["xsearch", query, "--limit", str(max(5, min(limit, 30)))]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=90, check=False,
+                              env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    except FileNotFoundError:
+        return {"source": "fandom_x", "label": "X · 밈/덕질", "http_status": None, "raw_items": [],
+                "error": "xsearch CLI 없음", "endpoint": "xsearch", "elapsed_ms": 0}
+    except subprocess.TimeoutExpired:
+        return {"source": "fandom_x", "label": "X · 밈/덕질", "http_status": None, "raw_items": [],
+                "error": "xsearch 타임아웃(90s)", "endpoint": "xsearch",
+                "elapsed_ms": int((time.time() - started) * 1000)}
+    if proc.returncode != 0:
+        return {"source": "fandom_x", "label": "X · 밈/덕질", "http_status": None, "raw_items": [],
+                "error": (proc.stderr or proc.stdout or "xsearch 실패").strip()[:300],
+                "endpoint": "xsearch", "elapsed_ms": int((time.time() - started) * 1000)}
+    items = parse_x_output(proc.stdout, ctx["base_date"])
+    for item in items:
+        item["content_type"] = "fandom"
+        item["query"] = query
+    return {"source": "fandom_x", "label": "X · 밈/덕질", "http_status": 200 if items else None,
+            "raw_items": items, "error": None if items else "응답에 게시물 없음",
+            "endpoint": "xsearch '" + query + "'", "elapsed_ms": int((time.time() - started) * 1000)}
+
+
+def fetch_global_sanrio(ctx, limit: int):
+    """산리오 재팬(sanrio.co.jp/news) 신상 뉴스 — 일본어 제목·발매일 그대로."""
+    status, text, error = http_get(SANRIO_NEWS_URL, timeout=ctx["timeout"])
+    items = []
+    if status == 200 and text:
+        seen: set = set()
+        for m in SANRIO_NEWS_RE.finditer(text):
+            url, inner = m.group(1), m.group(2)
+            title = re.sub(r"^\d{1,2}\s+", "", clean_text(inner))
+            if not title or url in seen:
+                continue
+            if not any(term.lower() in (title + " " + url).lower() for term in STRONG_CORE_TERMS):
+                continue
+            seen.add(url)
+            slug = url.rstrip("/").rsplit("/", 1)[-1]
+            d = re.search(r"(20\d{2})(\d{2})(\d{2})", slug)
+            published = None
+            if d:
+                try:
+                    published = date(int(d.group(1)), int(d.group(2)), int(d.group(3)))
+                except ValueError:
+                    published = None
+            items.append({
+                "title": title,
+                "link": url,
+                "press": "산리오 재팬",
+                "published": published.isoformat() if published else None,
+                "published_raw": slug,
+                "summary": "",
+                "kind": "news",
+                "content_type": "global",
+                "query": "sanrio.co.jp/news",
+            })
+            if len(items) >= max(limit, 10):
+                break
+    return {"source": "global_sanrio", "label": "산리오 재팬 뉴스", "http_status": status,
+            "raw_items": items, "error": None if items else (error or "뉴스 목록에서 해당 캐릭터 없음"),
+            "endpoint": SANRIO_NEWS_URL}
+
+
+def fetch_global_news(ctx, limit: int):
+    """구글 뉴스 일본어 검색 — 일본 현지 신상 보도."""
+    base = ctx["base_date"]
+    collected, http_status, err = [], 200, None
+    failed, total = 0, 0
+    seen: set = set()
+    for query in GLOBAL_NEWS_QUERIES:
+        total += 1
+        url = GOOGLE_NEWS_JP_URL.format(q=urllib.parse.quote_plus(query))
+        status, text, error = google_rss_get(url, ctx["timeout"])
+        http_status = status
+        if status != 200 or not text:
+            failed += 1
+            err = error or "HTTP %s" % status
+            continue
+        parsed = parse_google_rss(text, base)
+        for item in parsed:
+            item["query"] = query
+            item["content_type"] = "global"
+        collected.extend(dedupe_raw(parsed[: max(limit, 10)], seen))
+    return {"source": "global_news", "label": "일본 뉴스 · 신상", "http_status": http_status,
+            "raw_items": collected, "error": err, "queries_total": total, "queries_failed": failed,
+            "endpoint": GOOGLE_NEWS_JP_URL.format(q="…")}
+
+
+def fetch_global_prtimes(ctx, limit: int):
+    """PR TIMES RSS(index.rdf)에서 산리오·헬로키티 보도만 추린다."""
+    status, text, error = http_get(PRTIMES_RSS_URL, timeout=ctx["timeout"])
+    items = []
+    if status == 200 and text:
+        base = ctx["base_date"]
+        for item in parse_google_rss(text, base):
+            blob = (item.get("title") or "") + " " + (item.get("summary") or "")
+            if not any(term.lower() in blob.lower() for term in STRONG_CORE_TERMS):
+                continue
+            item["content_type"] = "global"
+            item["press"] = item.get("press") or "PR TIMES"
+            item["query"] = "prtimes.jp/index.rdf"
+            items.append(item)
+            if len(items) >= max(limit, 10):
+                break
+    return {"source": "global_prtimes", "label": "PR TIMES RSS", "http_status": status,
+            "raw_items": items, "error": None if items else (error or "해당 캐릭터 보도 없음"),
+            "endpoint": PRTIMES_RSS_URL}
+
+
+# ---------------------------------------------------------------------------
 # 소스 5: 판매처 공개 엔드포인트 프로브 (차단 시 graceful skip + 사유 기록)
 # ---------------------------------------------------------------------------
 RETAIL_PROBES = [
@@ -991,7 +1364,28 @@ RETAIL_PROBES = [
      "https://www.kurly.com/search?sword={q}"),
     ("gs25", "GS25",
      "https://www.gs25.com/"),
+    # 2026-12-12 확장 5곳: 판매처 공개 페이지 상태를 그대로 기록한다(우회 없음).
+    #  같은 날 실측값 → 29CM 404 · 에이블리 403 · 카카오톡 선물하기 200(SPA 셸) ·
+    #  산리오코리아 200(기업 사이트) · 텐바이텐 200(SPA 셸). 상품 파서가 없는 곳은 상태만 남긴다.
+    ("29cm", "29CM 검색",
+     "https://www.29cm.co.kr/search?keyword={q}"),
+    ("ably", "에이블리 검색",
+     "https://a-bly.com/search?keyword={q}"),
+    ("kakao_gift", "카카오톡 선물하기 검색",
+     "https://gift.kakao.com/search?query={q}"),
+    ("sanrio_korea", "산리오코리아 (기업 사이트)",
+     "http://sanriokorea.co.kr/"),
+    ("tenbyten", "텐바이텐 검색",
+     "https://www.10x10.co.kr/search/renewal/index.asp?rect={q}"),
 ]
+
+
+# 200 응답이지만 상품 목록이 HTML에 없는 페이지의 사유(상태 표만 보고 판단하지 않도록 남긴다).
+PROBE_NOTES = {
+    "kakao_gift": "SPA 셸 — 상품 목록이 HTML에 없어 뉴스 쿼리로만 수집",
+    "tenbyten": "SPA 셸 — 상품 목록이 HTML에 없어 뉴스 쿼리로만 수집",
+    "sanrio_korea": "기업 사이트(온라인 판매 없음) — 뉴스 쿼리로만 수집",
+}
 
 
 def classify_probe(status: int, size: int, elapsed_ms: int):
@@ -1023,6 +1417,8 @@ def probe_retail(ctx, limit: int):
         status, text, error = http_get(url, timeout=min(8.0, ctx["timeout"]), retries=0)
         elapsed = int((time.time() - started) * 1000)
         state, note = classify_probe(status, len(text or ""), elapsed)
+        if state == "partial" and key in PROBE_NOTES:
+            note = PROBE_NOTES[key]
         results.append({
             "source": key,
             "label": label,
@@ -1143,7 +1539,13 @@ def to_candidate(raw, source, ctx):
             published = date.fromisoformat(raw["published"])
         except ValueError:
             published = None
-    release = parse_release_date(title, summary, base)
+    content_type = raw.get("content_type") or "sale"
+    if content_type == "sale":
+        release = parse_release_date(title, summary, base)
+    else:
+        # 비세일 영역(팝업·팬덤·글로벌)은 상품 출시일 파싱을 하지 않는다.
+        # 팝업은 시작일(published)을 날짜로 쓰고 종료일은 period_end 로 따로 넘긴다.
+        release = None
     phase, delta, basis = classify_phase(base, published, release, title + " " + summary)
 
     score = 0
@@ -1197,6 +1599,10 @@ def to_candidate(raw, source, ctx):
         "phase": phase,
         "phase_basis": basis,
         "delta_days": delta,
+        "content_type": content_type,
+        "period_end": raw.get("period_end"),
+        "venue": raw.get("venue", ""),
+        "hours": raw.get("hours", ""),
         "signals": signals[:6],
         "core_terms": cores[:4],
         "score": score,
@@ -1226,6 +1632,9 @@ def verify_links(candidates, ctx, max_links=25):
 
 def dday_for(cand, base: date):
     release = cand.get("release_date")
+    period_end = cand.get("period_end")
+    if period_end and (release or cand.get("published")):
+        return {"type": "until", "from": release or cand.get("published"), "to": period_end}
     phase = cand.get("phase")
     if phase == "D-N" and release:
         return {"type": "upcoming", "from": release, "label": "출시"}
@@ -1240,16 +1649,31 @@ def dday_for(cand, base: date):
 
 def to_hub_item(cand, base: date):
     title = cand["title"]
-    store = cand.get("store") or "판매처 미확인"
+    content_type = cand.get("content_type") or "sale"
+    if content_type == "sale":
+        store = cand.get("store") or "판매처 미확인"
+    else:
+        store = (cand.get("store") or cand.get("venue") or
+                 ("산리오 재팬" if content_type == "global" else
+                  "팝플리" if content_type == "popup" else "X · SNS"))
     price = cand.get("price") or ""
     date_iso = cand.get("release_date") or cand.get("published") or base.isoformat()
     try:
         dt = date.fromisoformat(date_iso)
-        date_label = dt.strftime("%m.%d") + (" 출시 예정" if cand["phase"] == "D-N" else " 보도")
+        if content_type == "popup":
+            end = cand.get("period_end")
+            date_label = dt.strftime("%m.%d") + (("~" + date.fromisoformat(end).strftime("%m.%d")) if end else "")
+        elif content_type == "global":
+            date_label = dt.strftime("%m.%d") + " 산리오 재팬"
+        elif content_type == "fandom":
+            date_label = dt.strftime("%m.%d") + " 화제"
+        else:
+            date_label = dt.strftime("%m.%d") + (" 출시 예정" if cand["phase"] == "D-N" else " 보도")
     except ValueError:
         date_label = date_iso
     phase = cand.get("phase", "unknown")
-    badge = {"D-N": "출시 예정", "D-Day": "오늘 오픈", "D+N": "발매 후", "unknown": "자동수집"}[phase]
+    badge = CONTENT_TYPE_BADGE.get(content_type) or {
+        "D-N": "출시 예정", "D-Day": "오늘 오픈", "D+N": "발매 후", "unknown": "자동수집"}[phase]
     coupang_keyword = re.sub(r"\[[^\]]*\]", "", title)
     coupang_keyword = re.sub(r"\s+", " ", coupang_keyword).strip() or title
     tags = [t for t in ["헬로키티", phase] if t] + cand.get("signals", [])[:2]
@@ -1259,9 +1683,11 @@ def to_hub_item(cand, base: date):
         "date": date_iso,
         "date_label": date_label,
         "badge": badge,
-        "category": guess_category(title, cand.get("subtitle", ""), store),
+        "category": CONTENT_TYPE_CATEGORY.get(content_type) or guess_category(title, cand.get("subtitle", ""), store),
         "title": title,
         "subtitle": cand.get("subtitle", ""),
+        "image": "",
+        "imageCredit": "",
         "store": store,
         "price": price,
         "icon": "🎀",
@@ -1301,7 +1727,7 @@ def to_hub_item(cand, base: date):
             {"type": "guide", "layout": "guide", "title": "검수 후 채울 항목",
              "steps": ["판매처·판매 방식 확인", "가격·재고 확인", "카드 문구 확정"]},
             {"type": "cta", "layout": "cta", "title": "댓글에 [키티] 남겨주세요",
-             "body": "재고 조회 링크와 판매처 바로가기를 DM으로 보내드려요 · 프로필 링크 todaykitty.kr"},
+             "body": "재고 조회 링크와 판매처 바로가기를 DM으로 보내드려요 · 공식 허브 todaykitty.kr"},
         ],
         "note": "자동 수집 항목입니다. 가격·출시일·판매 방식은 원문에서 확인한 뒤 verified=true 로 바꿔 주세요. (수집: %s / %s)"
                 % (cand["source"], cand.get("query") or "-"),
@@ -1310,14 +1736,40 @@ def to_hub_item(cand, base: date):
         "collected": {
             "source": cand["source"],
             "source_kind": cand["source_kind"],
+            "content_type": content_type,
             "query": cand.get("query", ""),
             "phase": phase,
             "published": cand.get("published"),
             "release_date": cand.get("release_date"),
+            "period_end": cand.get("period_end"),
             "phase_basis": cand.get("phase_basis"),
             "score": cand.get("score"),
         },
     }
+    item["content_type"] = content_type
+    if content_type != "sale":
+        # 비세일 영역은 '가격표'가 없다. 슬라이드는 기간·장소·확인 항목 중심으로 다시 채운다.
+        item["price_table"] = []
+        item["price"] = price
+        item["sale_method"] = "현장 방문" if content_type == "popup" else ""
+        item["sale_note"] = "자동 수집 · 기간·장소 검수 필요"
+        item["stock_guide"] = {"app": "", "steps": [], "tip": ""}
+        tag = CONTENT_TYPE_CATEGORY[content_type]
+        facts = [b for b in [cand.get("venue"), cand.get("hours"), cand.get("published_raw")] if b]
+        item["card_slides"] = [
+            {"type": "cover", "layout": "cover", "tag": tag, "title": title[:26],
+             "subtitle": " · ".join(facts[:2]) or (cand.get("subtitle") or "")[:40]},
+            {"type": "detail", "layout": "detail", "title": "확인된 정보",
+             "bullets": ([f for f in facts] + ["출처: " + (cand.get("source") or "")])[:4]},
+            {"type": "guide", "layout": "guide", "title": "방문·확인 순서",
+             "app": "공식 채널",
+             "steps": ["공식 공지에서 기간·운영시간 재확인", "예약·웨이팅 필요 여부 확인",
+                       "굿즈 재고는 현장 문의"]},
+            {"type": "table", "layout": "table", "title": "한눈에 보기"},
+            {"type": "cta", "layout": "cta", "title": "댓글에 [키티] 남겨주세요",
+             "body": "일정·위치 링크를 DM으로 보내드려요 · 공식 허브 todaykitty.kr"},
+        ]
+    return item
 
 
 def validate_data(data):
@@ -1381,6 +1833,12 @@ def render_daily(base: date, collected, applied_items):
             srcs = sorted({c.get("source", "") for c in collected["candidates"]
                            if (c.get("store") or "미확인") == name})
             lines.append("| %s | %d | %s |" % (name, count, ", ".join(srcs)))
+        lines.append("")
+
+    hint_counts = collected.get("counts", {}).get("by_store_hint") or {}
+    if hint_counts:
+        lines.append("판매처 쿼리 수집(원본·태깅 전): "
+                     + " · ".join("%s %d" % (k, v) for k, v in hint_counts.items()))
         lines.append("")
 
     buckets = {"D-N": [], "D-Day": [], "D+N": [], "unknown": []}
@@ -1492,6 +1950,23 @@ FETCHERS = {
     "naver_shopping_store": fetch_naver_shopping_stores,
     "google_news_store": fetch_google_news_stores,
     "naver_news_store": fetch_naver_news_stores,
+    # 비(非)세일 3개 영역 (2026-12-12 추가)
+    "popup_news": fetch_popup_news,
+    "popup_popply": fetch_popup_popply,
+    "popup_popga": fetch_popup_popga,
+    "fandom_x": fetch_fandom_x,
+    "global_sanrio": fetch_global_sanrio,
+    "global_news": fetch_global_news,
+    "global_prtimes": fetch_global_prtimes,
+}
+
+# 영역(도메인)별 소스 묶음 — --domains 로 고를 수 있다.
+DOMAIN_SOURCES = {
+    "sale": ["naver_news", "google_news", "x", "naver_shopping",
+             "naver_shopping_store", "google_news_store", "naver_news_store"],
+    "popup": ["popup_news", "popup_popply", "popup_popga"],
+    "fandom": ["fandom_x"],
+    "global": ["global_sanrio", "global_news", "global_prtimes"],
 }
 
 # 판매처 보완 소스(쿼리 단위로 상한을 이미 걸었음)
@@ -1501,16 +1976,27 @@ STORE_SOURCES = ("naver_shopping_store", "google_news_store", "naver_news_store"
 def run(args):
     started_at = now()
     base = date.fromisoformat(args.date) if args.date else started_at.date()
-    ctx = {"base_date": base, "timeout": args.timeout}
+    ctx = {"base_date": base, "timeout": args.timeout, "popup_scan": getattr(args, "popup_scan", 40)}
+
+    domains = [d.strip() for d in (getattr(args, "domains", "") or "").split(",") if d.strip()]
+    if not domains:
+        domains = list(CONTENT_TYPES)
+    unknown = [d for d in domains if d not in DOMAIN_SOURCES]
+    if unknown:
+        print("[!] 알 수 없는 영역: %s (sale,popup,fandom,global)" % ",".join(unknown), file=sys.stderr)
+        domains = [d for d in domains if d in DOMAIN_SOURCES]
 
     sources = [s.strip() for s in (args.sources or "").split(",") if s.strip()]
     if not sources:
-        sources = ["naver_news", "google_news", "x", "naver_shopping"]
-        # 판매처 보완 경로(차단된 판매처를 공개 검색으로 우회 수집)
-        if not args.no_store_search:
-            sources += ["naver_shopping_store", "google_news_store", "naver_news_store"]
-        if not args.no_retail:
-            sources.append("retail")
+        sources = []
+        for domain in domains:
+            sources += DOMAIN_SOURCES.get(domain, [])
+        if "sale" in domains:
+            # 판매처 보완 경로(차단된 판매처를 공개 검색으로 보완 수집)
+            if args.no_store_search:
+                sources = [s for s in sources if s not in STORE_SOURCES]
+            if not args.no_retail:
+                sources.append("retail")
 
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     data_items = data.get("items", [])
@@ -1557,13 +2043,15 @@ def run(args):
             continue
 
         raw_items = result.get("raw_items") or []
-        state = "ok"
+        state = result.get("force_state") or "ok"
         note = result.get("error") or ""
         q_total, q_failed = result.get("queries_total"), result.get("queries_failed") or 0
         if q_total and q_failed:
             note = ("쿼리 %d/%d 실패" % (q_failed, q_total)) + ((" · " + note) if note else "")
         if result.get("http_status") in (403, 401):
             state = "blocked"
+        elif result.get("force_state"):
+            state = result["force_state"]
         elif q_total and q_failed >= q_total and not raw_items:
             state = "error"
         elif result.get("http_status") in (0, None) and not raw_items:
@@ -1660,12 +2148,28 @@ def run(args):
     for cand in candidates:
         by_phase[cand["phase"]] = by_phase.get(cand["phase"], 0) + 1
 
+    # 영역(content_type)별 후보 건수 — 세일/팝업/팬덤/글로벌 수집이 실제로 돌았는지 보는 값
+    by_content_type = {}
+    for cand in candidates:
+        key = cand.get("content_type") or "sale"
+        by_content_type[key] = by_content_type.get(key, 0) + 1
+
     # 판매처별 신규 후보 건수(브리핑·비교용)
     by_store = {}
     for cand in candidates:
         key = cand.get("store") or "미확인"
         by_store[key] = by_store.get(key, 0) + 1
     by_store = dict(sorted(by_store.items(), key=lambda kv: -kv[1]))
+
+    # 판매처 쿼리(store_hint)별 원본 수집 건수 — 태깅 전 단계라, 기사 제목에 판매처명이 없어
+    # 판매처가 비워진 건도 여기에는 포함된다(검수자가 '이 판매처 쿼리가 살아 있는지'를 본다).
+    by_store_hint = {}
+    for raw in raw_all:
+        hint = raw.get("store_hint") or ""
+        if not hint:
+            continue
+        by_store_hint[hint] = by_store_hint.get(hint, 0) + 1
+    by_store_hint = dict(sorted(by_store_hint.items(), key=lambda kv: -kv[1]))
 
     COLLECTED_DIR.mkdir(parents=True, exist_ok=True)
     collected = {
@@ -1680,7 +2184,14 @@ def run(args):
             "naver_shopping_store": {hint: qs for hint, qs in STORE_SHOPPING},
             "google_news_store": ["%s %s" % (g, w) for _h, g, w, _n in STORE_NEWS],
             "naver_news_store": [n for _h, _g, _w, n in STORE_NEWS if n],
+            "popup_news": POPUP_NEWS_QUERIES,
+            "popup_popply": "sitemap 최신 %d건 스캔" % ctx["popup_scan"],
+            "fandom_x": [FANDOM_X_QUERY],
+            "global_sanrio": [SANRIO_NEWS_URL],
+            "global_news": GLOBAL_NEWS_QUERIES,
+            "global_prtimes": [PRTIMES_RSS_URL],
         },
+        "domains": domains,
         "existing_items": existing_count,
         "counts": {
             "raw": len(raw_all),
@@ -1689,7 +2200,9 @@ def run(args):
             "duplicate_breakdown": duplicates,
             "offtopic": offtopic,
             "by_phase": by_phase,
+            "by_content_type": by_content_type,
             "by_store": by_store,
+            "by_store_hint": by_store_hint,
         },
         "status_log": status_log,
         "candidates": candidates,
@@ -1728,6 +2241,8 @@ def merge_eligible(cand):
     (후보 큐에는 남기고, 사람이 보고 --apply 하거나 직접 추가한다)
     """
     if cand.get("source_kind") != "news":
+        return False
+    if (cand.get("content_type") or "sale") != "sale":
         return False
     title = (cand.get("title") or "").lower()
     if not any(t.lower() in title for t in CORE_TERMS):
@@ -1834,9 +2349,15 @@ def print_summary(collected, collected_path, applied_items, build_result, daily_
     print("단계: D-N %d · D-Day %d · D+N %d · 미분류 %d" % (
         counts["by_phase"].get("D-N", 0), counts["by_phase"].get("D-Day", 0),
         counts["by_phase"].get("D+N", 0), counts["by_phase"].get("unknown", 0)))
+    ct_counts = counts.get("by_content_type") or {}
+    if ct_counts:
+        print("영역: " + " · ".join("%s %d" % (k, v) for k, v in ct_counts.items()))
     store_counts = counts.get("by_store") or {}
     if store_counts:
         print("판매처: " + " · ".join("%s %d" % (k, v) for k, v in store_counts.items()))
+    hint_counts = counts.get("by_store_hint") or {}
+    if hint_counts:
+        print("판매처 쿼리 수집: " + " · ".join("%s %d" % (k, v) for k, v in hint_counts.items()))
     print("후보 큐: %s" % collected_path.relative_to(HERE))
     if applied_items:
         print("병합: %d건 → data.json (need_review=true)" % len(applied_items))
@@ -1869,6 +2390,10 @@ def main():
                                           "naver_shopping_store,google_news_store,naver_news_store,retail)")
     parser.add_argument("--limit", type=int, default=20, help="소스별 최대 수집 건수")
     parser.add_argument("--max-apply", type=int, default=8, help="--apply 시 최대 병합 건수")
+    parser.add_argument("--domains", default="",
+                        help="수집 영역 (쉼표 구분: sale,popup,fandom,global / 기본: 전체)")
+    parser.add_argument("--popup-scan", type=int, default=40,
+                        help="팝플리 최신 팝업 상세 스캔 건수 (기본 40, 최대 120)")
     parser.add_argument("--no-retail", action="store_true", help="판매처 프로브 생략")
     parser.add_argument("--no-store-search", action="store_true",
                         help="판매처 보완 검색(naver_shopping_store·google_news_store·naver_news_store) 생략")
