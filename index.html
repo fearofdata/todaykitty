@@ -2823,6 +2823,8 @@
     el.mLink.href = it.link || "#";
     el.mLink.textContent = linkLabel + " ↗";
     el.mLink.title = linkLabel;
+    el.mLink.style.display = (it.link && (!sameAsMain || !tpIsStore)) ? "" : "none";
+    tagTrack(el.mLink, it, "official", "source", "원문·공식");
 
     var chs = it.channels || [];
     /* 이미 상단 CTA·원문 버튼으로 간 주소는 직통 링크에서 다시 그리지 않는다 */
