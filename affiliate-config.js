@@ -40,7 +40,7 @@ window.KITTY_CONFIG = {
     instagramDm: "https://ig.me/m/today.kitty.kr",
     kakaoChannel: "",       // 카카오톡 채널 링크(선택)
     googleForm: "",         // 구글폼(선택)
-    responseNote: "영업일 기준 2일 안에 회신드립니다. 제품 정보·희망 일정·예산 범위를 함께 보내주시면 빠릅니다."
+    responseNote: "영업일 기준 2일 내 회신 · 제품 정보·희망 일정·예산 범위"
   },
 
   /* 판매처 12곳 --------------------------------------------------------------
