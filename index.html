@@ -105,7 +105,7 @@
     color:var(--sub);font-size:12px;font-weight:700;transition:.14s;white-space:nowrap}
   .sort-chip:hover{color:var(--ink);border-color:#D3D2D9}
   .sort-chip[aria-pressed="true"]{background:var(--rose-soft);border-color:var(--rose-line);color:var(--rose)}
-  .sort-basis{flex-basis:100%;margin:6px 0 0;font-size:11px;color:var(--muted);letter-spacing:.01em}
+  .sort-basis{margin:-8px 0 14px;font-size:11px;color:var(--muted);letter-spacing:.01em}
   .toggle-chip{padding:6px 10px;border-radius:7px;border:1px solid var(--line-2);background:#fff;
     color:var(--sub);font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
   .toggle-chip .bx{width:13px;height:13px;border-radius:4px;border:1px solid var(--line-2);background:#fff;
@@ -1216,7 +1216,7 @@
    "name": "성수 베리시 X 헬로키티 팝업 기간·운영 시간·사은품은 어떻게 되나요?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "베리시 X 헬로키티 팝업은 2026.12.01~12.31, 매일 11:00~22:00 운영합니다. 장소는 서울 성동구 연무장길 36 베리시 성수 플래그십 서연무장 1·2층이고 현장 방문(예약 없음). 콜라보 상품은 헬로키티 패턴 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치 20종이고 가격은 19,900원부터 128,000원까지입니다. 혜택은 구매 시 패키징, 콜라보 상품 6만 원 이상 구매 고객에게 프리미엄 패키징과 럭키 운세 카드 추첨이며, KREAM 선발매 사은품(로브 인형·이어폰 세트 중 랜덤)은 11.27~12.04에 진행됐습니다. 재고 소진 시 조기 종료될 수 있습니다."
+    "text": "베리시 X 헬로키티 팝업은 2026.12.01~12.31, 매일 11:00~22:00 운영합니다. 장소는 서울 성동구 연무장길 36 베리시 성수 플래그십 서연무장 1·2층이고 현장 방문(예약 없음). 콜라보 상품은 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치이고 가격은 19,900원부터 128,000원까지입니다. 혜택은 구매 시 패키징, 콜라보 상품 6만 원 이상 구매 고객에게 프리미엄 패키징과 럭키 운세 카드 추첨이며, KREAM 선발매 사은품(로브 인형·이어폰 세트 중 랜덤)은 11.27~12.04에 진행됐습니다. 재고 소진 시 조기 종료될 수 있습니다."
    }
   },
   {
@@ -1295,7 +1295,7 @@
   <section class="hero">
     <span class="kicker">2026년 12월 · 확인 상품 <span id="kickerCount">—</span></span>
     <h1>12월 헬로키티 <br><em>신상 · 판매처</em></h1>
-    <p class="lead">편의점·뷰티·다이소부터 성수 베리시 키티 20종, 용산 팝업, 일본 발매까지</p>
+    <p class="lead">편의점·뷰티·다이소부터 성수 베리시 키티 콜라보, 용산 팝업, 일본 발매까지</p>
     <p class="hero-note"><b id="heroNote">2026.12.12</b> 확인 기준</p>
     <div class="search-row">
       <label class="search">
@@ -1383,7 +1383,7 @@
   <div class="sec-split" aria-hidden="true"></div>
   <div class="sec-head prods-head">
     <h2>전체 상품</h2>
-    <p>12.12 확인 · 누르면 상세가 열립니다</p>
+    <p><span id="gridUpdated">2026.12.13 확인</span> · 누르면 상세가 열립니다</p>
   </div>
 
   <!-- D-Day: 마감·재입고 임박 상품 1줄 가로 스크롤 -->
@@ -1402,8 +1402,8 @@
     <button type="button" class="sort-chip" data-sort="priceDesc" aria-pressed="false">높은 가격순</button>
     <button type="button" class="toggle-chip" id="saleOnly" aria-pressed="false"><span class="bx" aria-hidden="true">✓</span>판매중만</button>
     <span class="sp" id="toolsCount"></span>
-    <p class="sort-basis" id="sortBasis">추천순 · 판매 중인 상품 먼저, 그다음 최신 확인일 순</p>
   </div>
+  <p class="sort-basis" id="sortBasis">추천순 · 판매 중인 상품 먼저, 그다음 최신 확인일 순</p>
 
   <section class="grid" id="grid" aria-live="polite"></section>
 
@@ -1455,7 +1455,7 @@
 <h2>오늘의키티 자주 묻는 질문</h2>
 <p class="faq-lead">가격·재고·구매처에 대해 가장 많이 받는 질문만 모았습니다. 2026.12.13 확인 기준입니다.</p>
 <div class="qa"><h3>세븐일레븐 헬로키티 리스·다이어리 재고는 어떻게 확인하고, 다이어리 2차 입고는 언제인가요?</h3><p>헬로키티 리스인형세트는 2026.12.09 54,900원에 출시됐고, 전국 매장, 점포별 입고 수량 한정. 세븐일레븐 앱에서 '재고찾기'를 열어 '헬로키티 리스'를 검색하면 주변 점포별 재고가 나옵니다. 앱 재고는 실제 입고가 반영되기까지 최대 2일 늦을 수 있어요. 앱에 없어도 매장에 있는 경우가 있습니다. 다이어리는 9,900원으로 1차 물량(2026.11.28 출시)이 완판됐고, 2차 물량은 2026.12.23 입고 예정이며 1차와 같은 만년형 구성·같은 가격(9,900원)입니다. 2차는 당일 오전에 앱 재고찾기와 매장 전화로 수량을 확인하는 편이 안전합니다.</p></div>
-<div class="qa"><h3>성수 베리시 X 헬로키티 팝업 기간·운영 시간·사은품은 어떻게 되나요?</h3><p>베리시 X 헬로키티 팝업은 2026.12.01~12.31, 매일 11:00~22:00 운영합니다. 장소는 서울 성동구 연무장길 36 베리시 성수 플래그십 서연무장 1·2층이고 현장 방문(예약 없음). 콜라보 상품은 헬로키티 패턴 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치 20종이고 가격은 19,900원부터 128,000원까지입니다. 혜택은 구매 시 패키징, 콜라보 상품 6만 원 이상 구매 고객에게 프리미엄 패키징과 럭키 운세 카드 추첨이며, KREAM 선발매 사은품(로브 인형·이어폰 세트 중 랜덤)은 11.27~12.04에 진행됐습니다. 재고 소진 시 조기 종료될 수 있습니다.</p></div>
+<div class="qa"><h3>성수 베리시 X 헬로키티 팝업 기간·운영 시간·사은품은 어떻게 되나요?</h3><p>베리시 X 헬로키티 팝업은 2026.12.01~12.31, 매일 11:00~22:00 운영합니다. 장소는 서울 성동구 연무장길 36 베리시 성수 플래그십 서연무장 1·2층이고 현장 방문(예약 없음). 콜라보 상품은 언더웨어·슬립·라운지웨어·파자마·타월 로브·파우치이고 가격은 19,900원부터 128,000원까지입니다. 혜택은 구매 시 패키징, 콜라보 상품 6만 원 이상 구매 고객에게 프리미엄 패키징과 럭키 운세 카드 추첨이며, KREAM 선발매 사은품(로브 인형·이어폰 세트 중 랜덤)은 11.27~12.04에 진행됐습니다. 재고 소진 시 조기 종료될 수 있습니다.</p></div>
 <div class="qa"><h3>용산 아이파크몰 산리오 물음표 상점은 예약이 필요한가요? 럭키백 가격은 얼마인가요?</h3><p>산리오캐릭터즈 물음표 상점은 2026.11.25~12.27 서울 용산구 한강대로23길 55 용산 아이파크몰 6층 리빙파크에서 열리고, 운영 시간은 일~목 10:30~20:30 / 금·토 10:30~21:00입니다. 금·토·일·공휴일 네이버 사전예약, 평일은 현장 웨이팅. 예약은 1인 최대 2명까지이고 호출 후 10분 안에 입장해야 하며, 현장 접수는 매일 09:30부터입니다. 럭키백은 59,000원이고 크리스마스 한정 굿즈·스티커 19종을 픽앤믹스로 고를 수 있습니다. 일일 선착순 1,000명에게 크리스마스 머리띠를 주며, 현금 없는 매장입니다.</p></div>
 <div class="qa"><h3>다이소 헬로키티 얼굴 파우치·키링 품번과 가격은 얼마인가요?</h3><p>다이소 헬로키티 얼굴 봉제 파우치는 3,000원, 품번 1035681입니다. 함께 찾는 품목은 투명 납작 파우치 소형 1,000원(품번 1076524), 하트 퀼팅 원통 파우치 3,000원(품번 1069782), 포켓 키홀더 3종 1,500원(핑크 363033050 · 블랙 363033049 · 레드 363033048)입니다. 모두 출시일 공지 없이 상시 판매되고 다이소 매장·다이소몰에서 사며 매장별 입고가 다릅니다. 1,000~3,000원대라 온라인 주문은 배송비가 더 들 수 있어 매장 방문이 낫습니다.</p></div>
 <div class="qa"><h3>헬로키티 신상은 국내에서 어디서 살 수 있나요?</h3><p>177종(2026.12.13 확인)을 판매처 16곳에서 모았습니다. 편의점·마트는 세븐일레븐·CU·GS25·이마트24, 생활용품은 다이소, 뷰티는 올리브영, 카페는 스타벅스, 온라인은 오늘의집·쿠팡·G마켓·교보문고·클룩·네이버 크리에이터샵입니다. 상품마다 판매처와 재고 확인 방법이 달라, 메인의 상품 카드를 누르면 판매처 버튼과 재고 확인 순서가 나옵니다.</p></div>
@@ -2031,6 +2031,8 @@
   /* ---------- 렌더 ---------- */
   function renderStats() {
     if (el.heroNote) el.heroNote.textContent = (state.data && state.data.updated) ? state.data.updated.replace(/-/g, ".") : "2026.12.12";
+    var gu = document.getElementById("gridUpdated");
+    if (gu) gu.textContent = (state.data && state.data.updated ? state.data.updated.replace(/-/g, ".") : "2026.12.13") + " 확인";
     var kc = document.getElementById("kickerCount");
     if (kc) kc.textContent = items().length + "건";
   }
