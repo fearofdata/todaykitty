@@ -101,8 +101,6 @@
     background:linear-gradient(150deg,var(--tint,#FFF7FA) 0%,#fff 92%);border-bottom:1px solid var(--line)}
   .thumb .wm{position:absolute;right:-2%;bottom:-12%;width:52%;color:var(--rose);opacity:.10}
   .thumb .mono{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:6px}
-  .thumb .mono i{width:23px;height:23px;border-radius:7px;display:grid;place-items:center;font-style:normal;
-    font-size:10.5px;font-weight:900;letter-spacing:-.03em;background:var(--brand,#16151A);color:var(--brand-ink,#fff)}
   .thumb .mono span{font-size:11px;font-weight:700;color:#5B5965;letter-spacing:-.01em;
     max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .thumb .cat{position:absolute;right:12px;top:12px;font-size:10px;font-weight:700;letter-spacing:.1em;color:#8E8C99}
@@ -111,7 +109,7 @@
     filter:saturate(1.05);opacity:.92}
   .thumb.hasph{background:#fff}
   .thumb.hasph .mono,.thumb.hasph .cat{position:absolute;z-index:1}
-  .thumb.hasph .mono{background:rgba(255,255,255,.92);border-radius:7px;padding:3px 6px 3px 3px;border:1px solid rgba(0,0,0,.06)}
+  .thumb.hasph .mono{background:rgba(255,255,255,.92);border-radius:7px;padding:3px 7px;border:1px solid rgba(0,0,0,.06)}
   .mphoto{margin:0 0 20px}
   .mphoto img{width:100%;height:auto;max-height:460px;object-fit:contain;background:#fff;border-radius:11px;border:1px solid var(--line);display:block}
   .mphoto .credit{margin:6px 0 0;font-size:10.5px;color:var(--muted);text-align:right}
@@ -140,28 +138,24 @@
   #grid > .empty{grid-column:1/-1;text-align:center;padding:64px 20px;color:var(--muted);border:1px solid var(--line);border-radius:var(--radius);background:var(--soft)}
   #grid > .empty b{display:block;color:var(--ink-2);margin-bottom:6px;font-size:14.5px;font-weight:700}
 
-  /* 판매처 디렉터리 */
+  /* 판매처 디렉터리 — 얇은 모노톤 텍스트 칩 (2026-12-12 리디자인) */
   .stores-sec{margin:52px 0 0;padding-top:34px;border-top:1px solid var(--line)}
   .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
   .sec-head h2{font-size:19px;font-weight:800;margin:0}
   .sec-head p{margin:0;font-size:12.5px;color:var(--muted)}
-  .store-group{margin-top:22px}
-  .store-group h3{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--muted);margin:0 0 10px}
-  .store-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
-  @media (max-width:900px){.store-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media (max-width:620px){.store-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .store-item{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;
-    background:#fff;transition:border-color .15s;min-width:0}
-  .store-item:hover{border-color:#FFB3CC}
-  .store-item .mk{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;flex:none;
-    font-size:10.5px;font-weight:900;letter-spacing:-.03em;background:var(--brand,#16151A);color:var(--brand-ink,#fff)}
-  .store-item .tx{display:flex;flex-direction:column;min-width:0;line-height:1.3}
-  .store-item .tx b{font-size:12.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .store-item .tx span{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-
-  .cvs-sub{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0 36px}
-  .cvs-sub a{font-size:11.5px;font-weight:600;color:var(--sub);border:1px solid var(--line);border-radius:7px;padding:4px 8px;background:#fff}
-  .cvs-sub a:hover{color:var(--rose);border-color:var(--rose-line)}
+  .shop-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px}
+  .shop-chips .lbl{flex:none;font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin-right:2px}
+  .shop-chip{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border:1px solid #EAEAEA;border-radius:7px;
+    background:#fff;font-size:12px;font-weight:600;color:var(--ink-2);letter-spacing:-.01em;white-space:nowrap;
+    transition:border-color .14s,color .14s}
+  .shop-chip:hover{border-color:#D6D5DC;color:var(--ink)}
+  .shop-chip .ar{font-size:10px;color:#BFBDC7;line-height:1}
+  .shop-chip:hover .ar{color:var(--rose)}
+  .dir-sub{margin:12px 0 0;font-size:11.5px;color:var(--muted);line-height:1.8}
+  .dir-sub .lbl{font-weight:800;letter-spacing:.06em;color:#A9A7B2;margin-right:7px}
+  .dir-sub a{color:var(--sub);border-bottom:1px solid #E7E7EC;padding-bottom:1px}
+  .dir-sub a:hover{color:var(--rose);border-color:var(--rose-line)}
+  .dir-sub .sep{color:#D8D7DE;margin:0 6px}
 
   .ask-line{margin:40px 0 0;padding:24px 26px;border:1px solid var(--rose-line);border-radius:var(--radius);background:var(--cream);
     display:flex;align-items:center;gap:18px;flex-wrap:wrap}
@@ -197,8 +191,7 @@
     position:sticky;top:0;background:#fff;z-index:2;border-radius:18px 18px 0 0}
   .mthumb{width:64px;height:64px;border-radius:11px;flex:none;position:relative;overflow:hidden;
     background:linear-gradient(150deg,var(--tint,#FFF7FA),#fff);border:1px solid var(--line);display:grid;place-items:center}
-  .mthumb .mk{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;
-    font-size:10.5px;font-weight:900;background:var(--brand,#16151A);color:var(--brand-ink,#fff)}
+  .mthumb .mi{font-size:26px;line-height:1;filter:saturate(1.05)}
   .modal-head h2{margin:7px 0 6px;font-size:20px;line-height:1.3;letter-spacing:-.035em;font-weight:900}
   .modal-head .sub{margin:0;color:var(--sub);font-size:12.5px}
   .modal-meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -222,20 +215,33 @@
   .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:22px;border-radius:10px}
 
   .actions{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 0}
-  .buy-group{margin-bottom:16px}
-  .buy-group:last-child{margin-bottom:0}
-  .buy-group h4{font-size:10.5px;font-weight:800;letter-spacing:.13em;color:var(--muted);margin:0 0 9px}
-  .store-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
-  @media (max-width:700px){.store-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media (max-width:430px){.store-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .store-btn{display:flex;align-items:center;gap:8px;min-width:0;padding:9px 10px;border-radius:9px;
-    border:1px solid var(--line);background:#fff;transition:border-color .15s}
-  .store-btn:hover{border-color:#FFB3CC}
-  .store-btn .mark{width:23px;height:23px;border-radius:6px;display:grid;place-items:center;flex:none;
-    background:var(--brand,#16151A);color:var(--brand-ink,#fff);font-size:10px;font-weight:900;letter-spacing:-.03em}
-  .store-btn .tx{display:flex;flex-direction:column;min-width:0;line-height:1.25}
-  .store-btn .tx b{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
-  .store-btn .tx span{font-size:10px;color:var(--muted);white-space:nowrap}
+
+  /* 어디서 살 수 있나 — 핵심 1버튼 + 미니멀 1줄 리스트 (2026-12-12 리디자인) */
+  .buy-main{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:13px 16px;border-radius:10px;
+    background:var(--rose);color:#fff;font-size:14px;font-weight:800;letter-spacing:-.02em;transition:background .15s}
+  .buy-main:hover{background:#C90043}
+  .buy-main .ar{font-size:11px;opacity:.85;line-height:1}
+  .buy-list{list-style:none;margin:12px 0 0;padding:0}
+  .buy-list li{margin:0 0 6px;padding:0}
+  .buy-list li:last-child{margin-bottom:0}
+  .buy-row{display:flex;align-items:center;gap:10px;padding:11px 13px;border:1px solid #EAEAEA;border-radius:9px;
+    background:#fff;transition:border-color .14s,background .14s}
+  .buy-row:hover{border-color:#D6D5DC;background:#FDFDFE}
+  .buy-row .bn{flex:none;font-size:12.5px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+  .buy-row .bs{margin-left:auto;min-width:0;font-size:11px;color:var(--muted);text-align:right;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .buy-row .ar{flex:none;font-size:11px;color:#BFBDC7;line-height:1}
+  .buy-row:hover .ar{color:var(--rose)}
+  .buy-more{margin:10px 0 0}
+  .buy-more summary{display:inline-flex;align-items:center;gap:5px;padding:4px 0;list-style:none;cursor:pointer;
+    font-size:11.5px;font-weight:600;color:var(--sub)}
+  .buy-more summary::-webkit-details-marker{display:none}
+  .buy-more summary:hover{color:var(--ink)}
+  .buy-more summary .cv{font-size:9px;color:var(--muted);transition:transform .15s}
+  .buy-more[open] summary .cv{transform:rotate(180deg)}
+  .buy-more .shop-chips{margin-top:8px}
+  .buy-more .shop-chip{font-size:11.5px;padding:5px 9px}
+  .buy-note{margin:11px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
   .store-note{margin:10px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
   .disclosure-note{margin:12px 0 26px;font-size:10.5px;color:#93919D;line-height:1.7}
 
@@ -359,7 +365,6 @@
     .card{border-radius:12px}
     .thumb{aspect-ratio:1/1}
     .thumb .mono{left:7px;bottom:7px;gap:5px}
-    .thumb .mono i{width:20px;height:20px;border-radius:6px;font-size:9.5px}
     .thumb .mono span{font-size:9.5px;max-width:110px}
     .thumb .cat{right:8px;top:8px;font-size:9px}
     .thumb .ico{font-size:28px;top:45%}
@@ -380,7 +385,13 @@
     .cal-head .s{font-size:11px}
     .cal-cell{min-height:42px;padding:4px 2px}
     .cal-cell .d{font-size:11px}
-    .store-list{gap:7px}
+    .shop-chips{gap:5px;margin-top:12px}
+    .shop-chip{font-size:11.5px;padding:5px 9px}
+    .dir-sub{font-size:11px}
+    .buy-main{padding:12px 14px;font-size:13.5px}
+    .buy-row{padding:10px 12px}
+    .buy-row .bn{font-size:12px}
+    .buy-row .bs{font-size:10.5px}
     .ask-line{padding:18px 18px;gap:12px}
   }
   @media (max-width:380px){
@@ -446,6 +457,10 @@
   .mcta-btns{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
   .mcta-btns::-webkit-scrollbar{display:none}
   .mcta-btns .btn{flex:none;padding:9px 12px;font-size:12.5px;border-radius:8px;white-space:nowrap}
+  .mcta-btns .btn.main{flex:1 1 auto;min-width:0;justify-content:center;font-size:13px;font-weight:800;letter-spacing:-.02em}
+  .mcta-btns .btn.main .ar{font-size:10px;opacity:.85}
+  .mcta-btns .btn.quiet{flex:0 1 auto;max-width:46%;min-width:0;font-size:12px;font-weight:600;color:var(--sub);
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;text-align:left}
   .mcta-btns .hstack{display:flex;gap:6px;flex:none}
 
   .rel{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
@@ -471,6 +486,8 @@
     .mcta{margin:0 -15px 14px;padding:9px 15px 10px}
     .mcta-meta .p{font-size:17px}
     .mcta-btns .btn{padding:8px 10px;font-size:12px}
+    .mcta-btns .btn.main{flex:1 1 auto;min-width:0;justify-content:center;padding:10px 12px}
+    .mcta-btns .btn.quiet{flex:0 1 auto;max-width:44%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;text-align:left}
     .related-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
     .ptable{min-width:480px}
     .rel .rel-b{padding:7px 7px 8px}
@@ -542,6 +559,7 @@
   <section class="stores-sec" id="stores" aria-label="판매처 안내">
     <div class="sec-head">
       <h2>판매처 바로가기</h2>
+      <p>온라인 쇼핑몰과 공식 사이트만 모았어요. 상품마다 실제로 사는 곳은 다릅니다.</p>
     </div>
     <div id="storeDirectory"></div>
   </section>
@@ -601,12 +619,13 @@
     <div class="modal-body">
       <div id="mPhoto"></div>
 
-      <!-- 핵심 CTA: 이미지·제목·가격 바로 아래, 스크롤해도 상단 고정 -->
+      <!-- 핵심 구매 버튼: 이미지·제목·가격 바로 아래, 스크롤해도 상단 고정 -->
       <div class="mcta" id="mCta">
         <div class="mcta-meta"><span class="p" id="mCtaPrice"></span><span class="st" id="mCtaDday"></span></div>
         <p class="mcta-sub" id="mCtaSub"></p>
         <div class="mcta-btns" id="mCtaBtns">
-          <a class="btn primary" id="mLink" target="_blank" rel="noopener">원문 · 공식 정보</a>
+          <a class="btn primary main" id="mBuyMain" target="_blank" rel="noopener nofollow">판매처 보기 <span class="ar" aria-hidden="true">↗</span></a>
+          <a class="btn quiet" id="mLink" target="_blank" rel="noopener">원문 · 공식 정보</a>
           <span class="hstack" id="mCtaExtra"></span>
         </div>
       </div>
@@ -621,9 +640,8 @@
         </table>
       </div>
 
-      <p class="sec-title sp" id="mStoresTitle">판매처</p>
-      <div id="mStores" aria-label="판매처 바로가기"></div>
-      <p class="store-note" id="mStoresNote">상품명 검색 결과 · 가격·재고는 각 판매처 기준</p>
+      <p class="sec-title sp" id="mStoresTitle">어디서 살 수 있나</p>
+      <div id="mStores" aria-label="구매처 바로가기"></div>
       <p class="disclosure-note" id="mDisclosure">이 페이지는 쿠팡파트너스·네이버 쇼핑커넥트·29CM·에이블리·카카오 선물하기 등 제휴 활동의 일환으로 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
 
       <p class="sec-title sp">직통 링크</p>
@@ -732,10 +750,11 @@
     mTags: document.getElementById("mTags"), mRelated: document.getElementById("mRelated"),
     mClose: document.getElementById("mClose"),
     mPricesTitle: document.getElementById("mPricesTitle"), mPricesWrap: document.getElementById("mPricesWrap"),
-    mStoresTitle: document.getElementById("mStoresTitle"), mStoresNote: document.getElementById("mStoresNote"),
+    mStoresTitle: document.getElementById("mStoresTitle"),
     mDisclosure: document.getElementById("mDisclosure"),
     mCtaPrice: document.getElementById("mCtaPrice"), mCtaDday: document.getElementById("mCtaDday"),
-    mCtaSub: document.getElementById("mCtaSub"), mCtaExtra: document.getElementById("mCtaExtra")
+    mCtaSub: document.getElementById("mCtaSub"), mCtaExtra: document.getElementById("mCtaExtra"),
+    mBuyMain: document.getElementById("mBuyMain")
   };
 
   function esc(s) {
@@ -991,7 +1010,6 @@
   function cardHTML(it) {
     var dd = ddayInfo(it);
     var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
-    var si = storeInfo(it.store);
     var foot = cardFoot(it);
     var photo = photoOf(it);
     var media = photo
@@ -999,8 +1017,8 @@
       : ribbonSVG("wm") + '<span class="ico" aria-hidden="true">' + esc(it.icon || "🎀") + '</span>';
     return '<article class="card" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 상세 보기">' +
       '<button type="button" class="fav" data-fav="' + esc(it.id) + '" aria-pressed="' + (isFav(it.id) ? "true" : "false") + '" aria-label="' + esc(it.title) + ' 찜하기">' + (isFav(it.id) ? "♥" : "♡") + '</button>' +
-      '<div class="thumb' + (photo ? " hasph" : "") + '" style="--brand:' + esc(si.brand) + ';--brand-ink:' + esc(si.ink) + ';--tint:' + esc(si.brand) + '14">' + media +
-        '<div class="mono"><i aria-hidden="true">' + esc(si.mark) + '</i>' + ((it.content_type === "popup" || it.content_type === "fandom" || String(si.mark) === String(it.store || "")) ? "" : '<span>' + esc(it.store || "") + '</span>') + '</div>' +
+      '<div class="thumb' + (photo ? " hasph" : "") + '">' + media +
+        '<div class="mono"><span>' + esc(storeLabel(it)) + '</span></div>' +
         '<div class="cat">' + esc(it.category || "") + '</div>' +
       '</div>' +
       '<div class="body">' +
@@ -1207,73 +1225,284 @@
   function subLinks(key) {
     var c = AFF[key] || {};
     if (!c.links || !c.links.length) return "";
-    return '<div class="cvs-sub">' + c.links.map(function (l) {
+    return c.links.map(function (l) {
       return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="' + esc(key) +
-        '" data-vendor-label="' + esc(l.label) + '" data-kind="channel">' + esc(l.label) + '</a>';
-    }).join("") + '</div>';
+        '" data-vendor-label="' + esc(l.label) + '" data-kind="channel" data-link-kind="channel_direct">' + esc(l.label) + '</a>';
+    }).join('<span class="sep" aria-hidden="true">·</span>');
   }
 
-  function storeButtonHTML(key, it, kw) {
-    var c = AFF[key];
-    if (!c || c.enabled === false) return "";
-    var url = channelHref(key, kw, it);
-    if (!url) return "";
-    var kind = linkKindFor(key, it);
-    var aff = hasAffiliateCode(key, it);
-    var note = kind === "direct_affiliate" ? "제휴 직링크" : (c.note || (aff ? "제휴 링크" : "검색·재고"));
-    return '<a class="store-btn" href="' + esc(url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
-      '" style="--brand:' + esc(c.brandColor || "#16151A") + ';--brand-ink:' + esc(c.brandInk || "#ffffff") + '"' +
-      ' data-track="1" data-vendor="' + esc(key) + '" data-vendor-label="' + esc(c.partner || c.label || key) + '"' +
-      ' data-item="' + esc(it ? it.id : "") + '" data-kind="' + (aff ? "affiliate" : "channel") + '"' +
-      ' data-link-kind="' + esc(kind) + '">' +
-      '<span class="mark" aria-hidden="true">' + esc(c.mark || String(c.label || key).charAt(0)) + "</span>" +
-      '<span class="tx"><b>' + esc(c.label || key) + "</b><span>" + esc(note) + "</span></span></a>";
+  /* ==========================================================================
+     판매처 표시 (2026-12-12 리디자인)
+     · 12개 몰을 상품마다 똑같이 늘어놓지 않는다.
+     · 그 상품의 실제 판매처(item.store)나 개별 제휴 직링크(affiliate_links)를
+       기준으로 핵심 구매처 1곳을 고르고, 나머지는 한 줄 리스트로 정리한다.
+     ========================================================================== */
+  var CHIP_NAME = {
+    coupang: "쿠팡", naver: "네이버 쇼핑", oliveyoung: "올리브영", musinsa: "무신사",
+    kream: "KREAM", "29cm": "29CM", ably: "에이블리", kakaogift: "카카오 선물하기",
+    sanrio: "산리오 코리아", tenbyten: "텐바이텐", daiso: "다이소", cvs: "편의점 3사"
+  };
+  var ROW_NOTE = {
+    coupang: "로켓배송 · 빠른 배송", naver: "최저가 비교", oliveyoung: "오늘드림 · 매장 재고",
+    musinsa: "정품 · 무료배송", kream: "리셀 시세 · 정가 비교", "29cm": "큐레이터 셀렉션",
+    ably: "셀렉샵 상품", kakaogift: "선물하기", sanrio: "공식 안내", tenbyten: "상품 검색",
+    daiso: "가까운 매장 재고"
+  };
+  var PRIMARY_CTA = {
+    coupang: "쿠팡에서 보기", naver: "네이버 쇼핑에서 최저가 보기", oliveyoung: "올리브영에서 보기",
+    musinsa: "무신사에서 보기", kream: "KREAM에서 보기", "29cm": "29CM에서 보기",
+    ably: "에이블리에서 보기", kakaogift: "카카오 선물하기에서 보기", sanrio: "산리오 코리아에서 보기",
+    tenbyten: "텐바이텐에서 보기", daiso: "다이소몰에서 보기"
+  };
+  /* data.json 의 store 이름 → 방문자 언어 (앞쪽 규칙이 우선) */
+  var SHOP_RULES = [
+    { re: /플래그십|성수 팝업/, name: "성수 팝업", cta: "팝업 안내 보기" },
+    { re: /세븐일레븐/, vendor: "seveneleven", name: "세븐일레븐", cta: "세븐일레븐 앱 재고찾기", note: "전국 매장 재고", host: /(^|\.)7-eleven\.co\.kr$/ },
+    { re: /^CU$/, vendor: "cu", name: "CU", cta: "CU 상품 보기", note: "매장 재고 · 2+1 행사", host: /(^|\.)bgfretail\.com$/ },
+    { re: /GS25/, vendor: "cvs", name: "GS25", cta: "우리동네GS 재고찾기", note: "매장 재고 조회", host: /(^|\.)gs25\.com$/ },
+    { re: /스타벅스/, vendor: "starbucks", name: "스타벅스", cta: "스타벅스 앱에서 보기", note: "온라인 스토어 · MD", host: /(^|\.)starbucks\.co\.kr$/ },
+    { re: /올리브영/, key: "oliveyoung", vendor: "oliveyoung", name: "올리브영", cta: "올리브영에서 보기", note: "오늘드림 · 매장 재고", host: /(^|\.)oliveyoung\.co\.kr$/ },
+    { re: /무신사/, key: "musinsa", vendor: "musinsa", name: "무신사", cta: "무신사에서 보기", note: "정품 · 무료배송", host: /(^|\.)musinsa\.com$/ },
+    { re: /KREAM|크림|베리시/, key: "kream", vendor: "kream", name: "KREAM", cta: "KREAM에서 보기", note: "정가 · 시세 비교", host: /(^|\.)kream\.co\.kr$/ },
+    { re: /29CM/, key: "29cm", vendor: "29cm", name: "29CM", cta: "29CM에서 보기", note: "큐레이터 셀렉션", host: /(^|\.)29cm\.co\.kr$/ },
+    { re: /에이블리/, key: "ably", vendor: "ably", name: "에이블리", cta: "에이블리에서 보기", note: "셀렉샵 상품", host: /(^|\.)a-bly\.com$/ },
+    { re: /다이소/, key: "daiso", vendor: "daiso", name: "다이소", cta: "다이소몰에서 보기", note: "가까운 매장 재고", host: /(^|\.)daisomall\.co\.kr$/ },
+    { re: /컬리/, vendor: "kurly", name: "컬리", cta: "컬리에서 보기", note: "샛별배송", host: /(^|\.)kurly\.com$/ },
+    { re: /파파존스/, vendor: "papajohns", name: "파파존스", cta: "파파존스에서 보기", note: "프로모션 안내", host: /(^|\.)pji\.co\.kr$/ },
+    { re: /산리오/, key: "sanrio", vendor: "sanrio", name: "산리오 재팬", cta: "산리오 재팬 발매 안내", note: "공식 발매 안내", host: /(^|\.)sanrio\.co\.jp$/ },
+    { re: /히키다시/, vendor: "hkds", name: "히키다시", cta: "히키다시 스토어에서 보기", note: "일본 온라인 예약", host: /(^|\.)hkds\.jp$/ },
+    { re: /CASETiFY/i, vendor: "casetify", name: "CASETiFY", cta: "CASETiFY에서 보기", note: "컬렉션 페이지", host: /(^|\.)casetify\.com$/ },
+    { re: /Urban Sophistication/i, vendor: "urban", name: "Urban Sophistication", cta: "공식 온라인스토어에서 보기", note: "일본 공식몰", host: /(^|\.)urban-sophistication\.com$/ },
+    { re: /유니클로/, vendor: "uniqlo", name: "유니클로", cta: "유니클로에서 보기", note: "UT 컬렉션", host: /(^|\.)uniqlo\.com$/ },
+    { re: /아이파크몰/, name: "용산 아이파크몰", cta: "팝업 상세 보기" }
+  ];
+
+  function shopRule(store) {
+    var s = String(store || "");
+    for (var i = 0; i < SHOP_RULES.length; i++) { if (SHOP_RULES[i].re.test(s)) return SHOP_RULES[i]; }
+    return null;
+  }
+  /* 카드 썸네일에 쓰는 판매처 이름 (색 박스 없이 글자만) */
+  function storeLabel(it) {
+    var r = shopRule(it.store);
+    if (it.content_type === "popup") return r ? r.name : "팝업";
+    if (r) return r.name;
+    return String(it.store || "").replace(/^X\s*/, "");
+  }
+  function primaryCtaFor(key, fallbackLabel) {
+    return PRIMARY_CTA[key] || ((fallbackLabel || key) + "에서 보기");
+  }
+  function urlHost(u) {
+    try { return String(new URL(String(u)).hostname).replace(/^www\./, ""); } catch (e) { return ""; }
+  }
+  function urlKey(u) { return String(u || "").replace(/[#?].*$/, ""); }
+  /* 가격 문자열에서 숫자만 (“각 19,900원” → 19900) */
+  function priceNum(it) {
+    var m = String((it && it.price) || "").replace(/,/g, "").match(/(\d{3,})/);
+    return m ? parseInt(m[1], 10) : 0;
+  }
+  function itemUrls(it) {
+    var out = [], seen = {};
+    function add(u) { if (!u || seen[u]) return; seen[u] = 1; out.push(u); }
+    add(it.link);
+    (it.channels || []).forEach(function (c) { if (c && c.url) add(c.url); });
+    return out;
+  }
+  function findStoreUrl(it, rule) {
+    if (!rule || !rule.host) return "";
+    var urls = itemUrls(it);
+    for (var i = 0; i < urls.length; i++) { if (rule.host.test(urlHost(urls[i]))) return urls[i]; }
+    return "";
+  }
+  function cvsChainOf(s) {
+    var t = String(s || "");
+    if (/세븐|7-eleven/i.test(t)) return "seveneleven";
+    if (/GS25/i.test(t)) return "gs25";
+    if (/^CU|CU\b|bgfretail/i.test(t)) return "cu";
+    return "";
+  }
+  function cvsRowName(label) {
+    var l = String(label || "");
+    if (l.indexOf("GS25") === 0) return "GS25";
+    if (l.indexOf("CU") === 0) return "CU";
+    if (l.indexOf("세븐") === 0) return "세븐일레븐";
+    return l;
   }
 
-  function renderStoreButtons(it) {
-    if (!el.mStores) return;
+  /* 구매 후보를 점수순으로: 개별 제휴 직링크 > 실제 판매처 페이지 > 판매처 검색 > 비교·원문 */
+  function shopCandidates(it) {
     var kw = storeKeyword(it);
-    var g = channelGroups();
-    var html = "";
-    if (g.affiliate.length) {
-      html += '<div class="buy-group"><h4>제휴 판매처</h4><div class="store-grid">' +
-        g.affiliate.map(function (k) { return storeButtonHTML(k, it, kw); }).join("") + "</div></div>";
+    var rule = shopRule(it.store);
+    var out = [], seen = {};
+    function push(o) {
+      if (!o || !o.href) return;
+      var k = urlKey(o.href);
+      if (!k || seen[k]) return;
+      seen[k] = 1;
+      out.push(o);
     }
-    if (g.stock.length) {
-      html += '<div class="buy-group"><h4>재고·예약 확인처</h4><div class="store-grid">' +
-        g.stock.map(function (k) { return storeButtonHTML(k, it, kw); }).join("") + "</div>";
-      g.stock.forEach(function (k) { html += subLinks(k); });
-      html += "</div>";
+    /* ① 상품 개별 제휴 직링크 (affiliate-config 의 4단계 우선순위 그대로) */
+    storeKeyList().forEach(function (key) {
+      if (!itemAffiliateLink(key, it)) return;
+      var c = AFF[key] || {};
+      push({ href: affiliateUrl(key, kw, "", it), vendor: key, vendorLabel: c.partner || c.label || key,
+        name: CHIP_NAME[key] || c.label || key, cta: primaryCtaFor(key, c.label),
+        note: ROW_NOTE[key] || "", kind: "affiliate", linkKind: "direct_affiliate", sponsored: true, score: 100 });
+    });
+    /* ② 그 상품의 실제 판매처 페이지 */
+    if (rule) {
+      var storeUrl = findStoreUrl(it, rule);
+      if (storeUrl) {
+        var dv = TRACK.detectVendor(storeUrl);
+        push({ href: storeUrl, vendor: rule.vendor || dv.key, vendorLabel: rule.name,
+          name: rule.name, cta: rule.cta, note: rule.note || "", kind: "channel", linkKind: "channel_direct", sponsored: false, score: 90 });
+      }
+      if (rule.key && !storeUrl) {
+        var cfgUrl = channelHref(rule.key, kw, it);
+        if (cfgUrl) {
+          var c2 = AFF[rule.key] || {};
+          var aff2 = hasAffiliateCode(rule.key, it);
+          push({ href: cfgUrl, vendor: rule.key, vendorLabel: c2.partner || rule.name, name: CHIP_NAME[rule.key] || rule.name,
+            cta: primaryCtaFor(rule.key, c2.label), note: ROW_NOTE[rule.key] || rule.note || "",
+            kind: aff2 ? "affiliate" : "channel", linkKind: linkKindFor(rule.key, it), sponsored: aff2, score: 70 });
+        }
+      }
     }
-    el.mStores.innerHTML = html;
+    /* ③ 편의점 상품이면 같은 체인의 앱도 후보에 */
+    if (rule && /세븐일레븐|GS25|^CU$|이마트24/.test(String(it.store || ""))) {
+      var chain = cvsChainOf(it.store);
+      var hasStorePage = !!findStoreUrl(it, rule);
+      ((AFF.cvs || {}).links || []).forEach(function (l) {
+        if (!l || !l.url) return;
+        var same = cvsChainOf(l.label) === chain;
+        if (same && hasStorePage) return;
+        var v = TRACK.detectVendor(l.url);
+        push({ href: l.url, vendor: v.key, vendorLabel: v.label, name: cvsRowName(l.label),
+          cta: same ? rule.cta : l.label, note: "매장 재고 조회", kind: "channel", linkKind: "channel_direct",
+          sponsored: false, score: same ? 80 : 60 });
+      });
+    }
+    /* ④ 비교·검색: 지금 살 수 있는 상품이면 네이버=쿠팡, 패션·굿즈는 KREAM 시세 */
+    var isSale = it.price && (it.content_type === "sale" || !it.content_type);
+    var isGlobal = it.content_type === "global";
+    var cmp = [];
+    if (isSale || isGlobal) cmp = ["naver", "coupang"];
+    var pn = priceNum(it);
+    if (isSale && pn >= 30000 && /패션·언더웨어|굿즈|팬덤/.test(String(it.category || "")) && !(rule && rule.key === "kream")) cmp.push("kream");
+    cmp.forEach(function (key) {
+      if (rule && (rule.key === key || rule.vendor === key)) return;
+      var url = affiliateUrl(key, kw, "", it);
+      if (!url) return;
+      var c3 = AFF[key] || {};
+      var aff3 = hasAffiliateCode(key, it);
+      push({ href: url, vendor: key, vendorLabel: c3.partner || c3.label || key, name: CHIP_NAME[key] || c3.label || key,
+        cta: primaryCtaFor(key, c3.label), note: ROW_NOTE[key] || "", kind: aff3 ? "affiliate" : "channel",
+        linkKind: linkKindFor(key, it), sponsored: aff3, score: 40 });
+    });
+    /* ⑤ 원문·공식 안내 */
+    if (it.link) {
+      push({ href: it.link, vendor: "official", vendorLabel: "원문·공식", name: "원문·공식",
+        cta: shortBtnLabel(it.link_label || "원문 보기"), note: "", kind: "source", linkKind: "channel_direct", sponsored: false, score: 20 });
+    }
+    out.sort(function (a, b) { return b.score - a.score; });
+    return out;
   }
 
-  /* 첫 화면 판매처 디렉터리 */
+  /* 핵심 1곳 + 보조 최대 3곳 */
+  function shopPlan(it) {
+    var all = shopCandidates(it);
+    var primary = all.length ? all[0] : null;
+    var rows = [];
+    for (var i = 1; i < all.length && rows.length < 3; i++) {
+      if (all[i].kind === "source") continue;
+      rows.push(all[i]);
+    }
+    return { all: all, primary: primary, rows: rows };
+  }
+
+  function buyAttrs(o, it) {
+    return ' data-track="1" data-vendor="' + esc(o.vendor) + '" data-vendor-label="' + esc(o.vendorLabel || o.name) + '"' +
+      ' data-item="' + esc(it ? it.id : "") + '" data-kind="' + esc(o.kind) + '" data-link-kind="' + esc(o.linkKind) + '"';
+  }
+  function tagBuy(node, it, o) {
+    if (!node || !o) return;
+    node.setAttribute("data-track", "1");
+    node.setAttribute("data-vendor", o.vendor || "official");
+    node.setAttribute("data-vendor-label", o.vendorLabel || o.name || o.vendor || "");
+    node.setAttribute("data-item", it ? it.id : "");
+    node.setAttribute("data-kind", o.kind || "link");
+    node.setAttribute("data-link-kind", o.linkKind || "");
+  }
+
+  /* 모달 하단 ‘어디서 살 수 있나’ — 핵심 1버튼 + 1줄 리스트 + 접이식 */
+  function renderBuyArea(it) {
+    var plan = shopPlan(it);
+    var box = el.mStores;
+    if (!box) return plan;
+    var p = plan.primary;
+    if (!p) {
+      box.innerHTML = '<p class="buy-note">아직 판매처 정보가 없어요. 원문 안내를 확인해 주세요.</p>';
+      return plan;
+    }
+    var html = '<a class="buy-main" href="' + esc(p.href) + '" target="_blank" rel="noopener nofollow' + (p.sponsored ? " sponsored" : "") + '"' +
+      buyAttrs(p, it) + '>' + esc(p.cta || p.name) + ' <span class="ar" aria-hidden="true">↗</span></a>';
+    if (plan.rows.length) {
+      html += '<ul class="buy-list">' + plan.rows.map(function (r) {
+        return '<li><a class="buy-row" href="' + esc(r.href) + '" target="_blank" rel="noopener nofollow' + (r.sponsored ? " sponsored" : "") + '"' +
+          buyAttrs(r, it) + '><span class="bn">' + esc(r.name) + '</span>' +
+          (r.note ? '<span class="bs">' + esc(r.note) + '</span>' : "") +
+          '<span class="ar" aria-hidden="true">↗</span></a></li>';
+      }).join("") + "</ul>";
+    }
+    /* 나머지 쇼핑몰은 접어 둔다 — 첫 화면이 과밀해지지 않게 */
+    var shownUrl = {}, shownVendor = {};
+    plan.all.forEach(function (o) { shownUrl[urlKey(o.href)] = 1; shownVendor[o.vendor] = 1; });
+    var more = [];
+    storeKeyList().forEach(function (key) {
+      var c = AFF[key];
+      if (!c || c.enabled === false || shownVendor[key]) return;
+      var url = channelHref(key, storeKeyword(it), it);
+      if (!url || shownUrl[urlKey(url)]) return;
+      more.push({ key: key, url: url });
+    });
+    if (more.length) {
+      html += '<details class="buy-more"><summary>다른 쇼핑몰에서도 찾기 <span class="cv" aria-hidden="true">▾</span></summary><div class="shop-chips">' +
+        more.map(function (m) {
+          var c = AFF[m.key] || {};
+          var aff = hasAffiliateCode(m.key, it);
+          return '<a class="shop-chip" href="' + esc(m.url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") + '"' +
+            ' data-track="1" data-vendor="' + esc(m.key) + '" data-vendor-label="' + esc(c.partner || c.label || m.key) + '"' +
+            ' data-item="' + esc(it.id) + '" data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(m.key, it)) + '">' +
+            esc(CHIP_NAME[m.key] || c.label || m.key) + ' <span class="ar" aria-hidden="true">↗</span></a>';
+        }).join("") + "</div></details>";
+    }
+    html += '<p class="buy-note">가격·재고는 판매처 안내 기준이며, 확인 시점에 따라 달라질 수 있어요.</p>';
+    box.innerHTML = html;
+    return plan;
+  }
+
+  /* 첫 화면 판매처 디렉토리 — 얇은 모노톤 텍스트 칩 */
   function renderStoreDirectory() {
     var box = document.getElementById("storeDirectory");
     if (!box) return;
     var kw = (CFG.site && CFG.site.bannerKeyword) || "헬로키티 굿즈";
     var g = channelGroups();
-    function block(title, keys, desc) {
-      if (!keys.length) return "";
-      var items = keys.map(function (key) {
-        var c = AFF[key] || {};
-        var url = channelHref(key, kw, null);
-        if (!url) return "";
-        var aff = hasAffiliateCode(key, null);
-        return '<a class="store-item" href="' + esc(url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
-          '" style="--brand:' + esc(c.brandColor || "#16151A") + ';--brand-ink:' + esc(c.brandInk || "#ffffff") + '"' +
-          ' data-track="1" data-vendor="' + esc(key) + '" data-vendor-label="' + esc(c.partner || c.label || key) + '"' +
-          ' data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(key, null)) + '">' +
-          '<span class="mk" aria-hidden="true">' + esc(c.mark || String(c.label || key).charAt(0)) + "</span>" +
-          '<span class="tx"><b>' + esc(c.label || key) + "</b><span>" + esc(c.note || "") + "</span></span></a>";
-      }).join("");
-      var subs = keys.map(function (k) { return subLinks(k); }).join("");
-      return '<div class="store-group"><h3>' + esc(title) + '</h3><div class="store-list">' + items + "</div>" +
-        (desc ? '<p class="store-note">' + esc(desc) + "</p>" : "") + subs + "</div>";
+    function chip(key) {
+      var c = AFF[key] || {};
+      var url = channelHref(key, kw, null);
+      if (!url) return "";
+      var aff = hasAffiliateCode(key, null);
+      return '<a class="shop-chip" href="' + esc(url) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
+        '" data-track="1" data-vendor="' + esc(key) + '" data-vendor-label="' + esc(c.partner || c.label || key) + '"' +
+        ' data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor(key, null)) + '">' +
+        esc(CHIP_NAME[key] || c.label || key) + ' <span class="ar" aria-hidden="true">↗</span></a>';
     }
-    box.innerHTML = block("제휴 판매처", g.affiliate, "") +
-      block("재고·예약 확인처", g.stock, "");
+    var html = "";
+    if (g.affiliate.length) html += '<div class="shop-chips"><span class="lbl">온라인 쇼핑몰</span>' + g.affiliate.map(chip).join("") + "</div>";
+    if (g.stock.length) html += '<div class="shop-chips"><span class="lbl">공식·오프라인</span>' + g.stock.map(chip).join("") + "</div>";
+    var subs = subLinks("cvs");
+    if (subs) html += '<p class="dir-sub"><span class="lbl">편의점 재고</span>' + subs + "</p>";
+    box.innerHTML = html;
   }
 
   function tagTrack(a, it, vendor, kind, label) {
@@ -1426,33 +1655,41 @@
     return t.length > 14 ? t.slice(0, 13).replace(/\s+$/, "") + "…" : t;
   }
 
-  function renderCtaExtra(it) {
+  /* 상단 CTA 옆 보조 링크: 많아야 1개만 남긴다 */
+  function renderCtaExtra(it, primary) {
     if (!el.mCtaExtra) return;
     var kw = storeKeyword(it);
-    var parts = [], seenUrl = {};
-    if (it.link) seenUrl[it.link] = 1;
-    /* 리셀·중고: 가격이 있는 상품이면 KREAM 검색으로 바로 연결 */
-    if (it.price && it.content_type !== "popup" && it.content_type !== "global") {
+    var used = {};
+    if (it.link) used[urlKey(it.link)] = 1;
+    if (primary && primary.href) used[urlKey(primary.href)] = 1;
+    var parts = [];
+    /* 리셀·시세: 가격이 있는 패션·굿즈 상품이면 KREAM 검색 */
+    var resale = priceNum(it) >= 30000 && /패션·언더웨어|굿즈|팬덤/.test(String(it.category || "")) && !(primary && primary.vendor === "kream");
+    if (resale) {
       var aff = hasAffiliateCode("kream", it);
       var rurl = affiliateUrl("kream", kw, "", it) || "https://kream.co.kr/search?keyword=" + encodeURIComponent(kw);
-      parts.push('<a class="btn sm" href="' + esc(rurl) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
-        '" data-track="1" data-vendor="kream" data-vendor-label="KREAM 리셀" data-item="' + esc(it.id) +
-        '" data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor("kream", it)) + '">리셀·중고 ↗</a>');
-    }
-    /* 주요 채널 최대 2개 (원문 링크와 같은 URL은 제외) */
-    var chans = it.channels || [], shown = 0;
-    for (var i = 0; i < chans.length && shown < 2; i++) {
-      var c = chans[i];
-      if (!c || !c.url || seenUrl[c.url]) continue;
-      seenUrl[c.url] = 1; shown++;
-      var v = TRACK.detectVendor(c.url) || { key: "official", label: "원문·공식" };
-      if (v.key === "official" && it.store && TRACK.vendorForStore && /공식|앱|스토어|몰|매장|사이트/.test(c.label || "")) {
-        var sv = TRACK.vendorForStore(it.store);
-        if (sv) v = sv;
+      if (!used[urlKey(rurl)]) {
+        used[urlKey(rurl)] = 1;
+        parts.push('<a class="btn sm quiet" href="' + esc(rurl) + '" target="_blank" rel="noopener nofollow' + (aff ? " sponsored" : "") +
+          '" data-track="1" data-vendor="kream" data-vendor-label="KREAM 리셀" data-item="' + esc(it.id) +
+          '" data-kind="' + (aff ? "affiliate" : "channel") + '" data-link-kind="' + esc(linkKindFor("kream", it)) + '">리셀 시세 ↗</a>');
       }
-      parts.push('<a class="btn sm" href="' + esc(c.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="' +
-        esc(v.key) + '" data-vendor-label="' + esc(v.label) + '" data-item="' + esc(it.id) + '" data-kind="channel">' +
-        esc(shortBtnLabel(c.label)) + " ↗</a>");
+    }
+    /* 그 밖에는 주요 채널 1개까지만 (원문·대표 구매처와 같은 URL은 제외) */
+    if (!parts.length) {
+      var chans = it.channels || [];
+      for (var i = 0; i < chans.length; i++) {
+        var c = chans[i];
+        if (!c || !c.url || used[urlKey(c.url)]) continue;
+        var v = TRACK.detectVendor(c.url) || { key: "official", label: "원문·공식" };
+        var vlabel = CHIP_NAME[v.key] || (/원문/.test(String(v.label || "")) ? "" : v.label);
+        if (!vlabel) continue;
+        used[urlKey(c.url)] = 1;
+        parts.push('<a class="btn sm quiet" href="' + esc(c.url) + '" target="_blank" rel="noopener nofollow" data-track="1" data-vendor="' +
+          esc(v.key) + '" data-vendor-label="' + esc(v.label) + '" data-item="' + esc(it.id) + '" data-kind="channel" data-link-kind="channel_direct">' +
+          esc(vlabel) + " ↗</a>");
+        break;
+      }
     }
     el.mCtaExtra.innerHTML = parts.join("");
   }
@@ -1495,14 +1732,10 @@
     var dd = ddayInfo(it);
     var ddTxt = dd.plus ? dd.label + " " + dd.plus : dd.label;
 
-    var si = storeInfo(it.store);
-    el.mIcon.style.setProperty("--brand", si.brand);
-    el.mIcon.style.setProperty("--brand-ink", si.ink);
-    el.mIcon.style.setProperty("--tint", si.brand + "14");
     var headPhoto = it.image || it.imageUrl || "";
     el.mIcon.innerHTML = headPhoto
       ? '<img src="' + esc(headPhoto) + '" alt="" style="width:100%;height:100%;object-fit:cover;display:block">'
-      : '<span class="mk" aria-hidden="true">' + esc(si.mark) + "</span>";
+      : '<span class="mi" aria-hidden="true">' + esc(it.icon || "🎀") + "</span>";
     el.mMeta.innerHTML =
       '<span class="st ' + dd.tone + '">' + esc(ddTxt) + "</span>" +
       '<span class="dt">' + esc(it.date_label || it.date || "") + "</span>" +
@@ -1533,22 +1766,34 @@
         "</td><td class='pr'>" + esc(r.price) + "</td><td class='ch'>" + esc(r.channel || "-") + "</td></tr>";
     }).join("") : "<tr><td class='nm' colspan='4' style='color:#9B99A5'>품목별 가격표 없음</td></tr>";
 
-    el.mLink.href = it.link || "#";
-    el.mLink.textContent = (it.link_label || "원문 보기") + " ↗";
-    el.mLink.style.display = it.link ? "" : "none";
-    tagTrack(el.mLink, it, "official", "source", "원문·공식");
-
     var showStores = it.content_type !== "popup" && it.content_type !== "fandom";
-    renderStoreButtons(it);
+    var plan = renderBuyArea(it);
     if (el.mStores) el.mStores.style.display = showStores ? "" : "none";
     if (el.mStoresTitle) el.mStoresTitle.style.display = showStores ? "" : "none";
-    if (el.mStoresNote) {
-      el.mStoresNote.style.display = showStores ? "" : "none";
-      el.mStoresNote.textContent = hasDirectAffiliate(it)
-        ? "이 상품은 판매처별 제휴 직링크로 연결됩니다 · 구매 시 일정액의 수수료를 받을 수 있어요"
-        : "상품명 검색 결과 · 가격·재고는 각 판매처 기준";
-    }
     if (el.mDisclosure) el.mDisclosure.style.display = showStores ? "" : "none";
+
+    /* 상단 고정 CTA: 핵심 구매처 1버튼 + 원문 */
+    var tp = plan.primary;
+    var tpIsStore = !!(tp && tp.kind !== "source");
+    if (el.mBuyMain) {
+      if (tpIsStore) {
+        el.mBuyMain.setAttribute("href", tp.href);
+        el.mBuyMain.innerHTML = esc(tp.cta || tp.name) + ' <span class="ar" aria-hidden="true">↗</span>';
+        el.mBuyMain.setAttribute("rel", "noopener nofollow" + (tp.sponsored ? " sponsored" : ""));
+        el.mBuyMain.title = tp.cta || tp.name;
+        tagBuy(el.mBuyMain, it, tp);
+        el.mBuyMain.style.display = "";
+      } else {
+        el.mBuyMain.style.display = "none";
+      }
+    }
+    var sameAsMain = !!(tp && it.link && urlKey(tp.href) === urlKey(it.link));
+    el.mLink.className = tpIsStore ? "btn quiet" : "btn primary main";
+    el.mLink.href = it.link || "#";
+    el.mLink.textContent = (it.link_label || "원문 보기") + " ↗";
+    el.mLink.title = it.link_label || "원문 보기";
+    el.mLink.style.display = (it.link && (!sameAsMain || !tpIsStore)) ? "" : "none";
+    tagTrack(el.mLink, it, "official", "source", "원문·공식");
 
     var chs = it.channels || [];
     el.mChannels.innerHTML = chs.length ? chs.map(function (c) {
@@ -1587,7 +1832,7 @@
     }
     if (el.mCtaDday) { el.mCtaDday.className = "st " + dd.tone; el.mCtaDday.textContent = ddTxt; }
     if (el.mCtaSub) el.mCtaSub.textContent = [it.store, it.sale_method].filter(Boolean).join(" · ") || "가격·재고는 판매처 기준";
-    renderCtaExtra(it);
+    renderCtaExtra(it, tp);
 
     /* 하단 '같이 볼 키티 3선' — related_items 가 비어 있거나 3개 미만이면 사진 있는 항목으로 자동 채움 */
     el.mRelated.innerHTML = relatedHTML(it);
