@@ -1,0 +1,6 @@
+# 로컬 수집물 — 배포(Pages)에 올리지 않는다. 후보 큐·백업에는 검수 전 데이터가 들어 있다.
+collected/
+daily/
+__pycache__/
+*.pyc
+.DS_Store
