@@ -603,13 +603,14 @@
 
     /* 가이드 3장은 가로 스와이프 1줄 — 세로 높이를 줄여 첫 화면에 상품 카드가 같이 보이게 */
     .guide-sec{margin:12px 0 14px}
+    .guide-sec .sec-head{display:none}
     .guide-sec .sec-head p{display:none}
-    .guide-grid{display:flex;grid-template-columns:none;gap:9px;margin-top:10px;
+    .guide-grid{display:flex;grid-template-columns:none;gap:9px;margin-top:2px;
       overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
       scrollbar-width:none;-ms-overflow-style:none;margin-right:-16px;padding:1px 16px 3px 0}
     .guide-grid::-webkit-scrollbar{display:none}
     .guide-grid .gcard{flex:0 0 84%;scroll-snap-align:start;padding:11px 12px 10px;border-radius:12px}
-    .guide-grid .gcard .gcov{margin:-11px -12px 8px;aspect-ratio:16/3.4}
+    .guide-grid .gcard .gcov{margin:-11px -12px 8px;aspect-ratio:16/3}
     .guide-grid .gcard .gtop{margin-bottom:6px}
     .guide-grid .gcard h3{font-size:12.5px;margin-bottom:0;line-height:1.32}
     .guide-grid .gcard .gsub{display:none}
