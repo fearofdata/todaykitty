@@ -15,7 +15,6 @@
 - https://todaykitty.kr/items/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일
 - https://todaykitty.kr/guides/<slug>.html — 가이드 10편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드
 - https://todaykitty.kr/archive.html — 2026년 키티 사건·발매 아카이브
-- https://todaykitty.kr/daiso.html — 다이소 헬로키티 품번·가격(품번 확인분만)과 다이소몰 링크
 - https://todaykitty.kr/kitty-releases.ics — 헬로키티 발매·팝업 종료 일정 캘린더 구독 파일(.ics)
 - https://todaykitty.kr/privacy.html — 개인정보처리방침
 - https://todaykitty.kr/sitemap.xml — 전체 URL(상품 177쪽 포함)

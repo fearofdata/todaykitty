@@ -6,7 +6,7 @@
 정적 페이지 일괄 반영은 tools/apply_site_nav.py 를 쓴다.
 
     from site_nav import header_html, NAV_CSS, style_block
-    header_html("../", active="daiso")   # items/, guides/ 같은 하위 폴더
+    header_html("../", active="archive")  # items/, guides/ 같은 하위 폴더
     header_html("./")                    # 루트 페이지
     style_block()                        # </head> 앞에 넣을 <style> 블록
 """
@@ -23,7 +23,6 @@ TABS = [
     ("grid", "신상 목록", "상품", "index.html#grid", ""),
     ("calendar", "신상 캘린더", "캘린더", "index.html#calendar", ""),
     ("stores", "판매처", "판매처", "index.html#stores", "hide-sm"),
-    ("daiso", "다이소 품번", "다이소", "daiso.html", ""),
     ("archive", "키티소식", "소식", "archive.html", ""),
 ]
 
@@ -98,7 +97,7 @@ def header_html(prefix, active=None, curation=False, insta_id=None, contact_moda
     """공통 헤더 마크업.
 
     prefix: "index.html" 이 있는 곳까지의 상대 경로 ("" 또는 "./" 또는 "../")
-    active: 활성 탭 키 — grid / calendar / stores / daiso / archive
+    active: 활성 탭 키 — grid / calendar / stores / archive
     curation: 큐레이션 CTA 를 현재 페이지로 표시 (가이드 10편)
     insta_id: 인스타 링크에 붙일 id (메인은 "navInsta" 로 config 값을 반영)
     contact_modal: 메인의 문의 모달 버튼(id="btnContactTop")으로 만들지 여부

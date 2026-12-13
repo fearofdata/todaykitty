@@ -2,7 +2,7 @@
 """전 페이지 상단 헤더를 메인(index.html) 기준으로 통일한다.
 
 index.html 헤더(로고 + 상단 탭 7개 + 큐레이션 CTA)를 tools/site_nav.py 한 곳에서 만들고,
-정적 페이지(archive / daiso / privacy / guides* / items*)에 같은 마크업과 CSS 를 넣는다.
+정적 페이지(archive / privacy / guides* / items*)에 같은 마크업과 CSS 를 넣는다.
 생성 스크립트(tools/build_*.py)도 같은 모듈을 쓰므로 다시 생성해도 결과가 같다.
 
     python3 tools/apply_site_nav.py --check   # 반영 없이 무엇이 바뀔지 확인
@@ -20,7 +20,6 @@ HERE = Path(__file__).resolve().parent.parent
 # 활성 탭 — 페이지 성격에 맞는 탭 하나만 켠다.
 ACTIVE = {
     "archive.html": ("archive", False),
-    "daiso.html": ("daiso", False),
     "privacy.html": (None, False),
     "items/index.html": ("grid", False),
 }
@@ -29,7 +28,7 @@ HEADER_RE = re.compile(r"<header\b[^>]*>.*?</header>", re.S)
 
 
 def targets():
-    files = [HERE / "archive.html", HERE / "daiso.html", HERE / "privacy.html"]
+    files = [HERE / "archive.html", HERE / "privacy.html"]
     files += sorted((HERE / "guides").glob("*.html"))
     files += sorted((HERE / "items").glob("*.html"))
     return files
