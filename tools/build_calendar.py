@@ -203,7 +203,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .chip.end{background:#F6F6F8;color:var(--sub)}
 .chip.end .dd{color:#7B7887}
 .chip.more{background:none;border:0;color:var(--muted);font-size:10px;font-weight:700;padding:0 5px}
-.cell .dots{display:none}
+.cell .mchips{display:none}
 
 /* 선택일 상세(PC) */
 .side{position:sticky;top:82px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:16px 16px 18px}
@@ -294,17 +294,23 @@ footer.site{border-top:1px solid var(--line);background:var(--cream);margin-top:
 
 @media(max-width:900px){
   .calwrap{grid-template-columns:1fr;gap:0}
-  .side{display:none}
+  .side{display:block;position:static;margin:10px 0 0;padding:14px 14px 16px}
+  .side .sh{margin:0 0 10px}
   .board{padding:10px 9px 12px}
   .dow{gap:3px}
   .grid{gap:4px}
-  .cell{min-height:46px;padding:4px 3px 5px;border-radius:7px;align-items:center;justify-content:center;gap:3px}
+  .cell{min-height:46px;padding:4px 2px 5px;border-radius:7px;align-items:center;justify-content:flex-start;gap:3px}
   .cell .dn{font-size:11.5px}
   .cell .dn .now{display:none}
   .cell .chips{display:none}
-  .cell .dots{display:flex;gap:2px;min-height:5px}
-  .cell .dots i{width:4px;height:4px;border-radius:50%;background:var(--rose);display:block;opacity:.5}
-  .cell.sel .dots i{opacity:1}
+  /* 점 대신 짧은 키워드 미니 칩 — 한 줄에 하나씩, 넘치면 …로 잘린다 */
+  .cell .mchips{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;min-width:0}
+  .mchip{display:block;max-width:100%;padding:0 2px;border-radius:3px;font-size:9px;line-height:1.35;
+    font-weight:800;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    color:var(--rose);background:var(--rose-soft)}
+  .mchip.end{color:#7B7887;background:#F2F2F5}
+  .mchip.more{color:var(--muted);background:none;font-weight:800}
+  .cell.sel .mchips,.cell.today .mchips{opacity:1}
   .cell.has{cursor:pointer}
   .chead h1{font-size:22px}
   .chead p.cnt{font-size:12.5px}
@@ -319,7 +325,7 @@ footer.site{border-top:1px solid var(--line);background:var(--cream);margin-top:
 }
 @media(max-width:420px){
   .wrap{padding:0 15px}
-  .cell{min-height:42px;padding:3px 2px}
+  .cell{min-height:44px;padding:3px 2px}
   .mnav .lbl{min-width:82px;font-size:14px}
 }
 """
@@ -539,6 +545,34 @@ __NOSCRIPT__
     return s.length > 18 ? s.slice(0, 17).replace(/\s+$/, "") + "…" : s;
   }
 
+  /* 모바일 칸에 넣는 3~4글자 키워드 — 상품마다 알아보는 말로 고정하고, 새 상품은 제목에서 뽑는다 */
+  var MINI = {
+    "global-9090girl-kitty-2nd": "9090", "seven-wreath-set": "리스", "seven-tree-cushion": "트리쿠션",
+    "seven-keyring-set": "키링", "seven-diary": "다이어리", "seven-tiramisu": "티라미수",
+    "sb-dante-tumbler": "텀블러", "oy-esnature-toner": "토너", "cu-star-jelly": "젤리",
+    "oy-loreal-shampoo-hello-kitty": "샴푸", "oy-loreal-hairpack-hello-kitty": "헤어팩",
+    "cm29-kentroyal-oral-care": "구강케어", "cm29-kentroyal-toothpaste": "치약",
+    "gs25-tmoney-sanrio-card": "교통카드", "papajohns-hangyodon-set": "한교동",
+    "popup-verish-hello-kitty": "팝업", "verish-hk-bralette": "브라렛", "verish-hk-pushup-bra": "푸시업",
+    "verish-hk-charm-bralette-set": "참세트", "verish-hk-boyshort": "보이쇼츠", "verish-hk-brief": "브리프",
+    "verish-hk-slip": "슬립", "verish-hk-loungewear-set": "라운지", "verish-hk-cardigan-set": "가디건",
+    "verish-hk-pajama-set": "파자마", "verish-hk-bratop-set": "브라탑", "verish-hk-bratop": "브라탑",
+    "verish-hk-shorts-set": "쇼츠", "verish-hk-towel-robe": "로브", "verish-hk-pouch": "파우치",
+    "verish-hk-gift": "사은품", "popup-sanrio-question-shop": "물음표",
+    "fandom-starbucks-openrun-guide": "오픈런", "fandom-seven-diary-restock": "다이어리",
+    "global-mezzo-piano-sanrio": "미조피아", "global-ojaga-leather": "OJAGA",
+    "global-avail-sanrio": "아베일", "casetify-hello-kitty-y2k": "Y2K",
+    "urban-sophistication-hello-kitty": "어반", "uniqlo-ut-hello-kitty": "UT"
+  };
+  function miniName(it) {
+    if (MINI[it.id]) return MINI[it.id];
+    var parts = String(it.title || "").replace(/\s*[X×]\s*/g, " ").split(/\s+/).filter(Boolean);
+    var stop = /^(헬로키티|산리오캐릭터즈|산리오|스타벅스|세븐일레븐|베리시|유니클로|다이소|올리브영|무신사|CASETiFY|파파존스|컬렉션|기획|세트|1차|2차|2종|신작|굿즈)$/;
+    var cand = parts.filter(function (p) { return !stop.test(p); });
+    var s = (cand.length ? cand[cand.length - 1] : String(it.store || "신상")).replace(/[(\[]/g, "").trim();
+    return s.length > 4 ? s.slice(0, 4) : s;
+  }
+
   function metaOf(it) {
     var bits = [];
     if (it.price) bits.push(it.price);
@@ -606,14 +640,20 @@ __NOSCRIPT__
         }).join("");
         if (evs.length > 3) chips += '<span class="chip more">+' + (evs.length - 3) + "</span>";
       }
-      var dots = evs.length ? '<span class="dots" aria-hidden="true">' +
-        evs.slice(0, 3).map(function () { return "<i></i>"; }).join("") + "</span>" : '<span class="dots" aria-hidden="true"></span>';
+      /* 모바일 칸 — 점 대신 짧은 키워드. 2건까지는 그대로, 3건 이상은 1건 + '+N' */
+      var mchips = "";
+      if (evs.length) {
+        var show = evs.length > 2 ? evs.slice(0, 1) : evs;
+        mchips = '<span class="mchips" aria-hidden="true">' + show.map(function (e) {
+          return '<span class="mchip ' + e.kind + '">' + esc(miniName(e.it)) + "</span>";
+        }).join("") + (evs.length > 2 ? '<span class="mchip more">+' + (evs.length - 1) + "</span>" : "") + "</span>";
+      }
       var aria = (c.out ? "" : (m + 1) + "월 " + c.d + "일") +
         (evs.length ? " · 일정 " + evs.length + "건 (" + evs.map(function (e) { return e.it.title; }).join(", ") + ")" : " · 일정 없음");
       html += '<div class="' + cls + '" data-date="' + c.date + '" data-out="' + (c.out ? "1" : "0") + '"' +
         (c.out ? ' aria-hidden="true"' : ' role="button" tabindex="0" aria-label="' + esc(aria) + '"') + '>' +
         '<span class="dn">' + c.d + (isToday ? '<span class="now">오늘</span>' : "") + "</span>" +
-        dots + '<span class="chips">' + chips + "</span></div>";
+        mchips + '<span class="chips">' + chips + "</span></div>";
     });
     grid.innerHTML = html;
   }
@@ -627,6 +667,8 @@ __NOSCRIPT__
     var evs = map[state.sel] || [];
     var d = parseD(state.sel);
     var label = d ? (d.getMonth() + 1) + "월 " + d.getDate() + "일 (" + DOW.charAt(d.getDay()) + ")" : "오늘 일정";
+    /* 보이는 달 밖 날짜를 골랐을 때는 그 카드가 '이 달 일정'이 아님을 제목에서 밝힌다 */
+    if (d && (d.getFullYear() !== state.y || d.getMonth() !== state.m)) label = "다음 일정 · " + label;
     if (title) title.textContent = label;
     if (cnt) cnt.textContent = evs.length ? evs.length + "건" : "";
     if (!evs.length) {
@@ -644,7 +686,7 @@ __NOSCRIPT__
       var tg = tagFor(e);
       return '<div class="sitem">' +
         '<div class="top"><span class="tag ' + tg.tone + '">' + esc(tg.t) + "</span>" +
-        '<span class="cat">' + esc(e.it.store || "") + (e.kind === "end" ? " · 마감" : "") + "</span></div>" +
+        '<span class="cat">' + esc(e.it.store || "") + "</span></div>" +
         '<div class="body">' + thumbOf(e.it) +
         "<div><h3><a href=\"" + itemHref(e.it) + "\">" + esc(e.it.title) + "</a></h3>" +
         '<p class="meta">' + esc(metaOf(e.it)) + "</p></div></div>" +
@@ -728,14 +770,15 @@ __NOSCRIPT__
     return Object.keys(map).sort().filter(function (k) { return k.indexOf(pre) === 0; })[0] || tk;
   }
 
-  function selectDate(key, scroll) {
+  function selectDate(key, mobile) {
     var map = byDate(buildEvents(state.items));
     state.sel = key;
     renderGrid(map);
     renderSide(map);
-    if (scroll) {
-      var g = document.getElementById("d-" + key);
-      if (g && g.scrollIntoView) g.scrollIntoView({ behavior: "smooth", block: "start" });
+    /* 모바일: 달력 바로 아래 선택일 상세 카드가 화면 밖이면 그 카드까지만 살짝 올린다 */
+    if (mobile) {
+      var side = document.getElementById("calSide");
+      if (side && side.scrollIntoView) side.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
   }
 
