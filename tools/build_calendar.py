@@ -58,6 +58,9 @@ def events(snap):
             out.append((to, "end", it))
         if not frm and not to and it.get("date"):
             out.append((it["date"], "start", it))
+    # 팬덤 '화제' 글이 같은 날 같은 상품 일정과 겹치면 상품 쪽만 남긴다(화면과 같은 규칙)
+    seen = {(d, k) for d, k, it in out if it.get("content_type") != "fandom"}
+    out = [e for e in out if e[2].get("content_type") != "fandom" or (e[0], e[1]) not in seen]
     out.sort(key=lambda e: (e[0], 0 if e[1] != "end" else 1, e[2].get("title", "")))
     return out
 
@@ -484,6 +487,13 @@ __NOSCRIPT__
       if (frm) out.push({ it: it, ord: ord, date: frm, kind: (d.type === "upcoming" ? "open" : "start"), lbl: d.label || "" });
       if (to) out.push({ it: it, ord: ord, date: to, kind: "end", lbl: "" });
     });
+    /* 같은 날 같은 종류의 일정이 팬덤 '화제' 글과 상품에 겹치면 상품 쪽만 남긴다
+       (예: 산리오캐릭터즈 헬로키티 다이어리 2차 재입고 = 세븐일레븐 키티 다이어리 재입고 소식) */
+    var seen = {};
+    out.forEach(function (e) { if (e.it.content_type !== "fandom") seen[e.date + "|" + e.kind] = 1; });
+    out = out.filter(function (e) {
+      return e.it.content_type !== "fandom" || !seen[e.date + "|" + e.kind];
+    });
     out.sort(function (a, b) {
       if (a.date !== b.date) return a.date < b.date ? -1 : 1;
       var ka = a.kind === "end" ? 1 : 0, kb = b.kind === "end" ? 1 : 0;
@@ -511,11 +521,18 @@ __NOSCRIPT__
     return { t: (e.lbl ? e.lbl + " " : "") + "시작", tone: "start" };
   }
 
-  /* 칸 앞에 붙는 D-day — 지난 시작 일정은 날짜 자체가 말해 주므로 이름만 쓴다 */
+  /* 칸 앞에 붙는 짧은 D-day — 좁은 칸에서는 이름 자리를 지키려고 '2차' 같은 꼬리표를 뺀다
+     (전체 표기는 오른쪽 상세·아래 일정에서 본다). 지난 시작 일정은 이름만 쓴다. */
   function chipTag(e) {
     var left = diffDays(parseD(e.date), todayLocal());
-    if (e.kind === "start" && left < 0) return "";
-    return tagFor(e).t.replace(/^마감 /, "");
+    if (e.kind === "end") {
+      if (left < 0) return "종료";
+      if (left === 0) return "오늘 마감";
+      return "마감 D-" + left;
+    }
+    if (left < 0) return "";
+    if (left === 0) return "오늘";
+    return "D-" + left;
   }
 
   /* 칸 안에 들어갈 짧은 이름 — 콜라보 앞 브랜드는 한 토큰만 떼고 18자에서 자른다 */
