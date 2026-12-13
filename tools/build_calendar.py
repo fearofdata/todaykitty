@@ -335,7 +335,9 @@ def build():
     ref = data.get("updated") or dt.date.today().isoformat()
     snap = scheduled(data["items"])
     total = len(data["items"])
-    always = total - len(snap)
+    # 달력에 실제로 오르는 상품 수(같은 날 팬덤 중복 글은 빠진다) — 나머지를 '상시 판매'로 적어 산수가 맞게
+    shown = len({it["id"] for _, _, it in events(snap)})
+    always = total - shown
     nav = header_html("", active="calendar")
     css = CSS
     ns = noscript_html(snap, ref)
