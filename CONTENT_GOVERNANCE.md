@@ -56,6 +56,8 @@
 - 같은 사실을 `archive.json`, `data.json`, `caption.txt`, `meta.json`, `insta-pack-*.json`에 각각 적을 때 값이 어긋나면 안 된다. 한 곳을 고치면 나머지도 같은 값으로 맞춘다.
 - 아카이브·상품 데이터에 없는 사건으로 콘텐츠를 만들지 않는다. 새 사실이면 원천에 출처와 함께 먼저 등록한다.
 - 문안은 `insta-pack-*.json`의 `items`·`closing`에서 생성한다. 카드 이미지와 캡션의 품목 수·가격·날짜가 자동으로 같아진다.
+- `data.json`의 `"pin"`(2 → 1 순서)은 오늘 가장 중요한 소식(예: 세븐일레븐 다이어리 2차 재입고)을 메인 목록 맨 앞에 고정하는 표시다. **`date`는 실제 출시일·확인일 그대로 두고 순서만 당긴다** — 출시일을 오늘로 바꾸지 않는다. 종료·품절이 되면 자동으로 해제된다(`cmpReco`).
+- 일정이 있는 항목(`dday`가 `upcoming`·`ongoing`·`until`)만 `calendar.html`(신상 캘린더)에 실린다. 상시 판매(`always`)는 달력에서 빼고 전체 상품 목록에만 둔다.
 
 ## 5. 비주얼 일치
 
@@ -115,7 +117,7 @@
 
 1. **수집** — `collect_news.py`로 소식·상품을 모은다. 원문 URL과 확인일을 함께 남긴다.
 2. **원천 등록** — 사건은 `archive.json`, 상품은 `data.json`에 먼저 넣는다. 날짜·출처·이미지가 없으면 등록하지 않는다.
-3. **사이트 반영** — `python3 tools/build_archive.py`, `python3 tools/build_items.py`로 todaykitty.kr에 먼저 올린다.
+3. **사이트 반영** — `python3 tools/build_archive.py`, `python3 tools/build_items.py`, `python3 tools/build_calendar.py`(신상 캘린더), `python3 tools/build_seo.py`로 todaykitty.kr에 먼저 올린다.
 4. **카드 생성** — `insta-pack-*.json`에 items·closing을 채우고 렌더한다.
    - 상품형: `python3 render_cards.py --item-json insta-pack-YYYY-MM-DD.json --item-id <id>`
    - 스토리형: `python3 tools/render_story_1212.py --only <piece>`

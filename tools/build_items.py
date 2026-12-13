@@ -521,7 +521,7 @@ def render_item(it, ref, by_cat):
     {rel}
     <div class="note-box" style="margin-top:26px">
       <b>오늘의키티</b>는 국내에서 실제 판매 중인 헬로키티·산리오 신상을 모아 판매처·가격·재고 확인 방법을 정리합니다.
-      <a href="../index.html#calendar" style="color:var(--rose);font-weight:700">신상 캘린더</a>와
+      <a href="../calendar.html" style="color:var(--rose);font-weight:700">신상 캘린더</a>와
       <a href="../items/index.html" style="color:var(--rose);font-weight:700">전체 상품 목록</a>도 함께 보세요.
     </div>
   </article>
@@ -570,7 +570,7 @@ def render_index(data, cats, ref):
     <p class="lead">국내에서 실제 판매 중인 상품을 카테고리별로 모았습니다. 상품 이름을 누르면 가격·판매처·재고 확인 방법이 있는 상세 페이지로 이동합니다.</p>
     <p class="meta">{ref.replace("-", ".")} 확인 기준 · 오늘의키티 편집부 · 가격·재고는 판매처 공지가 우선</p>
     <div class="static-cat">{''.join(groups)}</div>
-    <div class="note-box" style="margin-top:24px">가격·재고·행사 기간은 {ref.replace("-", ".")} 확인 값이며 판매처 사정에 따라 달라질 수 있습니다. <a href="../index.html#calendar" style="color:var(--rose);font-weight:700">신상 캘린더</a>에서 날짜별로도 볼 수 있습니다.</div>
+    <div class="note-box" style="margin-top:24px">가격·재고·행사 기간은 {ref.replace("-", ".")} 확인 값이며 판매처 사정에 따라 달라질 수 있습니다. <a href="../calendar.html" style="color:var(--rose);font-weight:700">신상 캘린더</a>에서 날짜별로도 볼 수 있습니다.</div>
   </article>
 </main>
 """ + footer("../") + "</body>\n</html>\n"

@@ -19,6 +19,7 @@ HERE = Path(__file__).resolve().parent.parent
 
 # 활성 탭 — 페이지 성격에 맞는 탭 하나만 켠다.
 ACTIVE = {
+    "calendar.html": ("calendar", False),
     "archive.html": ("archive", False),
     "privacy.html": (None, False),
     "items/index.html": ("grid", False),
@@ -28,10 +29,10 @@ HEADER_RE = re.compile(r"<header\b[^>]*>.*?</header>", re.S)
 
 
 def targets():
-    files = [HERE / "archive.html", HERE / "privacy.html"]
+    files = [HERE / "calendar.html", HERE / "archive.html", HERE / "privacy.html"]
     files += sorted((HERE / "guides").glob("*.html"))
     files += sorted((HERE / "items").glob("*.html"))
-    return files
+    return [f for f in files if f.exists()]
 
 
 def plan(path):

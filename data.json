@@ -4964,6 +4964,7 @@
   },
   {
    "id": "seven-diary",
+   "pin": 2,
    "date": "2026-11-28",
    "date_label": "11.28 출시 · 12.23 재입고",
    "badge": "완판 · 12.23 재입고",
@@ -10134,6 +10135,7 @@
   },
   {
    "id": "fandom-seven-diary-restock",
+   "pin": 1,
    "date": "2026-12-11",
    "date_label": "12.11 화제",
    "badge": "재입고 확정",

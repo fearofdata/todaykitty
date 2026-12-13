@@ -169,6 +169,20 @@
     .topcards .ig-follow .ig-btn{margin-top:14px;width:100%;padding:9px 14px}
   }
 
+  /* 다음 발매 슬라이더 (2026-12-13) — 카드 안에서 최대 5건을 화살표·스와이프로 넘긴다
+     구조: tlh(라벨·D-day·1/N 화살표) → tlb(제목·날짜·장소) → acts(구글 캘린더·구독). */
+  .todayline .tl-dday .tlh{display:flex;align-items:center;gap:8px;width:100%;min-height:24px}
+  .todayline .tl-nav{display:flex;align-items:center;gap:1px;margin-left:auto;flex:none}
+  .todayline .tl-nav button{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;
+    font-size:14px;line-height:1;color:var(--sub);border:1px solid transparent;transition:color .14s,background .14s,border-color .14s}
+  .todayline .tl-nav button:hover{color:var(--ink);background:var(--soft);border-color:var(--line-2)}
+  .todayline .tl-nav button:focus-visible{outline:2px solid var(--rose-line);outline-offset:1px}
+  .todayline .tl-pos{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:-.01em;
+    font-variant-numeric:tabular-nums;padding:0 5px;white-space:nowrap}
+  .todayline .tl-dday .tlb{transition:opacity .12s}
+  .todayline .tl-dday.is-swap .tlb{opacity:.25}
+  .todayline .tl-dday .t{touch-action:pan-y}
+
   /* 브리핑 룸 섹션 타이틀 (2026-12-13) — 상단 3열 카드 바로 위. 에디터 큐레이션·전체 상품과 같은 서체·크기·색 */
   .sec-head.brief-head{margin:0 0 14px}
 
@@ -619,33 +633,20 @@
   .rel .t{font-size:12px;font-weight:600;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   body.modal-open{overflow:hidden}
 
-  /* 신상 캘린더 · 문의 · 토스트 */
-  .cal-card{margin:26px 0 0;border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:18px 20px}
-  .cal-head{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-  .cal-head .t{font-size:13.5px;font-weight:800;letter-spacing:-.02em;margin:0}
-  .cal-head .s{margin:4px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}
-  .cal-nav{margin-left:auto;display:flex;align-items:center;gap:5px}
-  .cal-nav button{width:28px;height:28px;border-radius:7px;border:1px solid var(--line-2);background:#fff;color:var(--sub);font-size:14px;display:grid;place-items:center;line-height:1}
-  .cal-nav button:hover{color:var(--ink);border-color:#CFCED6}
-  .cal-nav .m{font-size:12.5px;font-weight:800;min-width:72px;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-  .cal-week,.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
-  .cal-week{margin-bottom:4px}
-  .cal-week span{font-size:10.5px;color:var(--muted);text-align:center;padding:2px 0;font-weight:700}
-  .cal-week span:first-child{color:var(--rose)}
-  .cal-cell{position:relative;min-height:54px;border-radius:8px;border:1px solid transparent;background:var(--soft);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 3px;transition:.14s}
-  .cal-cell .d{font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums;line-height:1}
-  .cal-cell.empty{background:transparent;border-color:transparent}
-  .cal-cell.has{cursor:pointer;border-color:var(--rose-line);background:var(--rose-soft)}
-  .cal-cell.has:hover{background:#FFE7EF}
-  .cal-cell.today .d{color:var(--rose);font-weight:900}
-  .cal-cell.sel{background:var(--rose);border-color:var(--rose)}
-  .cal-cell.sel .d,.cal-cell.sel .n{color:#fff}
-  .cal-cell .ev{display:flex;gap:2px;line-height:1}
-  .cal-cell .ev i{width:4px;height:4px;border-radius:50%;background:var(--rose);display:block;opacity:.55}
-  .cal-cell.sel .ev i{background:#fff;opacity:.85}
-  .cal-cell .n{font-size:9.5px;font-weight:800;color:var(--rose);line-height:1}
-  @media (max-width:560px){.cal-card{padding:14px 13px}.cal-cell{min-height:44px}.cal-cell .ev{display:none}}
+  /* 신상 캘린더 안내 카드 (2026-12-13) — 달력은 calendar.html 로 옮기고 메인에는 넘기는 카드만 */
+  .cal-teaser{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:26px 0 0;
+    border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:18px 20px}
+  .cal-teaser .ct-tx{flex:1 1 320px;min-width:0}
+  .cal-teaser .t{margin:0;font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+  .cal-teaser .s{margin:4px 0 0;font-size:11.5px;color:var(--muted);line-height:1.6}
+  .cal-teaser .ct-btn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:8px;
+    background:var(--rose);border:1px solid var(--rose);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+    transition:background .15s,border-color .15s}
+  .cal-teaser .ct-btn:hover{background:#C90043;border-color:#C90043;color:#fff}
+  .cal-teaser .ct-btn .ar{font-size:12px;line-height:1}
+  @media (max-width:560px){.cal-teaser{margin-top:20px;padding:15px 14px}.cal-teaser .ct-btn{width:100%;justify-content:center}}
+
+  /* 문의 · 토스트 */
 
   .date-filter{margin:16px 0 0}
   .date-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:8px;
@@ -731,11 +732,6 @@
     .store{font-size:9.5px}
     #grid > .empty{padding:44px 16px}
 
-    .cal-card{margin:24px 0 0;padding:14px 12px 12px}
-    .cal-head{margin-bottom:11px}
-    .cal-head .s{font-size:11px}
-    .cal-cell{min-height:42px;padding:4px 2px}
-    .cal-cell .d{font-size:11px}
     .dir-row{padding:10px 2px;gap:2px 10px}
     .dir-row .k{font-size:12.5px}
     .dir-row .v{font-size:12px}
@@ -1376,7 +1372,7 @@
     </a>
     <nav class="top" aria-label="주요 메뉴">
       <a href="#grid" class="active" aria-current="page"><span class="lbl-full">신상 목록</span><span class="lbl-sm">상품</span></a>
-      <a href="#calendar"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
+      <a href="calendar.html"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
       <a href="#stores" class="hide-sm">판매처</a>
       <a href="archive.html"><span class="lbl-full">키티소식</span><span class="lbl-sm">소식</span></a>
       <a href="https://www.instagram.com/todaykitty.kr/" class="hide-sm" id="navInsta" target="_blank" rel="noopener"><span class="lbl-full">인스타그램</span><span class="lbl-sm">인스타</span></a>
@@ -1411,12 +1407,18 @@
   <!-- 769px부터 3열 카드(다음 발매 · 오늘 뜬 소식 · 인스타그램 팔로우)로 나란히, 모바일은 기존 2단 박스 + 배너 그대로 -->
   <div class="topcards" id="topCards">
   <section class="todayline" id="todayLine" aria-label="오늘 뜬 소식과 다음 발매 일정">
-    <div class="tl tl-dday">
+    <!-- 다음 발매: 좌우 스와이프(터치)·화살표로 최대 5건을 넘겨 본다. 스크립트가 없으면 첫 장이 남는다. -->
+    <div class="tl tl-dday" id="tlDday">
       <div class="tlh">
-        <span class="k hot">다음 발매</span>
+        <span class="k hot" id="tlK">다음 발매</span>
         <span class="d" id="tlD">D-5</span>
+        <div class="tl-nav" role="group" aria-label="다음 발매 일정 넘겨보기">
+          <button type="button" id="tlPrev" aria-label="이전 일정">‹</button>
+          <span class="tl-pos" id="tlPos" aria-live="polite">1 / 4</span>
+          <button type="button" id="tlNext" aria-label="다음 일정">›</button>
+        </div>
       </div>
-      <div class="tlb">
+      <div class="tlb" id="tlBody">
         <a class="t" id="tlT" href="#global-9090girl-kitty-2nd">9090girl X 헬로키티 2차 컬렉션</a>
         <span class="m" id="tlM">12.18 21:00 · YZ STORE · 9090 매장</span>
       </div>
@@ -1567,21 +1569,13 @@
 </noscript>
 <!-- STATIC-CATALOG:END -->
 
-  <!-- 신상 캘린더 -->
-  <section class="cal-card" id="calendar" aria-label="신상 캘린더">
-    <div class="cal-head">
-      <div>
-        <p class="t">신상 캘린더</p>
-        <p class="s">날짜를 누르면 그날 올라온 신상만 모아서 보여줍니다.</p>
-      </div>
-      <div class="cal-nav">
-        <button id="calPrev" type="button" aria-label="이전 달">‹</button>
-        <span class="m" id="calLabel">2026.12</span>
-        <button id="calNext" type="button" aria-label="다음 달">›</button>
-      </div>
+  <!-- 신상 캘린더는 전용 페이지로 분리 (2026-12-13) — 메인에는 넘기는 카드만 남긴다 -->
+  <section class="cal-teaser" id="calendar" aria-label="신상 캘린더 안내">
+    <div class="ct-tx">
+      <p class="t">신상 캘린더</p>
+      <p class="s">발매·재입고·팝업 마감을 월간 달력과 일자별 일정으로 한 화면에서 봅니다.</p>
     </div>
-    <div class="cal-week" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
-    <div class="cal-grid" id="calGrid"></div>
+    <a class="ct-btn" href="calendar.html">전체 캘린더 보기 <span class="ar" aria-hidden="true">→</span></a>
   </section>
 
   <section class="stores-sec" id="stores" aria-label="판매처 안내">
@@ -1626,7 +1620,7 @@
     <div>
       <h4>바로가기</h4>
       <ul>
-        <li><a href="#calendar">신상 캘린더</a></li>
+        <li><a href="calendar.html">신상 캘린더</a></li>
         <li><a href="#grid">신상 목록·가격표</a></li>
         <li><a href="#guide">큐레이션 10편</a></li>
         <li><a href="items/index.html">상품 전체 목록</a></li>
@@ -1977,13 +1971,21 @@
     return n > 0 ? n : null;
   }
   function ordOf(it) { var n = state.ord[it.id]; return typeof n === "number" ? n : 9999; }
-  /* 기본 추천순: 판매 중 → 사진 없는 상품 → 종료·품절 순, 그 안에서 최신 날짜, 그다음 데이터 순서 */
+  /* 기본 추천순: (핀 고정) → 판매 중 → 사진 없는 상품 → 종료·품절 순, 그 안에서 최신 날짜, 그다음 데이터 순서 */
   function recoRank(it) {
     if (isClosed(it)) return 2;
     if (!hasPhoto(it)) return 1;
     return 0;
   }
+  /* data.json 의 "pin": 1 은 오늘 가장 중요한 소식(예: 세븐일레븐 다이어리 2차 재입고)을
+     목록 맨 앞에 고정한다. 날짜(date)는 실제 출시일 그대로 두고 순서만 앞으로 당긴다. */
+  function pinOf(it) {
+    if (!it || !it.pin || isClosed(it)) return 0;
+    return Number(it.pin) || 1;
+  }
   function cmpReco(a, b) {
+    var pn = pinOf(b) - pinOf(a);
+    if (pn) return pn;
     var r = recoRank(a) - recoRank(b);
     if (r) return r;
     var da = sortDate(a), db = sortDate(b);
@@ -2073,52 +2075,85 @@
       (ev.details ? "&details=" + encodeURIComponent(ev.details) : "") +
       (ev.loc ? "&location=" + encodeURIComponent(ev.loc) : "");
   }
-  function tlNext() {
-    var t = todayLocal(), best = null;
+  /* 다음 발매 슬라이드 후보 — 가까운 순(최대 30일), 같은 날짜·같은 분류는 한 장만.
+     사진이 없거나 팬덤 '화제' 글은 카드 사진이 비어 보이므로 뺀다.
+     앞쪽(발매 예정·팝업/전시)이 있으면 그것만 쓰고, 없으면 마감 일정으로 채운다. */
+  function tlSlides() {
+    var t = todayLocal(), out = [];
     items().forEach(function (it) {
-      var d = it.dday || {};
-      if (d.type === "upcoming" && d.from) {
-        var a = parseD(d.from);
-        if (a && diffDays(a, t) >= 0 && (!best || a < best.at)) best = { it: it, at: a, kind: "open" };
-        return;
-      }
-      if (d.to) {
-        var b = parseD(d.to);
-        if (!b) return;
-        var left = diffDays(b, t);
-        if (left >= 0 && left <= 7 && (!best || b < best.at)) best = { it: it, at: b, kind: "end" };
-      }
+      var d = it.dday || {}, at = null, kind = "";
+      if (d.type === "upcoming" && d.from) { at = parseD(d.from); kind = "open"; }
+      else if (d.to) { at = parseD(d.to); kind = "end"; }
+      if (!at) return;
+      var left = diffDays(at, t);
+      if (left < 0 || left > 30) return;
+      if (!hasPhoto(it) || it.content_type === "fandom") return;
+      out.push({ it: it, at: at, left: left, kind: kind,
+        pri: (kind === "open" || it.category === "팝업·전시") ? 0 : 1 });
     });
-    return best;
+    out.sort(function (a, b) { return a.left - b.left || a.pri - b.pri; });
+    var seen = {}, uniq = [];
+    out.forEach(function (c) {
+      var key = c.left + "|" + c.it.category;
+      if (seen[key]) return;
+      seen[key] = 1; uniq.push(c);
+    });
+    var lead = uniq.filter(function (c) { return c.pri === 0; });
+    return (lead.length ? lead : uniq).slice(0, 5);
   }
+
+  var tlState = { i: 0, list: [] };
+
+  /* 현재 슬라이드 1장을 카드에 반영 — 제목·날짜·장소·D-day·구글 캘린더 링크·1/N */
+  function tlShow(i) {
+    var list = tlState.list;
+    if (!list.length) return;
+    tlState.i = ((i % list.length) + list.length) % list.length;
+    var c = list[tlState.i], it = c.it;
+    var card = document.getElementById("tlDday");
+    var kEl = document.getElementById("tlK");
+    var dEl = document.getElementById("tlD");
+    var tEl = document.getElementById("tlT");
+    var mEl = document.getElementById("tlM");
+    var gEl = document.getElementById("tlG");
+    var pEl = document.getElementById("tlPos");
+    if (!tEl) return;
+    if (kEl) {
+      kEl.textContent = c.kind === "end" ? "마감 임박" : "다음 발매";
+      kEl.className = "k" + (c.kind === "end" ? "" : " hot");
+    }
+    if (dEl) dEl.textContent = c.left === 0 ? "D-DAY" : "D-" + c.left;
+    tEl.textContent = it.title + (c.kind === "end" ? " 마감" : "");
+    tEl.setAttribute("href", "#" + it.id);
+    if (mEl) {
+      var when = tlMD(c.at) + (c.kind === "open" && TL_TIME[it.id] ? " " + TL_TIME[it.id] : "");
+      mEl.textContent = when + (it.store ? " · " + it.store : "");
+    }
+    if (pEl) pEl.textContent = (tlState.i + 1) + " / " + list.length;
+    if (gEl) {
+      var ev = { text: it.title + (c.kind === "end" ? " 마감" : ""), allDay: c.kind === "end", start: c.at,
+        end: new Date(c.at.getTime() + 86400000),
+        details: (it.sale_note || "") + " · todaykitty.kr", loc: it.store || "" };
+      if (c.kind === "open" && TL_TIME[it.id]) {
+        var hm = TL_TIME[it.id].split(":");
+        ev.start = new Date(c.at.getTime()); ev.start.setHours(+hm[0], +hm[1], 0, 0);
+        ev.end = new Date(ev.start.getTime() + 3600000);
+      }
+      gEl.setAttribute("href", tlGcal(ev));
+    }
+    if (card) {
+      card.setAttribute("aria-label", (c.kind === "end" ? "마감 임박 " : "다음 발매 ") +
+        (tlState.i + 1) + "/" + list.length + " " + it.title);
+      card.classList.add("is-swap");
+      setTimeout(function () { card.classList.remove("is-swap"); }, 130);
+    }
+  }
+
   function renderTodayLine() {
     var tEl = document.getElementById("tlT");
     if (!tEl) return;
-    var best = tlNext();
-    if (best) {
-      var it = best.it, left = diffDays(best.at, todayLocal());
-      var dEl = document.getElementById("tlD");
-      var mEl = document.getElementById("tlM");
-      var gEl = document.getElementById("tlG");
-      if (dEl) dEl.textContent = left === 0 ? "D-DAY" : "D-" + left;
-      tEl.textContent = it.title + (best.kind === "end" ? " 마감" : "");
-      tEl.setAttribute("href", "#" + it.id);
-      if (mEl) {
-        var when = tlMD(best.at) + (best.kind === "open" && TL_TIME[it.id] ? " " + TL_TIME[it.id] : "");
-        mEl.textContent = when + (it.store ? " · " + it.store : "");
-      }
-      if (gEl) {
-        var ev = { text: it.title, allDay: best.kind === "end", start: best.at,
-          end: new Date(best.at.getTime() + 86400000),
-          details: (it.sale_note || "") + " · todaykitty.kr", loc: it.store || "" };
-        if (best.kind === "open" && TL_TIME[it.id]) {
-          var hm = TL_TIME[it.id].split(":");
-          ev.start = new Date(best.at.getTime()); ev.start.setHours(+hm[0], +hm[1], 0, 0);
-          ev.end = new Date(ev.start.getTime() + 3600000);
-        }
-        gEl.setAttribute("href", tlGcal(ev));
-      }
-    }
+    tlState.list = tlSlides();
+    tlShow(0);
     if (window.fetch && location.protocol !== "file:") {
       fetch("archive.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
         .then(function (a) {
@@ -2240,11 +2275,6 @@
       return true;
     });
     return sortItems(list);
-  }
-
-  function itemsOnDate(date) {
-    if (!date) return [];
-    return items().filter(function (it) { return itemDates(it).indexOf(date) !== -1; });
   }
 
   /* ---------- 렌더 ---------- */
@@ -2402,7 +2432,7 @@
   }
 
   function render() {
-    renderStats(); renderFilters(); renderCalendar(); renderDateFilter(); renderGrid(); renderDday();
+    renderStats(); renderFilters(); renderGrid(); renderDday();
     renderSearchStatus(); syncSearchLayout(); syncFromHash();
   }
 
@@ -2423,84 +2453,8 @@
     if (d.to && out.indexOf(d.to) === -1) out.push(d.to);
     return out;
   }
-  /* 날짜별 모임 — 한 상품이 같은 날짜에 두 줄로 세어지지 않게 날짜·상품 기준으로 한 번만 담는다.
-     캘린더 배지 숫자와 날짜를 눌렀을 때 보이는 건수가 같은 이유. */
-  function eventMap() {
-    var map = {};
-    function push(date, it, label, kind) {
-      if (!date) return;
-      var bucket = map[date] = map[date] || [];
-      for (var i = 0; i < bucket.length; i++) { if (bucket[i].it.id === it.id) return; }
-      bucket.push({ it: it, label: label, kind: kind });
-    }
-    items().forEach(function (it) {
-      var d = it.dday || {};
-      if (it.date) push(it.date, it, "출시", "release");
-      if (d.from && d.from !== it.date) push(d.from, it, (d.label || "") + " 시작", "release");
-      if (d.to) push(d.to, it, "행사·판매 종료", "end");
-    });
-    return map;
-  }
-
-  var calState = { y: 0, m: 0 };
-  function calInit() {
-    var t = todayLocal();
-    calState.y = t.getFullYear();
-    calState.m = t.getMonth();
-    var map = eventMap();
-    var prefix = calState.y + "-" + pad2(calState.m + 1);
-    var has = false;
-    Object.keys(map).forEach(function (k) { if (k.indexOf(prefix) === 0) has = true; });
-    if (!has) {
-      var dates = Object.keys(map).sort();
-      if (dates.length) {
-        var p = dates[dates.length - 1].split("-").map(Number);
-        calState.y = p[0]; calState.m = p[1] - 1;
-      }
-    }
-  }
-
-  function renderCalendar() {
-    var grid = document.getElementById("calGrid");
-    if (!grid) return;
-    if (!calState.y) calInit();
-    var map = eventMap();
-    var y = calState.y, m = calState.m;
-    var label = document.getElementById("calLabel");
-    if (label) label.textContent = y + "." + pad2(m + 1);
-
-    var startDow = new Date(y, m, 1).getDay();
-    var daysIn = new Date(y, m + 1, 0).getDate();
-    var t = todayLocal();
-    var html = "";
-    var i;
-    for (i = 0; i < startDow; i++) html += '<span class="cal-cell empty" aria-hidden="true"></span>';
-
-    for (var d = 1; d <= daysIn; d++) {
-      var key = y + "-" + pad2(m + 1) + "-" + pad2(d);
-      var evs = map[key] || [];
-      var isToday = t.getFullYear() === y && t.getMonth() === m && t.getDate() === d;
-      var isSel = state.date === key;
-      var cls = "cal-cell" + (evs.length ? " has" : "") + (isToday ? " today" : "") + (isSel ? " sel" : "");
-      var aria = (m + 1) + "월 " + d + "일 · " + (evs.length ? "신상 " + evs.length + "건 (" + evs.map(function (e) { return e.it.title; }).join(", ") + ")" : "일정 없음");
-      html += '<button type="button" class="' + cls + '"' + (evs.length ? ' data-date="' + key + '"' : ' disabled') + ' aria-label="' + esc(aria) + '">' +
-        '<span class="d">' + d + "</span>" +
-        (evs.length ? '<span class="ev" aria-hidden="true">' + evs.slice(0, 3).map(function () { return "<i></i>"; }).join("") + "</span>" : "") +
-        (evs.length ? '<span class="n">' + evs.length + "</span>" : "") +
-        "</button>";
-    }
-    grid.innerHTML = html;
-  }
-
-  function renderDateFilter() {
-    var box = document.getElementById("dateFilter");
-    if (!box) return;
-    if (!state.date) { box.hidden = true; box.innerHTML = ""; return; }
-    var n = itemsOnDate(state.date).length;
-    box.hidden = false;
-    box.innerHTML = '<button type="button" class="date-chip" id="clearDate">' + esc(fmtDate(state.date)) +
-      " 신상 <b>" + n + '</b>건 <span class="x" aria-hidden="true">×</span></button>';
-  }
+  /* 신상 캘린더는 2026-12-13 부로 전용 페이지(calendar.html)로 분리했다.
+     메인에서는 상단 탭과 하단 카드가 calendar.html 로 넘긴다(달력 렌더링 코드는 그 페이지에 있다). */
 
   /* ---------- 제휴 링크 · 클릭 트래킹 ---------- */
   /* 링크 우선순위 (2026-12-12 고정 · 이 순서를 바꾸지 않는다)
@@ -3467,46 +3421,35 @@
   });
   window.addEventListener("hashchange", syncFromHash);
 
-  /* ---------- 캘린더 · 날짜 필터 ---------- */
-  var calPrev = document.getElementById("calPrev");
-  var calNext = document.getElementById("calNext");
-  function shiftMonth(delta) {
-    var d = new Date(calState.y, calState.m + delta, 1);
-    calState.y = d.getFullYear();
-    calState.m = d.getMonth();
-    renderCalendar();
-  }
-  if (calPrev) calPrev.addEventListener("click", function () { shiftMonth(-1); });
-  if (calNext) calNext.addEventListener("click", function () { shiftMonth(1); });
+  /* ---------- 다음 발매 슬라이더 ---------- */
+  var tlPrevBtn = document.getElementById("tlPrev");
+  var tlNextBtn = document.getElementById("tlNext");
+  if (tlPrevBtn) tlPrevBtn.addEventListener("click", function () { tlShow(tlState.i - 1); });
+  if (tlNextBtn) tlNextBtn.addEventListener("click", function () { tlShow(tlState.i + 1); });
+
+  /* 모바일 스와이프 — 카드 안을 좌우로 밀면 이전/다음 일정. 세로 스크롤은 방해하지 않는다. */
+  (function () {
+    var card = document.getElementById("tlDday");
+    if (!card) return;
+    var x0 = null, y0 = 0;
+    card.addEventListener("touchstart", function (e) {
+      if (!e.touches || e.touches.length !== 1) { x0 = null; return; }
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+    }, { passive: true });
+    card.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var tp = (e.changedTouches && e.changedTouches[0]) || null;
+      var dx = tp ? tp.clientX - x0 : 0, dy = tp ? tp.clientY - y0 : 0;
+      x0 = null;
+      if (Math.abs(dx) < 36 || Math.abs(dx) < Math.abs(dy)) return;
+      tlShow(tlState.i + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    card.addEventListener("touchcancel", function () { x0 = null; }, { passive: true });
+  })();
 
   document.addEventListener("click", function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
-
-    var cell = t.closest(".cal-cell[data-date]");
-    if (cell) {
-      var key = cell.getAttribute("data-date");
-      state.date = state.date === key ? "" : key;
-      state.page = 1;
-      renderCalendar();
-      renderDateFilter();
-      renderGrid();
-      renderSearchStatus();
-      syncSearchLayout();
-      var df = document.getElementById("dateFilter");
-      if (df && state.date && df.scrollIntoView) df.scrollIntoView({ behavior: "smooth", block: "center" });
-      return;
-    }
-    if (t.closest("#clearDate")) {
-      state.date = "";
-      state.page = 1;
-      renderCalendar();
-      renderDateFilter();
-      renderGrid();
-      renderSearchStatus();
-      syncSearchLayout();
-      return;
-    }
 
     var ask = t.closest("#btnContactTop, #btnContactFoot, #btnContactBanner");
     if (ask) { e.preventDefault(); openContact(); return; }
