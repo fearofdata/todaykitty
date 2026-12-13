@@ -141,3 +141,18 @@
 - 이 문서를 바꾸면 `archive.html`을 다시 빌드하고, 최근 팩부터 규칙 이탈이 없는지 확인한다.
 - 규칙과 실제 콘텐츠가 어긋난 사례가 나오면 위 표에 추가한다.
 - 문의·정정: todaykitty.kr@gmail.com
+
+---
+
+## 8. 구조화 데이터(JSON-LD) 규칙 — 2026-12-13 구글 서치콘솔 대응 후 확정
+
+`tools/build_items.py`(상품 상세)와 `tools/build_seo.py`(메인 ItemList)가 만든다. 페이지마다 붙는 타입은 데이터로 정해진다.
+
+- **Product는 사진과 확실한 원화 가격이 둘 다 있을 때만.** 사진이 없으면 구글 서치콘솔 'Merchant listings'에 `Missing field "image"`(critical)로 잡힌다. 사진을 지어내거나 로고로 대체하지 말고 `ItemPage`로 내린다.
+- **팝업·전시(`content_type: popup`)는 `Event`.** 기간(`dday.from·to`)과 장소(specs의 `장소`)는 data.json 실측값만 쓴다.
+- **가격은 확실한 값만.** `price_token()`이 "24,900원", "각 19,900원", "11,900원~"만 통과시킨다. "6만 원 이상"(구매 조건), "2,300~15,900엔"(엔화·범위)은 가격이 아니므로 넣지 않는다. 문자열의 숫자를 이어 붙이는 방식 금지(과거 "6만 원 이상"→6원 오표기 사고).
+- **`Offer.url`은 실제 구매가 되는 판매처 페이지에만.** 보도 기사(연합뉴스·조선비즈·PR TIMES)·인스타그램·발매 안내 링크는 구매처가 아니다. 구매 페이지가 없으면 url을 생략한다(스펙상 생략 가능).
+- **`shippingDetails`·`hasMerchantReturnPolicy`는 넣지 않는다.** 구글 스펙에서 이 둘은 `Offer`의 권장(Recommended) 항목이고, `OfferShippingDetails`는 deliveryTime(처리·배송 소요일)·shippingRate·shippingDestination이 모두 필수, `MerchantReturnPolicy`는 반품기간/불가/무기한 중 하나가 필수다. 판매처별 배송 소요일·반품 기간이 확인되지 않은 상품에 값을 만들면 그게 더 큰 오류다. 또 구글 가이드라인상 "페이지에서 직접 구매할 수 있어야" merchant listing 대상이므로, 판매처로 보내는 이 사이트는 대상이 아니다. 이 두 항목의 경고는 조언성으로 남겨 둔다.
+- **`aggregateRating`·`review`도 넣지 않는다.** 실제 리뷰를 수집하지 않으므로 근거가 없다(구글 리뷰 스니펫 정책 위반).
+- **`brand`에 판매처명(쿠팡·올리브영)을 쓰지 않는다.** 판매자는 `offers.seller`에만 쓴다.
+- 메인 `ItemList`(캐러셀)는 모든 항목이 같은 모양(Product)이어야 한다. 조건을 못 채우는 상품은 목록에서 빼고 `numberOfItems`를 실제 수로 센다.
