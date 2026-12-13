@@ -511,6 +511,13 @@ __NOSCRIPT__
     return { t: (e.lbl ? e.lbl + " " : "") + "시작", tone: "start" };
   }
 
+  /* 칸 앞에 붙는 D-day — 지난 시작 일정은 날짜 자체가 말해 주므로 이름만 쓴다 */
+  function chipTag(e) {
+    var left = diffDays(parseD(e.date), todayLocal());
+    if (e.kind === "start" && left < 0) return "";
+    return tagFor(e).t.replace(/^마감 /, "");
+  }
+
   /* 칸 안에 들어갈 짧은 이름 — 콜라보 앞 브랜드는 한 토큰만 떼고 18자에서 자른다 */
   function shortName(it) {
     var t = String(it.title || "").replace(/\s*[X×]\s*/g, " ");
@@ -582,9 +589,9 @@ __NOSCRIPT__
       var chips = "";
       if (evs.length) {
         chips = evs.slice(0, 3).map(function (e) {
-          var tg = tagFor(e);
+          var dd = chipTag(e);
           return '<a class="chip ' + e.kind + '" href="' + itemHref(e.it) + '" title="' + esc(e.it.title) + '">' +
-            '<span class="dd">' + esc(tg.t.replace(/^(마감 )?/, "")) + "</span>" + esc(shortName(e.it)) + "</a>";
+            (dd ? '<span class="dd">' + esc(dd) + "</span>" : "") + esc(shortName(e.it)) + "</a>";
         }).join("");
         if (evs.length > 3) chips += '<span class="chip more">+' + (evs.length - 3) + "</span>";
       }
