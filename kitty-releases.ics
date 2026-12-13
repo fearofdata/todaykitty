@@ -4,7 +4,8 @@ PRODID:-//todaykitty.kr//Hello Kitty Releases 2026//KO
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:오늘의키티 발매 캘린더
-X-WR-CALDESC:국내외 헬로키티 발매·팝업 종료 일정. todaykitty.kr 확인 기준.
+X-WR-CALDESC:헬로키티 발매·팝업 종료 일정. todaykitty.kr 확
+ 인 기준.
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -18,23 +19,24 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9090girl-2nd-online-20261218@todaykitty.kr
+UID:9090girl-2nd-online@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;TZID=Asia/Seoul:20261218T210000
 DTEND;TZID=Asia/Seoul:20261218T220000
 SUMMARY:9090girl X 헬로키티 2차 온라인 발매 (21:00)
-DESCRIPTION:13종 컬렉션. 온라인 스토어 21:00 오픈, 매장은 다음 날부터.
+DESCRIPTION:13종 컬렉션. 온라인 스토어 21:00 오픈\, 매장은
+  다음 날부터.
 LOCATION:9090girl 일본 온라인 스토어
 URL:https://todaykitty.kr/#global-9090girl-kitty-2nd
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-PT60M
 ACTION:DISPLAY
-DESCRIPTION:9090girl 헬로키티 2차 온라인 발매 1시간 전
+DESCRIPTION:9090girl X 헬로키티 2차 온라인 발매 (21:00)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9090girl-2nd-store-20261219@todaykitty.kr
+UID:9090girl-2nd-store@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
@@ -45,45 +47,62 @@ URL:https://todaykitty.kr/#global-9090girl-kitty-2nd
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:seven-diary-2nd-20261223@todaykitty.kr
+UID:seven-diary-2nd@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:세븐일레븐 헬로키티 다이어리 2차 입고
-DESCRIPTION:9,900원 만년형 다이어리 2차 물량. 앱 재고찾기로 점포 확인.
+DESCRIPTION:9\,900원 만년형 다이어리 2차 물량. 앱 재고찾
+ 기로 점포 확인.
 LOCATION:전국 세븐일레븐
 URL:https://todaykitty.kr/#seven-diary
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sanrio-question-shop-end-20261227@todaykitty.kr
+UID:puroland-xmas-end@todaykitty.kr
+DTSTAMP:20261213T030000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:산리오 퓨로랜드 크리스마스 일루미네이션 마지
+ 막 날
+DESCRIPTION:12월 25일까지 크리스마스 일루미네이션. 입장
+ 권은 클룩에서 판매.
+LOCATION:도쿄 산리오 퓨로랜드
+URL:https://todaykitty.kr/#klook-puroland-ticket
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sanrio-question-shop-end@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:산리오캐릭터즈 물음표 상점 용산 마지막 날
-DESCRIPTION:용산 아이파크몰 6층 리빙파크. 럭키백 59,000원.
-LOCATION:용산 아이파크몰 6층
+DESCRIPTION:용산 아이파크몰 6층 리빙파크. 럭키백 59\,000
+ 원.
+LOCATION:서울 용산 아이파크몰 6층
 URL:https://todaykitty.kr/#popup-sanrio-question-shop
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:verish-seongsu-end-20261231@todaykitty.kr
+UID:verish-seongsu-end@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:베리시 X 헬로키티 성수 팝업 마지막 날
-DESCRIPTION:속옷·라운지웨어 20종, 11:00~22:00, 예약 없이 현장 방문.
+DESCRIPTION:속옷·라운지웨어 20종\, 11:00~22:00\, 예약 없이 
+ 현장 방문.
 LOCATION:서울 성동구 연무장길 36 서연무장 1·2층
 URL:https://todaykitty.kr/#popup-verish-hello-kitty
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:starbucks-kitty-end-20261231@todaykitty.kr
+UID:starbucks-kitty-end@todaykitty.kr
 DTSTAMP:20261213T030000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:스타벅스 X 헬로키티 프로모션 마지막 날
-DESCRIPTION:굿즈 22종 프로모션 종료. 리유저블컵 증정은 이미 종료.
+DESCRIPTION:굿즈 22종 프로모션 종료. 리유저블컵 증정은 
+ 이미 종료.
 LOCATION:전국 스타벅스
 URL:https://todaykitty.kr/#sb-dante-tumbler
 TRANSP:TRANSPARENT
