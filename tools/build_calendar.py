@@ -328,6 +328,9 @@ footer.site{border-top:1px solid var(--line);background:var(--cream);margin-top:
   .cell{min-height:44px;padding:3px 2px}
   .mnav .lbl{min-width:82px;font-size:14px}
 }
+@media(max-width:360px){
+  .mchip{font-size:8.5px;letter-spacing:-.04em;padding:0 1px}
+}
 """
 
 
