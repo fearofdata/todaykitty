@@ -162,7 +162,11 @@ def lay_cover(img, draw, s):
                       stroke_width=rc.Fonts.stroke_for(c_size, 800), stroke_fill=ACCENT)
         return
     top = int(max(y + 24, 470))
-    box = (rc.PAD, top, rc.W - rc.PAD, 1128)
+    panel = s.get("panel")
+    if panel:
+        box = (rc.PAD, int(panel[0]), rc.W - rc.PAD, int(panel[1]))
+    else:
+        box = (rc.PAD, top, rc.W - rc.PAD, 1128)
     photo_panel(img, draw, s.get("photo"), box, radius=28, inset=14, fill=(255, 246, 249, 255),
                 fit=s.get("fit") or "cover")
     draw = ImageDraw.Draw(img, "RGBA")
@@ -271,12 +275,12 @@ def lay_capture(img, draw, s):
 def lay_photo(img, draw, s):
     y, _ = headline(draw, s["title"], 200, 64, 2, 44)
     top = int(max(y + 18, 380))
-    box = (rc.PAD, top, rc.W - rc.PAD, 900)
+    box = (rc.PAD, top, rc.W - rc.PAD, top + int(s.get("photo_h") or (900 - top)))
     photo_panel(img, draw, s.get("photo"), box, fit=s.get("fit") or "cover")
     draw = ImageDraw.Draw(img, "RGBA")
     credit_tag(draw, s.get("credit") or "", box)
     name = s.get("name") or ""
-    ny = 918
+    ny = box[3] + 20
     if name:
         n_lines, n_size = rc.fit_text(draw, name, rc.W - rc.PAD * 2, 1, 42, 28, 900)
         draw.text((rc.PAD, ny), n_lines[0], font=rc.get_fonts().get(n_size, 900), fill=PAL["ink"], anchor="la",
@@ -329,7 +333,8 @@ def lay_memes(img, draw, s):
         n_lines, n_size = rc.fit_text(draw, note, rc.W - rc.PAD * 2, 1, 21, 17, 600)
         draw.text((rc.PAD, ny), n_lines[0], font=rc.get_fonts().get(n_size, 600), fill=PAL["muted"], anchor="la")
         ny += int(n_size * 1.6)
-    bullet_list(draw, s.get("bullets") or [], ny + 20, 1178, size=26, gap_min=10)
+    bullet_list(draw, s.get("bullets") or [], ny + 20, 1178, size=26, gap_min=10,
+                fill=bool(s.get("fill")))
 
 
 def lay_bullets(img, draw, s):
@@ -564,105 +569,90 @@ LAYOUTS = {
 def piece_meme():
     return {
         "id": "pack-1212-rebel-kitty-meme",
-        "title": "프사로 돌아온 반항아 키티",
+        "title": "모니터를 내려치는 반항아 키티",
         "category": "밈·화제",
-        "source_footer": "출처 · ITmedia·엘파이스·澎湃·HSADzine·산리오 공식 굿즈 / 2026.12.12 확인",
+        "source_footer": "출처 · ITmedia(2024.12.06) · HSADzine(2025.01.09) · 샤오홍슈 / 2026.12.13 확인",
         "slides": [
-            {"layout": "cover", "tag": "밈·화제", "title": "프사로 돌아온\n반항아 키티",
-             "subtitle": "샤오홍슈 AI 짤에서 X·글로벌로, 연말마다 다시 도는 밈",
-             "frame": True,
-             "photo": "assets/items/press-itmedia-meme-collage.jpg",
-             "source": "ITmedia NEWS · 2024.12.06",
-             "url": "itmedia.co.jp/news/article/2412/06/1241206132",
-             "caption": "기사 본문에 실린 실제 짤 6컷 · 모두 AI 이미지"}, 
-            {"layout": "timeline", "title": "시작은 2024년 12월",
-             "photos": [
-                 {"path": "assets/items/cshop-case-iphone16-pro-kitty.jpg"},
-                 {"path": "assets/items/cshop-mug-ceramic-kitty.jpg"},
-                 {"path": "assets/items/cshop-lunchbox-kitty.jpg"},
-             ],
-             "credit": "산리오 공식 굿즈",
-             "photo_note": "사진은 산리오 공식 굿즈 · 밈 원본 짤은 샤오홍슈 'hellokitty 프사' 태그에서",
-             "rows": [
-                 {"date": "2024.12.05", "text": "X에서 눈에 띄기 시작, 가장 퍼진 게시물 리포스트 1.4만·좋아요 12만"},
-                 {"date": "2024.12.06", "text": "ITmedia가 '반항아 키티(破天荒キティ)'로 소개, 이미지가 망가진다는 반응도"},
-                 {"date": "2024.12.10", "text": "스페인 엘파이스가 '번아웃 키티'로 다룸"},
-                 {"date": "2024.12.11", "text": "중국 澎湃 \"직장인의 마지막 감정 배출구\""},
-                 {"date": "2025.01.09", "text": "국내 HSADzine이 '일하기 싫은 키티'로 소개"},
-             ],
-             },
+            {"layout": "cover", "tag": "밈·화제", "title": "모니터를\n내려치는 키티",
+             "subtitle": "샤오홍슈 AI 짤에서 X로 퍼진 직장인 프사",
+             "photo": "assets/items/meme-kitty-hammer.jpg",
+             "fit": "cover",
+             "bottom_left": "AI 이미지",
+             "bottom_right": "산리오 공식 이미지 아님"},
             {"layout": "memes", "title": "키티가 하는 일",
              "photos": [
-                 {"path": "assets/items/meme-kitty-hammer.jpg"},
                  {"path": "assets/items/meme-kitty-floor-fire.jpg"},
                  {"path": "assets/items/meme-kitty-bed-fire.jpg"},
+                 {"path": "assets/items/meme-kitty-laptop-fire.jpg"},
              ],
-             "photo_note": "실제로 퍼진 짤 · HSADzine 2025.01.09 기사 본문에서 발췌 (모두 AI 이미지)",
+             "photo_h": 380,
+             "credit": "샤오홍슈 AI 짤",
+             "photo_note": "실제로 퍼진 짤 · 모두 AI 이미지",
              "bullets": [
-                 "망치로 모니터를 내려친다",
                  "사무실이 타도 바닥에 누워 있다",
                  "침대에 불이 붙어도 표정은 그대로",
-                 "물을 뿌리고 카메라·PC에 총구를 겨누기도",
-                 "장면은 모두 AI 이미지라 끝없이 늘어난다",
+                 "노트북 뒤로 불길이 올라도 앉아 있다",
+                 "망치로 모니터를 내려치는 장면이 가장 많이 퍼졌다",
              ]},
-            {"layout": "photo", "title": "입이 없는 얼굴",
-             "photo": "assets/items/cshop-cushion-face-red-classic.jpg",
-             "credit": "산리오 공식 굿즈 사진",
-             "name": "입이 없는 얼굴",
+            {"layout": "photo", "title": "입이 없는 얼굴이라",
+             "photo": "assets/items/meme-kitty-desk-coffee.jpg",
+             "credit": "샤오홍슈 AI 짤",
+             "photo_h": 620,
+             "name": "책상 앞에서도 표정이 없다",
              "bullets": [
-                 "감정이 비어 있어 화난 사람을 대신 넣을 수 있다",
-                 "샤오홍슈 'hellokitty 프사' 태그 9,100만 뷰",
-                 "AI 도구 Recraft로 몇 초 만에 만든다",
+                 "입이 없어 화난 사람의 감정을 그대로 얹을 수 있다",
+                 "AI 이미지라 장면을 얼마든지 만들 수 있었다",
+                 "산리오가 만든 이미지가 아니다",
              ]},
-            {"layout": "compare", "title": "일본의 반응",
-             "left": {"head": "공감", "photo": "assets/items/cshop-pillow-round-sanrio.jpg",
-                      "items": ["직장 고민이 겹쳐 보인다", "보고 있으면 힘이 난다", "프사로 쓴다"]},
-             "right": {"head": "반대", "photo": "assets/items/cshop-doll-sound-blush-kitty.jpg",
-                       "items": ["키티는 그런 짓 안 한다", "캐릭터 이미지가 망가진다", "해석이 다르다는 반응"]},
-             "credit": "산리오 공식 굿즈",
-             "summary": "같은 그림을 두고 '내 하루'라고 읽는 쪽과 '내 캐릭터'라고 읽는 쪽으로 나뉘었습니다."},
+            {"layout": "capture", "title": "2024년 12월, ITmedia가 실은 6컷",
+             "photo": "assets/items/press-itmedia-meme-collage.jpg",
+             "source": "ITmedia NEWS · 2024.12.06",
+             "url": "itmedia.co.jp/news/article/2412/06/1241206132/",
+             "caption": "기사 본문에 실린 짤 6컷 · 모두 AI 이미지",
+             "bullets": [
+                 "2024년 12월 5일 X에서 퍼지기 시작",
+                 "가장 많이 퍼진 게시물 리포스트 1만 4,000 · 좋아요 12만",
+                 "일본에서는 '파천황 키티(破天荒キティ)'로 소개",
+                 "산리오 공식 이미지가 아니라는 지적도 함께 나왔다",
+             ]},
             {"layout": "capture", "title": "한국에서는 '일하기 싫은 키티'",
              "photo": "assets/items/press-hsad-section.jpg",
-             "source": "HSADzine · 2025.01.09", "url": "blog.hsad.co.kr/3576",
+             "source": "HSADzine · 2025.01.09",
+             "url": "blog.hsad.co.kr/3576",
              "caption": "포스트 본문 캡처 · 짤은 모두 AI 이미지라고 밝혔다",
              "bullets": [
-                 "2025년 1월 HSADzine이 밈으로 소개하며 국내에 굳었다",
-                 "원본은 샤오홍슈 'hellokitty 프사' 태그에서 볼 수 있다",
-                 "짤마다 샤오홍슈 계정 워터마크가 그대로 남아 있다",
-                 "연말이면 야근·이직 얘기와 함께 다시 돈다",
+                 "2025년 1월 9일 국내에 소개되며 프사 문화로 굳었다",
+                 "원본 짤은 샤오홍슈 'hellokitty 프사' 태그에서 볼 수 있다",
+                 "짤마다 샤오홍슈 계정 워터마크가 남아 있다",
              ]},
             {"layout": "closing_photos", "title": "야근 잦은 연말,\n프사로 꺼내는 키티",
              "photos": [
-                 {"path": "assets/items/cshop-griptok-wink-kitty-magsafe.jpg"},
-                 {"path": "assets/items/cshop-tumbler-steel-350-kitty.jpg"},
+                 {"path": "assets/items/meme-kitty-desk-coffee.jpg"},
+                 {"path": "assets/items/meme-kitty-hammer.jpg"},
              ],
-             "credit": "산리오 공식 굿즈",
-             "photo_note": "밈 원본 짤은 AI 이미지 · 아래 사진은 산리오 정식 굿즈입니다",
+             "photo_h": 340,
+             "credit": "샤오홍슈 AI 짤",
+             "photo_note": "짤은 모두 AI 이미지 · 산리오 공식 이미지 아님",
              "quote": "직접 화내긴 어렵고, 키티 프사 하나 걸어두면\n말 안 해도 다 통하니까요.",
              "closing": {"title": "야근 잦은 연말,\n프사로 꺼내는 키티",
-                         "page_lines": ["연말 키티 굿즈", "화제 모음"],
+                         "page_lines": ["짤 모음", "연말 키티 소식"],
                          "cta": "댓글에 [키티] 남기면 링크 DM"}},
         ],
-        "caption": """프사로 돌아온 반항아 키티
+        "caption": """반항아 키티 짤 모음, 프사로 쓰기 좋은 컷 — 저장해두세요
 
-모니터를 망치로 내려치고, 불붙은 화면을 물끄러미 보는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 짤이 X를 거쳐 전 세계 직장인의 프사가 됐어요. 일본에서는 '반항아 키티(破天荒キティ)'로 불렸고, 원작 팬 사이에서는 해석이 둘로 나뉘었습니다.
+망치로 모니터를 내려치고, 사무실이 타도 바닥에 누워 있는 키티. 2024년 12월 중국 샤오홍슈에서 시작된 AI 이미지가 X를 거쳐 퍼졌고, 일본에서는 '파천황 키티(破天荒キティ)'로 불렸습니다.
 
 1. 시작은 2024년 12월
-2024년 12월 5일 X에서 처음 눈에 띄기 시작했고, 가장 많이 퍼진 게시물은 리포스트 1만 4,000·좋아요 12만을 기록했어요(ITmedia, 12월 6일). 12월 10일 스페인 엘파이스가 '번아웃 키티'로 다뤘고, 12월 11일 중국 澎湃는 "직장인의 마지막 감정 배출구"라고 썼습니다.
+가장 많이 퍼진 게시물은 리포스트 1만 4,000·좋아요 12만을 기록했고, ITmedia가 12월 6일 기사에 6컷을 실었습니다.
 
 2. 장면은 모두 AI 이미지
-망치로 모니터를 부수고, 사무실에 물을 뿌리고, 카메라와 PC에 총구를 겨누고, 담배를 물고 야근을 버팁니다. 모두 AI로 만든 이미지라 장면은 끝없이 늘어났어요.
+망치로 모니터 부수기, 사무실 화재, 침대 위 불, 책상 앞 야근. 산리오가 만든 이미지가 아니라서 장면이 계속 늘어났습니다.
 
 3. 입이 없는 얼굴이라
-키티는 입이 없는 얼굴이라 화난 사람의 감정을 그대로 얹을 수 있어요. 샤오홍슈 'hellokitty 프사' 태그는 9,100만 뷰를 넘겼고(南方周末, 2025년 1월), AI 도구 Recraft의 Hard Flash 필터로 누구나 몇 초 만에 짤을 만들 수 있었습니다.
+키티는 입이 없어서 화난 사람의 감정을 그대로 얹을 수 있습니다. AI 이미지라 장면을 얼마든지 만들 수 있었습니다.
 
-4. 일본의 반응
-"친근하다", "힘 났다"는 쪽과 "해석이 다르다", "캐릭터 이미지가 망가진다"는 쪽이 함께 나왔어요. 과격한 장면이 따라올 수 있다는 지적도 있었습니다(Znews).
-
-5. 한국에서는
-2025년 1월 9일 HSADzine이 '일하기 싫은 키티'로 소개하며 프사 문화로 굳었어요. 연말이면 야근·이직 얘기와 붙어 다시 돌아옵니다.
-
-카드에 넣은 짤은 ITmedia 기사(2024.12.06) 본문에 실린 6컷과 HSADzine 포스트(2025.01.09) 본문에서 발췌했고, 기사·포스트 화면도 그대로 캡처했습니다. 사진으로 함께 넣은 산리오 굿즈와는 별개입니다. 원본 짤은 샤오홍슈에서 'hellokitty 프사'로 검색하면 볼 수 있어요.
+4. 카드에 쓴 사진
+1·2·3·6장은 샤오홍슈에서 퍼진 개별 짤, 4장은 ITmedia 기사(2024.12.06)에 실린 6컷, 5장은 HSADzine 포스트(2025.01.09) 화면입니다.
 
 댓글에 [키티] 남겨주시면 링크를 DM으로 보내드려요.
 프로필 링크: todaykitty.kr
@@ -675,57 +665,75 @@ def piece_meme():
 def piece_9090girl():
     return {
         "id": "pack-1212-9090girl-tan-kitty",
-        "title": "까맣게 탄 갸루 키티, 9090girl 2차",
+        "title": "호피 입은 태닝 키티, 9090girl 2차",
         "category": "글로벌",
         "source_footer": "출처 · yutori PR TIMES(2026.12.10) / 2026.12.12 확인",
         "slides": [
-            {"layout": "cover", "tag": "글로벌 화제", "title": "까맣게 탄\n갸루 키티",
+            {"layout": "cover", "tag": "글로벌 신상", "title": "호피 입은 태닝 키티",
              "subtitle": "9090girl X 헬로키티 2차 콜라보 13종",
-             "photo": "assets/items/9090girl-campaign.jpg",
-             "bottom_left": "2,300~15,900엔", "bottom_right": "12.18 21:00 온라인 · 12.19 매장"},
-            {"layout": "timeline", "title": "발매 일정",
-             "rows": [
-                 {"date": "2026.12.10", "text": "yutori, 9090girl X 헬로키티 2차 콜라보 13종 공식 발표"},
-                 {"date": "12.18 (금) 21:00", "text": "YZ STORE 온라인 판매 시작 (일본 시간)"},
-                 {"date": "12.19 (토)", "text": "일본 매장 18곳, 각 점포 오픈 시간에 맞춰 판매"},
-                 {"date": "매장", "text": "9090 매장 15곳 + 팝업 2곳 + 9090girl 도쿄점"},
-             ],
-             },
-            {"layout": "duo", "title": "90 로고 세트업",
-             "photos": [
-                 {"path": "assets/items/9090girl-logo-hoodie.jpg", "label": "90 로고 집업 후디", "price": "14,900엔"},
-                 {"path": "assets/items/9090girl-logo-pants.jpg", "label": "90 로고 스웨트 팬츠", "price": "12,900엔"},
-             ],
+             "photo": "assets/archive/2026-12-9090girl.jpg", "fit": "contain",
+             "panel": [356, 1140],
+             "bottom_left": "2,300~15,900엔", "bottom_right": "12.18 21:00 온라인 · 12.19 매장 18곳"},
+            {"layout": "photo", "title": "1차 10종 → 2차 13종",
+             "photo": "assets/items/9090girl-campaign.jpg", "fit": "contain", "photo_h": 496,
+             "credit": "yutori",
              "bullets": [
-                 "블랙·민트·핑크 4컬러, 표범과 스톤 장식",
-                 "후드에 키티 리본, 지퍼 손잡이도 리본 모양",
-                 "팬츠 뒷면에 큼직한 9090 로고",
+                 "1차 10종에 룸웨어·아이마스크·슬리퍼를 더해 13종",
+                 "태닝 키티에 호피·카모·스타·도트 패턴, 라인스톤 장식",
+                 "12.18 21:00 YZ STORE 온라인 · 12.19 매장 18곳",
              ]},
-            {"layout": "duo", "title": "리본과 고양이 귀",
+            {"layout": "photo", "title": "90 로고 후디 4컬러",
+             "photo": "assets/items/9090girl-hoodies.jpg", "fit": "contain", "photo_h": 590,
+             "credit": "9090girl",
+             "bullets": [
+                 "블랙·옐로 호피 / 블랙·민트 호피",
+                 "민트·핑크는 90 로고 라인스톤",
+                 "후디 14,900엔 · 스웨트 팬츠 12,900엔",
+             ]},
+            {"layout": "duo", "title": "빅 리본과 고양이 귀",
              "photos": [
                  {"path": "assets/items/9090girl-big-ribbon.jpg", "label": "빅 리본 후디", "price": "15,900엔"},
                  {"path": "assets/items/9090girl-eared-hoodie.jpg", "label": "이어드 집업 후디", "price": "12,900엔"},
              ],
              "bullets": [
-                 "앞면에 큰 리본 두 개, 블랙·핑크",
-                 "후드에 고양이 귀와 빨간 리본",
-                 "표범·카모·도트·스타 6패턴",
+                 "빅 리본은 앞면에 큰 리본 두 개, 블랙·핑크",
+                 "이어드는 후드에 고양이 귀와 빨간 리본",
+                 "옐로 호피·핑크/그린 카모·핑크 도트·네이비 스타·민트 호피 6패턴",
              ]},
-            {"layout": "duo", "title": "집에서도 갸루",
+            {"layout": "duo", "title": "보더 니트와 룸웨어",
              "photos": [
+                 {"path": "assets/items/9090girl-border-knit.jpg", "label": "보더 니트 집업 후디", "price": "14,900엔"},
                  {"path": "assets/items/9090girl-roomwear.jpg", "label": "플러피 룸웨어 후디", "price": "11,900엔"},
-                 {"path": "assets/items/9090girl-keychain.jpg", "label": "갸루 디자인 키링", "price": "3,500엔"},
              ],
              "bullets": [
+                 "보더 니트는 블랙·핑크, 후드 둘레에 퍼",
                  "룸웨어 쇼츠 3,900엔 · 롱팬츠 9,900엔",
-                 "볼에 손을 댄 태닝 키티 인형 3종",
+                 "후드에 키티 얼굴, 폼폼과 호피 리본",
+             ]},
+            {"layout": "duo", "title": "키링과 퍼 미니백",
+             "photos": [
+                 {"path": "assets/items/9090girl-keychain.jpg", "label": "갸루 디자인 키링", "price": "3,500엔"},
+                 {"path": "assets/items/9090girl-bag.jpg", "label": "퍼 미니백", "price": "13,900엔"},
+             ],
+             "bullets": [
+                 "키링은 민트 호피·네이비 스타·핑크 도트 3종",
+                 "퍼 미니백은 민트·블랙, 빨간 리본과 체인",
                  "아이마스크 2,300엔 · 슬리퍼 3,900엔",
              ]},
-            {"layout": "compare", "title": "1차와 달라진 점",
-             "left": {"head": "1차 · 2026.01", "items": ["10종으로 시작", "온라인 1.23 · 매장 1.24", "태닝 키티가 처음 등장"]},
-             "right": {"head": "2차 · 2026.12", "items": ["13종으로 확대", "룸웨어·아이마스크·슬리퍼 추가", "표범·카모·도트·스타에 스톤 장식"]},
-             "summary": "태닝 키티는 그대로 두고 집에서 입는 라인까지 넓혔습니다."},
-            {"layout": "table", "title": "13종 가격표", "note": "세금 포함 엔화 · 2026.12.10 발표",
+            {"layout": "memes", "title": "캡·아이마스크·슬리퍼",
+             "photos": [
+                 {"path": "assets/items/9090girl-cap.jpg"},
+                 {"path": "assets/items/9090girl-eyemask.jpg"},
+                 {"path": "assets/items/9090girl-slippers.jpg"},
+             ],
+             "photo_h": 330, "fill": True,
+             "photo_note": "© 2026 SANRIO CO., LTD. APPROVAL NO. L673795 · 이미지 yutori",
+             "bullets": [
+                 "퍼프 리본 캡 8,900엔, 블랙 도트·화이트 민트 호피",
+                 "아이마스크 2,300엔, 'NinetyGirl' 라인스톤",
+                 "슬리퍼 3,900엔, 감은 눈 태닝 키티 얼굴",
+             ]},
+            {"layout": "table", "title": "13종 가격표", "note": "세금 포함 엔화 · 2026.12.10 yutori 발표",
              "rows": [
                  ["90 로고 집업 후디", "14,900엔"],
                  ["90 로고 스웨트 팬츠", "12,900엔"],
@@ -741,39 +749,43 @@ def piece_9090girl():
                  ["새틴 리본 아이마스크", "2,300엔"],
                  ["새틴 리본 슬리퍼", "3,900엔"],
              ]},
-            {"layout": "closing", "title": "13종 전체와 구매 동선",
-             "rows": [
-                 {"name": "90 로고 집업 후디", "price": "14,900엔"},
-                 {"name": "빅 리본 후디", "price": "15,900엔"},
-                 {"name": "플러피 룸웨어 후디", "price": "11,900엔"},
-                 {"name": "갸루 디자인 키링", "price": "3,500엔"},
+            {"layout": "closing_photos", "title": "13종 전체와 구매 동선",
+             "photos": [
+                 {"path": "assets/archive/2026-12-9090girl.jpg"},
+                 {"path": "assets/items/9090girl-hoodies.jpg"},
+                 {"path": "assets/items/9090girl-keychain.jpg"},
              ],
+             "photo_h": 330,
+             "photo_note": "© 2026 SANRIO CO., LTD. APPROVAL NO. L673795 · 이미지 yutori",
+             "quote": "12.18 21:00 온라인 · 12.19 매장 18곳 · 13종 2,300~15,900엔",
              "closing": {"title": "13종 전체 가격은\n프로필 링크에",
-                         "page_lines": ["13종 전체 가격표", "YZ STORE·매장 18곳", "국내 발매는 아직 미정"],
+                         "page_lines": ["13종 전체 가격표", "YZ STORE · 매장 18곳", "국내 발매는 아직 미정"],
                          "cta": "댓글에 [키티] 남기면 링크 DM"}},
         ],
-        "caption": """까맣게 탄 키티가 표범과 카모를 입고 돌아왔습니다.
+        "caption": """9090girl 헬로키티 2차 콜라보 13종 가격·판매처 총정리
 
-9090girl(나인티나인티걸) X 헬로키티 2차 콜라보가 12월 18일 21시(일본 시간) YZ STORE에서 온라인으로 열리고, 12월 19일부터 일본 매장 18곳에서 판매돼요. yutori가 12월 10일 공식 발표했고, 전 품목 13종입니다.
+태닝 키티에 호피·카모·스타·도트 패턴과 라인스톤을 더한 9090girl X 헬로키티 2차 컬렉션이 12월 18일 21시(일본 시간) YZ STORE에서 온라인으로 열리고, 12월 19일부터 일본 매장 18곳에서 판매됩니다. yutori가 12월 10일 발표했고 전 품목 13종, 가격은 2,300~15,900엔입니다.
 
-1. 온라인
-12.18(금) 21:00 JST, YZ STORE의 9090girl 페이지에서 시작해요.
+저장해 두고 12.18 오픈 때 확인해 보세요.
 
-2. 매장
-12.19(토)부터 9090 매장 15곳(도쿄·신주쿠·요코하마·오사카·나고야·후쿠오카·삿포로 등)과 팝업 2곳(고베 산노미야, 히로시마 아울렛), 9090girl 도쿄점까지 18곳이에요. 시작 시간은 각 매장 오픈 시간을 따릅니다.
+1. 1차와 달라진 점
+1차는 2026년 1월 10종이었고, 2차는 13종으로 늘면서 플러피 룸웨어·아이마스크·슬리퍼가 추가됐습니다. 태닝 키티 디자인은 그대로 이어집니다.
 
-3. 나오는 물건 13종
+2. 디자인
+90 로고 집업 후디와 스웨트 팬츠는 블랙·옐로 호피, 블랙·민트 호피, 민트·핑크 라인스톤 4컬러입니다. 이어드 집업 후디는 옐로 호피·핑크 카모·그린 카모·핑크 도트·네이비 스타·민트 호피 6패턴이고, 아이마스크에는 'NinetyGirl' 라인스톤이 들어갑니다.
+
+3. 라인업과 가격 (세금 포함 엔화)
 - 90 로고 집업 후디 14,900엔 · 스웨트 팬츠 12,900엔
 - 빅 리본 후디 15,900엔 · 이어드 집업 후디 12,900엔
 - 보더 니트 집업 후디 14,900엔
 - 플러피 룸웨어 후디 11,900엔 · 쇼츠 3,900엔 · 롱팬츠 9,900엔
 - 갸루 디자인 키링 3,500엔 · 퍼 미니백 13,900엔
-- 퍼프 리본 캡 8,900엔 · 아이마스크 2,300엔 · 슬리퍼 3,900엔
+- 퍼프 리본 캡 8,900엔 · 새틴 리본 아이마스크 2,300엔 · 새틴 리본 슬리퍼 3,900엔
 
-4. 1차와 달라진 점
-1차는 2026년 1월에 10종이었고, 이번에는 13종으로 늘면서 룸웨어·아이마스크·슬리퍼 같은 홈 아이템이 붙었어요. 표범·카모·도트·스타 패턴에 스톤 장식을 더했습니다.
+4. 어디서 사나
+12.18(금) 21:00 JST YZ STORE 온라인, 12.19(토)부터 9090 매장 15곳과 팝업 2곳(고베 산노미야, 히로시마 아울렛), 9090girl 도쿄점까지 18곳입니다. 매장은 각 점포 오픈 시간에 맞춰 시작합니다.
 
-가격은 세금 포함 엔화이고 일본 현지 기준이에요. 국내 발매와 해외 배송은 아직 공지가 없습니다.
+가격은 일본 현지 기준이고, 국내 발매와 해외 배송은 아직 공지가 없습니다.
 
 댓글에 [키티] 남겨주시면 링크를 DM으로 보내드려요.
 프로필 링크: todaykitty.kr
@@ -781,7 +793,6 @@ def piece_9090girl():
 #헬로키티 #산리오 #9090girl #갸루 #Y2K
 (정보 안내: 본 게시물은 제휴 링크를 포함할 수 있습니다)""",
     }
-
 
 PIECES = {"meme": piece_meme, "9090girl": piece_9090girl}
 

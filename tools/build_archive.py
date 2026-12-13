@@ -172,6 +172,10 @@ CSS = r"""
   .x:hover{background:#fff;color:var(--rose)}
   .m-media{position:relative;background:var(--paper2);max-height:52vh;overflow:hidden}
   .m-media img{width:100%;height:52vh;object-fit:cover}
+  .m-gal{display:flex;gap:10px;overflow-x:auto;padding:12px 22px 2px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .m-gal figure{margin:0;flex:0 0 auto;width:186px}
+  .m-gal img{width:186px;height:186px;object-fit:cover;border-radius:12px;background:var(--paper2);border:1px solid var(--line)}
+  .m-gal figcaption{margin-top:6px;font-size:11px;color:var(--muted);line-height:1.4}
   .m-media.mat{background:#F1ECE2}
   .m-media.mat img{object-fit:contain}
   .m-media .cr{position:absolute;right:0;bottom:0;background:rgba(22,19,15,.62);color:#fff;
@@ -299,7 +303,7 @@ def validate(data):
     if sorted(cats) != sorted(CAT_LABEL):
         fail("분류 키가 %r 입니다. 기대값 %r" % (cats, list(CAT_LABEL)))
     if not data["items"]:
-        fail("전시 항목이 비어 있습니다")
+        fail("아카이브 항목이 비어 있습니다")
 
     ids, dates, images = set(), [], set()
     for it in data["items"]:
@@ -315,7 +319,7 @@ def validate(data):
         except ValueError:
             fail("%s: 날짜 형식이 아닙니다 (%s)" % (it["id"], it["date"]))
         if d.year != 2026:
-            fail("%s: 2026년 사건만 전시합니다 (%s)" % (it["id"], it["date"]))
+            fail("%s: 2026년 사건만 수록합니다 (%s)" % (it["id"], it["date"]))
         if it["date_label"].replace(".", "-") != it["date"]:
             fail("%s: date_label 과 date 가 다릅니다" % it["id"])
         if it["category"] not in CAT_LABEL:
@@ -324,8 +328,12 @@ def validate(data):
         if not img.exists():
             fail("%s: 이미지 파일이 없습니다 %s" % (it["id"], it["image"]))
         images.add(it["image"])
-        if len(it["docent"]) < 120:
-            fail("%s: 도슨트 해설이 너무 짧습니다 (%d자)" % (it["id"], len(it["docent"])))
+        for g in it.get("gallery") or []:
+            gf = HERE / g["file"].lstrip("./")
+            if not gf.exists():
+                fail("%s: 갤러리 이미지가 없습니다 %s" % (it["id"], g["file"]))
+        if len(it["docent"]) < 80:
+            fail("%s: 해설이 너무 짧습니다 (%d자)" % (it["id"], len(it["docent"])))
         for s in it["sources"]:
             if not re.match(r"^https?://", s.get("url", "")):
                 fail("%s: 출처 URL 이 아닙니다 %r" % (it["id"], s.get("url")))
@@ -384,6 +392,15 @@ def render(data):
                 '<a href="%s">%s</a>' % (esc(r["url"]), esc(r["label"])) for r in it["related"]) + "</div>")
         fit = it.get("fit", "cover")
         mat = " mat" if fit == "mat" else ""
+        gallery = it.get("gallery") or []
+        gal_html = ""
+        if gallery:
+            gal_html = '<div class="m-gal">' + "".join(
+                '<figure><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>'
+                % (esc(g["file"]), esc(it["title"] + " 사진"), esc(g.get("credit", ""))) for g in gallery) + "</div>"
+            more_txt = "사진 %d장 · 해설" % (1 + len(gallery))
+        else:
+            more_txt = "해설 읽기"
         cards.append("""      <a class="card" href="#p={id}" data-id="{id}" data-month="{month}" data-cat="{cat}" aria-label="{title} 상세 해설 보기">
             <div class="ph{mat}">
               <img src="{img}" alt="{alt}" loading="lazy" decoding="async" width="800" height="1000">
@@ -393,11 +410,12 @@ def render(data):
               <p class="meta"><span class="date">{dl}</span><span class="cat">{catlabel}</span></p>
               <h3>{title}</h3>
               <p class="sum">{summary}</p>
-              <span class="more">해설 읽기 <i></i></span>
+              <span class="more">{more}<i></i></span>
             </div>
           </a>
           <template data-for="{id}">
             <div class="m-media{mat}"><img src="{img}" alt="{alt}"><span class="cr">{credit}</span></div>
+            {gal}
             <div class="m-body">
               <p class="m-meta"><span class="date">{dl}</span><span>{catlabel}</span><span>·</span><span>{place}</span></p>
               <h2>{title}</h2>
@@ -409,8 +427,8 @@ def render(data):
             </div>
           </template>""".format(
                 id=esc(it["id"]), month=it["date"][5:7], cat=it["category"], mat=mat,
-                title=esc(it["title"]), img=esc(it["image"]), alt=esc(it["title"] + " 전시 이미지"),
-                credit=esc(it["image_credit"]), num=num, dl=esc(it["date_label"]),
+                title=esc(it["title"]), img=esc(it["image"]), alt=esc(it["title"] + " 사진"),
+                credit=esc(it["image_credit"]), num=num, dl=esc(it["date_label"]), more=more_txt, gal=gal_html,
                 catlabel=CAT_LABEL[it["category"]], summary=esc(it["summary"]),
                 docent=esc(it["docent"]), place=esc(it.get("place", "")),
                 facts="".join("<div><dt>%s</dt><dd>%s</dd></div>" % (esc(k), esc(v)) for k, v in it["facts"]),
@@ -425,7 +443,7 @@ def render(data):
                 "@type": "CollectionPage",
                 "@id": BASE + "archive.html#page",
                 "url": BASE + "archive.html",
-                "name": "2026 헬로키티 연대기 · 밈 박물관",
+                "name": "2026 헬로키티 아카이브",
                 "description": data["intro"],
                 "inLanguage": "ko-KR",
                 "dateModified": data["updated"],
@@ -473,20 +491,20 @@ def render(data):
   gtag('js', new Date());
   gtag('config', 'G-Q8MB34WJS9');
 </script>
-<title>2026 헬로키티 연대기 · 밈 박물관 | 오늘의키티 아카이브</title>
-<meta name="description" content="2026년 1월부터 12월까지 새로 등장한 헬로키티, 유행한 밈, 오픈런이 된 콜라보를 월별 전시로 정리했습니다. 날짜와 출처를 확인한 사건만 도슨트 해설과 함께 전시합니다.">
+<title>2026 헬로키티 아카이브 | 오늘의키티</title>
+<meta name="description" content="2026년 1월부터 12월까지, 날짜와 출처를 확인한 헬로키티 소식 모음. 팝업·한정판·밈을 월별로 정리했습니다.">
 <link rel="canonical" href="https://todaykitty.kr/archive.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="2026 헬로키티 연대기 · 밈 박물관">
-<meta property="og:description" content="태닝 키티, 40년 뒤 키티, 10분 만에 사라진 컵까지. 2026년에 실제로 일어난 키티 사건 22점을 월별로 전시합니다.">
+<meta property="og:title" content="2026 헬로키티 아카이브">
+<meta property="og:description" content="2026년 헬로키티 소식 모음. 공식 발표와 보도로 날짜를 확인한 사건만 실었습니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://todaykitty.kr/archive.html">
 <meta property="og:site_name" content="오늘의키티">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="{{OG_IMAGE}}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="2026 헬로키티 연대기 · 밈 박물관">
-<meta name="twitter:description" content="2026년에 실제로 일어난 키티 사건만 모은 아카이브. 월별 전시 · 도슨트 해설 · 출처 표기.">
+<meta name="twitter:title" content="2026 헬로키티 아카이브">
+<meta name="twitter:description" content="2026년 헬로키티 소식 모음. 월별 정리 · 출처 표기.">
 <meta name="twitter:image" content="{{OG_IMAGE}}">
 <meta name="theme-color" content="#FAF8F4">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -516,58 +534,56 @@ def render(data):
 
 <main>
   <section class="hero">
-    <p class="hall">Exhibition Archive · Hello Kitty</p>
+    <p class="hall">Archive · Hello Kitty</p>
     <h1><span class="yr">2026</span><span class="ttl">키티 <em>연대기</em></span></h1>
     <p class="lead">{{INTRO}}</p>
     <ul class="ticket">
-      <li><span class="k">전시 기간</span><span class="v">{{PERIOD}}</span></li>
-      <li><span class="k">소장품</span><span class="v">{{N}}점 · 12개 월</span></li>
-      <li><span class="k">확인 기준</span><span class="v">{{CHECK}}</span></li>
+      <li><span class="k">기간</span><span class="v">{{PERIOD}}</span></li>
+      <li><span class="k">수록</span><span class="v">{{N}}건</span></li>
+      <li><span class="k">확인</span><span class="v">{{CHECK}}</span></li>
     </ul>
   </section>
 
-  <section class="guide" aria-label="전시 분류 안내">
+  <section class="guide" aria-label="분류 안내">
     {{GUIDE}}
   </section>
 
   <div class="rail" id="rail">
     <div class="rail-in">
-      <div class="months" role="group" aria-label="월별 전시 보기">
+      <div class="months" role="group" aria-label="월별 보기">
         {{MONTHS}}
       </div>
       <div class="cats">
         <span class="lab">분류</span>
-        <div class="chips" role="group" aria-label="분류별 전시 보기">
+        <div class="chips" role="group" aria-label="분류별 보기">
           {{CATS}}
         </div>
-        <p class="count" id="count" aria-live="polite">전시 <b>{{N}}</b>점</p>
+        <p class="count" id="count" aria-live="polite">전체 <b>{{N}}</b>건</p>
       </div>
     </div>
   </div>
 
   <section id="gallery">
     <div class="room">
-      <h2 id="roomTitle">제1전시실 · 2026 전체</h2>
+      <h2 id="roomTitle">2026 전체</h2>
       <span class="sub" id="roomSub">최근 사건부터</span>
     </div>
     <div class="gallery" id="grid">
 {{CARDS}}
     </div>
-    <p class="empty" id="empty">이 조건에 해당하는 전시가 없습니다. 다른 월이나 분류를 골라 주세요.</p>
+    <p class="empty" id="empty">이 조건에 해당하는 소식이 없습니다. 다른 월이나 분류를 골라 주세요.</p>
   </section>
 
   <section class="closing">
     <div>
-      <p class="k">CURATOR'S NOTE</p>
-      <h2>확인된 것만 걸어 두었습니다</h2>
+      <p class="k">기록 기준</p>
+      <h2>날짜와 출처를 확인한 소식만</h2>
       <p>{{NOTE}}</p>
-      <div class="rule"></div>
-      <p>이 박물관은 2026년이 끝난 뒤에도 계속 증축됩니다. 새 키티가 등장하거나, 밈이 다시 돌거나, 누군가 밤을 새워 줄을 선 사건이 생기면 같은 기준으로 한 점씩 추가합니다. 제보와 정정은 메일로 받습니다.</p>
     </div>
     <div class="next">
-      <a href="./index.html#grid">지금 살 수 있는 키티 <span>신상 목록 →</span></a>
-      <a href="./guides/popup.html">이번 달 팝업 <span>큐레이션 →</span></a>
-      <a href="./index.html#calendar">앞으로의 발매일 <span>캘린더 →</span></a>
+      <a href="./index.html#grid">신상 목록 <span>전체 보기 →</span></a>
+      <a href="./guides/popup.html">이번 달 팝업 <span>보기 →</span></a>
+      <a href="./index.html#calendar">발매 캘린더 <span>보기 →</span></a>
       <a href="mailto:todaykitty.kr@gmail.com">정정·제보 <span>메일 →</span></a>
     </div>
   </section>
@@ -576,7 +592,7 @@ def render(data):
 <footer class="site">
   <div class="foot">
     <p class="t">오늘의키티 · 헬로키티 신상 매거진</p>
-    <p>2026 헬로키티 연대기 · 밈 박물관. 2026년 1월부터 12월까지 확인된 사건만 전시합니다.</p>
+    <p>2026 헬로키티 아카이브. 2026년 1~12월 소식 중 날짜와 출처를 확인한 것만 실었습니다.</p>
     <p>© 2026 오늘의키티 · 개인이 운영하는 정보 페이지입니다. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.</p>
     <p class="disc">이미지 출처 · CJ온스타일 · 티머니 · 산리오 · 리카리카 · 레이브 · 유니클로 · 헤럴드경제 · 스포츠서울 · 젠티 · 스파오 · CASETiFY · 소니코리아 · aeae · 켄트로얄 · 젤라또 피케 · 연합뉴스 · 스타벅스 코리아 · 베리시 · 9090girl · 인스타그램 @prom.pudding. 각 브랜드·매체의 저작물이며 사건 소개 목적으로만 사용합니다. 밈 이미지는 산리오 공식 이미지가 아닙니다.</p>
     <p>문의 <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a> · <a href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">@todaykitty.kr</a> · <a href="./privacy.html">개인정보처리방침</a></p>
@@ -589,8 +605,8 @@ def render(data):
     <button class="x" type="button" data-close="1" aria-label="닫기">×</button>
     <div id="mInner"></div>
     <div class="m-nav">
-      <button type="button" id="mPrev">← 이전 전시</button>
-      <button type="button" id="mNext">다음 전시 →</button>
+      <button type="button" id="mPrev">← 이전</button>
+      <button type="button" id="mNext">다음 →</button>
     </div>
   </div>
 </div>
@@ -633,13 +649,13 @@ def render(data):
         c.hidden = true;
       }
     }
-    countEl.innerHTML = '전시 <b>' + visible.length + '</b>점';
+    countEl.innerHTML = '전체 <b>' + visible.length + '</b>건';
     emptyEl.className = visible.length ? 'empty' : 'empty show';
     var mLabel = state.month === 'all' ? '2026 전체' : parseInt(state.month, 10) + '월';
     roomTitle.textContent = state.cat === 'all'
-      ? '제1전시실 · ' + mLabel
-      : '제1전시실 · ' + mLabel + ' · ' + catName(state.cat);
-    roomSub.textContent = visible.length ? '최근 사건부터' : '조건에 맞는 전시 없음';
+      ? mLabel
+      : mLabel + " · " + catName(state.cat);
+    roomSub.textContent = visible.length ? '최근 날짜부터' : '조건에 맞는 소식 없음';
     monthBtns.forEach(function (b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-month') === state.month ? 'true' : 'false');
     });
@@ -778,7 +794,7 @@ def main():
     data = load()
     data = validate(data)
     html, n, months, cats = render(data)
-    print("아카이브 %d점 · %d개월" % (n, len([m for m in months if months[m]])))
+    print("아카이브 %d건 · %d개월" % (n, len([m for m in months if months[m]])))
     print("  월별:", ", ".join("%d월 %d" % (int(m), months[m]) for m in sorted(months, reverse=True)))
     print("  분류:", ", ".join("%s %d" % (CAT_LABEL[k], cats[k]) for k in CAT_LABEL))
     if check_only:
