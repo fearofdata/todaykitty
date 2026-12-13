@@ -169,6 +169,9 @@
     .topcards .ig-follow .ig-btn{margin-top:14px;width:100%;padding:9px 14px}
   }
 
+  /* 브리핑 룸 섹션 타이틀 (2026-12-13) — 상단 3열 카드 바로 위. 에디터 큐레이션·전체 상품과 같은 서체·크기·색 */
+  .sec-head.brief-head{margin:0 0 14px}
+
   .search-row{display:flex;gap:10px;max-width:620px;margin-top:26px}
   .search{flex:1;display:flex;align-items:center;gap:10px;background:#fff;
     border:1px solid var(--line-2);border-radius:10px;padding:0 14px;transition:border-color .15s}
@@ -699,6 +702,8 @@
     .search{border-radius:9px;padding:0 12px}
     .search input{font-size:14px;padding:10px 0}
     .search input::placeholder{font-size:13px}
+    .sec-head.brief-head{margin:14px 0 10px}
+    .sec-head.brief-head h2{font-size:15px}
 
     .filters{margin:13px 0 12px;padding-bottom:0;gap:6px;flex-wrap:nowrap;overflow-x:auto;
       scrollbar-width:none;-ms-overflow-style:none;margin-right:-16px;padding-right:16px;border-bottom:0}
@@ -1396,6 +1401,11 @@
     </div>
     <p class="search-status" id="searchStatus" aria-live="polite"></p>
   </section>
+
+  <!-- 브리핑 룸 섹션 타이틀 (2026-12-13) — 상단 3열 카드 바로 위 -->
+  <div class="sec-head brief-head">
+    <h2>오늘의키티 브리핑 룸</h2>
+  </div>
 
   <!-- 오늘 뜬 소식 · 다음 발매 (2026-12-13 고정 / 스크립트가 최신 일정으로 다시 채운다) -->
   <!-- 769px부터 3열 카드(다음 발매 · 오늘 뜬 소식 · 인스타그램 팔로우)로 나란히, 모바일은 기존 2단 박스 + 배너 그대로 -->
