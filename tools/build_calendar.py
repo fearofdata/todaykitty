@@ -77,8 +77,7 @@ def noscript_html(snap, ref):
     parts = ['<noscript>',
              '<section class="nojs" aria-label="일정 목록 (스크립트 없이 보기)">',
              '<h2>일정 목록 — %s 확인 기준 %d건</h2>' % (ref.replace("-", "."), len(snap)),
-             '<p class="nojs-lead">자바스크립트 없이 보는 목록입니다. 달력을 그리려면 스크립트를 켜 주세요. '
-             '상품 이름을 누르면 가격·판매처·재고 확인 방법이 있는 상세 페이지로 이동합니다.</p>']
+             '<p class="nojs-lead">스크립트 없이 보는 일정 목록입니다.</p>']
     for m in sorted(by_month):
         y, mm = m.split("-")
         parts.append("<h3>%s년 %s월</h3><ul>" % (y, mm))
@@ -141,11 +140,8 @@ h1,h2,h3{letter-spacing:-.03em}
 .chead .kick{display:inline-flex;align-items:center;gap:7px;margin:0 0 10px;font-size:10.5px;
   font-weight:800;letter-spacing:.13em;color:var(--muted)}
 .chead .kick::before{content:"";width:5px;height:5px;background:var(--rose);border-radius:50%}
-.chead h1{margin:0;font-size:27px;line-height:1.3;font-weight:900}
-.chead h1 em{font-style:normal;color:var(--rose)}
+.chead h1{margin:0;font-size:27px;line-height:1.3;font-weight:900;letter-spacing:-.035em}
 .chead .cnt{margin:10px 0 0;font-size:13.5px;color:var(--ink-2);font-weight:700;font-variant-numeric:tabular-nums}
-.chead .lead{margin:6px 0 0;font-size:12.5px;color:var(--sub);line-height:1.7}
-.chead .lead a{color:var(--rose);font-weight:700;border-bottom:1px solid var(--rose-line)}
 
 /* 월 이동·보기 전환·구독 */
 .calbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:18px 0 16px;
@@ -243,9 +239,8 @@ h1,h2,h3{letter-spacing:-.03em}
 
 /* 일자별 타임라인 */
 .listsec{margin:30px 0 0}
-.listsec .lhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+.listsec .lhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px}
 .listsec h2{margin:0;font-size:17px;font-weight:900;letter-spacing:-.03em}
-.listsec .lsub{margin:4px 0 16px;font-size:11.5px;color:var(--muted);line-height:1.7}
 .grp{margin:0 0 18px;scroll-margin-top:78px}
 .grp .gh{display:flex;align-items:center;gap:8px;margin:0 0 8px}
 .grp .gd{font-size:13px;font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -334,10 +329,9 @@ def build():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     ref = data.get("updated") or dt.date.today().isoformat()
     snap = scheduled(data["items"])
-    total = len(data["items"])
-    # 달력에 실제로 오르는 상품 수(같은 날 팬덤 중복 글은 빠진다) — 나머지를 '상시 판매'로 적어 산수가 맞게
-    shown = len({it["id"] for _, _, it in events(snap)})
-    always = total - shown
+    # 히어로 한 줄 요약은 그 달 달력에 오르는 상품 수만 적는다(예: 2026.12 · 19건)
+    ref_month = ref[:7]
+    month_ids = {it["id"] for date, _, it in events(snap) if date[:7] == ref_month}
     nav = header_html("", active="calendar")
     css = CSS
     ns = noscript_html(snap, ref)
@@ -383,10 +377,8 @@ __NAV__
 <main class="wrap">
   <section class="chead" aria-label="신상 캘린더 요약">
     <p class="kick">신상 캘린더</p>
-    <h1>발매·재입고·팝업 <em>마감</em>을 한 화면에서</h1>
+    <h1>발매 · 재입고 · 마감</h1>
     <p class="cnt" id="calCount">__REFLINE__</p>
-    <p class="lead">날짜를 누르면 그날 일정이 오른쪽에 열리고, 일정 칸을 누르면 상품 상세로 갑니다.
-      상시 판매 <b>__ALWAYS__종</b>은 달력에서 빼고 <a href="index.html#grid">전체 상품</a>에 모았습니다.</p>
   </section>
 
   <div class="calbar">
@@ -432,7 +424,6 @@ __NAV__
       <h2 id="listTitle">일자별 일정</h2>
       <span class="gn" id="listCount" style="font-size:11px;font-weight:800;color:var(--muted)"></span>
     </div>
-    <p class="lsub" id="listSub">발매·재입고·팝업 마감만 모았습니다. 상품 이름이나 썸네일을 누르면 상세 페이지로 이동합니다.</p>
     <div id="calList"></div>
   </section>
 
@@ -678,7 +669,7 @@ __NOSCRIPT__
     if (ttl) ttl.textContent = state.all ? "다가오는 일정 전체" : (state.m + 1) + "월 일자별 일정";
     if (cnt) cnt.textContent = rows.length ? rows.length + "건" : "";
     if (!rows.length) {
-      box.innerHTML = '<p class="none">' + (state.all ? "남은 일정이 없습니다." : "이 달에는 일정이 없습니다. <b>전체 예정 보기</b>를 눌러 다음 달까지 보세요.") + "</p>";
+      box.innerHTML = '<p class="none">' + (state.all ? "남은 일정 없음" : "이 달 일정 없음") + "</p>";
       return;
     }
     var groups = {}, order = [];
@@ -715,11 +706,8 @@ __NOSCRIPT__
     var ids = {};
     Object.keys(mev).forEach(function (k) { mev[k].forEach(function (e) { ids[e.it.id] = 1; }); });
     var n = Object.keys(ids).length;
-    var allIds = {};
-    buildEvents(state.items).forEach(function (e) { allIds[e.it.id] = 1; });
     if (cnt) {
-      cnt.textContent = state.y + "년 " + (state.m + 1) + "월 · 예정·진행 일정 " + n + "건" +
-        (Object.keys(allIds).length !== n ? " (이번 달 밖 포함 전체 " + Object.keys(allIds).length + "건)" : "");
+      cnt.textContent = state.y + "." + pad2(state.m + 1) + " · " + n + "건";
     }
   }
 
@@ -848,8 +836,7 @@ __NOSCRIPT__
                 .replace("__SNAP__", snap_js)
                 .replace("__BASE__", BASE)
                 .replace("__MAIL__", CONTACT_MAIL)
-                .replace("__ALWAYS__", str(always))
-                .replace("__REFLINE__", "%s 확인 기준 · 예정·진행 일정 %d건" % (ref.replace("-", "."), len(snap))))
+                .replace("__REFLINE__", "%s · %d건" % (ref_month.replace("-", "."), len(month_ids))))
     return html, snap
 
 
