@@ -22,6 +22,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from site_nav import header_html, style_block  # noqa: E402  전 페이지 공통 상단 헤더
+
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data.json"
 INDEX = HERE / "index.html"
@@ -273,26 +276,18 @@ def head(title, desc, canonical, og_image, ld, prefix):
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>{PAGE_CSS}</style>
+{style_block()}
 {ld}
 </head>
 """
 
 
 def header(prefix, active=""):
-    return f"""<body>
-<header class="site">
-  <div class="bar">
-    <a class="logo" href="{prefix}index.html" aria-label="오늘의키티 홈"><img class="lg" src="{prefix}assets/logo/todaykitty-logo-horizontal.png" alt="오늘의키티" width="113" height="28" decoding="async"></a>
-    <nav class="top" aria-label="상단 메뉴">
-      <a href="{prefix}index.html">신상 목록</a>
-      <a href="{prefix}items/index.html"{' class="cur"' if active == "items" else ''}>상품 전체</a>
-      <a href="{prefix}archive.html">키티소식</a>
-      <a href="{prefix}index.html#faq">FAQ</a>
-      <a href="{prefix}privacy.html">개인정보처리방침</a>
-    </nav>
-  </div>
-</header>
-"""
+    """상단 헤더는 tools/site_nav.py 한 곳에서 만든다(메인과 같은 탭 구성).
+
+    상품 상세·전체 목록은 모두 메인의 '신상 목록' 탭 안에 있으므로 grid 를 켠다.
+    """
+    return "<body>\n" + header_html(prefix, active="grid")
 
 
 def footer(prefix):

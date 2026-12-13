@@ -25,6 +25,9 @@ from collections import Counter
 from datetime import date
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from site_nav import HH_SCRIPT, header_html, style_block  # noqa: E402  전 페이지 공통 상단 헤더
+
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "archive.json"
 OUT = HERE / "archive.html"
@@ -217,18 +220,14 @@ HTML = r"""<!DOCTYPE html>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>{{CSS}}</style>
+{{NAV}}
 <script type="application/ld+json">
 {{LD}}
 </script>
 </head>
 <body>
 
-<header class="top">
-  <div class="tb">
-    <a class="brand" href="./index.html">오늘의<em>키티</em></a>
-    <span class="crumb"><i></i><a href="./index.html#grid">신상</a><i></i><b>키티소식</b></span>
-  </div>
-</header>
+{{HEADER}}
 
 <main>
   <section class="intro">
@@ -411,7 +410,7 @@ HTML = r"""<!DOCTYPE html>
   route();
 })();
 </script>
-</body>
+{{HH}}</body>
 </html>
 """
 
@@ -628,6 +627,9 @@ def render(data):
     repl = {
         "{{OG_IMAGE}}": esc(og_image),
         "{{CSS}}": CSS,
+        "{{NAV}}": style_block(),
+        "{{HH}}": HH_SCRIPT,
+        "{{HEADER}}": header_html("", active="archive").strip(),
         "{{LD}}": json.dumps(ld, ensure_ascii=False, indent=1),
         "{{INTRO}}": esc(data["intro"]),
         "{{NOTE}}": esc(data["note"]),

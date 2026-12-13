@@ -13,6 +13,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from site_nav import header_html, style_block  # noqa: E402  전 페이지 공통 상단 헤더
+
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data.json"
 OUT = HERE / "guides"
@@ -345,21 +348,11 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>{CSS}</style>
+{style_block()}
 {ld}
 </head>
 <body>
-<header class="site">
-  <div class="bar">
-    <a class="logo" href="../index.html" aria-label="오늘의키티 홈">{logo("../")}</a>
-    <nav class="top" aria-label="상단 메뉴">
-      <a href="../index.html">신상 목록</a>
-      <a href="../archive.html">키티소식</a>
-      <a class="cur" href="../index.html#guide">큐레이션 10편</a>
-      <a class="pv" href="../privacy.html">개인정보처리방침</a>
-    </nav>
-  </div>
-</header>
-<main>
+{header_html("../", curation=True)}<main>
   <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <a href="../index.html#guide">큐레이션</a> › <span>{esc(kick)}</span></nav>
   <article>
     <p class="kicker">GUIDE {num} · {esc(kick)}</p>
@@ -1082,21 +1075,11 @@ def privacy_page():
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>{CSS}</style>
+{style_block()}
 {ld}
 </head>
 <body>
-<header class="site">
-  <div class="bar">
-    <a class="logo" href="./index.html" aria-label="오늘의키티 홈">{logo("./")}</a>
-    <nav class="top" aria-label="상단 메뉴">
-      <a href="./index.html">신상 목록</a>
-      <a href="./archive.html">키티소식</a>
-      <a class="cur" href="./index.html#guide">큐레이션 10편</a>
-      <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
-    </nav>
-  </div>
-</header>
-<main>
+{header_html("./")}<main>
   <nav class="crumb" aria-label="현재 위치"><a href="./index.html">홈</a> › <span>개인정보처리방침</span></nav>
   <article>
     <p class="kicker">안내 · 2026.12.12 시행</p>
