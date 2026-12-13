@@ -305,7 +305,7 @@ HTML = r"""<!DOCTYPE html>
       b.hidden = shown === 0;
       var cnt = b.querySelector('.c');
       if (cnt) {
-        var total = b.getAttribute('data-total');
+        var total = parseInt(b.getAttribute('data-total'), 10) || 0;
         cnt.innerHTML = shown === total
           ? '<b>' + shown + '점</b>' + (b.getAttribute('data-first') === '1' ? ' · 최근순' : '')
           : '<b>' + shown + '점</b> / ' + total + '점';
