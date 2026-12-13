@@ -184,7 +184,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .dow span:first-child{color:#C24B6E}
 .dow span:last-child{color:#3C77A8}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.cell{position:relative;display:flex;flex-direction:column;gap:4px;min-height:112px;padding:6px 7px 7px;
+.cell{position:relative;display:flex;flex-direction:column;gap:4px;min-height:124px;padding:6px 7px 7px;
   border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;transition:border-color .14s,background .14s}
 .cell.out{background:#FCFCFD;border-color:#F4F4F6}
 .cell.out .dn,.cell.out .chips{opacity:.42}
@@ -198,9 +198,9 @@ h1,h2,h3{letter-spacing:-.03em}
 .cell .dn .now{margin-left:auto;font-size:9px;font-weight:800;letter-spacing:.02em;color:var(--rose);
   background:#fff;border:1px solid var(--rose-line);border-radius:5px;padding:0 4px}
 .cell .chips{display:flex;flex-direction:column;gap:3px;min-width:0}
-.chip{display:block;max-width:100%;padding:2px 5px;border-radius:5px;font-size:10.5px;font-weight:600;line-height:1.5;
-  color:var(--ink-2);background:var(--soft);border:1px solid transparent;
-  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:.12s}
+.chip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-width:100%;padding:2px 5px;
+  border-radius:5px;font-size:10.5px;font-weight:600;line-height:1.45;overflow:hidden;
+  color:var(--ink-2);background:var(--soft);border:1px solid transparent;transition:.12s}
 .chip:hover{border-color:var(--rose-line);color:var(--ink)}
 .chip .dd{font-weight:900;color:var(--rose);margin-right:4px;font-variant-numeric:tabular-nums}
 .chip.open{background:var(--rose-soft)}
@@ -224,6 +224,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .sitem .tag.start{background:#F4F8FC;color:#3C77A8;border-color:#DCE9F4}
 .sitem .cat{font-size:10.5px;color:var(--muted);font-weight:700}
 .sitem .body{display:flex;gap:11px;align-items:flex-start}
+.sitem .body > div{flex:1 1 auto;min-width:0}
 .sitem .th{width:58px;height:58px;border-radius:9px;flex:none;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
 .sitem .th img{width:100%;height:100%;object-fit:cover;display:block}
 .sitem h3{margin:0 0 3px;font-size:13px;line-height:1.45;letter-spacing:-.02em;font-weight:800;word-break:keep-all}
