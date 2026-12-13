@@ -1,6 +1,6 @@
 {
   "title": "헬로키티 신상 허브",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "notice": "가격·재고·행사 기간은 2026-12-13 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 이번에 추가한 12종은 오늘의집 큐레이터(3%)·링크프라이스(교보문고·클룩 자동 승인 머천트) 제휴 직링크로 연결됩니다.",
   "categories": [
     "편의점·마트",
@@ -15485,6 +15485,203 @@
       ],
       "content_type": "sale",
       "note": "2026-12-12 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+    },
+    {
+      "id": "popup-bitme-sanrio-busan",
+      "date": "2026-12-18",
+      "date_label": "12.18~12.31",
+      "badge": "팝업",
+      "category": "팝업·전시",
+      "title": "바잇미 X 산리오캐릭터즈 부산 팝업",
+      "subtitle": "롯데백화점 광복점 B1 · 크리스마스 반려용품",
+      "image": "./assets/items/popup-bitme-busan.jpg?v=20261214",
+      "imageCredit": "바잇미(BITE ME)",
+      "store": "롯데백화점 광복점",
+      "price": "",
+      "icon": "🎄",
+      "link": "https://popply.co.kr/popup/6997",
+      "link_label": "팝업 상세 (팝플리)",
+      "affiliate_links": {},
+      "coupang_keyword": "바잇미 산리오 헬로키티",
+      "tags": [
+        "팝업",
+        "부산",
+        "산리오",
+        "반려동물",
+        "연말 선물"
+      ],
+      "sale_method": "현장 방문",
+      "sale_note": "예약 없이 현장 방문 · 금·토·일 뽑기 선착순 220명",
+      "channel_type": "offline",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-18",
+        "to": "2026-12-31"
+      },
+      "content_type": "popup",
+      "role": "bait",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "패션·소품",
+        "선물·파티"
+      ],
+      "dm_keyword": "부산팝업",
+      "direct_url": "https://todaykitty.kr/#popup-bitme-sanrio-busan",
+      "price_table": [
+        {
+          "name": "새해 럭키박스",
+          "released": "12.18",
+          "price": "79,900원",
+          "channel": "현장 70개"
+        },
+        {
+          "name": "고양이 럭키박스",
+          "released": "12.18",
+          "price": "29,900원",
+          "channel": "현장 30개"
+        },
+        {
+          "name": "점핑부기&점핑꽃게 커버 세트",
+          "released": "12.18",
+          "price": "49,900원",
+          "channel": "현장"
+        },
+        {
+          "name": "데일리 케어 세트",
+          "released": "12.18",
+          "price": "30,000원",
+          "channel": "현장"
+        }
+      ],
+      "channels": [
+        {
+          "label": "팝업 상세 (팝플리)",
+          "url": "https://popply.co.kr/popup/6997"
+        },
+        {
+          "label": "바잇미 공식몰",
+          "url": "https://www.biteme.co.kr/"
+        }
+      ],
+      "stock_guide": {
+        "app": "현장 방문",
+        "steps": [
+          "롯데백화점 광복점 B1 아쿠아몰 분수광장 옆",
+          "월~목 10:30~20:00, 금~일 10:30~20:30",
+          "금·토·일 뽑기는 하루 선착순 220명",
+          "산리오 사은품은 5만·7만·10만 원 기준"
+        ],
+        "tip": "반려견 동반은 펫모차나 이동가방 필수, 대형견 3XL~5XL은 현장 판매 없음."
+      },
+      "specs": [
+        [
+          "기간",
+          "2026.12.18~12.31"
+        ],
+        [
+          "장소",
+          "부산 중구 중앙대로 2 롯데백화점 광복점 B1 아쿠아몰 분수광장 옆"
+        ],
+        [
+          "운영 시간",
+          "월~목 10:30~20:00 / 금~일 10:30~20:30"
+        ],
+        [
+          "혜택",
+          "인기 반려용품 최대 56% 할인 · B급 균일가전"
+        ],
+        [
+          "증정",
+          "산리오 제품 5만·7만·10만 원 구매 시 타포린백·지퍼 파우치·마켓백"
+        ],
+        [
+          "이벤트",
+          "금·토·일 100% 당첨 뽑기(선착순 220명) · 럭키박스 2종"
+        ]
+      ],
+      "products": [
+        {
+          "id": "bitme-hk-jangjoggi",
+          "name": "바잇미 헬로키티 김장조끼 커플룩 세트 (2 colors)",
+          "category": "반려동물 의류",
+          "store": "바잇미 공식몰",
+          "price": "79,000원 (쿠폰 20% 63,200원)",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058747",
+          "image": "./assets/items/bitme-hk-jangjoggi.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        },
+        {
+          "id": "bitme-harness-padding",
+          "name": "바잇미 산리오캐릭터즈 더블히트 발열 하네스 패딩 v4 (2 colors)",
+          "category": "반려동물 의류",
+          "store": "바잇미 공식몰",
+          "price": "49,900원 (26% 36,900원)",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058735",
+          "image": "./assets/items/bitme-harness-padding.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        },
+        {
+          "id": "bitme-bebe-tee",
+          "name": "바잇미 산리오캐릭터즈 베베 티셔츠 (3 colors)",
+          "category": "반려동물 의류",
+          "store": "바잇미 공식몰",
+          "price": "32,000원",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058749",
+          "image": "./assets/items/bitme-bebe-tee.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        },
+        {
+          "id": "bitme-bebe-sleeveless",
+          "name": "바잇미 산리오캐릭터즈 베베 슬리브리스 (3 colors/8 size)",
+          "category": "반려동물 의류",
+          "store": "바잇미 공식몰",
+          "price": "29,000원",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058748",
+          "image": "./assets/items/bitme-bebe-sleeveless.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        },
+        {
+          "id": "bitme-hk-cloak",
+          "name": "바잇미 헬로키티 담요 망토",
+          "category": "반려동물 의류",
+          "store": "바잇미 공식몰",
+          "price": "59,000원",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058751",
+          "image": "./assets/items/bitme-hk-cloak.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        },
+        {
+          "id": "bitme-hk-blanket",
+          "name": "바잇미 헬로키티 펫 멀티 니트 블랭킷 (2 size)",
+          "category": "반려동물 리빙",
+          "store": "바잇미 공식몰",
+          "price": "39,000원",
+          "priceStatus": "확인",
+          "link": "https://www.biteme.co.kr/shop/product/product_view?product_cd=1000058750",
+          "image": "./assets/items/bitme-hk-blanket.jpg",
+          "imageCredit": "바잇미(BITE ME)",
+          "imageSource": "biteme.co.kr",
+          "source": "biteme.co.kr (2026-12-14 확인)"
+        }
+      ],
+      "note": "팝플리 팝업 안내 · 바잇미 공식몰 가격(2026-12-14 확인) 기준. 현장 할인율·수량은 매장 사정에 따라 달라질 수 있습니다."
     }
   ]
 }

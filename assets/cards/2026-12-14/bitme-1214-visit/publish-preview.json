@@ -1,0 +1,188 @@
+{
+  "dry_run": true,
+  "mode": "instagram",
+  "date": "2026-12-14",
+  "item_id": "bitme-1214-visit",
+  "title": "부산 바잇미 팝업 가기 전 확인",
+  "handle": "@todaykitty.kr",
+  "caption_source": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/caption.txt",
+  "caption_chars": 633,
+  "hashtags": 5,
+  "disclosure_ok": true,
+  "dev_terms_ok": true,
+  "images": [
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/1.jpg",
+      "bytes": 193853
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/2.jpg",
+      "bytes": 113913
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/3.jpg",
+      "bytes": 104422
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/4.jpg",
+      "bytes": 106966
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/5.jpg",
+      "bytes": 107833
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-visit/6.jpg",
+      "bytes": 114325
+    }
+  ],
+  "image_urls": [
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/1.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/2.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/3.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/4.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/5.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/6.jpg"
+  ],
+  "url_checks": [
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/1.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/2.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/3.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/4.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/5.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/6.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    }
+  ],
+  "requests": [
+    {
+      "step": "child_1",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/1.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_2",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/2.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_3",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/3.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_4",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/4.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_5",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/5.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_6",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-visit/6.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "carousel",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "media_type": "CAROUSEL",
+        "children": "{child_ids 6개}",
+        "caption": "부산 롯데백화점 바잇미 산리오 팝업 운영시간 ④\n12.18~12.31 · 롯데백화점 광복점 B1 아쿠아몰 분수광장 옆\n\n이번 주말에 보러 갈 거라면 저장해 두면 편해요\n\n[세트 · 럭키박스]\n· 새해 럭키박스 79,900원 (13~15만 원 상당 · 70개)\n· 고양이 럭키박스 29,900원 (7~8만 원 상당 · 30개)\n· 점핑부기&점핑꽃게 커버 세트 49,900원\n· 데일리 케어 세트 30,000원 + 알약 투약기 증정\n\n[현장 확인]\n· 반려견 동반은 펫모차나 이동가방 필수\n· 대형견 3XL~5XL은 현장 판매 없음\n· 럭키박스에는 산리오 제품이 들어 있지 않아요\n· 뽑기와 사은품은 수량 소진 시 조기 종료\n· B급 제품 균일가 3,000원 · 5,000원 · 10,000원\n\n영업시간은 월~목 10:30~20:00, 금~일 10:30~20:30입니다.\n\n전체 정보와 판매처 링크: todaykitty.kr\n댓글 [부산팝업] 남기시면 링크 DM으로 보내드려요 (DM이 안 보이면 메시지 요청함 확인)\n다음 편: 다음 주 팝업 · 신상 정리\n#헬로키티 #산리오캐릭터즈 #부산팝업 #롯데백화점광복점 #반려동물\n본 게시물은 제휴(어필리에이트) 링크를 포함할 수 있으며, 이를 통한 구매 시 일정 수수료를 받을 수 있습니다.",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "publish",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+      "payload": {
+        "creation_id": "{carousel_id}",
+        "access_token": "***"
+      }
+    }
+  ],
+  "env": {
+    "IG_USER_ID": false,
+    "IG_ACCESS_TOKEN": false,
+    "GITHUB_PAGES_BASE_URL": "https://todaykitty.kr",
+    "BUFFER_ACCESS_TOKEN": false,
+    "BUFFER_CHANNEL_ID": false
+  },
+  "problems": [
+    "이미지 URL 접속 실패 6/6건 — GitHub Pages 배포 전이거나 경로가 틀렸습니다."
+  ],
+  "notes": [
+    "대가성 고지 문구 확인됨",
+    "개발·내부 용어 없음(캡션·고정 댓글)"
+  ],
+  "ready": false
+}

@@ -1,0 +1,254 @@
+{
+  "dry_run": true,
+  "mode": "instagram",
+  "date": "2026-12-14",
+  "item_id": "bitme-1214-price",
+  "title": "부산 바잇미 팝업 산리오 라인 가격",
+  "handle": "@todaykitty.kr",
+  "caption_source": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/caption.txt",
+  "caption_chars": 669,
+  "hashtags": 5,
+  "disclosure_ok": true,
+  "dev_terms_ok": true,
+  "images": [
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/1.jpg",
+      "bytes": 242767
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/2.jpg",
+      "bytes": 214888
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/3.jpg",
+      "bytes": 215108
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/4.jpg",
+      "bytes": 173762
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/5.jpg",
+      "bytes": 172045
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/6.jpg",
+      "bytes": 176407
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/7.jpg",
+      "bytes": 197985
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/8.jpg",
+      "bytes": 105608
+    },
+    {
+      "file": "/workspace/work/hellokitty-hub/assets/cards/2026-12-14/bitme-1214-price/9.jpg",
+      "bytes": 175325
+    }
+  ],
+  "image_urls": [
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/1.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/2.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/3.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/4.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/5.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/6.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/7.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/8.jpg",
+    "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/9.jpg"
+  ],
+  "url_checks": [
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/1.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/2.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/3.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/4.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/5.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/6.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/7.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/8.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    },
+    {
+      "url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/9.jpg",
+      "ok": false,
+      "status": 404,
+      "content_type": "",
+      "bytes": "0"
+    }
+  ],
+  "requests": [
+    {
+      "step": "child_1",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/1.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_2",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/2.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_3",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/3.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_4",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/4.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_5",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/5.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_6",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/6.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_7",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/7.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_8",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/8.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "child_9",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "image_url": "https://todaykitty.kr/assets/cards/2026-12-14/bitme-1214-price/9.jpg",
+        "is_carousel_item": "true",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "carousel",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media",
+      "payload": {
+        "media_type": "CAROUSEL",
+        "children": "{child_ids 9개}",
+        "caption": "롯데백화점 광복점 바잇미 산리오 팝업 가격 ④\n12.18~12.31 · 부산 롯데백화점 광복점 B1 아쿠아몰 분수광장 옆\n\n사러 갈 날 바로 꺼내 보실 수 있게 저장해 두시길\n\n[산리오캐릭터즈 라인 · 12.14 공식몰 기준]\n· 헬로키티 김장조끼 커플룩 세트 79,000원 → 쿠폰 적용 63,200원\n· 산리오캐릭터즈 더블히트 발열 하네스 패딩 v4 49,900원 → 26% 36,900원\n· 산리오캐릭터즈 베베 티셔츠 32,000원\n· 산리오캐릭터즈 베베 슬리브리스 29,000원\n· 헬로키티 담요 망토 59,000원\n· 헬로키티 펫 멀티 니트 블랭킷 39,000원\n\n[팝업 혜택]\n· 인기 반려용품 최대 56% 할인\n· 산리오 제품 5만 원 이상 헬로키티 타포린백 · 7만 원 이상 지퍼 파우치 · 10만 원 이상 마켓백\n· 금·토·일 100% 당첨 뽑기, 하루 선착순 220명\n\n현장 할인율은 매장 사정에 따라 달라질 수 있어요.\n\n전체 정보와 판매처 링크: todaykitty.kr\n댓글 [바잇미] 남기시면 링크 DM으로 보내드려요 (DM이 안 보이면 메시지 요청함 확인)\n다음 편: 부산 바잇미 팝업 가기 전 확인\n#헬로키티 #산리오캐릭터즈 #바잇미 #부산팝업 #연말선물\n본 게시물은 제휴(어필리에이트) 링크를 포함할 수 있으며, 이를 통한 구매 시 일정 수수료를 받을 수 있습니다.",
+        "access_token": "***"
+      }
+    },
+    {
+      "step": "publish",
+      "method": "POST",
+      "endpoint": "https://graph.facebook.com/v21.0/{IG_USER_ID}/media_publish",
+      "payload": {
+        "creation_id": "{carousel_id}",
+        "access_token": "***"
+      }
+    }
+  ],
+  "env": {
+    "IG_USER_ID": false,
+    "IG_ACCESS_TOKEN": false,
+    "GITHUB_PAGES_BASE_URL": "https://todaykitty.kr",
+    "BUFFER_ACCESS_TOKEN": false,
+    "BUFFER_CHANNEL_ID": false
+  },
+  "problems": [
+    "이미지 URL 접속 실패 9/9건 — GitHub Pages 배포 전이거나 경로가 틀렸습니다."
+  ],
+  "notes": [
+    "대가성 고지 문구 확인됨",
+    "개발·내부 용어 없음(캡션·고정 댓글)"
+  ],
+  "ready": false
+}
