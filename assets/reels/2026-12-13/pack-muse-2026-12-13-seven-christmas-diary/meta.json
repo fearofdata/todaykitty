@@ -1,0 +1,31 @@
+{
+  "recommended_slot": "11",
+  "growth_score": 88,
+  "growth_reason": "다이어리 2차 12.23 재출시와 크리스마스 상품 재고 확인 수요",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261209026900030",
+    "https://www.chosun.com/economy/market_trend/2026/12/09/MQ3DANRSGZRWIM3CGZSWEMRVGY/",
+    "https://todaykitty.kr/data.json"
+  ],
+  "verified_facts": [
+    "리스인형세트 54,900원 · 트리쿠션세트 75,900원 (12.09 출시)",
+    "산타·눈사람 봉제인형 키링 각 19,900원",
+    "헬로키티 다이어리 9,900원, 1차 6만 개 완판, 2차 12.23",
+    "판매처 세븐일레븐 전국 매장, 점포별 입고 수량 한정",
+    "재고 확인: 세븐일레븐 앱 재고찾기에서 상품명 검색"
+  ],
+  "slides": 3,
+  "files": [
+    "reel1.mp4",
+    "reel2.mp4",
+    "caption.txt",
+    "meta.json"
+  ],
+  "real_photo": true,
+  "real_photo_note": "사이트 자산 이미지 사용",
+  "ai_illustration": false,
+  "concepts": [
+    "가격표·일정 훅",
+    "언제·어디서 구매 팁"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "recommended_slot": "21",
+  "growth_score": 92,
+  "growth_reason": "12.18 21:00 온라인 발매 임박, 전 품목 가격표로 저장각 높음",
+  "source_urls": [
+    "https://prtimes.jp/main/html/rd/p/000000212.000034263.html",
+    "https://www.stmagazine.net/en/9090girl-hello-kitty-2nd-2026",
+    "https://todaykitty.kr/data.json",
+    "https://todaykitty.kr/archive.json"
+  ],
+  "verified_facts": [
+    "온라인 12.18 21:00 (JST), 매장 12.19부터 일본 18곳",
+    "구성 13종 (1차 10종), 가격 2,300~15,900엔",
+    "90 로고 집업 후디 14,900엔 · 빅 리본 후디 15,900엔",
+    "갸루 디자인 키링 3,500엔 · 아이마스크 2,300엔 · 슬리퍼 3,900엔",
+    "일본 현지 판매. 국내 발매·해외 배송 공지 없음 (data.json 기준)"
+  ],
+  "slides": 3,
+  "files": [
+    "reel1.mp4",
+    "reel2.mp4",
+    "caption.txt",
+    "meta.json"
+  ],
+  "real_photo": true,
+  "real_photo_note": "사이트 자산 이미지 사용",
+  "ai_illustration": false,
+  "concepts": [
+    "가격표·일정 훅",
+    "언제·어디서 구매 팁"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "recommended_slot": "07",
+  "growth_score": 80,
+  "growth_reason": "프로모션 종료 전 일정·조건 확인 수요, 리유저블컵 증정은 종료 명시",
+  "source_urls": [
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04083606645674584",
+    "https://www.hankyung.com/article/202612074161i",
+    "https://todaykitty.kr/archive.json"
+  ],
+  "verified_facts": [
+    "프로모션 11.19~12.31, 굿즈 22종",
+    "리유저블컵 1차 11.30~12.03, 2차 12.07~12.10 증정 종료",
+    "컵 조건: 매장 계산대 주문, 대상 음료 6종 그란데, 1인 2잔",
+    "시작 10분 만에 소진 보도 (archive.json 출처 기준)",
+    "리셀 가격 보도 범위 12,000~66,000원대 (출처별 상이)"
+  ],
+  "slides": 3,
+  "files": [
+    "reel1.mp4",
+    "reel2.mp4",
+    "caption.txt",
+    "meta.json"
+  ],
+  "real_photo": true,
+  "real_photo_note": "사이트 자산 이미지 사용",
+  "ai_illustration": false,
+  "concepts": [
+    "가격표·일정 훅",
+    "언제·어디서 구매 팁"
+  ]
+}
