@@ -25,13 +25,15 @@ LIB_DIRS = [
     "/workspace/tmp_work/_render/libroot/usr/lib/x86_64-linux-gnu",
     "/workspace/.tmp/libs/usr/lib/x86_64-linux-gnu",
 ]
-TODAY = date(2026, 12, 13)  # data.json updated 기준일
+
 SITE = "https://todaykitty.kr"
 PDF_URL = f"{SITE}/files/todaykitty-guide-2026-2027.pdf"
 
 # ─────────────────────────────── 원천 데이터 ───────────────────────────────
 data = json.loads(DATA.read_text(encoding="utf-8"))
 ITEMS = {it["id"]: it for it in data["items"]}
+TODAY = date.fromisoformat(data["updated"])  # 기준일은 data.json updated를 따른다
+TODAY_LABEL = f"{TODAY.year}.{TODAY.month}.{TODAY.day}"
 
 
 def pick(item_id):
@@ -331,7 +333,7 @@ border-top:.3mm solid var(--line2);padding-top:2.4mm;font-size:7.6px;color:var(-
 def top(page_no, total):
     return f"""<div class="top">
 <div class="brand">오늘의키티<small>TODAY KITTY</small></div>
-<div class="topmeta">무료 가이드 PDF · 2026.12.13 확인 기준<br>가격·기간은 판매처 공지가 우선</div>
+<div class="topmeta">무료 가이드 PDF · {TODAY_LABEL} 확인 기준<br>가격·기간은 판매처 공지가 우선</div>
 </div>"""
 
 
@@ -354,16 +356,18 @@ def page1(total):
         cls = "cal-cell"
         if i % 7 == 6:
             cls += " sun"
-        if day < 13:
+        if day < TODAY.day:
             cls += " off"
-        if day == 13:
+        if day == TODAY.day:
             cls += " today"
         chips = ""
-        for c in CAL_CHIPS.get(iso, []):
-            chips += f'<span class="chip">{esc(c)}</span>'
-        for c in PAST_CHIPS.get(iso, []):
-            chips += f'<span class="chip gray">{esc(c)}</span>'
-        if day == 13:
+        if day >= TODAY.day:
+            for c in CAL_CHIPS.get(iso, []):
+                chips += f'<span class="chip">{esc(c)}</span>'
+        if day < TODAY.day:
+            for c in PAST_CHIPS.get(iso, []):
+                chips += f'<span class="chip gray">{esc(c)}</span>'
+        if day == TODAY.day:
             chips = '<span class="chip">오늘 · 기준일</span>' + chips
         cells.append(f'<div class="{cls}"><span class="n">{day}</span>{chips}</div>')
     rows = ""
@@ -371,7 +375,8 @@ def page1(total):
         rows += '<div class="cal-row">' + "".join(cells[r * 7:(r + 1) * 7]) + "</div>"
 
     dday_rows = ""
-    for row in DDAY_ROWS:
+    remaining = [r for r in DDAY_ROWS if dday(r["date"]) >= 0]
+    for row in remaining:
         d = dday(row["date"])
         y, m, dd = row["date"].split("-")
         dlabel = f"D-{d}" if d >= 0 else f"D+{abs(d)}"
@@ -389,17 +394,17 @@ def page1(total):
 {top(1, total)}
 <div class="eyebrow">GUIDE 11 · 12월 키티 캘린더</div>
 <h1>12월~2027 키티<br>발매·팝업 캘린더</h1>
-<p class="deck">12월 13일 기준으로 <b>아직 남은 일정만</b> 모았습니다. 발매일·오픈 시각·장소·판매처를 그대로 적었으니
+<p class="deck">{TODAY.month}월 {TODAY.day}일 기준으로 <b>아직 남은 일정만</b> 모았습니다. 발매일·오픈 시각·장소·판매처를 그대로 적었으니
 달력에 동그라미 치고, 매장 가기 전에 이 장만 다시 꺼내 보세요. 2027년 일정은 날짜가 공지된 건부터 올립니다.</p>
 <div class="rule"></div>
 
-<div class="sec"><h2><i>01</i>2026년 12월 달력</h2><span>가는 글씨 = 지난 날짜 · 테두리 칸 = 오늘(12.13)</span></div>
+<div class="sec"><h2><i>01</i>2026년 12월 달력</h2><span>가는 글씨 = 지난 날짜 · 테두리 칸 = 오늘({TODAY.month}.{TODAY.day})</span></div>
 <div class="cal">
 <div class="cal-head">{''.join(f'<div>{w}</div>' for w in WEEKDAY)}</div>
 {rows}
 </div>
 
-<div class="sec"><h2><i>02</i>남은 일정 · D-day</h2><span>D-day는 2026.12.13 기준</span></div>
+<div class="sec"><h2><i>02</i>남은 일정 · D-day</h2><span>D-day는 {TODAY_LABEL} 기준</span></div>
 <table class="dd">
 <thead><tr><th style="width:22mm">날짜</th><th style="width:14mm">D-day</th><th style="width:62mm">일정</th><th>장소 · 가격</th></tr></thead>
 <tbody>{dday_rows}</tbody>
@@ -407,7 +412,7 @@ def page1(total):
 
 <div class="box2027">
 <div class="k">2027</div>
-<div class="v"><b>지금까지 공지된 2027년 일정은 1건</b> — OJAGA DESIGN X 헬로키티 레더 24종이 2027년 2월 순차 발송됩니다.
+<div class="v"><b>지금까지 공지된 2027년 일정은 {len([r for r in remaining if r["date"].startswith("2027")])}건</b> — OJAGA DESIGN X 헬로키티 레더 24종이 2027년 2월 순차 발송됩니다.
 12월 10일부터 히키다시 스토어에서 예약을 받고 있고, 가격은 4,950엔부터입니다.
 <span>새 일정은 todaykitty.kr 캘린더에 먼저 올리고, 이 PDF도 같은 주소에서 최신판으로 다시 받을 수 있습니다.</span></div>
 </div>
@@ -434,8 +439,8 @@ def page2(total):
 {top(2, total)}
 <div class="eyebrow">GUIDE 11 · 위시리스트 &amp; 예산</div>
 <h1>키티 굿즈 위시리스트<br>&amp; 예산 체크리스트</h1>
-<p class="deck">12월에 실제로 살 수 있는 키티 중 <b>가격과 판매처가 확인된 16종</b>입니다. 살 것만 체크하고,
-아래 예산 칸에 합계를 적어 두면 매장에서 충동구매가 줄어듭니다. 가격은 2026.12.13 확인 기준입니다.</p>
+<p class="deck">12월에 실제로 살 수 있는 키티 중 <b>가격과 판매처가 확인된 {len(WISH)}종</b>입니다. 살 것만 체크하고,
+아래 예산 칸에 합계를 적어 두면 매장에서 충동구매가 줄어듭니다. 가격은 {TODAY_LABEL} 확인 기준입니다.</p>
 <div class="rule"></div>
 
 <div class="sec"><h2><i>01</i>살 것만 체크</h2><span>가격은 판매처 표시가 기준</span></div>
@@ -510,7 +515,7 @@ def page3(total):
 <div class="cta">
 <div>
 <h3>12월 남은 일정과 신상은<br><span>todaykitty.kr</span>에서 매일 업데이트합니다</h3>
-<p>이 PDF는 12월 13일 기준입니다. 팝업·재입고·품절처럼 바뀌는 소식은 사이트 캘린더가 항상 최신이고,
+<p>이 PDF는 {TODAY.month}월 {TODAY.day}일 기준입니다. 팝업·재입고·품절처럼 바뀌는 소식은 사이트 캘린더가 항상 최신이고,
 이 파일도 같은 주소에서 다시 받을 수 있습니다. 친구에게는 이 파일 그대로 보내주세요.</p>
 </div>
 <div class="links">
