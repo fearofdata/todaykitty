@@ -692,7 +692,7 @@ def piece_9090girl():
         "slides": [
             {"layout": "cover", "tag": "글로벌 신상", "title": "호피 입은 태닝 키티",
              "subtitle": "9090girl X 헬로키티 2차 콜라보 13종",
-             "photo": "assets/archive/2026-12-9090girl.jpg", "fit": "contain",
+             "photo": "assets/archive/2026-12-9090girl-kv.jpg", "fit": "contain",
              "panel": [356, 1140],
              "bottom_left": "2,300~15,900엔", "bottom_right": "12.18 21:00 온라인 · 12.19 매장 18곳"},
             {"layout": "photo", "title": "1차 10종 → 2차 13종",
@@ -777,7 +777,7 @@ def piece_9090girl():
              ]},
             {"layout": "closing_photos", "title": "13종 전체와 구매 동선",
              "photos": [
-                 {"path": "assets/archive/2026-12-9090girl.jpg"},
+                 {"path": "assets/archive/2026-12-9090girl-kv.jpg"},
                  {"path": "assets/items/9090girl-hoodies.jpg"},
                  {"path": "assets/items/9090girl-keychain.jpg"},
              ],
