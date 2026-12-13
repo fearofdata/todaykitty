@@ -127,6 +127,48 @@
     .ig-follow .ig-btn{width:100%}
   }
 
+  /* 상단 3열 카드 (2026-12-13) — 다음 발매 · 오늘 뜬 소식 · 인스타그램 팔로우
+     ≤768px: 지금 모습 그대로(래퍼는 display:contents로 투명하게). 769px부터 카드 그리드로 전환. */
+  .topcards{display:block}
+  .tlh,.tlb{display:contents}            /* 모바일에서는 원래 flex 자식 순서(k·d·t·m·acts)를 유지한다 */
+  .todayline .acts-news{display:none}     /* '기사 보기'는 카드 레이아웃에서만 */
+  .ig-follow .ig-k{display:none}          /* 카드 레이아웃에서만 쓰는 작은 제목 */
+
+  @media(min-width:769px){
+    .topcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+      margin:2px 0 30px;align-items:stretch}
+    .topcards .todayline{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;
+      margin:0;border:0;background:none;border-radius:0;overflow:visible}
+    .topcards .todayline .tl{display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:0;
+      min-height:0;height:100%;padding:17px 18px 16px;margin:0;
+      border:1px solid var(--line);border-radius:12px;background:#fff}
+    .topcards .todayline .tl + .tl{border-top:1px solid var(--line)}
+    .topcards .todayline .tlh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:24px;margin-bottom:11px}
+    .topcards .todayline .k{min-width:0;margin-right:0}
+    .topcards .todayline .d{font-size:12px;font-weight:800;line-height:1.5;padding:1px 8px;border-radius:999px;
+      border:1px solid var(--rose-line);background:var(--rose-soft)}
+    .topcards .todayline .tlb{display:flex;flex-direction:column;gap:7px;flex:1 1 auto;min-width:0}
+    .topcards .todayline a.t{display:block;font-size:15px;line-height:1.45;letter-spacing:-.035em;word-break:keep-all}
+    .topcards .todayline .m{margin-top:auto;font-size:12px;line-height:1.55;word-break:keep-all}
+    .topcards .todayline .acts{margin:14px 0 0;display:flex;gap:6px;flex:none;width:100%}
+    .topcards .todayline .acts-news{display:flex}
+    .topcards .todayline .ab{flex:1;text-align:center;padding:8px 9px}
+    .topcards .ig-follow{grid-column:1/-1;margin:0}
+  }
+
+  @media(min-width:900px){
+    .topcards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .topcards .todayline{grid-column:span 2}
+    .topcards .ig-follow{grid-column:auto;display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+      gap:0;height:100%;padding:17px 18px 16px}
+    .topcards .ig-follow .ig-ico{display:none}
+    .topcards .ig-follow .ig-k{display:inline-flex;align-items:center;min-height:24px;margin-bottom:11px;
+      font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+    .topcards .ig-follow .ig-k::before{content:"";display:inline-block;width:5px;height:5px;background:var(--rose);margin:0 6px 1px 0}
+    .topcards .ig-follow .ig-tx{flex:1 1 auto;font-size:12.5px;line-height:1.65}
+    .topcards .ig-follow .ig-btn{margin-top:14px;width:100%;padding:9px 14px}
+  }
+
   .search-row{display:flex;gap:10px;max-width:620px;margin-top:26px}
   .search{flex:1;display:flex;align-items:center;gap:10px;background:#fff;
     border:1px solid var(--line-2);border-radius:10px;padding:0 14px;transition:border-color .15s}
@@ -1356,30 +1398,45 @@
   </section>
 
   <!-- 오늘 뜬 소식 · 다음 발매 (2026-12-13 고정 / 스크립트가 최신 일정으로 다시 채운다) -->
+  <!-- 769px부터 3열 카드(다음 발매 · 오늘 뜬 소식 · 인스타그램 팔로우)로 나란히, 모바일은 기존 2단 박스 + 배너 그대로 -->
+  <div class="topcards" id="topCards">
   <section class="todayline" id="todayLine" aria-label="오늘 뜬 소식과 다음 발매 일정">
     <div class="tl tl-dday">
-      <span class="k hot">다음 발매</span>
-      <span class="d" id="tlD">D-5</span>
-      <a class="t" id="tlT" href="#global-9090girl-kitty-2nd">9090girl X 헬로키티 2차 컬렉션</a>
-      <span class="m" id="tlM">12.18 21:00 · YZ STORE · 9090 매장</span>
+      <div class="tlh">
+        <span class="k hot">다음 발매</span>
+        <span class="d" id="tlD">D-5</span>
+      </div>
+      <div class="tlb">
+        <a class="t" id="tlT" href="#global-9090girl-kitty-2nd">9090girl X 헬로키티 2차 컬렉션</a>
+        <span class="m" id="tlM">12.18 21:00 · YZ STORE · 9090 매장</span>
+      </div>
       <span class="acts">
         <a class="ab rose" id="tlG" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=9090girl%20X%20%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0%202%EC%B0%A8%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EB%B0%9C%EB%A7%A4&dates=20261218T210000/20261218T220000&ctz=Asia/Seoul&details=%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%8A%A4%ED%86%A0%EC%96%B4%2021%3A00%20%EC%98%A4%ED%94%88%2C%20%EB%A7%A4%EC%9E%A5%EC%9D%80%2012.19%EB%B6%80%ED%84%B0%20%EC%9D%BC%EB%B3%B8%2018%EA%B3%B3.%20todaykitty.kr&location=9090girl%20%EC%9D%BC%EB%B3%B8%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%8A%A4%ED%86%A0%EC%96%B4" target="_blank" rel="noopener">구글 캘린더</a>
         <a class="ab" id="tlI" href="webcal://todaykitty.kr/kitty-releases.ics">캘린더 구독</a>
       </span>
     </div>
     <div class="tl tl-news">
-      <span class="k">오늘 뜬 소식</span>
-      <a class="t" id="tlN" href="archive.html">40년 뒤에도 키티 덕후, 12월 인스타 밈</a>
-      <span class="m" id="tlND">2026.12.12</span>
+      <div class="tlh">
+        <span class="k">오늘 뜬 소식</span>
+      </div>
+      <div class="tlb">
+        <a class="t" id="tlN" href="archive.html">40년 뒤에도 키티 덕후, 12월 인스타 밈</a>
+        <span class="m" id="tlND">2026.12.12</span>
+      </div>
+      <span class="acts acts-news">
+        <a class="ab" href="archive.html">기사 보기</a>
+      </span>
     </div>
   </section>
 
   <!-- 인스타그램 팔로우 유도 (2026-12-13) · 오늘 뜬 소식 바로 아래, 본문 흐름 안 -->
   <section class="ig-follow" aria-label="인스타그램 팔로우 안내">
+    <span class="ig-k">인스타그램</span>
     <span class="ig-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.05" fill="currentColor" stroke="none"/></svg></span>
     <p class="ig-tx"><b>실시간 재입고·발매 D-day 속보</b>는 <span class="ig-id">@todaykitty.kr</span> 인스타그램에서 가장 먼저 올라와요</p>
     <a class="ig-btn" href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">인스타그램 팔로우</a>
   </section>
+  </div>
 
   <!-- 가이드 10편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
   <section class="guide-sec" id="guide" aria-label="에디터 큐레이션">
