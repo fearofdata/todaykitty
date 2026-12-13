@@ -46,7 +46,8 @@ INDEX_FAQ_CSS = """
 .faq-sec .qa p a{color:var(--rose);font-weight:700}
 """
 
-# 대표 인기·신상 13종 — 편의점·카페·다이소·올리브영·무신사·컬리·베리시를 고루 담는다.
+# 대표 인기·신상 — 편의점·카페·다이소·올리브영·무신사·컬리·베리시를 고루 담는다.
+# 사진·확실한 가격이 없어 Product로 표시할 수 없는 항목은 ItemList에서 빼고 센다(2026-12-13).
 ITEM_IDS = [
     "seven-wreath-set",
     "seven-tree-cushion",
@@ -131,14 +132,14 @@ def build(data, by_id):
     }
 
     elements = []
-    for pos, item_id in enumerate(ITEM_IDS, start=1):
+    for item_id in ITEM_IDS:
         it = by_id[item_id]
         page = BASE + "items/" + it["id"] + ".html"
         img = abs_url(it.get("image"))
         kind, amount = price_token(it.get("price"))
         if not img or not kind:
             # 사진이나 확실한 원화 가겁이 없으면 Product로 광고하지 않는다(구글 'Missing field image').
-            elements.append({"@type": "ListItem", "position": pos, "url": page, "name": it["title"]})
+            # 리스트에도 넣지 않는다 — 캐러셀 항목은 모두 같은 모양(Product)이어야 한다.
             continue
         if kind == "single":
             offers = {
@@ -167,12 +168,13 @@ def build(data, by_id):
             "offers": offers,
             "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
         }
-        elements.append({"@type": "ListItem", "position": pos, "item": product})
+        elements.append({"@type": "ListItem", "position": len(elements) + 1, "item": product})
     item_list = {
         "@type": "ItemList",
         "@id": BASE + "#itemlist",
         "name": "오늘의키티 대표 헬로키티 신상·인기 상품",
-        "description": "%s 확인 기준 국내에서 실제 판매 중인 헬로키티·산리오 굿즈 중 대표 13종의 판매처·가격." % updated,
+        "description": "%s 확인 기준 국내에서 실제 판매 중인 헬로키티·산리오 굿즈 중 대표 %d종의 판매처·가격."
+                       % (updated, len(elements)),
         "numberOfItems": len(elements),
         "itemListOrder": "https://schema.org/ItemListUnordered",
         "itemListElement": elements,
