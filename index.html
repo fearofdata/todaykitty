@@ -169,9 +169,10 @@
     .topcards .ig-follow .ig-btn{margin-top:14px;width:100%;padding:9px 14px}
   }
 
-  /* 다음 발매 슬라이더 (2026-12-13) — 카드 안에서 최대 5건을 화살표·스와이프로 넘긴다
-     구조: tlh(라벨·D-day·1/N 화살표) → tlb(제목·날짜·장소) → acts(구글 캘린더·구독). */
-  .todayline .tl-dday .tlh{display:flex;align-items:center;gap:8px;width:100%;min-height:24px}
+  /* 카드 슬라이더 (2026-12-13) — 다음 발매·오늘 뜬 소식 카드 안에서 최대 5건을 화살표·스와이프로 넘긴다
+     구조: tlh(라벨·D-day·1/N 화살표) → tlb(제목·날짜·장소) → acts(구글 캘린더·구독 · 기사 보기).
+     .tl-slide 를 붙인 카드가 공통으로 쓴다(다음 발매 #tlDday · 오늘 뜬 소식 #tlNews). */
+  .todayline .tl-slide .tlh{display:flex;align-items:center;gap:8px;width:100%;min-height:24px}
   .todayline .tl-nav{display:flex;align-items:center;gap:1px;margin-left:auto;flex:none}
   .todayline .tl-nav button{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;
     font-size:14px;line-height:1;color:var(--sub);border:1px solid transparent;transition:color .14s,background .14s,border-color .14s}
@@ -179,13 +180,13 @@
   .todayline .tl-nav button:focus-visible{outline:2px solid var(--rose-line);outline-offset:1px}
   .todayline .tl-pos{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:-.01em;
     font-variant-numeric:tabular-nums;padding:0 5px;white-space:nowrap}
-  .todayline .tl-dday .tlb{transition:opacity .12s}
-  .todayline .tl-dday.is-swap .tlb{opacity:.25}
-  .todayline .tl-dday .t{touch-action:pan-y}
+  .todayline .tl-slide .tlb{transition:opacity .12s}
+  .todayline .tl-slide.is-swap .tlb{opacity:.25}
+  .todayline .tl-slide .t{touch-action:pan-y}
   @media(max-width:640px){
     .todayline .tl-nav button{width:26px;height:26px;font-size:16px;border-color:var(--line)}
     .todayline .tl-pos{font-size:11px;padding:0 6px}
-    .todayline .tl-dday{-webkit-user-select:none;user-select:none}
+    .todayline .tl-slide{-webkit-user-select:none;user-select:none}
   }
 
   /* 브리핑 룸 섹션 타이틀 (2026-12-13) — 상단 3열 카드 바로 위. 에디터 큐레이션·전체 상품과 같은 서체·크기·색 */
@@ -1413,7 +1414,7 @@
   <div class="topcards" id="topCards">
   <section class="todayline" id="todayLine" aria-label="오늘 뜬 소식과 다음 발매 일정">
     <!-- 다음 발매: 좌우 스와이프(터치)·화살표로 최대 5건을 넘겨 본다. 스크립트가 없으면 첫 장이 남는다. -->
-    <div class="tl tl-dday" id="tlDday">
+    <div class="tl tl-dday tl-slide" id="tlDday">
       <div class="tlh">
         <span class="k hot" id="tlK">다음 발매</span>
         <span class="d" id="tlD">D-5</span>
@@ -1432,16 +1433,23 @@
         <a class="ab" id="tlI" href="webcal://todaykitty.kr/kitty-releases.ics">캘린더 구독</a>
       </span>
     </div>
-    <div class="tl tl-news">
+    <!-- 오늘 뜬 소식: archive.json 최신 5건을 같은 방식(화살표·좌우 스와이프)으로 넘긴다.
+         2건 이상일 때만 화살표가 뜨고, 스크립트·fetch가 실패하면 아래 정적 문구 1장이 남는다. -->
+    <div class="tl tl-news tl-slide" id="tlNews">
       <div class="tlh">
         <span class="k">오늘 뜬 소식</span>
+        <div class="tl-nav" id="tlNewsNav" role="group" aria-label="오늘 뜬 소식 넘겨보기" style="display:none">
+          <button type="button" id="tlNPrev" aria-label="이전 소식">‹</button>
+          <span class="tl-pos" id="tlNPos" aria-live="polite">1 / 1</span>
+          <button type="button" id="tlNNext" aria-label="다음 소식">›</button>
+        </div>
       </div>
-      <div class="tlb">
+      <div class="tlb" id="tlNewsBody">
         <a class="t" id="tlN" href="archive.html">40년 뒤에도 키티 덕후, 12월 인스타 밈</a>
         <span class="m" id="tlND">2026.12.12</span>
       </div>
       <span class="acts acts-news">
-        <a class="ab" href="archive.html">기사 보기</a>
+        <a class="ab" id="tlNA" href="archive.html">기사 보기</a>
       </span>
     </div>
   </section>
@@ -2155,6 +2163,45 @@
     }
   }
 
+  /* 오늘 뜬 소식 슬라이드 — archive.json의 최신 5건을 날짜 내림차순으로 넘겨 본다.
+     2건 이상일 때만 ‹ 1 / N › 화살표를 보이고, 1건 이하면 숨긴다. */
+  var tlNState = { i: 0, list: [] };
+
+  function tlNewsShow(i) {
+    var list = tlNState.list;
+    if (!list.length) return;
+    tlNState.i = ((i % list.length) + list.length) % list.length;
+    var it = list[tlNState.i];
+    var card = document.getElementById("tlNews");
+    var tEl = document.getElementById("tlN");
+    var dEl = document.getElementById("tlND");
+    var aEl = document.getElementById("tlNA");
+    var pEl = document.getElementById("tlNPos");
+    var nav = document.getElementById("tlNewsNav");
+    if (!tEl) return;
+    /* 기사는 archive.html 상세 모달로 바로 연결한다(#p=<id>) */
+    var href = "archive.html#p=" + encodeURIComponent(it.id || "");
+    tEl.textContent = it.title || "";
+    tEl.setAttribute("href", href);
+    if (aEl) aEl.setAttribute("href", href);
+    if (dEl) dEl.textContent = String(it.date || it.date_label || "").replace(/-/g, ".");
+    if (pEl) pEl.textContent = (tlNState.i + 1) + " / " + list.length;
+    if (nav) nav.style.display = list.length > 1 ? "" : "none";
+    if (card) {
+      card.setAttribute("aria-label", "오늘 뜬 소식 " + (tlNState.i + 1) + "/" + list.length + " " + (it.title || ""));
+      card.classList.add("is-swap");
+      setTimeout(function () { card.classList.remove("is-swap"); }, 130);
+    }
+  }
+
+  function tlNewsSet(archive) {
+    var its = (archive && archive.items) || [];
+    tlNState.list = its.slice().sort(function (x, y) {
+      return String(y.date || "").localeCompare(String(x.date || ""));
+    }).slice(0, 5);
+    tlNewsShow(0);
+  }
+
   function renderTodayLine() {
     var tEl = document.getElementById("tlT");
     if (!tEl) return;
@@ -2162,13 +2209,7 @@
     tlShow(0);
     if (window.fetch && location.protocol !== "file:") {
       fetch("archive.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (a) {
-          var news = (a && a.items || [])[0];
-          if (!news) return;
-          var nEl = document.getElementById("tlN"), nD = document.getElementById("tlND");
-          if (nEl) { nEl.textContent = news.title; nEl.setAttribute("href", "archive.html"); }
-          if (nD) nD.textContent = news.date.replace(/-/g, ".");
-        }).catch(function () { });
+        .then(function (a) { tlNewsSet(a); }).catch(function () { });
     }
   }
 
@@ -3427,45 +3468,63 @@
   });
   window.addEventListener("hashchange", syncFromHash);
 
-  /* ---------- 다음 발매 슬라이더 ---------- */
+  /* ---------- 다음 발매 · 오늘 뜬 소식 슬라이더 ---------- */
   var tlPrevBtn = document.getElementById("tlPrev");
   var tlNextBtn = document.getElementById("tlNext");
   if (tlPrevBtn) tlPrevBtn.addEventListener("click", function () { tlShow(tlState.i - 1); });
   if (tlNextBtn) tlNextBtn.addEventListener("click", function () { tlShow(tlState.i + 1); });
 
-  /* 카드 안 좌우 스와이프(터치)·드래그(마우스) — 이전/다음 일정. 세로 스크롤은 방해하지 않는다.
-     PointerEvent 가 있으면 손가락·마우스를 한 경로로 받고, 없는 브라우저는 터치로 받는다. */
+  var tlNPrevBtn = document.getElementById("tlNPrev");
+  var tlNNextBtn = document.getElementById("tlNNext");
+  if (tlNPrevBtn) tlNPrevBtn.addEventListener("click", function () { tlNewsShow(tlNState.i - 1); });
+  if (tlNNextBtn) tlNNextBtn.addEventListener("click", function () { tlNewsShow(tlNState.i + 1); });
+
+  /* 카드 안 좌우 스와이프(터치)·드래그(마우스) — 이전/다음 장. 세로 스크롤은 방해하지 않는다.
+     PointerEvent 가 있으면 손가락·마우스를 한 경로로 받고, 없는 브라우저는 터치로 받는다.
+     넘겨 본 뒤 따라오는 클릭(카드 안 링크)은 한 번 막아, 스와이프만으로 기사·상세가 열리지 않게 한다. */
   (function () {
-    var card = document.getElementById("tlDday");
-    if (!card) return;
-    var x0 = null, y0 = 0;
-    function start(x, y) { x0 = x; y0 = y; }
-    function end(x, y) {
-      if (x0 === null) return;
-      var dx = x - x0, dy = y - y0;
-      x0 = null;
-      if (Math.abs(dx) < 36 || Math.abs(dx) < Math.abs(dy)) return;   /* 탭·세로 스크롤은 그대로 */
-      tlShow(tlState.i + (dx < 0 ? 1 : -1));
+    function bind(cardId, step) {
+      var card = document.getElementById(cardId);
+      if (!card) return;
+      var x0 = null, y0 = 0, swiped = false, lockTimer = null;
+      function start(x, y) { x0 = x; y0 = y; }
+      function end(x, y) {
+        if (x0 === null) return;
+        var dx = x - x0, dy = y - y0;
+        x0 = null;
+        if (Math.abs(dx) < 36 || Math.abs(dx) < Math.abs(dy)) return;   /* 탭·세로 스크롤은 그대로 */
+        swiped = true;
+        if (lockTimer) clearTimeout(lockTimer);
+        lockTimer = setTimeout(function () { swiped = false; }, 400);
+        step(dx < 0 ? 1 : -1);
+      }
+      card.addEventListener("click", function (e) {
+        if (!swiped) return;
+        e.preventDefault();
+        e.stopPropagation();
+      }, true);
+      if (window.PointerEvent) {
+        card.addEventListener("pointerdown", function (e) {
+          if (e.pointerType === "mouse" && e.button !== 0) return;
+          start(e.clientX, e.clientY);
+        });
+        card.addEventListener("pointerup", function (e) { end(e.clientX, e.clientY); });
+        card.addEventListener("pointercancel", function () { x0 = null; });
+      } else {
+        card.addEventListener("touchstart", function (e) {
+          if (!e.touches || e.touches.length !== 1) { x0 = null; return; }
+          start(e.touches[0].clientX, e.touches[0].clientY);
+        }, { passive: true });
+        card.addEventListener("touchend", function (e) {
+          var tp = (e.changedTouches && e.changedTouches[0]) || null;
+          if (!tp) return;
+          end(tp.clientX, tp.clientY);
+        }, { passive: true });
+        card.addEventListener("touchcancel", function () { x0 = null; }, { passive: true });
+      }
     }
-    if (window.PointerEvent) {
-      card.addEventListener("pointerdown", function (e) {
-        if (e.pointerType === "mouse" && e.button !== 0) return;
-        start(e.clientX, e.clientY);
-      });
-      card.addEventListener("pointerup", function (e) { end(e.clientX, e.clientY); });
-      card.addEventListener("pointercancel", function () { x0 = null; });
-    } else {
-      card.addEventListener("touchstart", function (e) {
-        if (!e.touches || e.touches.length !== 1) { x0 = null; return; }
-        start(e.touches[0].clientX, e.touches[0].clientY);
-      }, { passive: true });
-      card.addEventListener("touchend", function (e) {
-        var tp = (e.changedTouches && e.changedTouches[0]) || null;
-        if (!tp) return;
-        end(tp.clientX, tp.clientY);
-      }, { passive: true });
-      card.addEventListener("touchcancel", function () { x0 = null; }, { passive: true });
-    }
+    bind("tlDday", function (d) { tlShow(tlState.i + d); });
+    bind("tlNews", function (d) { tlNewsShow(tlNState.i + d); });
   })();
 
   document.addEventListener("click", function (e) {
