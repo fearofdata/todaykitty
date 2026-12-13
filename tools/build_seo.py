@@ -16,6 +16,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_items import price_token, purchase_url  # noqa: E402  상품 JSON-LD 규칙은 한 곳에서
+
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data.json"
 INDEX = HERE / "index.html"
@@ -130,24 +133,40 @@ def build(data, by_id):
     elements = []
     for pos, item_id in enumerate(ITEM_IDS, start=1):
         it = by_id[item_id]
+        page = BASE + "items/" + it["id"] + ".html"
+        img = abs_url(it.get("image"))
+        kind, amount = price_token(it.get("price"))
+        if not img or not kind:
+            # 사진이나 확실한 원화 가겁이 없으면 Product로 광고하지 않는다(구글 'Missing field image').
+            elements.append({"@type": "ListItem", "position": pos, "url": page, "name": it["title"]})
+            continue
+        if kind == "single":
+            offers = {
+                "@type": "Offer",
+                "price": str(amount),
+                "priceCurrency": "KRW",
+                "availability": availability(it),
+                "seller": {"@type": "Organization", "name": it.get("store") or "오늘의키티"},
+            }
+        else:
+            offers = {
+                "@type": "AggregateOffer",
+                "lowPrice": str(amount),
+                "priceCurrency": "KRW",
+                "availability": availability(it),
+            }
+        buy = purchase_url(it)
+        if buy:
+            offers["url"] = buy
         product = {
             "@type": "Product",
             "name": it["title"],
-            "url": BASE + "#" + it["id"],
+            "url": page,
+            "image": img,
             "description": it.get("subtitle") or "",
-            "brand": {"@type": "Brand", "name": it.get("store") or "오늘의키티"},
-            "offers": {
-                "@type": "Offer",
-                "price": str(price_int(it["price"])),
-                "priceCurrency": "KRW",
-                "availability": availability(it),
-                "url": BASE + "#" + it["id"],
-                "seller": {"@type": "Organization", "name": it.get("store") or "오늘의키티"},
-            },
+            "offers": offers,
+            "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
         }
-        img = abs_url(it.get("image"))
-        if img:
-            product["image"] = img
         elements.append({"@type": "ListItem", "position": pos, "item": product})
     item_list = {
         "@type": "ItemList",

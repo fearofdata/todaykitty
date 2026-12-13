@@ -8,7 +8,8 @@
 - 모달+해시(#id) 방식이라 상품 하나를 공유할 URL도 없었다.
 
 이 스크립트가 만드는 것
-- items/<id>.html      : 상품 1건 = 고유 title·description·canonical·OG·Product JSON-LD
+- items/<id>.html      : 상품 1건 = 고유 title·description·canonical·OG·JSON-LD
+                         (사진+확실한 원화 가격이 있으면 Product, 팝업은 Event, 그 밖은 ItemPage)
                          + 판매처(제휴 직링크 우선)·가격표·재고 확인 방법·확인 기준일
 - items/index.html     : 177종 전체 목록(HTML 사이트맵) — 카테고리별 링크
 - index.html <noscript>: 같은 목록을 메인에도 넣어 JS 없는 크롤러가 전 상품을 읽게 한다
@@ -61,6 +62,16 @@ CHANNEL_LABEL = {
 
 STATUS_ORDER = {"PreOrder": 0, "InStock": 1, "OutOfStock": 2, "SoldOut": 3}
 
+# 구매가 실제로 되는 판매처 호스트. Offer.url 은 이 목록에 있는 페이지에만 붙인다.
+# (보도 기사·인스타그램·발매 안내를 구매처처럼 쓰지 않기 위한 목록 · 2026-12-13)
+SHOP_HOSTS = (
+    "coupang.com", "cshop.naver.com", "smartstore.naver.com", "brand.naver.com",
+    "kream.co.kr", "oliveyoung.co.kr", "ohou.se", "musinsa.com", "daisomall.co.kr",
+    "kyobobook.co.kr", "kurly.com", "klook.com", "gmarket.co.kr", "29cm.co.kr",
+    "a-bly.com", "pji.co.kr", "bgfretail.com", "casetify.com", "uniqlo.com",
+    "yz-store.com", "hkds.jp", "verish.me", "urban-sophistication.com",
+)
+
 
 def esc(s):
     return (str(s if s is not None else "")
@@ -71,6 +82,53 @@ def esc(s):
 def price_int(price):
     digits = re.sub(r"[^0-9]", "", str(price or ""))
     return int(digits) if digits else 0
+
+
+def price_token(price):
+    """표시용 가격 문자열 → 구조화 데이터에 쓸 숫자. 확실한 원화만 통과시킨다.
+
+    2026-12-13 이전에는 문자열의 숫자를 전부 이어 붙여("6만 원 이상" → 6원,
+    "2,300~15,900엔" → 230015900원) 구조화 데이터 가격이 실제와 달랐다.
+    지어낼 수 없는 값은 None 을 돌려주고, 부르는 쪽이 Product 대신 ItemPage를 쓴다.
+
+    "24,900원"      → ("single", 24900)
+    "각 19,900원"    → ("single", 19900)   구성별 같은 가격
+    "11,900원~"     → ("from", 11900)     최저가만 확실할 때
+    "6만 원 이상"    → (None, None)        구매 조건이지 가격이 아니다
+    "2,300~15,900엔" → (None, None)        엔화·범위
+    ""              → (None, None)
+    """
+    p = str(price or "").strip()
+    m = re.fullmatch(r"(?:각\s*)?([0-9][0-9,]*)\s*원", p)
+    if m:
+        return "single", int(m.group(1).replace(",", ""))
+    m = re.fullmatch(r"([0-9][0-9,]*)\s*원\s*~\.*", p)
+    if m:
+        return "from", int(m.group(1).replace(",", ""))
+    return None, None
+
+
+def purchase_url(it):
+    """Offer.url — 실제로 구매가 되는 판매처 페이지.
+
+    구글 스펙(Offer.url): "A URL of the product web page from which a shopper can
+    purchase the product." 오늘의키티는 판매자가 아니라 판매처로 보내는 큐레이션이므로
+    자기 상세 페이지가 아니라 판매처 페이지를 넣는다(2026-12-13).
+
+    data.json 의 link 는 상품 페이지일 때도 있고 출시 보도 기사(연합뉴스·조선비즈·
+    PR TIMES·인스타그램)일 때도 있어 호스트를 보고 골른다. 구매 페이지가 없으면
+    url 을 넣지 않는다(스펙: 생략 가능. 기사 링크를 구매처처럼 쓰면 안 된다).
+    """
+    cands = [str(it.get("link") or "")]
+    cands += [str((c or {}).get("url") or "") for c in it.get("channels") or []]
+    for u in cands:
+        u = u.strip()
+        if not u.startswith("http"):
+            continue
+        host = re.sub(r"^https?://([^/]+).*$", r"\1", u).lower()
+        if any(host == h or host.endswith("." + h) for h in SHOP_HOSTS):
+            return u
+    return ""
 
 
 def img_src(path, prefix):
@@ -303,31 +361,105 @@ def footer(prefix):
 
 
 def product_ld(it, st, ref):
-    p = price_int(it["price"])
+    """상품 상세의 Product JSON-LD.
+
+    구글 검색콘솔 'Merchant listings' 알림(2026-12-13) 대응 원칙
+    - 상품 사진(image)은 필수 → 사진이 없으면 Product를 달지 않고 ItemPage로 내린다.
+      없는 사진을 만들어 붙이지 않는다.
+    - shippingDetails·hasMerchantReturnPolicy 는 구글 스펙에서 '권장'(필수 아님)이고,
+      OfferShippingDetails 는 deliveryTime(처리·배송 소요일)과 shippingRate 를 필수로 받는데
+      이 사이트는 판매자가 아니라 판매처 안내 허브라 확인된 배송 소요일·반품 기간이 없다.
+      확인되지 않은 값을 넣지 않는다(2026-12-13 결정).
+    - 판매자(seller)와 Offer.url 은 실제 판매처를 가리킨다.
+    - brand 는 판매처명이 아니라 제조 브랜드 자리라서 넣지 않는다(쿠팡·올리브영은 브랜드가 아님).
+    """
+    img = img_abs(it.get("image"))
+    kind, amount = price_token(it.get("price"))
+    if not img or not kind:
+        return None
     ld = {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": it["title"],
         "url": item_url(it),
+        "image": [img],
         "description": " ".join(x for x in [it.get("subtitle"), it.get("note")] if x),
-        "brand": {"@type": "Brand", "name": it.get("store") or "오늘의키티"},
         "category": it.get("category") or "",
+        "inLanguage": "ko-KR",
+        "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
     }
-    img = img_abs(it.get("image"))
-    if img:
-        ld["image"] = [img]
-    if p:
-        offer = {
+    seller = {"@type": "Organization", "name": it.get("store") or "오늘의키티"}
+    buy = purchase_url(it)
+    if kind == "single":
+        ld["offers"] = {
             "@type": "Offer",
-            "price": str(p),
+            "price": str(amount),
             "priceCurrency": "KRW",
             "availability": st["schema"],
-            "url": item_url(it),
-            "seller": {"@type": "Organization", "name": it.get("store") or "오늘의키티"},
+            "seller": seller,
             "itemCondition": "https://schema.org/NewCondition",
         }
-        ld["offers"] = offer
+    else:
+        ld["offers"] = {
+            "@type": "AggregateOffer",
+            "lowPrice": str(amount),
+            "priceCurrency": "KRW",
+            "availability": st["schema"],
+        }
+    if buy:
+        ld["offers"]["url"] = buy
     return ld
+
+
+def event_ld(it):
+    """팝업·전시는 상품이 아니라 일정이 있는 행사다 → Event(기간·장소는 data.json 실측값)."""
+    img = img_abs(it.get("image"))
+    d = it.get("dday") or {}
+    start = d.get("from")
+    if not img or not start:
+        return None
+    place = ""
+    for k, v in spec_rows(it):
+        if k == "장소":
+            place = v
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": it["title"],
+        "url": item_url(it),
+        "image": [img],
+        "description": " ".join(x for x in [it.get("subtitle"), it.get("note")] if x),
+        "startDate": start,
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+            "@type": "Place",
+            "name": it.get("store") or place or "현장",
+            "address": place or it.get("store") or "",
+        },
+    }
+    if d.get("to"):
+        ld["endDate"] = d["to"]
+    return ld
+
+
+def item_page_ld(it, st, ref):
+    """상품 사진이나 확실한 가격이 없어 Product로 표시할 수 없는 페이지.
+
+    페이지 자체는 그대로 색인되지만, 상품 리치 결과 대상이 아니라고 분명히 밝힌다.
+    (사진 없는 Product는 구글에 'Missing field image'로 잡힌다 — 2026-12-13)
+    """
+    return {
+        "@context": "https://schema.org",
+        "@type": "ItemPage",
+        "name": it["title"],
+        "url": item_url(it),
+        "description": desc_for(it, st, ref),
+        "inLanguage": "ko-KR",
+        "isPartOf": {"@type": "WebSite", "name": "오늘의키티", "url": BASE},
+        "about": {"@type": "Thing", "name": it["title"],
+                  "description": it.get("subtitle") or ""},
+    }
 
 
 def crumb_ld(it):
@@ -474,7 +606,13 @@ def render_item(it, ref, by_cat):
 
     ttl = title_for(it, st)
     desc = desc_for(it, st, ref)
-    ld = ld_script(product_ld(it, st, ref)) + "\n" + ld_script(crumb_ld(it))
+    if it.get("content_type") == "popup":
+        ld_obj = event_ld(it)
+    else:
+        ld_obj = product_ld(it, st, ref)
+    if ld_obj is None:            # 사진·가격이 확실치 않으면 상품이 아니라 안내 페이지로
+        ld_obj = item_page_ld(it, st, ref)
+    ld = ld_script(ld_obj) + "\n" + ld_script(crumb_ld(it))
 
     tabs = ""
     if it.get("tags"):
