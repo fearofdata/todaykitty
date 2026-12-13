@@ -761,7 +761,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           return '<div class="row">' + thumbOf(e.it) +
             '<div class="info"><div class="top"><span class="tag ' + tg.tone + '">' + esc(tg.t) + "</span>" +
             '<span class="cat">' + esc(e.it.store || "") + "</span></div>" +
-            "<h3><a href=\"" + itemHref(e.it) + "\">" + esc(e.it.title) + (e.kind === "end" ? " 마감" : "") + "</a></h3>" +
+            "<h3><a href=\"" + itemHref(e.it) + "\">" + esc(e.it.title) + "</a></h3>" +
             '<p class="sub">' + esc(metaOf(e.it)) + "</p></div>" +
             '<div class="acts"><a class="ab rose" href="' + itemHref(e.it) + '">상세</a>' +
             '<a class="ab" href="' + esc(gcalLink(e)) + '" target="_blank" rel="noopener">구글 캘린더</a></div>' +

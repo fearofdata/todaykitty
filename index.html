@@ -2136,11 +2136,12 @@
     }
     if (pEl) pEl.textContent = (tlState.i + 1) + " / " + list.length;
     if (gEl) {
-      var ev = { text: it.title + (c.kind === "end" ? " 마감" : ""), allDay: c.kind === "end", start: c.at,
+      /* 시각이 확인된 일정(9090girl 21:00)만 시간 일정으로, 나머지는 그날 종일 일정으로 넣는다 */
+      var hm = (c.kind === "open" && TL_TIME[it.id]) ? TL_TIME[it.id].split(":") : null;
+      var ev = { text: it.title + (c.kind === "end" ? " 마감" : ""), allDay: !hm, start: c.at,
         end: new Date(c.at.getTime() + 86400000),
         details: (it.sale_note || "") + " · todaykitty.kr", loc: it.store || "" };
-      if (c.kind === "open" && TL_TIME[it.id]) {
-        var hm = TL_TIME[it.id].split(":");
+      if (hm) {
         ev.start = new Date(c.at.getTime()); ev.start.setHours(+hm[0], +hm[1], 0, 0);
         ev.end = new Date(ev.start.getTime() + 3600000);
       }
