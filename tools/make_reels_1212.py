@@ -32,6 +32,7 @@ import render_story_1212 as story  # noqa: E402
 HERE = pathlib.Path(__file__).resolve().parents[1]
 REEL_DIR = HERE / "assets" / "reels" / story.DATE
 BOARD_REEL = pathlib.Path("/workspace/projects/kitty-publish-board/reels")
+WRITE_BOARD = False  # 2026-12-13: 발행 대기실은 다른 작업이 수정 중이라 건드리지 않는다
 WORK = pathlib.Path("/workspace/tmp_work/reelframes")
 
 RW, RH = 1080, 1920
@@ -93,6 +94,41 @@ def frame_cover(title, subtitle, photo, tag, bottom=None, fit="cover", note=None
                   stroke_width=rc.Fonts.stroke_for(44, 900), stroke_fill=ACCENT)
     draw.text((RW / 2, 1800), note or "오늘의키티 · todaykitty.kr", font=rc.get_fonts().get(24, 600),
               fill=PAL["muted"], anchor="mm")
+    return img
+
+
+def frame_card_cover(card_path, band, note=None):
+    """이미 렌더한 카드 표지(1.jpg)를 9:16 첫 컷으로 앉히고, 위에 실용 결론 로즈 밴드를 올린다.
+
+    카드 1.jpg(1080x1350)를 인스타 4:5 그리드 창(285~1635)에 정확히 놓아
+    프로필 썸네일이 카드 표지와 같은 그림이 되게 한다.
+    """
+    card = Image.open(HERE / card_path).convert("RGB")
+    top_col = card.getpixel((8, 8))
+    bottom_col = card.getpixel((8, card.height - 8))
+    img = Image.new("RGB", (RW, RH), top_col)
+    draw = ImageDraw.Draw(img, "RGBA")
+    draw.rectangle([0, 1635, RW, RH], fill=bottom_col)
+    ch = int(card.height * RW / card.width)
+    top = (RH - ch) // 2
+    img.paste(card.resize((RW, ch), Image.LANCZOS), (0, top))
+
+    # 실용 결론 밴드: 가격·오픈 시각을 0초에 크게
+    if band:
+        size = 44
+        for cand in (44, 40, 36, 32):
+            if rc.text_width(draw, band, cand, 900) <= RW - PAD * 2 - 96:
+                size = cand
+                break
+        bh = int(size * 2.05)
+        by = 128
+        draw.rounded_rectangle([PAD, by, RW - PAD, by + bh], radius=bh // 2, fill=ACCENT)
+        draw.text((RW / 2, by + bh / 2 + 1), band, font=rc.get_fonts().get(size, 900),
+                  fill=(255, 255, 255), anchor="mm")
+        draw.text((RW / 2, by + bh + 34), "오늘의키티 · todaykitty.kr",
+                  font=rc.get_fonts().get(25, 700), fill=PAL["muted"], anchor="mm")
+    if note:
+        draw.text((RW / 2, 1792), note, font=rc.get_fonts().get(25, 700), fill=PAL["muted"], anchor="mm")
     return img
 
 
@@ -334,16 +370,16 @@ def frames_meme():
 
 
 def frames_9090():
+    card = "assets/cards/%s/%s/1.jpg" % (story.DATE, "pack-1212-9090girl-tan-kitty")
     return [
-        frame_cover("까맣게 탄\n갸루 키티", "9090girl X 헬로키티 2차 콜라보 13종",
-                    "assets/items/9090girl-campaign.jpg", "글로벌 화제", "2,300~15,900엔"),
-        frame_item("assets/items/9090girl-logo-hoodie.jpg", "90 로고 집업 후디", "14,900엔",
-                   "후드에 키티 리본 · 지퍼 손잡이도 리본", "9090girl"),
+        frame_card_cover(card, "2,300~15,900엔 · 12.18 21:00 온라인"),
+        frame_item("assets/items/9090girl-hoodies.jpg", "90 로고 후디 4컬러", "14,900엔",
+                   "블랙·옐로·민트·핑크 호피, 민트·핑크는 라인스톤", "9090girl"),
         frame_item("assets/items/9090girl-big-ribbon.jpg", "빅 리본 후디", "15,900엔",
                    "앞면에 큰 리본 두 개 · 블랙·핑크", "9090girl"),
         frame_item("assets/items/9090girl-keychain.jpg", "갸루 디자인 키링", "3,500엔",
-                   "볼에 손을 덴 태닝 키티 인형 3종", "9090girl"),
-        frame_cta("12.18 21:00 온라인 · 12.19 매장", "팔로우 + 댓글"),
+                   "호피·스타·도트 태닝 키티 인형 3종", "9090girl"),
+        frame_cta("12.18 21:00 온라인 · 12.19 매장 18곳", "팔로우 + 댓글"),
     ]
 
 
@@ -384,6 +420,10 @@ def build(piece_id, frames, seg=SEG, fade=FADE):
         "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(out_mp4)]
     subprocess.run(cmd, check=True)
 
+    if not WRITE_BOARD:
+        print("%s\n  원본 %s · %.1f초 (컷당 %.1f초 × %d컷)" % (piece_id, out_mp4, total, seg - fade, len(paths)))
+        return out_mp4, None, None
+
     # 대기실 미리보기용 압축본(540x960)
     small = BOARD_REEL / ("%s.mp4" % piece_id)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(out_mp4), "-vf", "scale=540:960",
@@ -407,7 +447,7 @@ def main(argv=None):
     for key in keys:
         pid, build_frames = jobs[key]
         big, small, poster = build(pid, build_frames())
-        print(pid, big.stat().st_size, small.stat().st_size, poster.stat().st_size)
+        print(pid, *[p.stat().st_size for p in (big, small, poster) if p])
     return 0
 
 

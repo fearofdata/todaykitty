@@ -99,10 +99,29 @@ def paste_cover(img, photo, box, radius=18, focus=0.5):
     img.paste(Image.alpha_composite(base, ph).convert("RGB"), (x1, y1), mask)
 
 
-def photo_panel(img, draw, path, box, radius=26, inset=16, fill=WHITE, fit="contain"):
+def trim_white(photo, pad=0.015):
+    """상품컷의 흰 여백을 잘라 제품을 크게 보이게 한다(배경이 흰 컷 전용)."""
+    from PIL import ImageChops
+    rgb = photo.convert("RGB")
+    bg = Image.new("RGB", rgb.size, (255, 255, 255))
+    mask = ImageChops.difference(rgb, bg).convert("L").point(lambda v: 255 if v > 12 else 0)
+    box = mask.getbbox()
+    if not box:
+        return photo
+    px = int(rgb.width * pad)
+    py = int(rgb.height * pad)
+    box = (max(0, box[0] - px), max(0, box[1] - py), min(rgb.width, box[2] + px), min(rgb.height, box[3] + py))
+    if (box[2] - box[0]) < rgb.width * 0.5 or (box[3] - box[1]) < rgb.height * 0.5:
+        return photo
+    return photo.crop(box)
+
+
+def photo_panel(img, draw, path, box, radius=26, inset=16, fill=WHITE, fit="contain", trim=False):
     """사진을 흰 매트 위에 비율 그대로 넣는다(상품컷이 잘리지 않게)."""
     draw.rounded_rectangle(box, radius=radius, fill=fill, outline=PAL["line"], width=2)
     photo = rc.load_photo(STATE, path)
+    if photo is not None and trim:
+        photo = trim_white(photo)
     x1, y1, x2, y2 = box
     inner = (x1 + inset, y1 + inset, x2 - inset, y2 - inset)
     if photo is None:
@@ -168,7 +187,7 @@ def lay_cover(img, draw, s):
     else:
         box = (rc.PAD, top, rc.W - rc.PAD, 1128)
     photo_panel(img, draw, s.get("photo"), box, radius=28, inset=14, fill=(255, 246, 249, 255),
-                fit=s.get("fit") or "cover")
+                fit=s.get("fit") or "cover", trim=bool(s.get("trim")))
     draw = ImageDraw.Draw(img, "RGBA")
     if left:
         size = 44 if len(left) <= 16 else 36
@@ -192,7 +211,7 @@ def credit_tag(draw, text, box):
     draw.text((x2 - 13, y2 - 15), text, font=rc.get_fonts().get(size, 600), fill=PAL["muted"], anchor="rm")
 
 
-def photo_row(img, draw, items, top, height, gap=16, inset=12, radius=22, credit=""):
+def photo_row(img, draw, items, top, height, gap=16, inset=12, radius=22, credit="", trim=False):
     """같은 높이의 사진 패널을 한 줄로 붙인다. 돌려주는 값은 줄의 아래쪽 y."""
     items = [x for x in (items or []) if x]
     n = max(len(items), 1)
@@ -201,7 +220,7 @@ def photo_row(img, draw, items, top, height, gap=16, inset=12, radius=22, credit
         x1 = rc.PAD + i * (w + gap)
         box = (x1, top, x1 + w, top + height)
         photo_panel(img, draw, item.get("path"), box, radius=radius, inset=inset, fill=WHITE,
-                    fit=item.get("fit") or "contain")
+                    fit=item.get("fit") or "contain", trim=bool(item.get("trim") or trim))
         draw = ImageDraw.Draw(img, "RGBA")
         credit_tag(draw, item.get("credit") or credit, box)
     return top + height
@@ -276,7 +295,7 @@ def lay_photo(img, draw, s):
     y, _ = headline(draw, s["title"], 200, 64, 2, 44)
     top = int(max(y + 18, 380))
     box = (rc.PAD, top, rc.W - rc.PAD, top + int(s.get("photo_h") or (900 - top)))
-    photo_panel(img, draw, s.get("photo"), box, fit=s.get("fit") or "cover")
+    photo_panel(img, draw, s.get("photo"), box, fit=s.get("fit") or "cover", trim=bool(s.get("trim")))
     draw = ImageDraw.Draw(img, "RGBA")
     credit_tag(draw, s.get("credit") or "", box)
     name = s.get("name") or ""
@@ -298,7 +317,8 @@ def lay_duo(img, draw, s):
     for i, item in enumerate((s.get("photos") or [])[:2]):
         x1 = rc.PAD + i * (w + gap)
         box = (x1, top, x1 + w, box_bottom)
-        photo_panel(img, draw, item.get("path"), box, radius=24, inset=12, fit=item.get("fit") or "contain")
+        photo_panel(img, draw, item.get("path"), box, radius=24, inset=12, fit=item.get("fit") or "contain",
+                    trim=bool(item.get("trim") or s.get("trim")))
         draw = ImageDraw.Draw(img, "RGBA")
         label = item.get("label") or ""
         price = item.get("price") or ""
@@ -325,7 +345,8 @@ def lay_memes(img, draw, s):
     y, _ = headline(draw, s["title"], 196, 66, 2, 46)
     top = int(max(y + 26, 372))
     h = int(s.get("photo_h") or 320)
-    bottom = photo_row(img, draw, s.get("photos") or [], top, h, credit=s.get("credit") or "")
+    bottom = photo_row(img, draw, s.get("photos") or [], top, h, credit=s.get("credit") or "",
+                       trim=bool(s.get("trim")))
     draw = ImageDraw.Draw(img, "RGBA")
     note = s.get("photo_note") or ""
     ny = bottom + 16
@@ -507,7 +528,7 @@ def lay_closing_photos(img, draw, s):
     y = rc.draw_lines(draw, lines, rc.PAD, 158, size * 1.16, PAL["ink"], size, 900, "left")
     top = int(max(y + 26, 336))
     cy = photo_row(img, draw, s.get("photos") or [], top, int(s.get("photo_h") or 280),
-                   credit=s.get("credit") or "") + 14
+                   credit=s.get("credit") or "", trim=bool(s.get("trim"))) + 14
     draw = ImageDraw.Draw(img, "RGBA")
     note = s.get("photo_note") or ""
     if note:
@@ -683,7 +704,7 @@ def piece_9090girl():
                  "12.18 21:00 YZ STORE 온라인 · 12.19 매장 18곳",
              ]},
             {"layout": "photo", "title": "90 로고 후디 4컬러",
-             "photo": "assets/items/9090girl-hoodies.jpg", "fit": "contain", "photo_h": 590,
+             "photo": "assets/items/9090girl-hoodies.jpg", "fit": "contain", "photo_h": 590, "trim": True,
              "credit": "9090girl",
              "bullets": [
                  "블랙·옐로 호피 / 블랙·민트 호피",
@@ -720,18 +741,23 @@ def piece_9090girl():
                  "퍼 미니백은 민트·블랙, 빨간 리본과 체인",
                  "아이마스크 2,300엔 · 슬리퍼 3,900엔",
              ]},
-            {"layout": "memes", "title": "캡·아이마스크·슬리퍼",
+            {"layout": "duo", "title": "퍼프 캡과 아이마스크",
              "photos": [
-                 {"path": "assets/items/9090girl-cap.jpg"},
-                 {"path": "assets/items/9090girl-eyemask.jpg"},
-                 {"path": "assets/items/9090girl-slippers.jpg"},
+                 {"path": "assets/items/9090girl-cap.jpg", "label": "퍼프 리본 캡", "price": "8,900엔"},
+                 {"path": "assets/items/9090girl-eyemask.jpg", "label": "새틴 리본 아이마스크", "price": "2,300엔"},
              ],
-             "photo_h": 330, "fill": True,
-             "photo_note": "© 2026 SANRIO CO., LTD. APPROVAL NO. L673795 · 이미지 yutori",
              "bullets": [
-                 "퍼프 리본 캡 8,900엔, 블랙 도트·화이트 민트 호피",
-                 "아이마스크 2,300엔, 'NinetyGirl' 라인스톤",
-                 "슬리퍼 3,900엔, 감은 눈 태닝 키티 얼굴",
+                 "캡은 블랙 도트·화이트 민트 호피",
+                 "앞면에 퍼프 GIRL 글자, 챙에 메탈 핀",
+                 "아이마스크에 'NinetyGirl' 라인스톤",
+             ]},
+            {"layout": "photo", "title": "새틴 리본 슬리퍼 3,900엔", "trim": True,
+             "photo": "assets/items/9090girl-slippers.jpg", "fit": "contain", "photo_h": 580,
+             "credit": "yutori",
+             "bullets": [
+                 "감은 눈 태닝 키티 얼굴 모양",
+                 "발등에 핑크 호피 리본",
+                 "아이마스크와 같은 '새틴 리본' 라인",
              ]},
             {"layout": "table", "title": "13종 가격표", "note": "세금 포함 엔화 · 2026.12.10 yutori 발표",
              "rows": [
