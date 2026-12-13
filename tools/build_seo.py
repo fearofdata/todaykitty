@@ -452,6 +452,8 @@ def sitemap_xml(updated):
         (BASE + "guides/home-living.html", "0.8", "weekly"),
         (BASE + "guides/puroland-trip.html", "0.8", "weekly"),
         (BASE + "archive.html", "0.9", "weekly"),
+        (BASE + "daiso.html", "0.8", "weekly"),
+        (BASE + "kitty-releases.ics", "0.4", "weekly"),
         (BASE + "items/index.html", "0.9", "daily"),
         (BASE + "privacy.html", "0.3", "yearly"),
     ]
@@ -590,6 +592,8 @@ def llms_txt(data, qa, updated):
     out.append("- %sitems/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일" % BASE)
     out.append("- %sguides/<slug>.html — 가이드 10편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드" % BASE)
     out.append("- %sarchive.html — 2026년 키티 사건·발매 아카이브" % BASE)
+    out.append("- %sdaiso.html — 다이소 헬로키티 품번·가격(품번 확인분만)과 다이소몰 링크" % BASE)
+    out.append("- %skitty-releases.ics — 헬로키티 발매·팝업 종료 일정 캘린더 구독 파일(.ics)" % BASE)
     out.append("- %sprivacy.html — 개인정보처리방침" % BASE)
     out.append("- %ssitemap.xml — 전체 URL(상품 %d쪽 포함)" % (BASE, len(items)))
     out.append("")
