@@ -502,7 +502,8 @@ def render(data):
     first = min(i["date_label"] for i in items)
     last = max(i["date_label"] for i in items)
     latest = items[0]
-    og_image = BASE + latest["image"].lstrip("./")
+    ver = data["updated"].replace("-", "")
+    og_image = BASE + latest["image"].lstrip("./") + "?v=" + ver
     credits = sorted({i["image_credit"].split("·")[0].strip() for i in items if i.get("image_credit")})
 
     cat_chips = ['<button type="button" class="chip on" data-cat="all" aria-pressed="true">전체<span>%d</span></button>' % n]
@@ -524,8 +525,8 @@ def render(data):
             gal_html = ""
             if gallery:
                 gal_html = '<div class="m-gal">' + "".join(
-                    '<figure><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>'
-                    % (esc(g["file"]), esc(it["title"] + " 사진"), esc(g.get("credit", ""))) for g in gallery) + "</div>"
+                    '<figure><img src="%s?v=%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>'
+                    % (esc(g["file"]), ver, esc(it["title"] + " 사진"), esc(g.get("credit", ""))) for g in gallery) + "</div>"
             rel = ""
             if it.get("related"):
                 rel = ('<div class="m-rel">' + "".join(
@@ -552,7 +553,7 @@ def render(data):
           </div>
         </template>""".format(
                 id=esc(it["id"]), cat=it["category"], num="%03d" % num,
-                title=esc(it["title"]), img=esc(it["image"]),
+                title=esc(it["title"]), img=esc(it["image"] + "?v=" + ver),
                 alt=esc(it["title"] + " 사진"),
                 fit=' style="object-position:50% 50%"' if it.get("fit") == "mat" else "",
                 credit=esc(it["image_credit"]), dl=esc(it["date_label"]),
