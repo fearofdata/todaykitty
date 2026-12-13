@@ -181,7 +181,7 @@ h1,h2,h3{letter-spacing:-.03em}
 .dow span:first-child{color:#C24B6E}
 .dow span:last-child{color:#3C77A8}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
-.cell{position:relative;display:flex;flex-direction:column;gap:4px;min-height:126px;padding:7px 7px 8px;
+.cell{position:relative;display:flex;flex-direction:column;gap:4px;min-height:112px;padding:6px 7px 7px;
   border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;transition:border-color .14s,background .14s}
 .cell.out{background:#FCFCFD;border-color:#F4F4F6}
 .cell.out .dn,.cell.out .chips{opacity:.42}
@@ -310,10 +310,12 @@ footer.site{border-top:1px solid var(--line);background:var(--cream);margin-top:
   .chead h1{font-size:22px}
   .chead p.cnt{font-size:12.5px}
   .tools{width:100%;margin-left:0}
-  .row{padding:10px}
+  .row{align-items:flex-start;padding:10px;flex-wrap:wrap}
   .row .th{width:56px;height:56px}
-  .row .acts{width:100%;margin-top:7px}
+  .row .info{flex:1 1 150px}
+  .row .acts{width:100%;margin-top:8px}
   .row .ab{flex:1;text-align:center}
+  .row .tag{white-space:nowrap}
   .ghelp .panel{right:auto;left:0;width:min(290px,calc(100vw - 40px))}
 }
 @media(max-width:420px){
@@ -509,16 +511,13 @@ __NOSCRIPT__
     return { t: (e.lbl ? e.lbl + " " : "") + "시작", tone: "start" };
   }
 
-  /* 칸 안에 들어갈 짧은 이름 — 브랜드 접두어는 빼고 18자에서 자른다 */
+  /* 칸 안에 들어갈 짧은 이름 — 콜라보 앞 브랜드는 한 토큰만 떼고 18자에서 자른다 */
   function shortName(it) {
     var t = String(it.title || "").replace(/\s*[X×]\s*/g, " ");
-    var brand = /^(산리오캐릭터즈|산리오|헬로키티|스타벅스|세븐일레븐|베리시|CASETiFY|무신사|올리브영|다이소|유니클로|Urban)$/;
-    var parts = t.split(/\s+/).filter(Boolean), out = [];
-    for (var i = 0; i < parts.length; i++) {
-      if (!out.length && brand.test(parts[i])) continue;
-      out.push(parts[i]);
-    }
-    var s = out.join(" ") || String(it.store || "신상");
+    var brand = /^(산리오캐릭터즈|산리오|스타벅스|세븐일레븐|베리시|CASETiFY|무신사|올리브영|다이소|유니클로|Urban|9090girl|파파존스)$/;
+    var parts = t.split(/\s+/).filter(Boolean);
+    if (parts.length > 1 && brand.test(parts[0])) parts = parts.slice(1);
+    var s = parts.join(" ") || String(it.store || "신상");
     return s.length > 18 ? s.slice(0, 17).replace(/\s+$/, "") + "…" : s;
   }
 
@@ -690,10 +689,10 @@ __NOSCRIPT__
     Object.keys(mev).forEach(function (k) { mev[k].forEach(function (e) { ids[e.it.id] = 1; }); });
     var n = Object.keys(ids).length;
     var allIds = {};
-    state.items.forEach(function (it) { allIds[it.id] = 1; });
+    buildEvents(state.items).forEach(function (e) { allIds[e.it.id] = 1; });
     if (cnt) {
-      cnt.textContent = state.y + "년 " + (state.m + 1) + "월 · 예정·진행 일정 " + n + "건 (전체 " +
-        Object.keys(allIds).length + "건)";
+      cnt.textContent = state.y + "년 " + (state.m + 1) + "월 · 예정·진행 일정 " + n + "건" +
+        (Object.keys(allIds).length !== n ? " (이번 달 밖 포함 전체 " + Object.keys(allIds).length + "건)" : "");
     }
   }
 
