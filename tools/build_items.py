@@ -286,7 +286,7 @@ def header(prefix, active=""):
     <nav class="top" aria-label="상단 메뉴">
       <a href="{prefix}index.html">신상 목록</a>
       <a href="{prefix}items/index.html"{' class="cur"' if active == "items" else ''}>상품 전체</a>
-      <a href="{prefix}archive.html">아카이브</a>
+      <a href="{prefix}archive.html">키티소식</a>
       <a href="{prefix}index.html#faq">FAQ</a>
       <a href="{prefix}privacy.html">개인정보처리방침</a>
     </nav>

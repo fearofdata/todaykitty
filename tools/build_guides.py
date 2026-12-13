@@ -353,7 +353,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <a class="logo" href="../index.html" aria-label="오늘의키티 홈">{logo("../")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="../index.html">신상 목록</a>
-      <a href="../archive.html">아카이브</a>
+      <a href="../archive.html">키티소식</a>
       <a class="cur" href="../index.html#guide">큐레이션 10편</a>
       <a class="pv" href="../privacy.html">개인정보처리방침</a>
     </nav>
@@ -1090,7 +1090,7 @@ def privacy_page():
     <a class="logo" href="./index.html" aria-label="오늘의키티 홈">{logo("./")}</a>
     <nav class="top" aria-label="상단 메뉴">
       <a href="./index.html">신상 목록</a>
-      <a href="./archive.html">아카이브</a>
+      <a href="./archive.html">키티소식</a>
       <a class="cur" href="./index.html#guide">큐레이션 10편</a>
       <a class="pv" href="./privacy.html" aria-current="page">개인정보처리방침</a>
     </nav>

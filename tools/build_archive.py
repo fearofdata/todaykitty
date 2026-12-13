@@ -198,7 +198,7 @@ HTML = r"""<!DOCTYPE html>
   gtag('js', new Date());
   gtag('config', 'G-Q8MB34WJS9');
 </script>
-<title>2026 헬로키티 연대기 | 오늘의키티 아카이브</title>
+<title>2026 헬로키티 연대기 | 오늘의키티 키티소식</title>
 <meta name="description" content="2026년 1월부터 12월까지, 공식 발표와 보도로 날짜를 확인한 헬로키티 소식만 모았습니다.">
 <link rel="canonical" href="https://todaykitty.kr/archive.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -226,7 +226,7 @@ HTML = r"""<!DOCTYPE html>
 <header class="top">
   <div class="tb">
     <a class="brand" href="./index.html">오늘의<em>키티</em></a>
-    <span class="crumb"><i></i><a href="./index.html#grid">신상</a><i></i><b>아카이브</b></span>
+    <span class="crumb"><i></i><a href="./index.html#grid">신상</a><i></i><b>키티소식</b></span>
   </div>
 </header>
 
@@ -504,7 +504,14 @@ def render(data):
     latest = items[0]
     ver = data["updated"].replace("-", "")
     og_image = BASE + latest["image"].lstrip("./") + "?v=" + ver
-    credits = sorted({i["image_credit"].split("·")[0].strip() for i in items if i.get("image_credit")})
+    raw = []
+    for i in items:
+        c = (i.get("image_credit") or "").strip()
+        if not c:
+            continue
+        c = c.split(":")[-1].strip() if c.count(":") == 1 and len(c.split(":")[0]) < 12 else c
+        if c not in raw:
+            raw.append(c)
 
     cat_chips = ['<button type="button" class="chip on" data-cat="all" aria-pressed="true">전체<span>%d</span></button>' % n]
     for c in data["categories"]:
@@ -612,7 +619,7 @@ def render(data):
                 "@type": "BreadcrumbList",
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "오늘의키티", "item": BASE},
-                    {"@type": "ListItem", "position": 2, "name": "2026 아카이브", "item": BASE + "archive.html"},
+                    {"@type": "ListItem", "position": 2, "name": "2026 키티소식", "item": BASE + "archive.html"},
                 ],
             },
         ],
@@ -629,7 +636,7 @@ def render(data):
         "{{N}}": str(n),
         "{{CATS}}": "".join(cat_chips),
         "{{BLOCKS}}": "\n".join(blocks),
-        "{{CREDITS}}": esc("이미지 출처 · " + " · ".join(credits) + "."),
+        "{{CREDITS}}": esc("이미지 출처 · " + " · ".join(raw) + "."),
     }
     html = HTML
     for k, v in repl.items():
