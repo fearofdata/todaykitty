@@ -329,9 +329,9 @@ def build():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     ref = data.get("updated") or dt.date.today().isoformat()
     snap = scheduled(data["items"])
-    # 히어로 한 줄 요약은 그 달 달력에 오르는 상품 수만 적는다(예: 2026.12 · 19건)
+    # 히어로 한 줄 요약은 그 달 달력·타임라인에 오르는 일정 수와 같은 값으로 적는다(예: 2026.12 · 20건)
     ref_month = ref[:7]
-    month_ids = {it["id"] for date, _, it in events(snap) if date[:7] == ref_month}
+    month_rows = sum(1 for date, _, _ in events(snap) if date[:7] == ref_month)
     nav = header_html("", active="calendar")
     css = CSS
     ns = noscript_html(snap, ref)
@@ -703,9 +703,8 @@ __NOSCRIPT__
     var cnt = document.getElementById("calCount");
     if (lbl) lbl.textContent = state.y + "." + pad2(state.m + 1);
     var mev = monthEvents(map);
-    var ids = {};
-    Object.keys(mev).forEach(function (k) { mev[k].forEach(function (e) { ids[e.it.id] = 1; }); });
-    var n = Object.keys(ids).length;
+    var n = 0;
+    Object.keys(mev).forEach(function (k) { n += mev[k].length; });
     if (cnt) {
       cnt.textContent = state.y + "." + pad2(state.m + 1) + " · " + n + "건";
     }
@@ -836,7 +835,7 @@ __NOSCRIPT__
                 .replace("__SNAP__", snap_js)
                 .replace("__BASE__", BASE)
                 .replace("__MAIL__", CONTACT_MAIL)
-                .replace("__REFLINE__", "%s · %d건" % (ref_month.replace("-", "."), len(month_ids))))
+                .replace("__REFLINE__", "%s · %d건" % (ref_month.replace("-", "."), month_rows)))
     return html, snap
 
 

@@ -387,7 +387,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   <section class="chead" aria-label="신상 캘린더 요약">
     <p class="kick">신상 캘린더</p>
     <h1>발매 · 재입고 · 마감</h1>
-    <p class="cnt" id="calCount">2026.12 · 19건</p>
+    <p class="cnt" id="calCount">2026.12 · 20건</p>
   </section>
 
   <div class="calbar">
@@ -770,9 +770,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var cnt = document.getElementById("calCount");
     if (lbl) lbl.textContent = state.y + "." + pad2(state.m + 1);
     var mev = monthEvents(map);
-    var ids = {};
-    Object.keys(mev).forEach(function (k) { mev[k].forEach(function (e) { ids[e.it.id] = 1; }); });
-    var n = Object.keys(ids).length;
+    var n = 0;
+    Object.keys(mev).forEach(function (k) { n += mev[k].length; });
     if (cnt) {
       cnt.textContent = state.y + "." + pad2(state.m + 1) + " · " + n + "건";
     }
