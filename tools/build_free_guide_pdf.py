@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data.json"
 OUT_PDF = ROOT / "files" / "todaykitty-guide-2026-2027.pdf"
-HTML_OUT = ROOT / "tools" / "_free_guide_render.html"
+HTML_OUT = Path(os.environ.get("TMPDIR", "/tmp")) / "kitty-free-guide-render.html"  # 저장소에 남기지 않는 렌더용 HTML
 FONT_DIR = Path(os.environ.get("KITTY_FONT_DIR", "/workspace/assets/fonts/pretendard"))
 # Chromium 실행에 필요한 시스템 라이브러리가 기본 경로에 없을 때 쓰는 대체 경로
 LIB_DIRS = [
@@ -79,6 +79,17 @@ DDAY_ROWS = [
 ]
 
 # 12월 달력 칩 (2026-12)
+# 지난 일정(회색 칩) — 12월 초에 이미 열린 발매·팝업
+PAST_CHIPS = {
+    "2026-12-01": ["베리시 팝업 시작"],
+    "2026-12-02": ["스타벅스 2차 MD"],
+    "2026-12-08": ["CASETiFY Y2K"],
+    "2026-12-09": ["세븐일레븐 4종"],
+    "2026-12-10": ["mezzo piano 2차"],
+    "2026-12-11": ["Urban Soph."],
+    "2026-12-12": ["아베일 신작"],
+}
+
 CAL_CHIPS = {
     "2026-12-18": ["9090 2차", "21:00 온라인"],
     "2026-12-19": ["9090 매장"],
@@ -182,7 +193,7 @@ def head():
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{background:#fff;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 body{{font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-letter-spacing:-0.01em;line-height:1.5}}
+letter-spacing:-0.01em;line-height:1.5;text-rendering:geometricPrecision}}
 @page{{size:A4;margin:0}}
 .page{{width:210mm;height:297mm;padding:12mm 15mm 10mm;position:relative;overflow:hidden;
 display:flex;flex-direction:column;page-break-after:always;background:#fff}}
@@ -218,7 +229,7 @@ padding:1.2mm 1.5mm;position:relative}}
 .cal-cell.off .n{{color:var(--muted);font-weight:400}}
 .cal-cell.today{{background:var(--cream);box-shadow:inset 0 0 0 .5mm var(--roseline)}}
 .cal-cell.today .n{{color:var(--rose)}}
-.chip{{display:block;margin-top:.8mm;font-size:6.5px;line-height:1.25;font-weight:600;color:#A8003A;
+.chip{{display:block;margin-top:.8mm;font-size:6.9px;line-height:1.25;font-weight:600;color:#A8003A;
 background:var(--soft);border-radius:.8mm;padding:.55mm 1mm;letter-spacing:-.02em}}
 .chip.gray{{color:var(--sub);background:#F4F4F6;font-weight:500}}
 .chip .d{{color:var(--rose)}}
@@ -252,7 +263,7 @@ border-bottom:.4mm solid var(--ink)}}
 .wish tr.grp td{{background:#FAFAFB;font-size:7.9px;font-weight:700;color:var(--ink2);padding:1.25mm 1.5mm;
 border-bottom:.3mm solid var(--line2);letter-spacing:.01em}}
 .wish tr.grp td b{{color:var(--rose);font-weight:700;margin-left:1.4mm}}
-.wish td{{font-size:9px;padding:1.3mm 1.5mm;border-bottom:.3mm solid var(--line);vertical-align:middle}}
+.wish td{{font-size:9px;padding:1.24mm 1.5mm;border-bottom:.3mm solid var(--line);vertical-align:middle}}
 .wish td.ck{{width:7mm}}
 .ckb{{width:3.4mm;height:3.4mm;border:.35mm solid var(--line2);border-radius:.6mm;display:block}}
 .wish td.name{{font-weight:600;letter-spacing:-.02em}}
@@ -271,7 +282,7 @@ font-weight:600;color:var(--ink2);display:flex;align-items:flex-end;padding-bott
 .bnote b{{color:var(--ink2);font-weight:600}}
 
 /* 팁 */
-.tips{{margin-top:4mm;display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}}
+.tips{{margin-top:3.6mm;display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}}
 .tip{{border-top:.6mm solid var(--ink);padding-top:2.4mm}}
 .tip .h{{font-size:9.6px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:1.4mm}}
 .tip .h svg{{width:8mm;height:5.4mm;color:var(--rose)}}
@@ -292,7 +303,7 @@ border-bottom:.3mm solid var(--line)}}
 border-radius:50%;background:var(--roseline)}}
 
 /* 마감 */
-.deadline{{margin-top:5.4mm;border-top:.6mm solid var(--ink);padding-top:2.6mm}}
+.deadline{{margin-top:0;border-top:.6mm solid var(--ink);padding-top:2.6mm}}
 .deadline .row{{display:flex;gap:3mm;align-items:baseline;padding:3.2mm 0;border-bottom:.3mm solid var(--line)}}
 .deadline .d{{font-size:9px;font-weight:700;color:var(--rose);white-space:nowrap;width:24mm;letter-spacing:-.01em}}
 .deadline .t{{font-size:9.2px;color:var(--ink2);font-weight:600}}
@@ -311,7 +322,7 @@ grid-template-columns:1.15fr 1fr;gap:5mm}}
 .cta .links span{{color:var(--rose);font-weight:600}}
 
 .foot{{margin-top:auto;padding-top:2.4mm;display:flex;justify-content:space-between;align-items:center;
-border-top:.3mm solid var(--line);padding-top:2.4mm;font-size:7.6px;color:var(--muted)}}
+border-top:.3mm solid var(--line2);padding-top:2.4mm;font-size:7.6px;color:var(--muted)}}
 .foot b{{color:var(--ink2);font-weight:600}}
 .disc{{font-size:7.4px;color:var(--muted);line-height:1.5;margin-top:2mm}}
 </style></head><body>"""
@@ -350,8 +361,10 @@ def page1(total):
         chips = ""
         for c in CAL_CHIPS.get(iso, []):
             chips += f'<span class="chip">{esc(c)}</span>'
+        for c in PAST_CHIPS.get(iso, []):
+            chips += f'<span class="chip gray">{esc(c)}</span>'
         if day == 13:
-            chips += '<span class="chip gray">오늘 · 이 PDF 기준</span>'
+            chips = '<span class="chip">오늘 · 기준일</span>' + chips
         cells.append(f'<div class="{cls}"><span class="n">{day}</span>{chips}</div>')
     rows = ""
     for r in range(5):
@@ -427,7 +440,7 @@ def page2(total):
 
 <div class="sec"><h2><i>01</i>살 것만 체크</h2><span>가격은 판매처 표시가 기준</span></div>
 <table class="wish">
-<thead><tr><th class="ck" style="width:7mm"></th><th>품목</th><th style="width:27mm">가격</th><th style="width:56mm">판매처 · 메모</th></tr></thead>
+<thead><tr><th class="ck" style="width:7mm"></th><th>품목</th><th style="width:27mm;text-align:right">가격</th><th style="width:56mm">판매처 · 메모</th></tr></thead>
 <tbody>{rows}</tbody>
 </table>
 
