@@ -15682,6 +15682,685 @@
         }
       ],
       "note": "팝플리 팝업 안내 · 바잇미 공식몰 가격(2026-12-14 확인) 기준. 현장 할인율·수량은 매장 사정에 따라 달라질 수 있습니다."
+    },
+    {
+      "id": "popup-hk-sweets-market-nagoya",
+      "date": "2026-12-16",
+      "date_label": "12.16~12.30",
+      "badge": "팝업",
+      "category": "팝업·전시",
+      "title": "헬로키티 스위츠 마켓 나고야",
+      "subtitle": "마츠자쿠야 나고야점 본관 7층 · 초콜릿 테마 한정",
+      "image": "./assets/items/popup-hk-sweets-nagoya.jpg?v=20261214",
+      "imageCredit": "대마루 마츠자쿠야 / 산리오",
+      "store": "마츠자쿠야 나고야점",
+      "price": "",
+      "icon": "🍫",
+      "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+      "link_label": "공식 발표 (PR TIMES)",
+      "affiliate_links": {},
+      "coupang_keyword": "헬로키티 마스코트 초코",
+      "tags": [
+        "팝업",
+        "일본",
+        "나고야",
+        "초콜릿",
+        "산리오"
+      ],
+      "sale_method": "현장 방문",
+      "sale_note": "입장 무료 · 회기 중 무휴 · 예약 없음",
+      "channel_type": "offline",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-16",
+        "to": "2026-12-30"
+      },
+      "content_type": "popup",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "문구·다이어리",
+        "선물·파티"
+      ],
+      "dm_keyword": "나고야",
+      "direct_url": "https://todaykitty.kr/#popup-hk-sweets-market-nagoya",
+      "price_table": [
+        {
+          "name": "캔버스 파우치 (나고야 한정)",
+          "released": "12.16",
+          "price": "1,760엔",
+          "channel": "현장"
+        },
+        {
+          "name": "흡수 코스터 (나고야 한정)",
+          "released": "12.16",
+          "price": "1,320엔",
+          "channel": "현장"
+        },
+        {
+          "name": "헬로키티 마스코트 초코",
+          "released": "12.16",
+          "price": "2,640엔",
+          "channel": "현장"
+        },
+        {
+          "name": "봉제 인형 S",
+          "released": "12.16",
+          "price": "3,740엔",
+          "channel": "현장"
+        },
+        {
+          "name": "플레이크 씰",
+          "released": "12.16",
+          "price": "550엔",
+          "channel": "현장"
+        },
+        {
+          "name": "토트백",
+          "released": "12.16",
+          "price": "2,750엔",
+          "channel": "현장"
+        },
+        {
+          "name": "데님백",
+          "released": "12.16",
+          "price": "3,850엔",
+          "channel": "현장"
+        }
+      ],
+      "channels": [
+        {
+          "label": "대마루·마츠자쿠야 전시 안내",
+          "url": "https://dmdepart.jp/museum/nagoya/kitty-sweetsmarket/"
+        },
+        {
+          "label": "산리오 공식 안내",
+          "url": "https://www.sanrio.co.jp/news/spots/mx-marimocraft-pop-up-store-20261208/"
+        }
+      ],
+      "stock_guide": {
+        "app": "현장 방문",
+        "steps": [
+          "마츠자쿠야 나고야점 본관 7층 대취사장",
+          "12.16~12.30 · 10:00~18:00, 마지막 날은 17:00 폐장",
+          "5,500엔 이상 구매하면 오리지널 미니 자 선착순",
+          "본관 5층 산리오숍도 증정 대상, 그림은 매장별로 다름"
+        ],
+        "tip": "회기 중 무휴, 입장 무료. 도쿄(2027.2.11~)와 후쿠오카(2027.1.5~)에서도 순차 개최."
+      },
+      "specs": [
+        [
+          "기간",
+          "2026.12.16~12.30"
+        ],
+        [
+          "장소",
+          "아이치현 나고야시 나카구 사카에 3-6-1 마츠자쿠야 나고야점 본관 7층"
+        ],
+        [
+          "운영 시간",
+          "10:00~18:00 (마지막 날 17:00 폐장) · 회기 중 무휴"
+        ],
+        [
+          "입장",
+          "무료"
+        ],
+        [
+          "증정",
+          "5,500엔 이상 구매 시 오리지널 미니 자 선착순"
+        ],
+        [
+          "다른 도시",
+          "후쿠오카 2027.1.5~ · 도쿄 2027.2.11~"
+        ]
+      ],
+      "products": [
+        {
+          "id": "hk-sweets-canvas-pouch",
+          "name": "캔버스 파우치 (나고야 한정)",
+          "category": "파우치",
+          "store": "마츠자쿠야 나고야점",
+          "price": "1,760엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-canvas-pouch.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "hk-sweets-coaster",
+          "name": "흡수 코스터 (나고야 한정)",
+          "category": "리빙소품",
+          "store": "마츠자쿠야 나고야점",
+          "price": "1,320엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-coaster.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "hk-sweets-mascot",
+          "name": "헬로키티 마스코트 초코",
+          "category": "마스코트",
+          "store": "마츠자쿠야 나고야점",
+          "price": "2,640엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-mascot.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "hk-sweets-tote",
+          "name": "토트백",
+          "category": "가방",
+          "store": "마츠자쿠야 나고야점",
+          "price": "2,750엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-tote.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "hk-sweets-denim-bag",
+          "name": "데님백",
+          "category": "가방",
+          "store": "마츠자쿠야 나고야점",
+          "price": "3,850엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-denim-bag.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "hk-sweets-flake-seal",
+          "name": "플레이크 씰",
+          "category": "문구",
+          "store": "마츠자쿠야 나고야점",
+          "price": "550엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
+          "image": "./assets/items/hk-sweets-flake-seal.jpg",
+          "imageCredit": "대마루 마츠자쿠야",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        }
+      ]
+    },
+    {
+      "id": "popup-pop-in-sand-yokohama",
+      "date": "2026-12-14",
+      "date_label": "12.14~2027.1.11",
+      "badge": "팝업",
+      "category": "팝업·전시",
+      "title": "팝인샌드 X 헬로키티 요코하마",
+      "subtitle": "아카렌가 창고 2호관 1층 · 키티 패키지 샌드",
+      "image": "./assets/items/popup-pop-in-sand-yokohama.jpg?v=20261214",
+      "imageCredit": "요코하마 바닐라 / 산리오",
+      "store": "아카렌가 창고",
+      "price": "2,787엔",
+      "icon": "🧁",
+      "link": "https://prtimes.jp/main/html/rd/p/000000267.000023251.html",
+      "link_label": "공식 발표 (PR TIMES)",
+      "affiliate_links": {},
+      "coupang_keyword": "헬로키티 샌드 과자",
+      "tags": [
+        "팝업",
+        "일본",
+        "요코하마",
+        "디저트",
+        "산리오"
+      ],
+      "sale_method": "현장 판매",
+      "sale_note": "예약 없이 프리 판매 · 혼잡 시 정리권 배포",
+      "channel_type": "offline",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-14",
+        "to": "2027-01-11"
+      },
+      "content_type": "popup",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "여행·테마파크",
+        "선물·파티"
+      ],
+      "dm_keyword": "요코하마",
+      "direct_url": "https://todaykitty.kr/#popup-pop-in-sand-yokohama",
+      "price_table": [
+        {
+          "name": "팝인샌드 헬로키티",
+          "released": "12.14",
+          "price": "2,787엔",
+          "channel": "현장"
+        },
+        {
+          "name": "헬로키티 라바 키홀더 세트",
+          "released": "12.14",
+          "price": "3,748엔",
+          "channel": "현장"
+        },
+        {
+          "name": "팝인샌드 오리지널 2",
+          "released": "12.14",
+          "price": "1,178엔",
+          "channel": "현장"
+        },
+        {
+          "name": "팝인샌드 오리지널 4",
+          "released": "12.14",
+          "price": "2,333엔",
+          "channel": "현장"
+        }
+      ],
+      "channels": [
+        {
+          "label": "요코하마 바닐라 안내",
+          "url": "https://yokohamavanilla.com/"
+        },
+        {
+          "label": "아카렌가 창고 공지",
+          "url": "https://www.yokohama-akarenga.jp/company/news/info-261210/"
+        }
+      ],
+      "stock_guide": {
+        "app": "현장 판매",
+        "steps": [
+          "요코하마 아카렌가 창고 2호관 1층",
+          "12.14~12.25 11:00~21:00, 이후 20:00 마감",
+          "예약 없이 프리 판매, 혼잡하면 정리권 배포",
+          "4개입 이상 사면 창고 한정 스티커 1장"
+        ],
+        "tip": "라바 키홀더는 세트로만 판매. 12.31~1.1은 18:00까지 단축 운영."
+      },
+      "specs": [
+        [
+          "기간",
+          "2026.12.14~2027.1.11"
+        ],
+        [
+          "장소",
+          "가나가와현 요코하마시 나카구 신코 1-1-2 아카렌가 창고 2호관 1층"
+        ],
+        [
+          "운영 시간",
+          "12.14~12.25 11:00~21:00 / 12.26~30·1.2~1.11 11:00~20:00 / 12.31~1.1 11:00~18:00"
+        ],
+        [
+          "예약",
+          "불필요 (프리 판매)"
+        ],
+        [
+          "증정",
+          "4개입 이상 구매 시 아카렌가 한정 스티커"
+        ],
+        [
+          "맛",
+          "애플파이 · 링고소다 · 로즈앤라즈베리 · 우지마차 와라비모치"
+        ]
+      ],
+      "products": [
+        {
+          "id": "pis-hk-box",
+          "name": "팝인샌드 헬로키티",
+          "category": "디저트",
+          "store": "아카렌가 창고",
+          "price": "2,787엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000267.000023251.html",
+          "image": "./assets/items/pis-hk-box.jpg",
+          "imageCredit": "요코하마 바닐라",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "pis-hk-keyring-set",
+          "name": "헬로키티 라바 키홀더 세트",
+          "category": "디저트 세트",
+          "store": "아카렌가 창고",
+          "price": "3,748엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000267.000023251.html",
+          "image": "./assets/items/pis-hk-keyring-set.jpg",
+          "imageCredit": "요코하마 바닐라",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        }
+      ]
+    },
+    {
+      "id": "jp-chocoball-sanrio",
+      "date": "2026-12-17",
+      "date_label": "12.17 발매",
+      "badge": "발매",
+      "category": "굿즈·신상",
+      "title": "초코볼 X 산리오캐릭터즈",
+      "subtitle": "키티가 교로짱 모자를 쓴 5종 세트 · 산리오숍",
+      "image": "./assets/items/jp-chocoball-sanrio.jpg?v=20261214",
+      "imageCredit": "산리오 / 모리나가제과",
+      "store": "산리오숍",
+      "price": "990~2,596엔",
+      "icon": "🍬",
+      "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+      "link_label": "산리오 공식 안내",
+      "affiliate_links": {},
+      "coupang_keyword": "산리오 초코볼 굿즈",
+      "tags": [
+        "일본",
+        "신상",
+        "산리오",
+        "초코볼",
+        "발매"
+      ],
+      "sale_method": "매장·온라인",
+      "sale_note": "산리오 직영점·백화점 산리오 코너·산리오 온라인숍",
+      "channel_type": "online",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-17",
+        "to": "2026-12-17"
+      },
+      "content_type": "global",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "선물·파티",
+        "패션·소품"
+      ],
+      "dm_keyword": "초코볼",
+      "direct_url": "https://todaykitty.kr/#jp-chocoball-sanrio",
+      "price_table": [
+        {
+          "name": "초코볼＆마스코트",
+          "released": "12.17",
+          "price": "2,596엔",
+          "channel": "산리오숍·온라인"
+        },
+        {
+          "name": "초코볼＆캐릭터형 파우치",
+          "released": "12.17",
+          "price": "2,200엔",
+          "channel": "산리오숍·온라인"
+        },
+        {
+          "name": "초코볼＆파우치",
+          "released": "12.17",
+          "price": "1,793엔",
+          "channel": "산리오숍·온라인"
+        },
+        {
+          "name": "초코볼＆에코백",
+          "released": "12.17",
+          "price": "1,793엔",
+          "channel": "산리오숍·온라인"
+        },
+        {
+          "name": "초코볼＆키낭",
+          "released": "12.17",
+          "price": "990엔",
+          "channel": "산리오숍·온라인"
+        }
+      ],
+      "channels": [
+        {
+          "label": "산리오 공식 안내",
+          "url": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/"
+        },
+        {
+          "label": "산리오 온라인숍",
+          "url": "https://shop.sanrio.co.jp/"
+        }
+      ],
+      "stock_guide": {
+        "app": "산리오 온라인숍",
+        "steps": [
+          "12.17 9:30부터 상품 페이지 확인 가능",
+          "12.17 10:00 판매 시작",
+          "일부 매장·아울렛·산리오 카페는 취급 없음",
+          "발매일은 매장별로 다를 수 있음"
+        ],
+        "tip": "전 품목 초코볼이 들어 있는 세트 구성, 키티는 딸기 맛."
+      },
+      "specs": [
+        [
+          "발매일",
+          "2026.12.17(목) 10:00"
+        ],
+        [
+          "판매처",
+          "산리오 직영점·백화점 산리오 코너·산리오 온라인숍"
+        ],
+        [
+          "가격",
+          "990~2,596엔 (세금 포함)"
+        ],
+        [
+          "구성",
+          "마스코트·캐릭터형 파우치·파우치 각 4종, 에코백·키낭 각 1종"
+        ],
+        [
+          "주의",
+          "일부 매장·아울렛·카페 매장은 취급 없음"
+        ]
+      ],
+      "products": [
+        {
+          "id": "chocoball-mascot",
+          "name": "초코볼＆마스코트",
+          "category": "마스코트",
+          "store": "산리오숍",
+          "price": "2,596엔",
+          "priceStatus": "확인",
+          "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+          "image": "./assets/items/jp-chocoball-sanrio.jpg",
+          "imageCredit": "산리오 / 모리나가제과",
+          "imageSource": "sanrio.co.jp",
+          "source": "sanrio.co.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "chocoball-char-pouch",
+          "name": "초코볼＆캐릭터형 파우치",
+          "category": "파우치",
+          "store": "산리오숍",
+          "price": "2,200엔",
+          "priceStatus": "확인",
+          "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+          "image": "./assets/items/jp-chocoball-sanrio.jpg",
+          "imageCredit": "산리오 / 모리나가제과",
+          "imageSource": "sanrio.co.jp",
+          "source": "sanrio.co.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "chocoball-pouch",
+          "name": "초코볼＆파우치",
+          "category": "파우치",
+          "store": "산리오숍",
+          "price": "1,793엔",
+          "priceStatus": "확인",
+          "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+          "image": "./assets/items/jp-chocoball-sanrio.jpg",
+          "imageCredit": "산리오 / 모리나가제과",
+          "imageSource": "sanrio.co.jp",
+          "source": "sanrio.co.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "chocoball-ecobag",
+          "name": "초코볼＆에코백",
+          "category": "에코백",
+          "store": "산리오숍",
+          "price": "1,793엔",
+          "priceStatus": "확인",
+          "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+          "image": "./assets/items/jp-chocoball-sanrio.jpg",
+          "imageCredit": "산리오 / 모리나가제과",
+          "imageSource": "sanrio.co.jp",
+          "source": "sanrio.co.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "chocoball-kinchaku",
+          "name": "초코볼＆키낭",
+          "category": "파우치",
+          "store": "산리오숍",
+          "price": "990엔",
+          "priceStatus": "확인",
+          "link": "https://www.sanrio.co.jp/news/goods/mx-kyorochan-202612/",
+          "image": "./assets/items/jp-chocoball-sanrio.jpg",
+          "imageCredit": "산리오 / 모리나가제과",
+          "imageSource": "sanrio.co.jp",
+          "source": "sanrio.co.jp (2026-12-14 확인)"
+        }
+      ]
+    },
+    {
+      "id": "jp-gal-baby-prize",
+      "date": "2026-12-01",
+      "date_label": "12월부터 순차",
+      "badge": "프라이즈",
+      "category": "굿즈·신상",
+      "title": "산리오 갸르베비 프라이즈",
+      "subtitle": "판다 모자 쓴 키티 BIG 봉제 · 게임센터 경품",
+      "image": "./assets/items/jp-gal-baby-prize.jpg?v=20261214",
+      "imageCredit": "후류(FuRyu)",
+      "store": "게임센터",
+      "price": "경품",
+      "icon": "🎪",
+      "link": "https://www.furyu.jp/news/2026/12/galkbaby/",
+      "link_label": "후류 공식 발표",
+      "affiliate_links": {},
+      "coupang_keyword": "산리오 갸르베비 인형",
+      "tags": [
+        "일본",
+        "프라이즈",
+        "게임센터",
+        "산리오",
+        "인형"
+      ],
+      "sale_method": "게임센터 경품",
+      "sale_note": "전국 어뮤즈먼트 시설 · 12월부터 순차",
+      "channel_type": "offline",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-01",
+        "to": "2026-12-31"
+      },
+      "content_type": "global",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "패션·소품",
+        "여행·테마파크"
+      ],
+      "dm_keyword": "프라이즈",
+      "direct_url": "https://todaykitty.kr/#jp-gal-baby-prize",
+      "price_table": [
+        {
+          "name": "헬로키티 BIG 봉제 (판다 모자)",
+          "released": "12월",
+          "price": "경품",
+          "channel": "게임센터"
+        },
+        {
+          "name": "갸르베비 마스코트",
+          "released": "12월",
+          "price": "경품",
+          "channel": "게임센터"
+        },
+        {
+          "name": "쿠리피 봉제 6종",
+          "released": "12월",
+          "price": "경품",
+          "channel": "게임센터"
+        },
+        {
+          "name": "모코모코 버니티 파우치",
+          "released": "12월",
+          "price": "경품",
+          "channel": "게임센터"
+        }
+      ],
+      "channels": [
+        {
+          "label": "후류 프라이즈 정보",
+          "url": "https://furyuprize.com/"
+        }
+      ],
+      "stock_guide": {
+        "app": "게임센터",
+        "steps": [
+          "전국 어뮤즈먼트 시설에 12월부터 순차 입하",
+          "하로키티는 판다 모자 BIG 봉제 2색",
+          "마스코트 3색은 약 9cm 크기",
+          "타이토는 12.17부터 BIG 봉제 입하 예정"
+        ],
+        "tip": "가격이 없고 집기 성공으로만 얻는 경품. 매장·입하일이 달라 공식 정보로 확인."
+      },
+      "specs": [
+        [
+          "기간",
+          "2026년 12월부터 순차"
+        ],
+        [
+          "장소",
+          "전국 어뮤즈먼트 시설 (일부 미취급)"
+        ],
+        [
+          "구성",
+          "하로키티 BIG 봉제 2종·마스코트 3종 · 쿠리피 봉제 · 파우치 · 모포 · 슈슈 · 참"
+        ],
+        [
+          "가격",
+          "경품 (게임센터 집기)"
+        ],
+        [
+          "입하",
+          "타이토 12.17부터 순차"
+        ]
+      ],
+      "products": [
+        {
+          "id": "galbaby-big-hk",
+          "name": "헬로키티 BIG 봉제 (판다 모자)",
+          "category": "인형",
+          "store": "게임센터",
+          "price": "경품",
+          "priceStatus": "확인",
+          "link": "https://www.furyu.jp/news/2026/12/galkbaby/",
+          "image": "./assets/items/jp-gal-baby-prize.jpg",
+          "imageCredit": "후류(FuRyu)",
+          "imageSource": "furyu.jp",
+          "source": "furyu.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "galbaby-mascot",
+          "name": "갸르베비 마스코트",
+          "category": "마스코트",
+          "store": "게임센터",
+          "price": "경품",
+          "priceStatus": "확인",
+          "link": "https://www.furyu.jp/news/2026/12/galkbaby/",
+          "image": "./assets/items/jp-gal-baby-prize.jpg",
+          "imageCredit": "후류(FuRyu)",
+          "imageSource": "furyu.jp",
+          "source": "furyu.jp (2026-12-14 확인)"
+        }
+      ]
     }
   ]
 }
