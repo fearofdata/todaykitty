@@ -15,10 +15,19 @@
 
    GA4 (측정 ID G-Q8MB34WJS9 · 스트림 '오늘의키티')
    페이지 <head>의 gtag.js 스니펫이 window.gtag 를 만들면 아래가 자동 전송됩니다.
-   · kitty_store_click   (channel, channel_label, item_id, item_title, link_kind)
+   · kitty_store_click   (channel, channel_label, item_id, item_title, link_kind, guide)
    · kitty_item_view     (item_id, item_title, category, content_type)
    · kitty_filter_change (category)
    링크 클릭은 trackClick() 한 번이면 자동, 나머지 둘은 window.KITTY_GA 로 호출.
+
+   가이드 페이지(guides/*.html) — 페이지 자동 트래킹
+   <body data-kitty-page data-guide-title="..."> 로 표시한 페이지만 아래가 붙습니다.
+   · a[data-track] · a.cta 클릭을 자동 기록 (data-vendor·data-vendor-label·data-kind
+     ·data-link-kind·data-item·data-item-title 를 읽고, 없으면 URL로 판매처 추정)
+   · data-guide-title 은 기록·GA 의 guide 파라미터로 들어가 '어느 가이드가 클릭을
+     만들었는지' 를 구분합니다.
+   index.html 은 자체 핸들러(trackAnchor)로 기록하므로 여기서는 body 표시가 있을 때만
+   붙습니다(중복 기록 방지). 다른 페이지에서 붙이려면 KITTY_TRACK.bindPage() 를 호출.
 
    link_kind (2026-12-12 고정 · 상품별 제휴 직링크가 수익 정산의 기준)
    · direct_affiliate   data.json 아이템의 affiliate_links[판매처] 개별 직링크
@@ -36,6 +45,7 @@
   var HOSTS = [
     { re: /(^|\.)coupang\.com$/i,                     key: "coupang",     label: "쿠팡(파트너스)" },
     { re: /(^|\.)coupang\.partners|partners\.coupang/i, key: "coupang",     label: "쿠팡(파트너스)" },
+    { re: /(^|\.)brandconnect\.naver\.com$/i,          key: "naver",       label: "네이버 브랜드커넥트" },
     { re: /(^|\.)naver\.com$/i,                        key: "naver",       label: "네이버 쇼핑" },
     { re: /(^|\.)oliveyoung\.co\.kr$/i,                key: "oliveyoung",  label: "올리브영" },
     { re: /(^|\.)musinsa\.com$/i,                      key: "musinsa",     label: "무신사" },
@@ -43,6 +53,11 @@
     { re: /(^|\.)29cm\.co\.kr$/i,                      key: "29cm",        label: "29CM" },
     { re: /(^|\.)a-bly\.com$/i,                        key: "ably",        label: "에이블리" },
     { re: /(^|\.)gift\.kakao\.com$/i,                  key: "kakaogift",   label: "카카오 선물하기" },
+    { re: /(^|\.)ozip\.me$/i,                          key: "ohou",        label: "오늘의집" },
+    { re: /(^|\.)lpweb\.kr$/i,                         key: "linkprice",   label: "링크프라이스" },
+    { re: /(^|\.)sanrio\.co\.jp$/i,                    key: "sanrio_jp",   label: "산리오 재팬" },
+    { re: /(^|\.)prtimes\.jp$/i,                       key: "prtimes",     label: "PR TIMES(공식 보도)" },
+    { re: /(^|\.)casetify\.com$/i,                     key: "casetify",    label: "CASETiFY" },
     { re: /(^|\.)sanriokorea\.co\.kr$/i,               key: "sanrio",      label: "산리오 코리아" },
     { re: /(^|\.)10x10\.co\.kr$/i,                     key: "tenbyten",    label: "텐바이텐" },
     { re: /(^|\.)7-eleven\.co\.kr$/i,                  key: "seveneleven", label: "세븐일레븐" },
@@ -95,13 +110,15 @@
 
   function gaStoreClick(r) {
     if (!r) return false;
-    return sendEvent(GA_EVENT.store, {
+    var p = {
       channel: String(r.vendor || "direct"),
       channel_label: String(r.vendorLabel || r.vendor || "기타"),
       item_id: String(r.id || "-"),
       item_title: String(r.item || ""),
       link_kind: String(r.linkKind || linkKindOf(r.kind))
-    });
+    };
+    if (r.guide) p.guide = String(r.guide);
+    return sendEvent(GA_EVENT.store, p);
   }
 
   function gaItemView(it) {
@@ -135,17 +152,45 @@
     try { w.localStorage.setItem(KEY, JSON.stringify(list.slice(-MAX))); } catch (e) {}
   }
 
+  /* 링크프라이스(lpweb.kr)는 m= 파라미터로 실제 머천트를 넘긴다 */
+  var LPWEB_MERCHANTS = {
+    gmarket: { key: "gmarket", label: "G마켓" },
+    kbbook:  { key: "kyobo",   label: "교보문고" },
+    klook:   { key: "klook",   label: "클룩(Klook)" }
+  };
+
+  /* URL 문자열을 host·query 로 나눈다 (new URL 없이도 동작) */
+  function splitUrl(s) {
+    var m = /^https?:\/\/([^\/?#]+)([^#]*)/i.exec(String(s || ""));
+    if (!m) return { host: "", search: "" };
+    var rest = m[2] || "";
+    var q = rest.indexOf("?");
+    return {
+      host: m[1].replace(/:\d+$/, "").toLowerCase(),
+      search: q > -1 ? rest.slice(q) : ""
+    };
+  }
+
   /* URL(또는 판매처명)로 클릭한 채널 키를 추정한다 */
   function detectVendor(urlOrName) {
     var s = String(urlOrName || "");
     if (!s) return { key: "official", label: "원문·공식" };
     if (STORE_KEYS[s]) return { key: STORE_KEYS[s], label: s };
     var host = "";
-    try {
-      host = /^https?:/i.test(s) ? new URL(s).hostname : s;
-    } catch (e) { host = s; }
+    var search = "";
+    if (/^https?:/i.test(s)) {
+      var parts = splitUrl(s);
+      host = parts.host;
+      search = parts.search;
+    } else { host = s.toLowerCase(); }
     for (var i = 0; i < HOSTS.length; i++) {
-      if (HOSTS[i].re.test(host)) return { key: HOSTS[i].key, label: HOSTS[i].label };
+      if (!HOSTS[i].re.test(host)) continue;
+      if (HOSTS[i].key === "linkprice") {
+        var m = /[?&]m=([^&]+)/i.exec(search);
+        var mer = m ? LPWEB_MERCHANTS[decodeURIComponent(m[1]).toLowerCase()] : null;
+        if (mer) return { key: mer.key, label: mer.label };
+      }
+      return { key: HOSTS[i].key, label: HOSTS[i].label };
     }
     return { key: "official", label: "원문·공식" };
   }
@@ -167,6 +212,7 @@
       vendorLabel: String(rec.vendorLabel || detected.label || "기타"),
       kind: String(rec.kind || "link"),
       linkKind: String(rec.linkKind || ""),
+      guide: String(rec.guide || ""),
       page: String(rec.page || (w.location.pathname.split("/").pop() || "index.html")),
       stage: rec.stage ? String(rec.stage) : "",
       url: rec.url ? String(rec.url).slice(0, 500) : "",
@@ -265,12 +311,75 @@
     return made.length;
   }
 
+  /* ---------- 가이드 페이지 자동 트래킹 -------------------------------------
+     <body data-kitty-page data-guide-title="..."> 가 있는 페이지만 붙습니다.
+     index.html 은 자체 trackAnchor 로 기록하므로 여기서 잡지 않습니다(중복 방지).
+  ------------------------------------------------------------------------ */
+  var AUTO_SELECTOR = "a[data-track],a.cta";
+
+  function attr(a, name) {
+    if (!a || !a.getAttribute) return "";
+    return a.getAttribute(name) || "";
+  }
+
+  function guideTitle() {
+    var b = w.document && w.document.body;
+    return b && b.getAttribute ? String(b.getAttribute("data-guide-title") || "") : "";
+  }
+
+  function anchorUrl(a) {
+    var href = attr(a, "href");
+    if (href) return href;
+    return a && a.href ? String(a.href) : "";
+  }
+
+  function trackAnchorEl(a) {
+    if (!a) return null;
+    var href = anchorUrl(a);
+    if (!href || href.charAt(0) === "#" || /^(mailto|tel):/i.test(href)) return null;
+    var vendor = attr(a, "data-vendor");
+    var label = attr(a, "data-vendor-label");
+    if (!vendor) {
+      var det = detectVendor(a && a.href ? a.href : href);
+      vendor = det.key; label = det.label;
+    }
+    return track({
+      itemId: attr(a, "data-item") || "-",
+      itemTitle: attr(a, "data-item-title"),
+      store: attr(a, "data-store"),
+      vendor: vendor,
+      vendorLabel: label,
+      kind: attr(a, "data-kind") || "link",
+      linkKind: attr(a, "data-link-kind"),
+      guide: guideTitle(),
+      url: a && a.href ? a.href : href
+    });
+  }
+
+  function bindPage() {
+    if (bindPage.done) return;
+    bindPage.done = true;
+    w.document.addEventListener("click", function (e) {
+      var t = e && e.target;
+      if (!t || !t.closest) return;
+      var a = t.closest(AUTO_SELECTOR);
+      if (a) trackAnchorEl(a);
+    }, true);
+  }
+
+  function autoBind() {
+    var b = w.document && w.document.body;
+    if (b && b.hasAttribute && b.hasAttribute("data-kitty-page")) bindPage();
+  }
+
   w.KITTY_TRACK = {
     key: KEY,
     read: readAll,
     write: writeAll,
     clear: clear,
     track: track,
+    bindPage: bindPage,
+    trackAnchor: trackAnchorEl,
     summary: summary,
     seed: seed,
     detectVendor: detectVendor,
@@ -287,4 +396,9 @@
     linkKindOf: linkKindOf
   };
   if (typeof w.trackClick !== "function") w.trackClick = track;
+
+  if (w.document) {
+    if (w.document.readyState === "loading") w.document.addEventListener("DOMContentLoaded", autoBind);
+    else autoBind();
+  }
 })(window);

@@ -94,6 +94,42 @@ def rel_attr(it):
     return 'rel="noopener sponsored nofollow"' if is_aff(it) else 'rel="noopener"'
 
 
+# GA4 측정 ID · 전 페이지 동일 스니펫 (index.html 과 같은 값)
+GA_TAG = """<!-- Google tag (gtag.js) · GA4 오늘의키티 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8MB34WJS9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q8MB34WJS9');
+</script>"""
+TRACK_JS = '<script src="../kitty-track.js?v=20261215guides"></script>'
+
+# 제휴 키 → 화면에 보이는 판매처 이름 (data-vendor-label)
+VENDOR_LABELS = {
+    "coupang": "쿠팡(파트너스)", "naver": "네이버 브랜드커넥트", "ohou": "오늘의집",
+    "klook": "클룩(Klook)", "kyobo": "교보문고", "gmarket": "G마켓",
+    "musinsa": "무신사", "kream": "크림(KREAM)", "29cm": "29CM", "ably": "에이블리",
+}
+
+
+def track_attrs(it):
+    """클릭 트래킹 속성 — kitty-track.js 가 이 속성과 <body data-guide-title> 을 읽는다."""
+    aff = aff_key(it)
+    parts = []
+    if aff:
+        parts.append('data-vendor="%s"' % esc(aff))
+        parts.append('data-vendor-label="%s"' % esc(VENDOR_LABELS.get(aff, aff)))
+    parts += [
+        'data-track="1"',
+        'data-kind="%s"' % ("affiliate" if aff else "channel"),
+        'data-link-kind="%s"' % ("direct_affiliate" if aff else "channel_direct"),
+        'data-item="%s"' % esc(it.get("id", "")),
+        'data-item-title="%s"' % esc(it.get("title", "")),
+    ]
+    return " ".join(parts)
+
+
 def discount(it):
     s = spec(it, "가격")
     a, b = s.find("("), s.rfind(")")
@@ -136,7 +172,7 @@ def pick_card(it, note="", tag=""):
         + '<p class="pr">%s%s</p>' % (esc(price(it)), ("<small>%s</small>" % esc(disc)) if disc else "")
         + '<p class="note">%s</p>' % esc(note or it.get("subtitle") or "")
         + '<a class="cta" href="%s" target="_blank" %s>%s <span aria-hidden="true">→</span></a>'
-        % (esc(buy_url(it)), rel_attr(it), esc(buy_label(it)))
+        % (esc(buy_url(it)), rel_attr(it) + " " + track_attrs(it), esc(buy_label(it)))
         + "</div></div>"
     )
 
@@ -326,6 +362,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{GA_TAG}
 <title>{esc(seo_title)} · 오늘의키티</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
@@ -351,7 +388,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
 {style_block()}
 {ld}
 </head>
-<body>
+<body data-kitty-page data-guide="{slug}" data-guide-title="{esc(h1)}">
 {header_html("../", curation=True)}<main>
   <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <a href="../index.html#guide">큐레이션</a> › <span>{esc(kick)}</span></nav>
   <article>
@@ -378,6 +415,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <p>문의 <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a> · 인스타그램 <a href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">@todaykitty.kr</a> · <a href="../privacy.html">개인정보처리방침</a></p>
   </div>
 </footer>
+{TRACK_JS}
 </body>
 </html>
 """
