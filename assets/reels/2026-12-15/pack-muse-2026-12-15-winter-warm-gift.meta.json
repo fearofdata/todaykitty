@@ -1,0 +1,17 @@
+{
+ "topic": "겨울 키티템 선물 고르기 (가격대별 추천)",
+ "video": "pack-muse-2026-12-15-winter-warm-gift.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-c2-winter-warm-gift.jpg (원천 머플러 사진 그대로 사용, 제목·가격대·@todaykitty.kr 오버레이)",
+ "recommended_slot": "11시",
+ "growth_score": 80,
+ "recommendation_reason": "선물 시즌 가격대별 추천형, 방한템 가격표와 각도 분리",
+ "source": "todaykitty.kr data.json (2026-12-13) cp-atess-hand-cream-3, cp-sanrio-knee-blanket, cp-sanrio-fur-slipper, cp-kitty-wool-muffler",
+ "source_image": "todaykitty-repo assets/items/cp-kitty-wool-muffler.jpg (쿠팡 상품 사진)",
+ "verified_facts": [
+  "만 원대: 핸드크림 3개 9,900원 (쿠팡)",
+  "만 원 중반: 무릎담요 13,010원 (쿠팡)",
+  "2만 원 가까이: 울 머플러 19,900원, 퍼 슬리퍼 19,720원 (쿠팡)",
+  "가격은 data.json 2026-12-13 기준, 변동 가능"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-winter-warm-gift.mp4"
+}
