@@ -1,18 +1,1 @@
-{
- "topic": "쿠팡 겨울 방한 키티템 4종 가격표",
- "video": "pack-muse-2026-12-15-winter-warm-price.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
- "cover": "cover-c1-winter-warm-price.jpg (원천 상품 사진 4종 그대로 사용, 가격·@todaykitty.kr 오버레이)",
- "recommended_slot": "17시",
- "growth_score": 82,
- "recommendation_reason": "겨울 방한템 4종 가격표, 쿠팡 실구매가 기준 비교형",
- "source": "todaykitty.kr data.json (2026-12-13) cp-atess-hand-cream-3, cp-sanrio-knee-blanket, cp-sanrio-fur-slipper, cp-kitty-wool-muffler",
- "source_image": "todaykitty-repo assets/items/cp-atess-hand-cream-3.jpg, cp-sanrio-knee-blanket.jpg, cp-sanrio-fur-slipper.jpg, cp-kitty-wool-muffler.jpg (쿠팡 상품 사진)",
- "verified_facts": [
-  "아텍스 헬로키티 핸드크림 3개 9,900원 (쿠팡)",
-  "산리오 헬로키티 무릎담요 13,010원 (쿠팡)",
-  "산리오 털 슬리퍼 19,720원 (쿠팡)",
-  "헬로키티 울 양모 목도리 19,900원 (쿠팡)",
-  "가격은 data.json 2026-12-13 기준, 변동 가능"
- ],
- "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-winter-warm-price.mp4"
-}
+{"cover":"원천 상품 사진 4종 그대로 사용, 가격·@todaykitty.kr 오버레이. 줌은 사진 레이어에만 적용(1.00→1.08)하고 제목·상품명·가격·하단 계정 표시는 고정 레이어라 전 구간 잘리지 않음","growth_score":82,"recommendation_reason":"겨울 방한템 4종 가격표, 쿠팡 실구매가 기준 비교형","recommended_slot":"17시","revision":{"date":"2026-12-15","fix_1":"원본은 표지 전체에 줌·팬이 걸려 zoom 구간에서 좌측 '핸드크림 3개' 글자가 화면 밖으로 잘림. 수정본은 ffmpeg으로 텍스트·하단 계정 표시를 고정 레이어로, 사진 4컷에만 1.00→1.08 줌을 걸어 재렌더. 1초 간격 전 프레임 확인 결과 '핸드크림 3개' 전 구간 잘리지 않음","fix_2":"퍼 슬리퍼 원천 사진(cp-sanrio-fur-slipper.jpg)을 직접 확인한 결과 쿠로미 제품 컷. 같은 쿠팡 상품(9799485782)의 헬로키티 옵션 이미지는 쿠팡 직접 접근 차단(403)과 이미지 검색으로 확보 불가했고, 다른 쇼핑몰의 키티 슬리퍼 사진을 같은 상품·가격에 붙이는 것은 원천 불일치라 교체하지 않음. 대신 표기 수정: 칩 '겨울 방한 키티템' → '겨울 방한 산리오템'(4종 모두 산리오), 슬리퍼 라벨 '퍼 슬리퍼(쿠로미)', 캡션·메타·엔드카드 동일하게 수정. 상품명·가격은 data.json 확인분만 사용, 새로 지어낸 정보 없음","github_url":"https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-winter-warm-price.mp4","reason":"피클 검수 2건","voice":"원본 내레이션이 '키티템 4종 가격표'라고 말해 수정된 표기와 어긋나므로, 내레이션을 수정 문안으로 다시 녹음(단일 여성 한국어 음성, 10.2초, 0.1초 뒤 시작). 원본 음성은 재사용하지 않음. 음성 내용은 전사해 대본과 일치함을 확인함"},"source":"todaykitty.kr data.json (2026-12-13) cp-atess-hand-cream-3, cp-sanrio-knee-blanket, cp-sanrio-fur-slipper, cp-kitty-wool-muffler","source_image":"todaykitty-repo assets/items/cp-atess-hand-cream-3.jpg, cp-sanrio-knee-blanket.jpg, cp-sanrio-fur-slipper.jpg, cp-kitty-wool-muffler.jpg (쿠팡 상품 사진)","topic":"쿠팡 겨울 방한 산리오템 4종 가격표","verified_facts":["아텍스 헬로키티 핸드크림 3개 9,900원 (쿠팡)","산리오 헬로키티 무릎담요 13,010원 (쿠팡)","산리오 털 슬리퍼 (발핫팩 포함) 19,720원 (쿠팡) — 사진은 쿠로미 옵션, 라벨에 (쿠로미) 명시","헬로키티 울 양모 목도리 19,900원 (쿠팡)","가격은 data.json 2026-12-13 기준, 변동 가능"],"video":"pack-muse-2026-12-15-winter-warm-price.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 여성 한국어 음성)"}
