@@ -1,0 +1,18 @@
+{
+ "topic": "9090girl × 헬로키티 2차 사는 법 (온라인·매장 일정)",
+ "video": "pack-muse-2026-12-15-9090girl-visit.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-a2-9090girl-visit.jpg (원천 캠페인 사진 그대로 사용, 제목·일정·@todaykitty.kr 오버레이)",
+ "recommended_slot": "21시",
+ "growth_score": 84,
+ "recommendation_reason": "발매 D-3 구매 가이드, 온라인·매장 시간과 장소 검증 완료",
+ "source": "todaykitty.kr data.json global-9090girl-kitty-2nd (2026-12-13), yutori PR Times 보도자료, 2026-12-15 웹 재확인",
+ "source_image": "todaykitty-repo assets/items/9090girl-campaign.jpg (yutori 제공 캠페인 사진) / https://prtimes.jp/main/html/rd/p/000000212.000034263.html",
+ "verified_facts": [
+  "온라인 2026-12-18(금) 21:00 YZ STORE 9090girl",
+  "매장 2026-12-19(토)부터 각 매장 개점 시간부터",
+  "매장 18곳: 9090 15곳 + 팝업 2곳 + 9090girl 도쿄점",
+  "전 13종 2,300~15,900엔(세금 포함)",
+  "일본 현지 판매, 국내 발매·해외 배송은 아직 공지 없음"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-9090girl-visit.mp4"
+}
