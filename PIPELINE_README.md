@@ -17,6 +17,7 @@
 | `render_cards.py` | 아이템 1건 → `assets/cards/YYYY-MM-DD/1~5.jpg` (1080×1350 JPEG) 서버 렌더 |
 | `publish_instagram.py` | 카드 5장 → 인스타그램 캐러셀 발행 (기본 dry-run, `--live`로 실제 발행) |
 | `tools/build_seo.py` | `data.json` → `index.html`의 JSON-LD(WebSite·Organization·ItemList·FAQPage) + `robots.txt` + `sitemap.xml` 재생성. **data.json을 고친 뒤 한 번 돌린다** (`python3 tools/build_seo.py`, 검증은 `--check`) |
+| `tools/build_chemi.py` | `data.json` → `assets/data/chemi-items.json`(키티 궁합 럭키템 후보: 제휴 직링크+사진 보유 상품) + `assets/js/chemi.js`의 만세력 표 블록. **data.json을 고친 뒤 `python3 tools/build_chemi.py` 한 번**이면 궁합 페이지 럭키템이 새 상품까지 잡는다 |
 | `robots.txt`·`sitemap.xml` | AI 크롤러(GPTBot·PerplexityBot·ClaudeBot·Google-Extended) 허용 + 사이트맵. `build_seo.py`가 생성하므로 직접 고치지 않는다 |
 | `assets/cards/` | 날짜별 카드 JPEG·캡션·메타·발행 미리보기/로그 |
 | `INSTAGRAM_SETUP.md` | 계정·토큰·GitHub Pages 배포·오류 대응 |
