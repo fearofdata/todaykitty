@@ -20412,6 +20412,94 @@
    "role": "differentiation",
    "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다.",
    "search_keyword": "9090 HELLO KITTY 콜라보 캔뱃지"
+  },
+  {
+   "id": "cp-siple-kitty-seat-cushion",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "무료배송",
+   "category": "뷰티·리빙",
+   "title": "씨플 헬로키티 사무실 방석 (허리 쿠션 일체형)",
+   "subtitle": "26,900원 · 무료배송 · 상품평 52개",
+   "image": "./assets/items/cp-siple-kitty-seat-cushion.jpg?v=2026121501",
+   "imageCredit": "쿠팡",
+   "store": "쿠팡",
+   "price": "26,900원",
+   "icon": "🪑",
+   "link": "https://www.coupang.com/vp/products/9699755673",
+   "link_label": "쿠팡 상품 페이지",
+   "affiliate_links": {
+    "coupang": "https://link.coupang.com/a/juf5c6POsS"
+   },
+   "tags": [
+    "방석",
+    "허리쿠션",
+    "사무실",
+    "겨울"
+   ],
+   "sale_method": "상시 판매",
+   "sale_note": "2026-12-15 쿠팡 확인 기준 · 판매자 스텔로라 유한회사 · 가격 변동 잦음",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "씨플 사무실 방석 키티 허리 쿠션",
+     "released": "12.15 확인",
+     "price": "26,900원",
+     "channel": "쿠팡"
+    }
+   ],
+   "channels": [
+    {
+     "label": "쿠팡 상품 페이지",
+     "url": "https://www.coupang.com/vp/products/9699755673"
+    }
+   ],
+   "stock_guide": {
+    "app": "쿠팡",
+    "steps": [
+     "쿠팡 앱·웹에서 상품명 검색 또는 오늘의키티 링크로 이동",
+     "옵션(색상·구성)과 배송 조건 확인 후 구매",
+     "품절이면 재입고 알림을 걸어 두기"
+    ],
+    "tip": "쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 결제 직전 금액을 확인하세요."
+   },
+   "specs": [
+    [
+     "가격",
+     "26,900원"
+    ],
+    [
+     "판매가",
+     "26,900원 (2026.12.15 확인)"
+    ],
+    [
+     "판매처",
+     "쿠팡 · 스텔로라 유한회사"
+    ],
+    [
+     "형태",
+     "등받이+방석 일체형 키티 쿠션"
+    ],
+    [
+     "배송",
+     "무료배송"
+    ],
+    [
+     "후기",
+     "상품평 52개"
+    ],
+    [
+     "비고",
+     "쿠팡파트너스 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "role": "revenue",
+   "note": "2026-12-15 07:19 쿠팡 상품 페이지에서 확인한 판매가입니다.",
+   "coupang_keyword": "씨플 사무실 방석 키티 허리 쿠션"
   }
  ]
 }
