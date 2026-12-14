@@ -253,7 +253,10 @@
     1: "오늘 지지 축(丑)은 키티의 오(午)와 살짝 어긋나는 날이라 말은 천천히 꺼내면 좋아요."
   };
   function todayInfo(opt) {
-    var t = (opt && opt.now) || nowKst();
+    /* 표시용 일진은 '그 날짜'의 일주를 쓴다 — 자정에 정확히 바뀌도록 12시 기준으로 계산.
+       (23:30~24:00 은 만세력에서 다음 날 일주가 되지만, 날짜 라벨과 맞추기 위해 낮 12시로 본다) */
+    var t0 = (opt && opt.now) || nowKst();
+    var t = { y: t0.y, m: t0.m, d: t0.d, w: t0.w, h: 12, mi: 0 };
     var ec = eightChar(t.y, t.m, t.d, t.h, t.mi, true);
     if (!ec) return null;
     var g = ec.day, stemOh = STEM_OH[g.stem], text = DAY_TEXT[stemOh];
