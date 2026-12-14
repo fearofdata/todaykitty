@@ -1,0 +1,18 @@
+{
+ "topic": "세븐일레븐 헬로키티 다이어리 2차 사기 전 체크",
+ "video": "pack-muse-2026-12-15-seven-diary-guide.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-b2-seven-diary-guide.jpg (원천 다이어리 사진 크롭 사용, 스펙 카드·@todaykitty.kr 오버레이)",
+ "recommended_slot": "07시",
+ "growth_score": 85,
+ "recommendation_reason": "2차 구매 전 스펙·재고확인 가이드, 실용 정보형으로 저장 수요 높음",
+ "source": "todaykitty.kr data.json seven-diary (2026-12-13), 연합뉴스 보도, 2026-12-15 웹 재확인",
+ "source_image": "todaykitty-repo assets/items/seven-diary.jpg (코리아세븐 제공, 중앙 크롭) / https://www.yna.co.kr/view/AKR20261209026900030",
+ "verified_facts": [
+  "A5 192페이지 만년형",
+  "투명 PET 스티커 1장 포함",
+  "가격 9,900원, 세븐일레븐 전국 매장",
+  "재고 확인: 세븐일레븐 앱 재고찾기 후 매장 전화 확인",
+  "2차 물량 규모는 공지되지 않음"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-seven-diary-guide.mp4"
+}
