@@ -1839,6 +1839,7 @@ def validate_data(data):
 # 채널 키는 affiliate-config.js 의 stores/affiliate 키와 반드시 같야 한다.
 AFFILIATE_CHANNELS = (
     "coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift",
+    "ohou", "klook", "kyobo", "gmarket",
     "sanrio", "tenbyten", "daiso", "cvs",
 )
 
