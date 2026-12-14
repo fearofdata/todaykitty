@@ -105,6 +105,21 @@ python3 tools/test_affiliate_links.py                         # 우선순위 고
   같은 id가 다시 들어오면 `preserve_item_fields()`/`guard_existing_items()`가 사람이 넣은 값을 되살립니다.
 - 제휴 직링크 커버리지는 피클 미니앱(발행 대기실 → **[현황판]**)에서 최신 `data.json` 기준으로 바로 볼 수 있습니다.
 
+### 3-1-1. 무제휴 상품의 기본 검색 CTA (2026-12-14 추가)
+
+`affiliate_links` 가 비어 있는 상품(2026-12-14 기준 184건 중 61건)은 구매 버튼이 없어 클릭이 끊겼다.
+그래서 그런 상품에는 쿠팡·네이버 **검색 CTA** 를 기본으로 붙인다.
+
+- 허브 모달: 판매처 영역 맨 아래 `다른 몰에서 찾기` 줄(`.buy-alt`)에 쿠팡·네이버 쇼핑 검색 버튼 2개.
+  팝업·팬덤처럼 살 수 있는 상품이 아니면 영역 이름이 `관련 상품 검색` 으로 바뀌고 검색 줄만 남는다.
+- 상품 상세(`/items/<id>.html`): `쿠팡에서 검색` · `네이버 쇼핑에서 검색` 보조 버튼 2개.
+- URL 은 `affiliate-config.js` 의 `searchTemplate` 만 쓴다. 임의 단축 주소·없는 `subId` 를 만들지 않는다
+  (`tools/build_items.py`도 이 값을 JS 파일에서 직접 읽어 간다 — 두 곳에 복사해 두지 않는다).
+- 제휴 코드가 없으므로 `rel="sponsored"` 와 `제휴` 라벨은 붙이지 않는다(수수료가 실제로 발생하지 않기 때문).
+  `link_kind` 는 `search_fallback` 으로 남아 GA4 `kitty_store_click` 에서 직링크 클릭과 구분된다.
+- `affiliate_links` 에 직링크가 하나라도 들어오면 그 상품에서는 이 줄이 자동으로 사라진다(버튼 중복 방지).
+- 검사: `python3 tools/test_fallback_cta.py`
+
 ### 3-2. 정적 상품 페이지·FAQ·llms.txt (2026-12-13 추가)
 
 메인이 `data.json`을 JS로 그리는 구조라, 자바스크립트를 실행하지 않는 검색엔진·AI 크롤러에는 상품명·가격이 보이지 않았다.

@@ -611,6 +611,15 @@
   .buy-more[open] summary .pm{transform:rotate(45deg)}
   .buy-more .buy-chips{margin-top:9px}
   .buy-note{margin:11px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
+  /* 무제휴 상품 기본 검색 줄 (2026-12-14) — 제휴 직링크가 없어도 검색으로 구매 동선을 남긴다 */
+  .buy-alt{margin:12px 0 0;border:1px solid var(--line);border-radius:9px;padding:11px 13px 12px;background:#fff}
+  .buy-alt-h{margin:0 0 8px;font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+  .buy-alt-row{display:flex;gap:7px}
+  .buy-alt-a{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;padding:8px 10px;border-radius:7px;
+    background:#F7F7F7;transition:background .14s}
+  .buy-alt-a:hover{background:#EFEFEF}
+  .buy-alt-a .nm{font-size:12px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.4}
+  .buy-alt-a .nt{font-size:10.5px;color:var(--muted);letter-spacing:-.01em;line-height:1.4}
   .store-note{margin:10px 0 0;font-size:11px;color:var(--muted);line-height:1.65}
   .disclosure-note{margin:12px 0 26px;font-size:10.5px;color:#93919D;line-height:1.7}
 
@@ -2489,6 +2498,34 @@
     if (c.searchTemplate) return "search_fallback";
     return "channel_direct";
   }
+  /* ---------- 무제휴 상품 기본 제휴 검색 줄 (2026-12-14) ----------
+     affiliate_links 가 비어 있는 상품 모달에도 쿠팡·네이버 검색 버튼을 기본으로 붙인다.
+     URL 은 affiliate-config.js 의 searchTemplate(없으면 linkTemplate)만 쓴다 — 임의의
+     단축 주소나 없는 subId 를 만들지 않는다. link_kind 는 linkKindFor 를 그대로 넘겨
+     GA4 kitty_store_click 에서 search_fallback 으로 집계된다(제휴 코드가 없으면
+     linkTemplate 이 채워지는 순간 template_affiliate 로 자동 승격된다). */
+  var ALT_SEARCH_KEYS = ["coupang", "naver"];
+  var ALT_SEARCH_NOTE = { coupang: "가격 비교", naver: "관련 상품" };
+  /* 팝업·팬덤·공지형은 비교할 판매가가 없어 '관련 상품·판매처 검색'으로 적는다 */
+  var ALT_SEARCH_NOTE_NOTICE = { coupang: "관련 상품", naver: "판매처 검색" };
+  function altSearchCandidates(it) {
+    var kw = storeKeyword(it);
+    var notice = it.content_type === "popup" || it.content_type === "fandom";
+    var notes = notice ? ALT_SEARCH_NOTE_NOTICE : ALT_SEARCH_NOTE;
+    var out = [];
+    ALT_SEARCH_KEYS.forEach(function (key) {
+      var c = AFF[key];
+      if (!c || c.enabled === false) return;
+      if (itemAffiliateLink(key, it)) return;   /* 이 상품 전용 직링크가 있으면 그 버튼이 이미 있다 */
+      var url = affiliateUrl(key, kw, "", it);
+      if (!url) return;
+      var aff = hasAffiliateCode(key, it);
+      out.push({ href: url, vendor: key, vendorLabel: c.partner || c.label || key,
+        name: c.label || key, note: notes[key] || "",
+        kind: aff ? "affiliate" : "channel", linkKind: linkKindFor(key, it), sponsored: aff, score: 30 });
+    });
+    return out;
+  }
   function storeKeyList() {
     var list = CFG.stores;
     if (!list || !list.length) list = ["coupang", "naver", "oliveyoung", "musinsa", "kream", "29cm", "ably", "kakaogift", "sanrio", "tenbyten", "daiso", "cvs"];
@@ -2712,6 +2749,8 @@
     var isGlobal = it.content_type === "global";
     var cmp = [];
     if (isSale || isGlobal) cmp = ["naver", "coupang"];
+    /* 제휴 직링크가 없는 팝업·팬덤·공지형은 구매 버튼 대신 검색 버튼을 남긴다 (2026-12-14) */
+    else if (!hasDirectAffiliate(it)) cmp = ["naver", "coupang"];
     var pn = priceNum(it);
     if (isSale && pn >= 30000 && /패션·언더웨어|굿즈|팬덤/.test(String(it.category || "")) && !(rule && rule.key === "kream")) cmp.push("kream");
     cmp.forEach(function (key) {
@@ -2726,8 +2765,10 @@
     });
     /* ⑤ 원문·공식 안내 */
     if (it.link) {
+      /* 팝업·팬덤은 안내 원문이 핵심 구매 대신 1순위 — 검색 버튼보다 앞에 둔다 (2026-12-14) */
+      var srcScore = (it.content_type === "popup" || it.content_type === "fandom") ? 70 : 20;
       push({ href: it.link, vendor: "official", vendorLabel: "원문·공식", name: "원문·공식",
-        cta: shortBtnLabel(it.link_label || "원문 보기"), note: "", kind: "source", linkKind: "channel_direct", sponsored: false, score: 20 });
+        cta: shortBtnLabel(it.link_label || "원문 보기"), note: "", kind: "source", linkKind: "channel_direct", sponsored: false, score: srcScore });
     }
     out.sort(function (a, b) { return b.score - a.score; });
     return out;
@@ -2780,7 +2821,18 @@
       (o.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
   }
 
-  /* 모달 하단 판매처 — 시안 C: 핑크 크림 CTA 1개 + 컴팩트 그레이 칩 + 접이식 */
+  /* 모달 하단 판매처 — 시안 C: 핑크 크림 CTA 1개 + 컴팩트 그레이 칩 + 접이식
+     — 무제휴 상품은 여기에 '쿠팡·네이버 검색' 줄(.buy-alt)을 붙인다 (2026-12-14) */
+  function altSearchHTML(list, it, withHeading) {
+    if (!list || !list.length) return "";
+    return '<div class="buy-alt">' +
+      (withHeading ? '<p class="buy-alt-h">다른 몰에서 찾기</p>' : "") +
+      '<div class="buy-alt-row">' + list.map(function (o) {
+        return '<a class="buy-alt-a" href="' + esc(o.href) + '" target="_blank" rel="noopener nofollow' + (o.sponsored ? " sponsored" : "") + '"' +
+          buyAttrs(o, it) + '><span class="nm">' + esc(o.name) + '</span>' +
+          (o.note ? '<span class="nt">' + esc(o.note) + '</span>' : "") + '</a>';
+      }).join("") + "</div></div>";
+  }
   function renderBuyArea(it) {
     var plan = shopPlan(it);
     var box = el.mStores;
@@ -2790,23 +2842,40 @@
       box.innerHTML = '<p class="buy-note">아직 판매처 정보가 없어요. 원문 안내를 확인해 주세요.</p>';
       return plan;
     }
-    var html = '<a class="buy-main" href="' + esc(p.href) + '" target="_blank" rel="noopener nofollow' + (p.sponsored ? " sponsored" : "") + '"' +
-      buyAttrs(p, it) + '>' + esc(p.cta || p.name) +
-      (p.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
-    if (plan.rows.length) {
-      html += '<div class="buy-chips">' + plan.rows.map(function (r) { return buyChip(r, it); }).join("") + "</div>";
+    var isNotice = it.content_type === "popup" || it.content_type === "fandom";
+    /* 제휴 직링크가 없는 상품: 검색 버튼을 전용 줄로 보여준다(칩과 중복되는 버튼은 빼고) */
+    var alt = hasDirectAffiliate(it) ? [] : altSearchCandidates(it);
+    if (p.kind !== "source" && p.linkKind === "search_fallback") {
+      alt = alt.filter(function (o) { return o.vendor !== p.vendor; });
     }
-    /* 나머지 쇼핑몰은 접어 둔다 — 첫 화면이 과밀해지지 않게 */
+    var altVendor = {};
+    alt.forEach(function (o) { altVendor[o.vendor] = 1; });
+    var rows = plan.rows.filter(function (r) { return !altVendor[r.vendor]; });
+
+    var html = "";
+    /* 핵심 CTA 가 원문(source)이면 상단 원문 버튼과 겹치므로 그리지 않는다 */
+    if (p.kind !== "source") {
+      html += '<a class="buy-main" href="' + esc(p.href) + '" target="_blank" rel="noopener nofollow' + (p.sponsored ? " sponsored" : "") + '"' +
+        buyAttrs(p, it) + '>' + esc(p.cta || p.name) +
+        (p.sponsored ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
+    }
+    if (rows.length) {
+      html += '<div class="buy-chips">' + rows.map(function (r) { return buyChip(r, it); }).join("") + "</div>";
+    }
+    /* 나머지 쇼핑몰은 접어 둔다 — 첫 화면이 과밀해지지 않게 (팝업·팬덤은 접이식 목록 생략) */
     var shownUrl = {}, shownVendor = {};
     plan.all.forEach(function (o) { shownUrl[urlKey(o.href)] = 1; shownVendor[o.vendor] = 1; });
+    alt.forEach(function (o) { shownVendor[o.vendor] = 1; });
     var more = [];
-    storeKeyList().forEach(function (key) {
-      var c = AFF[key];
-      if (!c || c.enabled === false || shownVendor[key]) return;
-      var url = channelHref(key, storeKeyword(it), it);
-      if (!url || shownUrl[urlKey(url)]) return;
-      more.push({ key: key, url: url });
-    });
+    if (!isNotice) {
+      storeKeyList().forEach(function (key) {
+        var c = AFF[key];
+        if (!c || c.enabled === false || shownVendor[key]) return;
+        var url = channelHref(key, storeKeyword(it), it);
+        if (!url || shownUrl[urlKey(url)]) return;
+        more.push({ key: key, url: url });
+      });
+    }
     if (more.length) {
       html += '<details class="buy-more"><summary>다른 쇼핑몰 <span class="pm" aria-hidden="true">+</span></summary><div class="buy-chips">' +
         more.map(function (m) {
@@ -2819,6 +2888,10 @@
             (aff ? '<span class="aff-tag" aria-label="제휴 링크">제휴</span>' : "") + '</a>';
         }).join("") + "</div></details>";
     }
+    html += altSearchHTML(alt, it, !isNotice);
+    if (!html) html = '<p class="buy-note">아직 판매처 정보가 없어요. 원문 안내를 확인해 주세요.</p>';
+    /* 검색 줄만 남는 팝업·팬덤은 영역 이름을 '관련 상품 검색'으로 바꿔 준다 */
+    if (el.mStoresTitle) el.mStoresTitle.textContent = (isNotice && !rows.length && !more.length) ? "관련 상품 검색" : "판매처";
     box.innerHTML = html;
     return plan;
   }
@@ -3168,15 +3241,16 @@
         "</td><td class='pr'>" + esc(r.price) + "</td><td class='ch'>" + esc(r.channel || "-") + "</td></tr>";
     }).join("") : "<tr><td class='nm' colspan='4' style='color:#9B99A5'>품목별 가격표 없음</td></tr>";
 
-    var showStores = it.content_type !== "popup" && it.content_type !== "fandom";
     var plan = renderBuyArea(it);
+    /* 무제휴 상품도 검색 CTA 줄이 남으므로 모든 유형에서 구매 영역을 그린다 (2026-12-14) */
+    var showStores = !!(el.mStores && el.mStores.innerHTML);
     if (el.mStores) el.mStores.style.display = showStores ? "" : "none";
     if (el.mStoresTitle) el.mStoresTitle.style.display = showStores ? "" : "none";
     if (el.mDisclosure) {
       var hasSponsor = (plan.all || []).some(function (o) { return !!o.sponsored; });
       el.mDisclosure.innerHTML = hasSponsor
         ? "제휴 표기가 있는 버튼은 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 링크로, 구매 시 오늘의키티가 일정액의 수수료를 받습니다. 구매 가격은 같습니다(가격은 판매처 안내 기준)."
-        : "이 상품의 구매 버튼은 판매처·공식 페이지로 바로 연결됩니다. 2026-12-12 기준 제휴 링크가 없는 상품입니다. 구매 가격은 판매처 안내 기준입니다.";
+        : "이 상품은 전용 제휴 링크가 없어 판매처 공식 페이지·검색 결과로 연결됩니다. 검색 링크로는 수수료가 발생하지 않습니다. 구매 가격은 판매처 안내 기준입니다.";
       el.mDisclosure.style.display = showStores ? "" : "none";
     }
 

@@ -22,6 +22,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_nav import header_html, style_block  # noqa: E402  전 페이지 공통 상단 헤더
@@ -205,6 +206,44 @@ def first_affiliate(it):
 
 def item_url(it):
     return BASE + "items/" + it["id"] + ".html"
+
+
+def load_channel_search_templates():
+    """affiliate-config.js 의 채널별 searchTemplate 을 그대로 읽는다.
+
+    검색 URL 을 파이썬에 따로 적어 두면 index.html 과 두 곳이 어긋나므로 JS 설정
+    파일에서 직접 가져온다(tools/test_fallback_cta.py 가 같은 값을 대조한다).
+    """
+    src = (HERE / "affiliate-config.js").read_text(encoding="utf-8")
+    i = src.find("\n  affiliate: {")
+    if i < 0:
+        return {}
+    start = src.index("{", i)
+    depth = 0
+    end = None
+    for j in range(start, len(src)):
+        ch = src[j]
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                end = j
+                break
+    if end is None:
+        return {}
+    body = src[start:end]
+    out = {}
+    for m in re.finditer(r'\n    "?([A-Za-z0-9]+)"?\s*:\s*\{(.*?)\n    \}', body, re.S):
+        t = re.search(r'searchTemplate:\s*"([^"]*)"', m.group(2))
+        if t and t.group(1):
+            out[m.group(1)] = t.group(1)
+    return out
+
+
+SEARCH_TEMPLATE = load_channel_search_templates()
+# 무제휴 상품 상세 페이지에 붙이는 기본 검색 CTA (index.html 모달의 .buy-alt 와 같은 채널)
+SEARCH_CTA = (("coupang", "쿠팡에서 검색"), ("naver", "네이버 쇼핑에서 검색"))
 
 
 CSS = """
@@ -535,6 +574,24 @@ def render_item(it, ref, by_cat):
         disc = "이 상품은 제휴 링크가 없어 판매처 공식 페이지로 바로 연결됩니다."
     else:
         btns.append('<span class="btn quiet">판매처 링크 없음</span>')
+
+    # ---------- 무제휴 상품 기본 검색 CTA (2026-12-14) ----------
+    # 제휴 직링크가 없어도 쿠팡·네이버 검색으로 구매 동선을 남긴다. URL 은
+    # affiliate-config.js 의 searchTemplate 만 쓰고 sponsored 표기는 붙이지 않는다.
+    if not aff and SEARCH_TEMPLATE:
+        kw = str(it.get("coupang_keyword") or it["title"]).strip()
+        search_btns = []
+        for key, label in SEARCH_CTA:
+            tpl = SEARCH_TEMPLATE.get(key)
+            if not tpl:
+                continue
+            url = tpl.replace("{keyword}", quote(kw, safe=""))
+            search_btns.append('<a class="btn quiet" href="%s" target="_blank" '
+                               'rel="noopener nofollow">%s</a>' % (esc(url), esc(label)))
+        if search_btns:
+            btns.extend(search_btns)
+            disc = ("이 상품은 전용 제휴 링크가 없어 판매처 페이지·검색 결과로 연결됩니다. "
+                    "검색 버튼으로는 수수료가 발생하지 않습니다.")
 
     # ---------- 채널 목록 ----------
     chans = [c for c in (it.get("channels") or []) if c.get("url")]
