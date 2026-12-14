@@ -332,7 +332,7 @@
     { min: 70, name: "쿠키 굽는 오후", tag: "천천히 알아갈수록 좋은 조합",
       point: ["서로 다른 기운이 섞여서 처음엔 속도를 맞추는 시간이 필요해요.",
               "대신 한 번 맞으면 오래 가는 편이에요."],
-      good: ["당신의 생활 리듬이 키티에게 안정을 줘요.",
+      good: ["당신의 생활 패턴이 키티에게 안정을 줘요.",
              "서로 다른 취향이 오히려 이야깃거리가 돼요."],
       care: ["말의 속도가 다를 수 있으니 결론을 서두르지 마세요.",
              "기분이 상했을 때는 그날 안에 가볍게 풀어 두는 게 좋아요."] },
@@ -582,6 +582,6 @@
     todayInfo: todayInfo, chemi: chemi, pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215b"
+    version: "20261215c"
   };
 }(typeof window !== "undefined" ? window : this));
