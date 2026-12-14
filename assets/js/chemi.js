@@ -601,7 +601,7 @@
   /* 오늘의 온도(점수 밴드)와 지지 관계가 서로 어긋날 때를 메우는 중간 줄 */
   var FORT_TONE = {
     up: ["먼저 말을 걸어 보기 좋은 날이에요.", "미뤄 둔 연락 하나 보내 보세요.", "약속을 잡으면 잘 풀려요."],
-    down: ["약속은 하나만, 나머지는 내일로.", "연락은 짧게, 대신 다정하게.", "오늘은 한 박자 쉬어 가는 편이 좋아요."]
+    down: ["약속은 하나만, 나머지는 내일로.", "연락은 짧게, 대신 다정하게.", "한 박자 쉬어 가는 편이 좋아요."]
   };
   /* 부족 오행을 오늘 채우는 방법 (목 0 · 화 1 · 토 2 · 금 3 · 수 4) */
   var FORT_CLOSE = {
@@ -689,6 +689,6 @@
     pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215k"
+    version: "20261215l"
   };
 }(typeof window !== "undefined" ? window : this));
