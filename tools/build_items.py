@@ -63,6 +63,29 @@ CHANNEL_LABEL = {
 
 STATUS_ORDER = {"PreOrder": 0, "InStock": 1, "OutOfStock": 2, "SoldOut": 3}
 
+# ---------- GA4 · 클릭 트래킹 (index.html · guides/*.html 과 같은 값) ----------
+GA_ID = "G-Q8MB34WJS9"
+GA_TAG = """<!-- Google tag (gtag.js) · GA4 오늘의키티 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '%s');
+</script>""" % (GA_ID, GA_ID)
+
+# kitty-track.js 캐시 버전 — kitty-track.js 를 고치면 이 값을 올린다(전 페이지 같은 값).
+TRACK_VERSION = "20261215items"
+TRACK_JS = '<script src="../kitty-track.js?v=%s"></script>' % TRACK_VERSION
+
+# 제휴 키 → 화면에 보이는 판매처 이름 (data-vendor-label). tools/build_guides.py 와 같은 표.
+VENDOR_LABELS = {
+    "coupang": "쿠팡(파트너스)", "naver": "네이버 브랜드커넥트", "ohou": "오늘의집",
+    "klook": "클룩(Klook)", "kyobo": "교보문고", "gmarket": "G마켓",
+    "oliveyoung": "올리브영", "musinsa": "무신사", "kream": "크림(KREAM)",
+    "29cm": "29CM", "ably": "에이블리", "kakaogift": "카카오 선물하기",
+}
+
 # 구매가 실제로 되는 판매처 호스트. Offer.url 은 이 목록에 있는 페이지에만 붙인다.
 # (보도 기사·인스타그램·발매 안내를 구매처처럼 쓰지 않기 위한 목록 · 2026-12-13)
 SHOP_HOSTS = (
@@ -78,6 +101,30 @@ def esc(s):
     return (str(s if s is not None else "")
             .replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
             .replace('"', "&quot;"))
+
+
+def track_attrs(it, vendor="", kind="channel", link_kind="channel_direct"):
+    """구매·판매처 링크의 클릭 트래킹 속성 — kitty-track.js bindPage() 가 읽는다.
+
+    link_kind 는 수익 정산 기준값(index.html 의 linkKindFor 와 같은 어휘)
+      direct_affiliate   상품별 제휴 직링크
+      search_fallback    제휴 코드 없이 판매처 검색으로 나가는 링크
+      channel_direct     판매처 자체 페이지(공식·재고 확인처)
+    vendor 를 비우면 kitty-track.js 가 URL 호스트로 판매처를 추정한다.
+    """
+    parts = []
+    if vendor:
+        parts.append('data-vendor="%s"' % esc(vendor))
+        parts.append('data-vendor-label="%s"'
+                     % esc(VENDOR_LABELS.get(vendor) or CHANNEL_LABEL.get(vendor) or vendor))
+    parts += [
+        'data-track="1"',
+        'data-kind="%s"' % esc(kind),
+        'data-link-kind="%s"' % esc(link_kind),
+        'data-item="%s"' % esc(it["id"]),
+        'data-item-title="%s"' % esc(it["title"]),
+    ]
+    return " ".join(parts)
 
 
 def price_int(price):
@@ -351,6 +398,7 @@ def head(title, desc, canonical, og_image, ld, prefix):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{GA_TAG}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical)}">
@@ -379,12 +427,13 @@ def head(title, desc, canonical, og_image, ld, prefix):
 """
 
 
-def header(prefix, active=""):
+def header(prefix, active="", body_attrs=""):
     """상단 헤더는 tools/site_nav.py 한 곳에서 만든다(메인과 같은 탭 구성).
 
     상품 상세·전체 목록은 모두 메인의 '신상 목록' 탭 안에 있으므로 grid 를 켠다.
+    body_attrs 로 <body> 에 트래킹 식별자(data-kitty-page 등)를 붙인다.
     """
-    return "<body>\n" + header_html(prefix, active="grid")
+    return "<body%s>\n" % body_attrs + header_html(prefix, active="grid")
 
 
 def footer(prefix):
@@ -559,18 +608,19 @@ def render_item(it, ref, by_cat):
     disc = ""
     if aff:
         key, url = aff
-        btns.append('<a class="btn main" href="%s" target="_blank" rel="sponsored nofollow noopener">'
+        btns.append('<a class="btn main" href="%s" target="_blank" rel="sponsored nofollow noopener" %s>'
                     '%s에서 보기 <span class="tag">제휴</span> <span aria-hidden="true">→</span></a>'
-                    % (esc(url), esc(CHANNEL_LABEL.get(key, "판매처"))))
+                    % (esc(url), track_attrs(it, key, "affiliate", "direct_affiliate"),
+                       esc(CHANNEL_LABEL.get(key, "판매처"))))
         if official and official != url:
-            btns.append('<a class="btn quiet" href="%s" target="_blank" rel="noopener nofollow">%s</a>'
-                        % (esc(official), esc(it.get("link_label") or "공식 상품 페이지")))
+            btns.append('<a class="btn quiet" href="%s" target="_blank" rel="noopener nofollow" %s>%s</a>'
+                        % (esc(official), track_attrs(it), esc(it.get("link_label") or "공식 상품 페이지")))
         disc = ("이 버튼의 <b>제휴</b> 링크는 %s 활동의 일환으로 %s 페이지로 연결되며, 구매가 이루어지면 "
                 "오늘의키티가 일정액의 수수료를 받을 수 있습니다. 구매 가격은 같습니다."
                 % (esc(PROGRAM.get(key, "제휴 프로그램")), esc(CHANNEL_LABEL.get(key, "판매처"))))
     elif official:
-        btns.append('<a class="btn main" href="%s" target="_blank" rel="noopener nofollow">%s <span aria-hidden="true">→</span></a>'
-                    % (esc(official), esc(it.get("link_label") or "판매처 페이지")))
+        btns.append('<a class="btn main" href="%s" target="_blank" rel="noopener nofollow" %s>%s <span aria-hidden="true">→</span></a>'
+                    % (esc(official), track_attrs(it), esc(it.get("link_label") or "판매처 페이지")))
         disc = "이 상품은 제휴 링크가 없어 판매처 공식 페이지로 바로 연결됩니다."
     else:
         btns.append('<span class="btn quiet">판매처 링크 없음</span>')
@@ -587,7 +637,9 @@ def render_item(it, ref, by_cat):
                 continue
             url = tpl.replace("{keyword}", quote(kw, safe=""))
             search_btns.append('<a class="btn quiet" href="%s" target="_blank" '
-                               'rel="noopener nofollow">%s</a>' % (esc(url), esc(label)))
+                               'rel="noopener nofollow" %s>%s</a>'
+                               % (esc(url), track_attrs(it, kind="channel", link_kind="search_fallback"),
+                                  esc(label)))
         if search_btns:
             btns.extend(search_btns)
             disc = ("이 상품은 전용 제휴 링크가 없어 판매처 페이지·검색 결과로 연결됩니다. "
@@ -597,8 +649,8 @@ def render_item(it, ref, by_cat):
     chans = [c for c in (it.get("channels") or []) if c.get("url")]
     if chans:
         chan_html = "<ul>" + "".join(
-            '<li><a href="%s" target="_blank" rel="noopener nofollow">%s</a></li>'
-            % (esc(c["url"]), esc(c.get("label") or c["url"])) for c in chans) + "</ul>"
+            '<li><a href="%s" target="_blank" rel="noopener nofollow" %s>%s</a></li>'
+            % (esc(c["url"]), track_attrs(it), esc(c.get("label") or c["url"])) for c in chans) + "</ul>"
     else:
         chan_html = ""
 
@@ -681,7 +733,11 @@ def render_item(it, ref, by_cat):
     bits = [cat, "오늘의키티 편집부", ref.replace("-", ".") + " 확인 기준", "가격·재고는 판매처 공지가 우선"]
     meta_html = '<p class="meta">%s</p>' % " · ".join(esc(b) for b in bits if b)
 
-    body = f"""{header("../")}
+    # 클릭·페이지뷰 트래킹 식별자 — kitty-track.js 가 <body> 의 data-item 을 읽는다.
+    body_attrs = ' data-kitty-page data-item="%s" data-item-title="%s" data-item-category="%s"' % (
+        esc(it["id"]), esc(it["title"]), esc(cat))
+
+    body = f"""{header("../", body_attrs=body_attrs)}
 <main>
   <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <a href="../items/index.html">상품 전체</a> › <span>{esc(cat or "상품")}</span></nav>
   <article>
@@ -722,6 +778,7 @@ def render_item(it, ref, by_cat):
   </article>
 </main>
 {footer("../")}
+{TRACK_JS}
 </body>
 </html>
 """
@@ -757,7 +814,8 @@ def render_index(data, cats, ref):
     })
     title = "전체 상품 목록 %d종 — 헬로키티·산리오 신상 | 오늘의키티" % len(data)
     desc = "%s 확인 기준 국내에서 판매 중인 헬로키티·산리오 신상 %d종을 카테고리별로 모았습니다. 상품마다 가격·판매처·재고 확인 링크가 있는 상세 페이지로 연결됩니다." % (ref.replace("-", "."), len(data))
-    body = header("../", active="items") + f"""<main>
+    body = header("../", active="items",
+                  body_attrs=' data-kitty-page data-page="items-index"') + f"""<main>
   <nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a> › <span>상품 전체</span></nav>
   <article>
     <p class="kicker">전체 상품 · {ref.replace("-", ".")} 확인</p>
@@ -768,7 +826,7 @@ def render_index(data, cats, ref):
     <div class="note-box" style="margin-top:24px">가격·재고·행사 기간은 {ref.replace("-", ".")} 확인 값이며 판매처 사정에 따라 달라질 수 있습니다. <a href="../calendar.html" style="color:var(--rose);font-weight:700">신상 캘린더</a>에서 날짜별로도 볼 수 있습니다.</div>
   </article>
 </main>
-""" + footer("../") + "</body>\n</html>\n"
+""" + footer("../") + TRACK_JS + "\n</body>\n</html>\n"
     return head(title, desc, BASE + "items/index.html", "", ld, "../") + body
 
 

@@ -18,7 +18,9 @@
    · kitty_store_click   (channel, channel_label, item_id, item_title, link_kind, guide)
    · kitty_item_view     (item_id, item_title, category, content_type)
    · kitty_filter_change (category)
-   링크 클릭은 trackClick() 한 번이면 자동, 나머지 둘은 window.KITTY_GA 로 호출.
+   · kitty_item_page_view (item_id, item_title, category, page_type) — 상품 상세(/items/*.html)
+     정적 페이지가 열릴 때 한 번. 모달의 kitty_item_view 와 섞지 않으려고 이름을 따로 둡니다.
+   링크 클릭은 trackClick() 한 번이면 자동, 나머지는 window.KITTY_GA 로 호출.
 
    가이드 페이지(guides/*.html) — 페이지 자동 트래킹
    <body data-kitty-page data-guide-title="..."> 로 표시한 페이지만 아래가 붙습니다.
@@ -26,6 +28,11 @@
      ·data-link-kind·data-item·data-item-title 를 읽고, 없으면 URL로 판매처 추정)
    · data-guide-title 은 기록·GA 의 guide 파라미터로 들어가 '어느 가이드가 클릭을
      만들었는지' 를 구분합니다.
+
+   상품 상세(items/*.html) — 같은 자동 트래킹
+   <body data-kitty-page data-item="상품 id" data-item-title="..." data-item-category="...">
+   · 링크에 data-item 이 없으면 <body> 의 상품 id·이름을 씁니다(판매처 목록 링크 등).
+   · 페이지가 열릴 때 kitty_item_page_view 를 한 번 보냅니다(page_type: item).
    index.html 은 자체 핸들러(trackAnchor)로 기록하므로 여기서는 body 표시가 있을 때만
    붙습니다(중복 기록 방지). 다른 페이지에서 붙이려면 KITTY_TRACK.bindPage() 를 호출.
 
@@ -54,6 +61,10 @@
     { re: /(^|\.)a-bly\.com$/i,                        key: "ably",        label: "에이블리" },
     { re: /(^|\.)gift\.kakao\.com$/i,                  key: "kakaogift",   label: "카카오 선물하기" },
     { re: /(^|\.)ozip\.me$/i,                          key: "ohou",        label: "오늘의집" },
+    { re: /(^|\.)ohou\.se$/i,                          key: "ohou",        label: "오늘의집" },
+    { re: /(^|\.)kyobobook\.co\.kr$/i,                 key: "kyobo",       label: "교보문고" },
+    { re: /(^|\.)gmarket\.co\.kr$/i,                   key: "gmarket",     label: "G마켓" },
+    { re: /(^|\.)klook\.com$/i,                        key: "klook",       label: "클룩(Klook)" },
     { re: /(^|\.)lpweb\.kr$/i,                         key: "linkprice",   label: "링크프라이스" },
     { re: /(^|\.)sanrio\.co\.jp$/i,                    key: "sanrio_jp",   label: "산리오 재팬" },
     { re: /(^|\.)prtimes\.jp$/i,                       key: "prtimes",     label: "PR TIMES(공식 보도)" },
@@ -85,6 +96,7 @@
   var GA_EVENT = {
     store: "kitty_store_click",
     view: "kitty_item_view",
+    pageView: "kitty_item_page_view",
     filter: "kitty_filter_change"
   };
   /* 실제로 GA4로 보낼 클릭 종류 (문의·복사 같은 내부 액션은 제외) */
@@ -133,6 +145,17 @@
 
   function gaFilterChange(category) {
     return sendEvent(GA_EVENT.filter, { category: String(category || "전체") });
+  }
+
+  /* 상품 상세(/items/*.html)처럼 한 페이지가 상품 하나인 경우의 조회 이벤트 */
+  function gaItemPageView(p) {
+    if (!p || !p.id) return false;
+    return sendEvent(GA_EVENT.pageView, {
+      item_id: String(p.id),
+      item_title: String(p.title || ""),
+      category: String(p.category || ""),
+      page_type: "item"
+    });
   }
 
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
@@ -327,6 +350,14 @@
     return b && b.getAttribute ? String(b.getAttribute("data-guide-title") || "") : "";
   }
 
+  /* <body> 에 붙은 페이지 식별자 — 상품 상세는 data-item, 가이드는 data-guide-title */
+  function pageInfo() {
+    var b = w.document && w.document.body;
+    function g(n) { return b && b.getAttribute ? String(b.getAttribute(n) || "") : ""; }
+    return { id: g("data-item"), title: g("data-item-title"),
+             category: g("data-item-category"), guide: g("data-guide-title") };
+  }
+
   function anchorUrl(a) {
     var href = attr(a, "href");
     if (href) return href;
@@ -344,8 +375,8 @@
       vendor = det.key; label = det.label;
     }
     return track({
-      itemId: attr(a, "data-item") || "-",
-      itemTitle: attr(a, "data-item-title"),
+      itemId: attr(a, "data-item") || pageInfo().id || "-",
+      itemTitle: attr(a, "data-item-title") || pageInfo().title,
       store: attr(a, "data-store"),
       vendor: vendor,
       vendorLabel: label,
@@ -369,7 +400,12 @@
 
   function autoBind() {
     var b = w.document && w.document.body;
-    if (b && b.hasAttribute && b.hasAttribute("data-kitty-page")) bindPage();
+    if (b && b.hasAttribute && b.hasAttribute("data-kitty-page")) {
+      bindPage();
+      /* 상품 상세는 페이지 자체가 상품 1건 → 열릴 때 조회 이벤트 1회 */
+      var p = pageInfo();
+      if (p.id) gaItemPageView(p);
+    }
   }
 
   w.KITTY_TRACK = {
@@ -392,6 +428,7 @@
     send: sendEvent,
     storeClick: gaStoreClick,
     itemView: gaItemView,
+    itemPageView: gaItemPageView,
     filterChange: gaFilterChange,
     linkKindOf: linkKindOf
   };
