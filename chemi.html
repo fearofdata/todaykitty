@@ -1023,11 +1023,11 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   }
   /* 시그니처 리본 — 두 고리 + 가운데 매듭 */
   function bowLoopPath(c, w, h, sx) {
-    function X(k) { return -k * w * sx; }
-    c.moveTo(X(0.09), -0.14 * h);
-    c.bezierCurveTo(X(0.26), -0.46 * h, X(0.44), -0.56 * h, X(0.52), -0.48 * h);
-    c.bezierCurveTo(X(0.71), -0.32 * h, X(0.71), 0.22 * h, X(0.61), 0.06 * h);
-    c.bezierCurveTo(X(0.47), 0.40 * h, X(0.26), 0.38 * h, X(0.11), 0.22 * h);
+    function X(k) { return k * w * sx; }
+    c.moveTo(X(-0.06), 0);
+    c.quadraticCurveTo(X(-0.34), -0.62 * h, X(-0.60), -0.34 * h);
+    c.quadraticCurveTo(X(-0.70), 0, X(-0.60), 0.34 * h);
+    c.quadraticCurveTo(X(-0.34), 0.62 * h, X(-0.06), 0);
     c.closePath();
   }
   function drawBow(c, cx, cy, w, h, rot, color) {
@@ -1036,7 +1036,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     bowLoopPath(c, w, h, 1);
     bowLoopPath(c, w, h, -1);
     c.fill();
-    c.beginPath(); c.ellipse(0, 0, w * 0.135, h * 0.245, 0, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(0, 0, w * 0.13, h * 0.24, 0, 0, Math.PI * 2); c.fill();
     c.restore();
   }
   function drawTracked(c, text, x0, y, tracking) {
