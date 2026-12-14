@@ -598,6 +598,11 @@
     same: ["생각이 반복돼요. 하나만 고르세요.", "확인 한 번이 실수를 막아 줘요.", "같은 자리에서 한 번 더 점검해요."],
     plain: ["미뤄 둔 일 하나 꺼내기 좋아요.", "무난하게 흐르니 작은 일을 해요.", "손이 잘 가는 날, 하나만 정리해요."]
   };
+  /* 오늘의 온도(점수 밴드)와 지지 관계가 서로 어긋날 때를 메우는 중간 줄 */
+  var FORT_TONE = {
+    up: ["먼저 말을 걸어 보기 좋은 날이에요.", "미뤄 둔 연락 하나 보내 보세요.", "약속을 잡으면 잘 풀려요."],
+    down: ["약속은 하나만, 나머지는 내일로.", "연락은 짧게, 대신 다정하게.", "오늘은 한 박자 쉬어 가는 편이 좋아요."]
+  };
   /* 부족 오행을 오늘 채우는 방법 (목 0 · 화 1 · 토 2 · 금 3 · 수 4) */
   var FORT_CLOSE = {
     0: ["창가 자리에서 잠깐 쉬어 가세요.", "초록 화분 곁에서 숨을 골라요.", "산책길 나무를 한 번 올려다봐요."],
@@ -644,13 +649,21 @@
     var dayNo = dayIso ? jdn(t.date.y, t.date.m, t.date.d) : 0;
     /* 날마다 · 사람마다 다른 줄이 나오도록 날짜와 내 일주를 함께 섞는다 */
     var seed = dayNo * 7 + (user.day.stem + 1) * 13 + (user.day.branch + 1) * 5;
-    var lacking = (ch && ch.lacking && ch.lacking.length) ? ch.lacking : ohangSummary(user.counts).lacking;
-    var fill = lacking[0];
+    var missing = (ch && ch.lacking && ch.lacking.length) ? ch.lacking : ohangSummary(user.counts).lacking;
+    var fill = missing[0];
+    /* 2줄: 합·무난한 날은 오늘 온도(점수 밴드)를 먼저 따르고,
+       부딪히는 날(충·형·해)은 조심 문구를 그대로 둔다 */
+    var band = (ch && ch.band) || "mid";
+    var midList = FORT_MID[kind];
+    if (kind === "hap" || kind === "plain") {
+      if (band === "down") midList = FORT_TONE.down;
+      else if (band === "up") midList = FORT_TONE.up;
+    }
     function line(list, step) {
       return pickOne(list, seed + step * 11).replace(/\{t\}/g, tOh).replace(/\{m\}/g, mine);
     }
     return {
-      lines: [line(FORT_OPEN[relation], 1), line(FORT_MID[kind], 2), line(FORT_CLOSE[fill], 3)],
+      lines: [line(FORT_OPEN[relation], 1), line(midList, 2), line(FORT_CLOSE[fill], 3)],
       relation: relation, branchKind: kind, fillOh: fill,
       meta: "내 일주 " + user.day.text + "(" + user.day.textH + ")" +
         (t ? " · 오늘 " + t.ganjiText + "일" : "") +
@@ -669,6 +682,6 @@
     pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215h"
+    version: "20261215i"
   };
 }(typeof window !== "undefined" ? window : this));
