@@ -1,0 +1,145 @@
+{
+  "item": "ssot-1215-desk-guide",
+  "title": "키티 집꾸밈 어디서 살까",
+  "file": "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide.mp4",
+  "cover": "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-cover.jpg",
+  "template": "fast_tempo",
+  "template_label": "빠른 템포 숏폼",
+  "duration": 7.2,
+  "frames": 216,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 1.2,
+  "keyword": "집꾸밈링크",
+  "hook": {
+    "main": "어디서\n사지?",
+    "sub": "쿠팡 3 · 오늘의집 1",
+    "chips": [
+      "구매처"
+    ],
+    "practical": "13,300원부터 · 쿠폰"
+  },
+  "products": [
+    "에이씨엠 헬로키티 푹신한 러그 매트",
+    "여성 헬로키티 바디필로우 (블루)",
+    "산리오 다이어리 거울 빗 세트",
+    "나라홈데코 산리오캐릭터즈 헬로키티 티슈커버"
+  ],
+  "recommended_slot": "17",
+  "growth_score": 60,
+  "growth_reason": "12.15 판매처 2곳 4종 · 오늘 출발·할인가 조건까지 정리 → 퇴근길 구매 전환",
+  "growth_parts": {
+    "urgency": 0,
+    "info": 40,
+    "visual": 20
+  },
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "fast_tempo",
+    "template_label": "빠른 템포 숏폼",
+    "cut_rule": "0.8~1.2초 · 총 6~10초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 7.2,
+    "bytes": 2443000,
+    "stills": [
+      "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-check/frame-1-0.0s.jpg",
+      "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-check/frame-2-0.5s.jpg",
+      "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-check/frame-3-3.2s.jpg",
+      "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-check/frame-4-6.9s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 215.35,
+      "ink_ratio": 0.2187,
+      "practical": {
+        "practical": "13,300원부터 · 쿠폰",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1186,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 215.35,
+      "ink_ratio": 0.2187
+    },
+    "motion_diff_0.4s": 21.01,
+    "cut_timing": {
+      "per_cut": 1.2,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 1.2,
+          "frame": 36,
+          "flash": 217.3,
+          "before": 203.2,
+          "up": 14.1,
+          "down": 27.9
+        },
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 228.1,
+          "before": 189.5,
+          "up": 38.6,
+          "down": 18.9
+        },
+        {
+          "at": 3.6,
+          "frame": 108,
+          "flash": 226.9,
+          "before": 208.5,
+          "up": 18.4,
+          "down": 19.2
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 231.1,
+          "before": 208.5,
+          "up": 22.7,
+          "down": 17.5
+        },
+        {
+          "at": 6.0,
+          "frame": 180,
+          "flash": 242.3,
+          "before": 213.1,
+          "up": 29.2,
+          "down": 12.2
+        }
+      ],
+      "ok": true,
+      "frames": 216
+    },
+    "check_dir": "/workspace/work/hellokitty-hub/assets/reels/2026-12-15/ssot-1215-desk-guide-check"
+  }
+}

@@ -17171,7 +17171,15 @@
    "content_type": "sale",
    "role": "revenue",
    "note": "2026-12-15 쿠팡파트너스 상품 검색에서 확인한 판매가입니다.",
-   "coupang_keyword": "여성 헬로키티바디필로우"
+   "coupang_keyword": "여성 헬로키티바디필로우",
+   "dm_keyword": "바디필로우",
+   "direct_url": "https://todaykitty.kr/#cp-kitty-body-pillow-blue",
+   "curation_themes": [
+    "홈리빙·자취방"
+   ],
+   "season_themes": [
+    "연말 선물"
+   ]
   },
   {
    "id": "cp-kitty-chair-cushion",
@@ -17571,7 +17579,15 @@
    "content_type": "sale",
    "role": "revenue",
    "note": "2026-12-15 쿠팡파트너스 상품 검색에서 확인한 판매가입니다.",
-   "coupang_keyword": "에이씨엠 헬로키티 러그 매트"
+   "coupang_keyword": "에이씨엠 헬로키티 러그 매트",
+   "dm_keyword": "러그",
+   "direct_url": "https://todaykitty.kr/#cp-acm-kitty-rug",
+   "curation_themes": [
+    "홈리빙·자취방"
+   ],
+   "season_themes": [
+    "연말 선물"
+   ]
   },
   {
    "id": "cp-motemote-sanrio-note-b5",
@@ -17810,7 +17826,16 @@
    "content_type": "sale",
    "role": "revenue",
    "note": "2026-12-15 쿠팡파트너스 상품 검색에서 확인한 판매가입니다.",
-   "coupang_keyword": "산리오 다이어리 거울 빗 세트"
+   "coupang_keyword": "산리오 다이어리 거울 빗 세트",
+   "dm_keyword": "거울빗",
+   "direct_url": "https://todaykitty.kr/#cp-sanrio-diary-mirror-comb",
+   "curation_themes": [
+    "문구·다이어리",
+    "패션·소품"
+   ],
+   "season_themes": [
+    "연말 선물"
+   ]
   },
   {
    "id": "cp-kitty-christmas-ornament",
@@ -18289,7 +18314,15 @@
    "content_type": "sale",
    "role": "revenue",
    "note": "2026-12-15 오늘의집 상품 페이지에서 확인한 판매가입니다. 큐레이터 제휴 링크로 연결됩니다.",
-   "search_keyword": "나라홈데코 헬로키티 티슈커버"
+   "search_keyword": "나라홈데코 헬로키티 티슈커버",
+   "dm_keyword": "티슈커버",
+   "direct_url": "https://todaykitty.kr/#ohou-kitty-tissue-cover-red",
+   "curation_themes": [
+    "홈리빙·자취방"
+   ],
+   "season_themes": [
+    "연말 선물"
+   ]
   },
   {
    "id": "ohou-kitty-sponge-scrubber",
