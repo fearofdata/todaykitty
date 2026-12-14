@@ -41,6 +41,12 @@ def new_context():
       var CFG = window.KITTY_CONFIG;
       var AFF = CFG.affiliate;
       var el = { mStores: { innerHTML: "" } };
+      /* quickjs 에는 URL 이 없어 urlHost() 가 빈 값을 돌려준다 — 호스트만 뽑는 최소 구현 */
+      var URL = function (u) {
+        var s = String(u || ""), i = s.indexOf("://");
+        var rest = i > -1 ? s.slice(i + 3) : s;
+        this.hostname = rest.split("/")[0].split("?")[0].split("#")[0];
+      };
       var TRACK = { detectVendor: function (u) {
         var s = String(u || "");
         if (s.indexOf("kream.co.kr") > -1) return { key: "kream", label: "크림(KREAM)" };
@@ -154,6 +160,33 @@ def main():
                             "    JS: %r\n    PY: %r"
                             % (key, tpl[key], build_items.SEARCH_TEMPLATE.get(key)))
 
+    # ---- data.json 전수 검사: 무제휴 61건 모두 검색 줄이 있고, 제휴 상품에는 없다 ----
+    data = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
+    no_band, aff_band, partial = [], [], []
+    no_aff = 0
+    for it in data["items"]:
+        links = alt_links(render(hub, it))
+        aff = isinstance(it.get("affiliate_links"), dict) and any(
+            isinstance(v, str) and v.strip() for v in it["affiliate_links"].values())
+        if aff:
+            if links:
+                aff_band.append(it["id"])
+            continue
+        no_aff += 1
+        if not links:
+            no_band.append(it["id"])
+            continue
+        if len(links) == 1:
+            # 핵심 CTA 가 이미 검색이면 같은 판매처 버튼은 빼므로 1개만 남을 수 있다
+            partial.append(it["id"])
+        bad_kind = [a for a in links if attr(a, "data-link-kind") != "search_fallback"]
+        if bad_kind or len(links) > 2:
+            no_band.append(it["id"])
+    if no_band:
+        failures.append("무제휴 상품인데 검색 줄이 없거나 형식이 틀림: %d건 %r" % (len(no_band), no_band[:6]))
+    if aff_band:
+        failures.append("제휴 상품인데 검색 줄이 그려짐: %d건 %r" % (len(aff_band), aff_band[:6]))
+
     print("무제휴 상품 검색 CTA 검사")
     print("-" * 60)
     if failures:
@@ -162,7 +195,7 @@ def main():
         print("-" * 60)
         print("결과: 실패 %d건" % len(failures))
         return 1
-    print("결과: 통과 (무제휴 상품 모달에 쿠팡·네이버 검색 CTA 노출 · link_kind=search_fallback)")
+    print("결과: 통과 (무제휴 %d건 전부 검색 CTA 노출 · link_kind=search_fallback · 단독 CTA 와 중복 없음)" % no_aff)
     return 0
 
 
