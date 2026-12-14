@@ -580,7 +580,7 @@
      같은 사람이라도 날마다, 같은 날이라도 사람마다 다른 줄이 나온다.
      겁주지 않고 오늘 할 수 있는 일로만 쓴다. 상품 추천은 넣지 않는다. */
   var FORT_OPEN = {
-    gives: ["오늘 {t} 기운이 내 뒤를 밀어 줘요.", "내 {m}이 오늘 {t}을 받아 힘이 붙어요.",
+    gives: ["오늘 {t} 기운이 내 뒤를 밀어 줘요.", "내 {mi} 오늘 {teul} 받아 힘이 붙어요.",
             "기운이 잘 붙는 날이라 하나를 끝내요."],
     takes: ["내 기운이 밖으로 나가는 날이에요.", "오후엔 페이스가 조금 처질 수 있어요.",
             "{m} 기운을 아껴 쓰면 편한 하루예요."],
@@ -633,6 +633,11 @@
     if (HYUNG_PAIRS[k] || HAE_PAIRS[k]) return "friction";
     return "plain";
   }
+  /* 오행 이름 뒤 조사 — 목·금은 받침이 있어 이/을, 화·토·수는 가/를 */
+  function josaEl(oh, kind) {
+    var jong = (oh === "목" || oh === "금");
+    return oh + (kind === "i" ? (jong ? "이" : "가") : (jong ? "을" : "를"));
+  }
   function pickOne(list, seed) {
     if (!list || !list.length) return "";
     return list[Math.abs(seed) % list.length];
@@ -660,7 +665,9 @@
       else if (band === "up") midList = FORT_TONE.up;
     }
     function line(list, step) {
-      return pickOne(list, seed + step * 11).replace(/\{t\}/g, tOh).replace(/\{m\}/g, mine);
+      return pickOne(list, seed + step * 11)
+        .replace(/\{mi\}/g, josaEl(mine, "i")).replace(/\{teul\}/g, josaEl(tOh, "eul"))
+        .replace(/\{t\}/g, tOh).replace(/\{m\}/g, mine);
     }
     return {
       lines: [line(FORT_OPEN[relation], 1), line(midList, 2), line(FORT_CLOSE[fill], 3)],
@@ -682,6 +689,6 @@
     pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215j"
+    version: "20261215k"
   };
 }(typeof window !== "undefined" ? window : this));
