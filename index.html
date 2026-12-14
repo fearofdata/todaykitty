@@ -169,6 +169,23 @@
     .topcards .ig-follow .ig-btn{margin-top:14px;width:100%;padding:9px 14px}
   }
 
+  /* 키티 궁합 배너 (2026-12-15) — '오늘 뜬 소식' 자리. 카드 전체가 chemi.html 링크다.
+     ≤768px: 브리핑 박스 안의 강조 줄, 769px~: 다음 발매 옆 카드. */
+  .todayline .tl-chemi{background:var(--rose-soft);text-decoration:none;transition:box-shadow .15s,border-color .15s}
+  .todayline .tl-chemi .t{font-size:14.5px;font-weight:800;letter-spacing:-.03em;line-height:1.45;
+    color:var(--ink);word-break:keep-all}
+  .todayline .tl-chemi .m{font-size:11.5px;color:var(--sub);line-height:1.6;word-break:keep-all}
+  .todayline .tl-chemi .acts-chemi .ab{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:800}
+  .todayline .tl-chemi:hover .acts-chemi .ab{background:#C90043;border-color:#C90043;color:#fff}
+  .todayline .tl-chemi:hover{box-shadow:0 6px 18px rgba(230,0,76,.09)}
+  .todayline .tl-chemi:focus-visible{outline:2px solid var(--rose);outline-offset:-2px}
+  @media(min-width:769px){
+    .topcards .todayline .tl.tl-chemi{background:var(--rose-soft);border-color:var(--rose-line)}
+    .topcards .todayline .tl-chemi .t{font-size:15.5px;line-height:1.42;letter-spacing:-.035em}
+    .topcards .todayline .tl-chemi .m{font-size:12px}
+    .topcards .todayline .tl-chemi:hover{border-color:var(--rose)}
+  }
+
   /* 카드 슬라이더 (2026-12-13) — 다음 발매·오늘 뜬 소식 카드 안에서 최대 5건을 화살표·스와이프로 넘긴다
      구조: tlh(라벨·D-day·1/N 화살표) → tlb(제목·날짜·장소) → acts(구글 캘린더·구독 · 기사 보기).
      .tl-slide 를 붙인 카드가 공통으로 쓴다(다음 발매 #tlDday · 오늘 뜬 소식 #tlNews). */
@@ -1316,8 +1333,8 @@
     </a>
     <nav class="top" aria-label="주요 메뉴">
       <a href="#grid" class="active" aria-current="page"><span class="lbl-full">신상 목록</span><span class="lbl-sm">상품</span></a>
-      <a href="calendar.html"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
       <a href="chemi.html"><span class="lbl-full">키티 궁합</span><span class="lbl-sm">궁합</span></a>
+      <a href="calendar.html"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
       <a href="#stores" class="hide-sm">판매처</a>
       <a href="archive.html"><span class="lbl-full">키티소식</span><span class="lbl-sm">소식</span></a>
       <a href="https://www.instagram.com/todaykitty.kr/" class="hide-sm" id="navInsta" target="_blank" rel="noopener"><span class="lbl-full">인스타그램</span><span class="lbl-sm">인스타</span></a>
@@ -1351,7 +1368,7 @@
   <!-- 오늘 뜬 소식 · 다음 발매 (2026-12-13 고정 / 스크립트가 최신 일정으로 다시 채운다) -->
   <!-- 769px부터 3열 카드(다음 발매 · 오늘 뜬 소식 · 인스타그램 팔로우)로 나란히, 모바일은 기존 2단 박스 + 배너 그대로 -->
   <div class="topcards" id="topCards">
-  <section class="todayline" id="todayLine" aria-label="오늘 뜬 소식과 다음 발매 일정">
+  <section class="todayline" id="todayLine" aria-label="다음 발매 일정과 키티 궁합 배너">
     <!-- 다음 발매: 좌우 스와이프(터치)·화살표로 최대 5건을 넘겨 본다. 스크립트가 없으면 첫 장이 남는다. -->
     <div class="tl tl-dday tl-slide" id="tlDday">
       <div class="tlh">
@@ -1372,25 +1389,16 @@
         <a class="ab" id="tlI" href="webcal://todaykitty.kr/kitty-releases.ics">캘린더 구독</a>
       </span>
     </div>
-    <!-- 오늘 뜬 소식: archive.json 최신 5건을 같은 방식(화살표·좌우 스와이프)으로 넘긴다.
-         2건 이상일 때만 화살표가 뜨고, 스크립트·fetch가 실패하면 아래 정적 문구 1장이 남는다. -->
-    <div class="tl tl-news tl-slide" id="tlNews">
-      <div class="tlh">
-        <span class="k">오늘 뜬 소식</span>
-        <div class="tl-nav" id="tlNewsNav" role="group" aria-label="오늘 뜬 소식 넘겨보기" style="display:none">
-          <button type="button" id="tlNPrev" aria-label="이전 소식">‹</button>
-          <span class="tl-pos" id="tlNPos" aria-live="polite">1 / 1</span>
-          <button type="button" id="tlNNext" aria-label="다음 소식">›</button>
-        </div>
-      </div>
-      <div class="tlb" id="tlNewsBody">
-        <a class="t" id="tlN" href="archive.html">40년 뒤에도 키티 덕후, 12월 인스타 밈</a>
-        <span class="m" id="tlND">2026.12.12</span>
-      </div>
-      <span class="acts acts-news">
-        <a class="ab" id="tlNA" href="archive.html">기사 보기</a>
+    <!-- 키티 궁합 배너 (2026-12-15) — 오늘 뜬 소식 카드 자리를 대체한다.
+         카드 전체가 링크라 모바일·PC 모두 누르면 chemi.html 로 간다. 스크립트가 덮어쓰지 않는다. -->
+    <a class="tl tl-chemi" id="tlChemi" href="chemi.html" aria-label="키티 궁합 — 11월 1일생 키티랑 나, 사주 케미 몇 점? 3초 케미 보러 가기">
+      <span class="tlh"><span class="k hot">키티 궁합</span></span>
+      <span class="tlb">
+        <span class="t">11월 1일생 키티랑 나, 사주 케미 몇 점?</span>
+        <span class="m">생년월일만 넣으면 3초 만에 확인 · 오늘의 찰떡 키티템 추천</span>
       </span>
-    </div>
+      <span class="acts acts-chemi"><span class="ab rose">3초 케미 보기</span></span>
+    </a>
   </section>
 
   <!-- 인스타그램 팔로우 유도 (2026-12-13) · 오늘 뜬 소식 바로 아래, 본문 흐름 안 -->
@@ -2125,54 +2133,13 @@
     }
   }
 
-  /* 오늘 뜬 소식 슬라이드 — archive.json의 최신 5건을 날짜 내림차순으로 넘겨 본다.
-     2건 이상일 때만 ‹ 1 / N › 화살표를 보이고, 1건 이하면 숨긴다. */
-  var tlNState = { i: 0, list: [] };
-
-  function tlNewsShow(i) {
-    var list = tlNState.list;
-    if (!list.length) return;
-    tlNState.i = ((i % list.length) + list.length) % list.length;
-    var it = list[tlNState.i];
-    var card = document.getElementById("tlNews");
-    var tEl = document.getElementById("tlN");
-    var dEl = document.getElementById("tlND");
-    var aEl = document.getElementById("tlNA");
-    var pEl = document.getElementById("tlNPos");
-    var nav = document.getElementById("tlNewsNav");
-    if (!tEl) return;
-    /* 기사는 archive.html 상세 모달로 바로 연결한다(#p=<id>) */
-    var href = "archive.html#p=" + encodeURIComponent(it.id || "");
-    tEl.textContent = it.title || "";
-    tEl.setAttribute("href", href);
-    if (aEl) aEl.setAttribute("href", href);
-    if (dEl) dEl.textContent = String(it.date || it.date_label || "").replace(/-/g, ".");
-    if (pEl) pEl.textContent = (tlNState.i + 1) + " / " + list.length;
-    if (nav) nav.style.display = list.length > 1 ? "" : "none";
-    if (card) {
-      card.setAttribute("aria-label", "오늘 뜬 소식 " + (tlNState.i + 1) + "/" + list.length + " " + (it.title || ""));
-      card.classList.add("is-swap");
-      setTimeout(function () { card.classList.remove("is-swap"); }, 130);
-    }
-  }
-
-  function tlNewsSet(archive) {
-    var its = (archive && archive.items) || [];
-    tlNState.list = its.slice().sort(function (x, y) {
-      return String(y.date || "").localeCompare(String(x.date || ""));
-    }).slice(0, 5);
-    tlNewsShow(0);
-  }
-
   function renderTodayLine() {
+    /* 다음 발매 카드만 채운다. '오늘 뜬 소식'은 2026-12-15 키티 궁합 배너(정적 링크)로 바뀌어
+       archive.json 을 더 읽지 않는다. */
     var tEl = document.getElementById("tlT");
     if (!tEl) return;
     tlState.list = tlSlides();
     tlShow(0);
-    if (window.fetch && location.protocol !== "file:") {
-      fetch("archive.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (a) { tlNewsSet(a); }).catch(function () { });
-    }
   }
 
   /* ---------- 사진 로드 실패 처리 · 찜 토글 ---------- */
@@ -3501,11 +3468,6 @@
   if (tlPrevBtn) tlPrevBtn.addEventListener("click", function () { tlShow(tlState.i - 1); });
   if (tlNextBtn) tlNextBtn.addEventListener("click", function () { tlShow(tlState.i + 1); });
 
-  var tlNPrevBtn = document.getElementById("tlNPrev");
-  var tlNNextBtn = document.getElementById("tlNNext");
-  if (tlNPrevBtn) tlNPrevBtn.addEventListener("click", function () { tlNewsShow(tlNState.i - 1); });
-  if (tlNNextBtn) tlNNextBtn.addEventListener("click", function () { tlNewsShow(tlNState.i + 1); });
-
   /* 카드 안 좌우 스와이프(터치)·드래그(마우스) — 이전/다음 장. 세로 스크롤은 방해하지 않는다.
      PointerEvent 가 있으면 손가락·마우스를 한 경로로 받고, 없는 브라우저는 터치로 받는다.
      넘겨 본 뒤 따라오는 클릭(카드 안 링크)은 한 번 막아, 스와이프만으로 기사·상세가 열리지 않게 한다. */
@@ -3551,7 +3513,6 @@
       }
     }
     bind("tlDday", function (d) { tlShow(tlState.i + d); });
-    bind("tlNews", function (d) { tlNewsShow(tlNState.i + d); });
   })();
 
   document.addEventListener("click", function (e) {

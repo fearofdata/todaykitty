@@ -149,6 +149,19 @@
   .define{margin:16px 0 0;font-size:15.5px;font-weight:800;line-height:1.6;letter-spacing:-.03em}
   .define b{color:var(--rose)}
   .cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+  /* 키티가 기분 좋아질 때 · 삐칠 때 (2026-12-15) */
+  .ccards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .ccard.mood{border-radius:14px;padding:16px 17px}
+  .ccard.mood h4{letter-spacing:.02em;font-size:12px}
+  .ccard.mood ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .ccard.mood li{position:relative;padding-left:12px;font-size:13px;line-height:1.75;color:var(--ink-2);word-break:keep-all}
+  .ccard.mood li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.35}
+  .ccard.mood li b{font-weight:800;color:var(--ink)}
+  .ccard.mood.up{border-color:var(--rose-line);background:var(--rose-soft)}
+  .ccard.mood.up h4{color:var(--rose)}
+  .ccard.mood.down{border-color:#F2E3BE;background:#FFFBF0}
+  .ccard.mood.down h4{color:#9A7418}
+  .mood-note{margin-top:10px;font-size:11.5px;color:var(--muted);line-height:1.7}
   .ccard{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
   .ccard h4{margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--rose)}
   .ccard p{font-size:13.5px;color:var(--ink-2);line-height:1.8}
@@ -202,6 +215,14 @@
   .res-top h3{margin:8px 0 8px;font-size:clamp(19px,2.4vw,24px);font-weight:900;line-height:1.34;letter-spacing:-.04em}
   .res-top h3 span{color:var(--rose)}
   .res-top .tag{font-size:13px;color:var(--sub);line-height:1.7}
+  .res-top .dBadge{display:inline-flex;align-items:center;margin-left:8px;padding:3px 9px;border-radius:999px;
+    font-size:11px;font-weight:800;letter-spacing:-.01em;color:var(--rose);
+    border:1px solid var(--rose-line);background:var(--rose-soft);vertical-align:2px}
+  .res-top .advice{margin:8px 0 0;font-size:13px;color:var(--ink-2);line-height:1.7;font-weight:600}
+  .res-top .advice::before{content:"오늘의 한 줄";display:inline-block;margin-right:7px;font-size:10.5px;
+    font-weight:800;letter-spacing:.06em;color:var(--rose);vertical-align:1px}
+  .revisit{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--rose-line);border-radius:11px;
+    background:var(--rose-soft);font-size:12px;color:#A2325C;line-height:1.75;word-break:keep-all}
   .res-top .meta{margin-top:12px;font-size:11.5px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
   .res-top .meta i{font-style:normal;color:var(--line-2)}
   .score{background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -235,6 +256,9 @@
     letter-spacing:-.02em;transition:border-color .15s,color .15s}
   .btn-soft:hover{border-color:#D3D2D9;color:var(--ink)}
   .btn-soft.done{color:var(--rose);border-color:var(--rose-line);background:var(--rose-soft)}
+  .btn-soft.primary{background:var(--rose);border-color:var(--rose);color:#fff;font-weight:900}
+  .btn-soft.primary:hover{background:#C90043;border-color:#C90043;color:#fff}
+  .btn-soft[hidden]{display:none}
   .res-note{margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.7}
 
   /* FAQ · 노트 */
@@ -263,6 +287,7 @@
     .today .ganji .w{margin:0 0 0 auto}
     .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
     .cards3{grid-template-columns:1fr}
+    .ccards2{grid-template-columns:1fr}
     .res-top{grid-template-columns:1fr}
     .score{border-left:0;border-top:1px solid var(--line);flex-direction:row;gap:12px;text-align:left}
     .score .bar{margin-top:0}
@@ -296,6 +321,7 @@
     .submit .msg{width:100%}
     .share .lbl{width:100%;margin:0}
     .btn-soft{flex:1;justify-content:center}
+    #shareNative{flex:1 1 100%}
   }
 </style>
 <!-- site-nav:START (tools/site_nav.py 생성 · 직접 수정하지 말 것) -->
@@ -356,7 +382,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"헬로키티 생일은 공식인가요?","acceptedAnswer":{"@type":"Answer","text":"1974년 11월 1일 런던 교외 출생이 산리오 공식 프로필입니다. 출생 시간은 공개되지 않아 시주를 뺀 3주(연·월·일)로 계산합니다."}},
 {"@type":"Question","name":"태어난 시간을 모르면 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"시간을 비워 두면 시주 없이 3주로 계산합니다. 케미 점수는 그대로 나오고 정확도만 조금 달라집니다."}},
-{"@type":"Question","name":"음력 생일도 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"음력과 윤달까지 지원합니다. 양력 1920~2030년, 음력 1920~2030년 범위에서 계산합니다."}}]}
+{"@type":"Question","name":"음력 생일도 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"음력과 윤달까지 지원합니다. 양력 1920~2030년, 음력 1920~2030년 범위에서 계산합니다."}},
+{"@type":"Question","name":"케미 점수가 매일 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"네. 내 원국과 키티 원국에 그날의 60갑자 일진을 더해 점수·관계명·한 줄 조언·럭키템을 매일 다시 계산합니다. 같은 날이라도 사람마다 결과가 달라집니다."}}]}
 </script>
 </head>
 <body data-kitty-page data-guide-title="키티와 나의 궁합">
@@ -366,8 +393,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     <a class="logo" href="./index.html" aria-label="오늘의키티 홈"><img class="lg" src="./assets/logo/todaykitty-logo-horizontal.png" alt="오늘의키티" width="121" height="30" decoding="async"></a>
     <nav class="top" aria-label="주요 메뉴">
       <a href="./index.html#grid"><span class="lbl-full">신상 목록</span><span class="lbl-sm">상품</span></a>
-      <a href="./calendar.html"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
       <a href="./chemi.html" class="active" aria-current="page"><span class="lbl-full">키티 궁합</span><span class="lbl-sm">궁합</span></a>
+      <a href="./calendar.html"><span class="lbl-full">신상 캘린더</span><span class="lbl-sm">캘린더</span></a>
       <a href="./index.html#stores" class="hide-sm">판매처</a>
       <a href="./archive.html"><span class="lbl-full">키티소식</span><span class="lbl-sm">소식</span></a>
       <a href="https://www.instagram.com/todaykitty.kr/" class="hide-sm" target="_blank" rel="noopener"><span class="lbl-full">인스타그램</span><span class="lbl-sm">인스타</span></a>
@@ -461,6 +488,28 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           다정하게 챙기는 타입이에요.</p>
       </div>
     </div>
+
+    <div class="ccards2">
+      <div class="ccard mood up">
+        <h4>키티가 기분 좋아질 때</h4>
+        <ul>
+          <li>엄마가 갓 구운 <b>사과 파이</b> 냄새가 집 안에 퍼질 때. 병오의 불 기운이 활짝 피는 순간이에요.</li>
+          <li>좋아하는 <b>작은 소품</b>을 하나 더 모았을 때. 목(木)이 두 자리인 키티는 수집하는 손맛에 약해요.</li>
+          <li><b>피아노</b>로 좋아하는 곡을 끝까지 쳐냈을 때. 화(火) 일간은 표현할 곳이 있으면 기분이 확 올라가요.</li>
+          <li>쌍둥이 <b>미미</b>와 같은 리본을 맞춰 매고 나설 때. 곁에 사람이 있는 게 제일 큰 충전이에요.</li>
+        </ul>
+      </div>
+      <div class="ccard mood down">
+        <h4>키티가 삐칠 때</h4>
+        <ul>
+          <li>정성껏 구운 <b>쿠키</b>를 아무도 안 먹고 먼저 나가 버릴 때. 토(土) 기운이 허전해져요.</li>
+          <li><b>약속 시간</b>을 자꾸 미룰 때. 오(午)는 기다리는 걸 오래 못 참아요.</li>
+          <li>좋아하는 소품을 <b>허락 없이</b> 만질 때. 목(木)은 내 물건에 대한 선이 분명해요.</li>
+          <li>말없이 <b>조용히 사라질 때</b>. 금·수가 비어 있어 혼자 삭이는 시간이 길어질 수 있어요.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mood-note">사주로 읽은 해석이에요 · 산리오 공식 프로필(1974-11-01 런던 교외 출생, 사과 파이·쿠키·피아노·쌍둥이 여동생 미미)을 원국에 얹어 풀었습니다.</p>
   </section>
 
   <!-- ============ 3. 나와의 케미 ============ -->
@@ -518,9 +567,11 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     <div class="result" id="result" hidden>
       <div class="res-top">
         <div class="l">
-          <span class="kick" id="resKick">나와 키티의 케미</span>
+          <span class="kick" id="resKick">오늘의 케미</span>
+          <span class="dBadge" id="resBadge">오늘 일진</span>
           <h3 id="resTitle">—</h3>
           <p class="tag" id="resTag">—</p>
+          <p class="advice" id="resAdvice"></p>
           <p class="meta" id="resMeta"></p>
         </div>
         <div class="score">
@@ -549,8 +600,12 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         </div>
         <div class="grid3" id="luckItems"></div>
 
+        <p class="revisit" id="resRevisit">내일 다시 오면 내일 기운에 맞는 새로운 키티와의 케미를 볼 수 있어요.
+          링크를 복사해 친구에게도 보내 보세요.</p>
+
         <div class="share">
           <span class="lbl">공유</span>
+          <button type="button" class="btn-soft primary" id="shareNative" hidden>공유하기</button>
           <button type="button" class="btn-soft" id="copyLink">결과 링크 복사</button>
           <button type="button" class="btn-soft" id="saveCard">결과 카드 저장</button>
         </div>
@@ -581,6 +636,11 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       <div class="qa">
         <h3>음력·윤달 생일도 되나요?</h3>
         <p>됩니다. 음력과 윤달까지 계산하고, 양력 1920~2030년·음력 1920~2030년 범위를 지원합니다.</p>
+      </div>
+      <div class="qa">
+        <h3>케미 점수가 매일 바뀌나요?</h3>
+        <p>네. 내 원국과 키티 원국에 그날의 60갑자 일진을 더해 점수·관계명·한 줄 조언·럭키템을 매일 다시 계산합니다.
+          같은 날이라도 사람마다 결과가 달라요.</p>
       </div>
       <div class="qa">
         <h3>점수는 어떻게 매기나요?</h3>
@@ -623,7 +683,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   </div>
 </footer>
 
-<script src="assets/js/chemi.js?v=20261215d"></script>
+<script src="assets/js/chemi.js?v=20261215f"></script>
 <script src="kitty-track.js?v=20261215items"></script>
 <script>
 (function () {
@@ -796,7 +856,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var ch = C.chemi(ec, today);
     state.user = ec; state.chemi = ch; state.lunarNote = lunarNote;
 
-    var pool = C.pickItems(ITEMS, ch.lacking, 3, today.date.d + today.date.m, today.iso);
+    var seed = today.date.y * 400 + today.date.m * 31 + today.date.d + (ec.day.branch + 1) * 7 + ec.day.stem;
+    var pool = C.pickItems(ITEMS, ch.fill, 3, seed, today.iso);
     state.items = pool;
     renderResult(ch, ec, pool, !!opt.fromLink);
 
@@ -817,12 +878,15 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
   function renderResult(ch, ec, pool, fromLink) {
     $("#result").hidden = false;
-    $("#resKick").textContent = (fromLink ? "공유받은 케미 결과" : "나와 키티의 케미") + " · " + today.ganjiText + "일";
+    $("#resKick").textContent = fromLink ? "공유받은 오늘의 케미" : "오늘의 케미";
+    $("#resBadge").textContent = today.date.m + "월 " + today.date.d + "일 · " + today.ganjiText + "일";
     $("#resTitle").textContent = ch.type.name;
     $("#resTag").textContent = ch.type.tag;
+    $("#resAdvice").textContent = ch.advice;
     $("#resScore").innerHTML = ch.score + "<small>점</small>";
     $("#resBar").style.width = Math.max(4, Math.min(100, ch.score)) + "%";
     var meta = [];
+    meta.push("기본 궁합 " + ch.baseScore + "점 · " + ch.type.baseName);
     meta.push("내 일주 " + ec.day.text + "(" + ec.day.textH + ")");
     meta.push("키티 일주 " + ch.kittyDay);
     if (ch.meta) meta.push(ch.meta);
@@ -843,7 +907,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       (state.lunarNote ? '<span class="t">' + esc(state.lunarNote) + "</span>" : "");
     $("#myChart").innerHTML = myChart;
 
-    $("#luckTitle").textContent = "부족한 " + ch.lackingNames.join("·") + " 기운을 채우는 럭키템";
+    $("#luckTitle").textContent = "오늘의 " + ch.fillNames.join("·") + " 기운을 채우는 러키템";
     $("#luckWhy").textContent = pool.conf.line || "";
     $("#luckItems").innerHTML = pool.items.length
       ? pool.items.map(function (x) { return itemCard(x.it, x.hits.slice(0, 2).join("·")); }).join("")
@@ -866,9 +930,35 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     if (!state.noTime && $("#birthTime").value) q += "&t=" + $("#birthTime").value.replace(":", "");
     return location.origin + location.pathname + q;
   }
+  /* GA4 — 공유 방식별 이벤트 (kitty_chemi_share · method: native | link | image) */
+  function gaShare(method) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "kitty_chemi_share", { method: method });
+    }
+  }
+  /* 카톡·DM 등 기기 공유 시트 (지원하는 브라우저에서만 버튼을 보여 준다) */
+  if (navigator.share) {
+    var nativeBtn = $("#shareNative");
+    nativeBtn.hidden = false;
+    nativeBtn.addEventListener("click", function () {
+      var btn = this;
+      var data = {
+        title: "키티와 나의 궁합 · 오늘의 케미",
+        text: state.chemi ? state.chemi.type.name + " · 키티와의 케미 " + state.chemi.score + "점" : "키티와 나의 궁합",
+        url: shareUrl()
+      };
+      navigator.share(data).then(function () {
+        gaShare("native");
+        btn.classList.add("done");
+        setTimeout(function () { btn.classList.remove("done"); }, 1600);
+      }).catch(function () { /* 사용자가 닫은 경우는 기록하지 않는다 */ });
+    });
+  }
+
   $("#copyLink").addEventListener("click", function () {
     var url = shareUrl(), btn = this;
     function done() {
+      gaShare("link");
       btn.classList.add("done");
       btn.textContent = "링크를 복사했어요";
       setTimeout(function () { btn.classList.remove("done"); btn.textContent = "결과 링크 복사"; }, 2400);
@@ -975,6 +1065,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         a.download = name;
         document.body.appendChild(a); a.click();
         setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+        gaShare("image");
         btn.classList.add("done");
         btn.textContent = "카드를 저장했어요";
         setTimeout(function () { btn.classList.remove("done"); btn.textContent = "결과 카드 저장"; }, 2400);

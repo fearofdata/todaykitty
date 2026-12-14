@@ -355,6 +355,80 @@
     for (var i = 0; i < TYPES.length; i++) if (score >= TYPES[i].min) return TYPES[i];
     return TYPES[TYPES.length - 1];
   }
+  /* ---------- 오늘의 케미 (방문자 + 키티 + 오늘 일진) ---------------------
+     고정 궁합(원국 관계)에 오늘 일진을 더해 점수·관계명·한 줄 조언·럭키템이 매일 바뀐다.
+     · 기본 궁합 base  : 일간 오행 관계 + 일지·연지 관계 + 비어 있는 수·금 보완
+     · 오늘의 결 daily : 오늘 일진과 키티(오)·방문자 일지가 맺는 관계
+     · 점수 = base + daily (-9 ~ +9), 42~97 사이로 자른다
+  ------------------------------------------------------------------------ */
+  /* 오늘 기운이 오행별로 만드는 관계명 — 오늘의 일진 천간 오행 × 케미 온도(up/mid/down) */
+  var DAILY_NAME = {
+    0: { /* 목 */
+      up: { tag: "시작하기 좋은 기운이 도는 하루", names: ["새 노트 펼치는 날", "첫 장을 넘기는 오후"] },
+      mid: { tag: "차분하게 정돈되는 하루", names: ["리본 정리하는 오후", "책장 정리하는 날"] },
+      down: { tag: "속도를 조금 늦추는 하루", names: ["책갈피 접힌 페이지", "미뤄 둔 페이지"] }
+    },
+    1: { /* 화 */
+      up: { tag: "말이 술술 풀리는 하루", names: ["애플 파이 티타임", "따뜻한 오븐 앞"] },
+      mid: { tag: "무난하게 편안한 하루", names: ["홍차 한 잔 나누는 오후", "컵 두 개 놓인 식탁"] },
+      down: { tag: "조금 담백하게 가는 하루", names: ["설탕 줄인 쿠키", "불 낮춘 오후"] }
+    },
+    2: { /* 토 */
+      up: { tag: "손발이 잘 맞는 하루", names: ["쿠키 반죽처럼 뭉치는 날", "밀대 밀며 맞춰가는 날"] },
+      mid: { tag: "집 안 일이 잘 풀리는 하루", names: ["식탁 정리하는 오후", "서랍 맞추는 오후"] },
+      down: { tag: "살짝 엉키는 하루", names: ["밀가루 묻은 손", "반죽이 질척한 날"] }
+    },
+    3: { /* 금 */
+      up: { tag: "약속이 또렷해지는 하루", names: ["리본 매듭 단단한 날", "약속이 또렷한 오후"] },
+      mid: { tag: "취향이 맞아가는 하루", names: ["소품 진열하는 오후", "진열장 맞추는 날"] },
+      down: { tag: "말이 조금 날카로운 하루", names: ["삐뚤어진 매듭", "말이 날 선 오후"] }
+    },
+    4: { /* 수 */
+      up: { tag: "마음이 잔잔하게 통하는 하루", names: ["비 오는 날의 피아노", "빗소리 맞춰 걷는 날"] },
+      mid: { tag: "조용히 곁에 있는 하루", names: ["창가에 앉은 오후", "조용한 곁자리"] },
+      down: { tag: "감정이 가라앉는 하루", names: ["젖은 우산 접는 날", "안개 낀 오후"] }
+    }
+  };
+  /* 오늘 기운을 받아 주는 오행 — 화가 강한 날은 물, 목은 쇠 … */
+  var BALANCE = { 0: 3, 1: 4, 2: 0, 3: 1, 4: 2 };
+  /* 오늘 일진 지지와 키티 일지(오)의 관계 */
+  function branchLink(a, b) {
+    /* a, b: 지지 인덱스. 육합·삼합·충·형·해·원진만 본다 */
+    var key = a + "-" + b;
+    var PAIRS = {
+      "7-6": 4, "6-7": 4,          /* 오미 육합 */
+      "2-6": 3, "6-2": 3,          /* 인오 반합 */
+      "10-6": 3, "6-10": 3,        /* 오술 반합 */
+      "0-6": -5, "6-0": -5,        /* 자오 충 */
+      "6-6": -2,                   /* 오오 자형 */
+      "1-6": -2, "6-1": -2         /* 축오 원진 */
+    };
+    return PAIRS[key] || 0;
+  }
+  var STEM_REL = { same: 2, gives: 3, takes: 1, over: 0, beaten: -3 };
+  /* today 오행 → user 오행 관계: gives(오늘이 나를 생) / takes(내가 오늘을 생) / over(내가 오늘을 극) / beaten(오늘이 나를 극) */
+  function stemRelation(todayOh, mineOh) {
+    var gens = { 0: 1, 1: 2, 2: 3, 3: 4, 4: 0 };   /* 목생화 화생토 토생금 금생수 수생목 */
+    var beats = { 0: 2, 1: 3, 2: 4, 3: 0, 4: 1 };  /* 목극토 화극금 토극수 금극목 수극화 */
+    if (todayOh === mineOh) return "same";
+    if (gens[todayOh] === mineOh) return "gives";
+    if (gens[mineOh] === todayOh) return "takes";
+    if (beats[todayOh] === mineOh) return "beaten";
+    return "over";
+  }
+  function adviceOf(delta, today, kittyLink, userLink) {
+    var line;
+    if (delta >= 5) line = "오늘은 먼저 말을 걸어 보세요. 키티가 반겨 줄 기운이에요.";
+    else if (delta >= 1) line = "짧은 안부 한 줄이면 충분한 날이에요.";
+    else if (delta >= -2) line = "무리하지 말고 편하게 곁에 있어 주세요.";
+    else if (delta >= -5) line = "오늘은 연락을 조금 짧게, 대신 다정하게.";
+    else line = "오늘은 한 템포 쉬어가세요. 내일 기운이 더 잘 맞아요.";
+    if ((kittyLink < 0 || userLink < 0) && delta <= 2) {
+      line += " 약속은 가볍게 잡아 두면 편해요.";
+    }
+    return line;
+  }
+
   /* user: eightChar() 결과, today: todayInfo() 결과 */
   function chemi(user, today) {
     if (!user) return null;
@@ -363,14 +437,41 @@
     var bRel = DAY_BRANCH_REL[user.day.branch] || { d: 0, key: "", line: "" };
     var yRel = YEAR_BRANCH_REL[user.year.branch] || { d: 0, key: "", line: "" };
     var cover = coverBonus(user.counts);
-    var raw = 58 + rel.d + bRel.d + yRel.d + cover.bonus;
-    var score = Math.max(42, Math.min(97, Math.round(raw)));
-    var t = typeOf(score);
+    var base = 58 + rel.d + bRel.d + yRel.d + cover.bonus;
+    var baseScore = Math.max(42, Math.min(97, Math.round(base)));
+
+    /* --- 오늘의 결 --- */
+    var tStem = today ? today.stemOh : 1;
+    var tBranch = today ? today.branch : 6;
+    var kittyLink = branchLink(tBranch, 6);                    /* 오늘 지지 ↔ 키티 오(午) */
+    var userLink = branchLink(tBranch, user.day.branch);        /* 오늘 지지 ↔ 내 일지 */
+    var sUser = stemRelation(tStem, user.dayMaster.oh);         /* 오늘 천간 ↔ 내 일간 */
+    var sKitty = stemRelation(tStem, 1);                        /* 오늘 천간 ↔ 키티 병(丙)화 */
+    var delta = kittyLink + userLink + STEM_REL[sUser] + STEM_REL[sKitty];
+    if (delta > 9) delta = 9;
+    if (delta < -9) delta = -9;
+    var score = Math.max(42, Math.min(97, Math.round(baseScore + delta)));
+    var band = delta >= 4 ? "up" : (delta <= -4 ? "down" : "mid");
+    var dailySet = (DAILY_NAME[tStem] || DAILY_NAME[1])[band];
+    /* 같은 날에도 사람마다 다른 이름이 나오도록 내 일지의 홀짝으로 두 시안 중 하나를 고른다 */
+    var dailyName = { name: dailySet.names[user.day.branch % 2], tag: dailySet.tag };
+    var t = typeOf(baseScore);   /* 잘 맞는 점·조심할 점 문구는 기본 궁합에서 가져온다 */
+
+    /* --- 오늘 채울 오행: 오늘 기운을 받아 주는 오행 + 내 원국의 빈 기운 --- */
     var lack = ohangSummary(user.counts).lacking;
+    var fill = [BALANCE[tStem]];
+    for (var i = 0; i < lack.length && fill.length < 2; i++) {
+      if (fill.indexOf(lack[i]) === -1) fill.push(lack[i]);
+    }
     return {
-      score: score, type: t,
+      score: score, baseScore: baseScore, delta: delta, band: band,
+      type: { name: dailyName.name, tag: dailyName.tag, good: t.good, care: t.care, baseName: t.name },
       kittyDay: kitty.day.text, userDay: user.day.text,
       rel: rel, branchRel: bRel, yearRel: yRel, cover: cover,
+      todayGanji: today ? today.ganjiText : "",
+      kittyLink: kittyLink, userLink: userLink, stemRel: sUser,
+      advice: adviceOf(delta, today, kittyLink, userLink),
+      fill: fill, fillNames: fill.map(function (i) { return OH[i]; }),
       lacking: lack, lackingNames: lack.map(function (i) { return OH[i]; }),
       lines: {
         point: t.point.slice(), good: t.good.slice(), care: t.care.slice()
@@ -478,9 +579,9 @@
     lunarLeapMonth: lunarLeapMonth, termsOfYear: termsOfYear,
     ohangSummary: ohangSummary, kittyChart: kittyChart,
     /* 콘텐츠 */
-    todayInfo: todayInfo, chemi: chemi, pickItems: pickItems, linkFor: linkFor,
+    todayInfo: todayInfo, chemi: chemi, pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215"
+    version: "20261215b"
   };
 }(typeof window !== "undefined" ? window : this));
