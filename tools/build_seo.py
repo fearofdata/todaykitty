@@ -464,6 +464,7 @@ def sitemap_xml(updated):
     urls = [
         (BASE, "1.0", "daily"),
         (BASE + "calendar.html", "0.9", "daily"),
+        (BASE + "chemi.html", "0.9", "daily"),
         (BASE + "guides/verish.html", "0.8", "weekly"),
         (BASE + "guides/stock.html", "0.8", "weekly"),
         (BASE + "guides/popup.html", "0.8", "weekly"),
@@ -611,6 +612,7 @@ def llms_txt(data, qa, updated):
     out.append("## 사이트 구조")
     out.append("- %s — 메인: 오늘 뜬 소식·전체 상품 검색·목록, 판매처 안내, FAQ" % BASE)
     out.append("- %scalendar.html — 신상 캘린더: 월간 달력 + 일자별 타임라인(발매·재입고·팝업 마감 D-day)" % BASE)
+    out.append("- %schemi.html — 키티 궁합: 1974-11-01생 키티 사주(갑인·갑술·병오)·오늘 일진·방문자 생년월일 케미 계산(브라우저에서 계산, 서버 전송 없음)" % BASE)
     out.append("- %sitems/index.html — 전체 상품 %d종 목록(카테고리별)" % (BASE, len(items)))
     out.append("- %sitems/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일" % BASE)
     out.append("- %sguides/<slug>.html — 가이드 10편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드" % BASE)

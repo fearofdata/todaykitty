@@ -22,6 +22,7 @@ CONTACT_HREF = "mailto:%s?subject=%s" % (CONTACT_MAIL, quote(CONTACT_SUBJECT))
 TABS = [
     ("grid", "신상 목록", "상품", "index.html#grid", ""),
     ("calendar", "신상 캘린더", "캘린더", "calendar.html", ""),
+    ("chemi", "키티 궁합", "궁합", "chemi.html", ""),
     ("stores", "판매처", "판매처", "index.html#stores", "hide-sm"),
     ("archive", "키티소식", "소식", "archive.html", ""),
 ]
