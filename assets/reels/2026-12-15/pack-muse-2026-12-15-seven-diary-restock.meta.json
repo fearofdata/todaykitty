@@ -1,0 +1,18 @@
+{
+ "topic": "세븐일레븐 헬로키티 다이어리 2차 12/23 알림",
+ "video": "pack-muse-2026-12-15-seven-diary-restock.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-b1-seven-diary-restock.jpg (원천 다이어리 사진 그대로 사용, 제목·가격·@todaykitty.kr 오버레이)",
+ "recommended_slot": "11시",
+ "growth_score": 90,
+ "recommendation_reason": "6만 개 완판 후 2차 소식, D-8 알림형으로 저장 수요 높음",
+ "source": "todaykitty.kr data.json seven-diary (2026-12-13), 연합뉴스 보도, 2026-12-15 웹 재확인",
+ "source_image": "todaykitty-repo assets/items/seven-diary.jpg (코리아세븐 제공) / https://www.yna.co.kr/view/AKR20261209026900030",
+ "verified_facts": [
+  "1차 2026-11-28 출시, 일주일 만에 준비 물량 6만 개 완판",
+  "2차 물량 2026-12-23 출시",
+  "가격 9,900원",
+  "A5 192페이지 만년형, 투명 PET 스티커 1장 포함",
+  "판매처 세븐일레븐 전국 매장"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-seven-diary-restock.mp4"
+}
