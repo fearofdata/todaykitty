@@ -154,21 +154,28 @@
   .ccard p{font-size:13.5px;color:var(--ink-2);line-height:1.8}
 
   /* ---------- 3. 나와의 케미 ---------- */
-  .form{border:1px solid var(--line);border-radius:16px;background:#fff;padding:20px}
-  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .field{display:flex;flex-direction:column;gap:7px}
+  .form{border:1px solid var(--line);border-radius:16px;background:#fff;padding:20px;min-width:0}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
+  .frow > *{min-width:0}
+  .field{display:flex;flex-direction:column;gap:7px;min-width:0}
   .field > label{font-size:11.5px;font-weight:800;color:var(--sub);letter-spacing:.02em}
   .field input[type="text"],.field input[type="time"]{
-    width:100%;border:1px solid var(--line-2);border-radius:10px;background:#fff;
+    box-sizing:border-box;width:100%;max-width:100%;min-width:0;display:block;
+    border:1px solid var(--line-2);border-radius:10px;background:#fff;
     padding:11px 12px;font-size:14.5px;font-weight:700;letter-spacing:.01em;color:var(--ink);
-    font-family:inherit;font-variant-numeric:tabular-nums;outline:0;transition:border-color .15s}
+    font-family:inherit;font-variant-numeric:tabular-nums;outline:0;transition:border-color .15s;
+    -webkit-appearance:none;appearance:none}
+  /* iOS Safari 는 <input type="time"> 기본 min-width 가 커서 카드 밖으로 넘친다 (2026-12-15) */
+  .field input[type="time"]{min-height:44px;text-align:left}
+  .field input[type="time"]::-webkit-date-and-time-value{text-align:left;min-width:0}
   .field input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(230,0,76,.09)}
   .field .help{font-size:11px;color:var(--muted);font-weight:500}
   .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:10px;padding:3px;gap:3px;background:var(--soft)}
   .seg button{padding:7px 14px;border-radius:8px;font-size:12.5px;font-weight:800;color:var(--sub);letter-spacing:-.02em}
   .seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(22,21,26,.09)}
   .seg button[aria-pressed="true"].on-rose{color:var(--rose)}
-  .timetoggle{display:flex;align-items:center;gap:8px;margin-top:2px}
+  .timetoggle{display:flex;align-items:center;gap:8px;margin-top:2px;flex-wrap:wrap;min-width:0}
+  .timetoggle .help{min-width:0;flex:1 1 140px}
   .timetoggle button{font-size:11.5px;font-weight:800;color:var(--sub);border:1px solid var(--line-2);
     border-radius:999px;padding:5px 11px;letter-spacing:-.01em}
   .timetoggle button[aria-pressed="true"]{color:var(--rose);border-color:var(--rose-line);background:var(--rose-soft)}
@@ -284,6 +291,8 @@
     .res-body{padding:16px}
     .res-2col{grid-template-columns:1fr}
     .btn-main{width:100%}
+    /* iOS 는 입력 글자가 16px 보다 작으면 포커스 때 화면을 확대한다 (2026-12-15) */
+    .field input[type="text"],.field input[type="time"]{font-size:16px}
     .submit .msg{width:100%}
     .share .lbl{width:100%;margin:0}
     .btn-soft{flex:1;justify-content:center}
@@ -469,8 +478,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         <div class="field">
           <label for="birth">생년월일</label>
           <input id="birth" name="birth" type="text" inputmode="numeric" autocomplete="bday"
-                 placeholder="1987-06-17" maxlength="10" aria-describedby="birthHelp">
-          <span class="help" id="birthHelp">1987-06-17 또는 870617 · 모르는 날짜는 넣지 마세요</span>
+                 placeholder="2002-11-01" maxlength="10" aria-describedby="birthHelp">
+          <span class="help" id="birthHelp">2002-11-01 또는 021101 · 모르는 날짜는 넣지 마세요</span>
         </div>
         <div class="field">
           <label for="calSeg">양력 · 음력</label>
@@ -614,7 +623,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   </div>
 </footer>
 
-<script src="assets/js/chemi.js?v=20261215b"></script>
+<script src="assets/js/chemi.js?v=20261215d"></script>
 <script src="kitty-track.js?v=20261215items"></script>
 <script>
 (function () {
@@ -763,7 +772,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   function compute(opt) {
     opt = opt || {};
     var birth = parseDate($("#birth").value);
-    if (!birth) return fail("생년월일을 여덟 자리로 넣어 주세요. 예) 1987-06-17");
+    if (!birth) return fail("생년월일을 여덟 자리로 넣어 주세요. 예) 2002-11-01");
     if (birth.y < 1920 || birth.y > 2030) return fail("1920~2030년 사이 생년월일만 계산할 수 있어요.");
     var solar = birth, lunarNote = "";
     if (state.cal === "l") {
