@@ -1024,10 +1024,10 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   /* 시그니처 리본 — 두 고리 + 가운데 매듭 */
   function bowLoopPath(c, w, h, sx) {
     function X(k) { return -k * w * sx; }
-    c.moveTo(X(0.08), -0.12 * h);
-    c.bezierCurveTo(X(0.26), -0.50 * h, X(0.44), -0.62 * h, X(0.52), -0.52 * h);
-    c.bezierCurveTo(X(0.72), -0.34 * h, X(0.72), 0.24 * h, X(0.62), 0.06 * h);
-    c.bezierCurveTo(X(0.48), 0.44 * h, X(0.26), 0.40 * h, X(0.10), 0.22 * h);
+    c.moveTo(X(0.09), -0.14 * h);
+    c.bezierCurveTo(X(0.26), -0.46 * h, X(0.44), -0.56 * h, X(0.52), -0.48 * h);
+    c.bezierCurveTo(X(0.71), -0.32 * h, X(0.71), 0.22 * h, X(0.61), 0.06 * h);
+    c.bezierCurveTo(X(0.47), 0.40 * h, X(0.26), 0.38 * h, X(0.11), 0.22 * h);
     c.closePath();
   }
   function drawBow(c, cx, cy, w, h, rot, color) {
@@ -1036,7 +1036,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     bowLoopPath(c, w, h, 1);
     bowLoopPath(c, w, h, -1);
     c.fill();
-    c.beginPath(); c.ellipse(0, 0, w * 0.115, h * 0.20, 0, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(0, 0, w * 0.135, h * 0.245, 0, 0, Math.PI * 2); c.fill();
     c.restore();
   }
   function drawTracked(c, text, x0, y, tracking) {
@@ -1087,7 +1087,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     x.fillStyle = CC.rose; x.fillRect(0, 0, CC.w, CC.h);
     for (var gy = 79 - 480; gy < CC.h + 120; gy += 240) {
       for (var gx = 59 - 480; gx < CC.w + 120; gx += 240) {
-        drawBow(x, gx, gy, 102, 74, -0.10, CC.roseDeep);
+        drawBow(x, gx, gy, 102, 74, -0.06, CC.roseDeep);
       }
     }
 
@@ -1102,7 +1102,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     drawBow(x, 1035, 800, 300, 215, 0.14, CC.rosePale);
 
     /* 2-2. 헤더 */
-    drawBow(x, 178, 240, 104, 50, 0, CC.rose);
+    drawBow(x, 172, 240, 98, 68, -0.10, CC.rose);
     x.fillStyle = CC.rose; x.font = cfont("800", 26);
     drawTracked(x, "TODAYKITTY DAILY PASS", 254, 249, 2);
 
