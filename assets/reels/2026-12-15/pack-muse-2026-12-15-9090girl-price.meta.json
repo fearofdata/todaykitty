@@ -14,5 +14,6 @@
   "빅 리본 후디 15,900엔, 90 로고 후디 14,900엔, 스웨트 팬츠 12,900엔, 플러피 룸웨어 3,900~11,900엔, 갸루 키링 3,500엔",
   "일본 현지 판매, 국내 발매·해외 배송은 아직 공지 없음"
  ],
- "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-9090girl-price.mp4"
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-15/pack-muse-2026-12-15-9090girl-price.mp4",
+ "revision_note": "2026-12-15 재렌더: zoom을 사진 레이어에만 적용(1.00→1.08, 하단 기준), 제목·가격·하단 계정 띠는 고정 오버레이로 전 구간 잘림 없음. 가격·일정 등 팩트 변경 없음. 오디오는 원본 릴스 트랙 그대로 재사용(단일 음성, AAC 1트랙). GitHub 업로드·노션 기록은 하지 않음."
 }
