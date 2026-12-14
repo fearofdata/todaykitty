@@ -1073,6 +1073,15 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     C.OH.forEach(function (o, i) { if (ec.counts[i] > 0) parts.push(o + ec.counts[i]); });
     return "원국 " + parts.join(" · ");
   }
+  /* 배경 — 로즈 풀블리드 + 리본 패턴 (노치 안쪽에도 같은 결로 다시 칠한다) */
+  function paintBackground(c) {
+    c.fillStyle = CC.rose; c.fillRect(0, 0, CC.w, CC.h);
+    for (var gy = 79 - 480; gy < CC.h + 120; gy += 240) {
+      for (var gx = 59 - 480; gx < CC.w + 120; gx += 240) {
+        drawBow(c, gx, gy, 102, 74, -0.06, CC.roseDeep);
+      }
+    }
+  }
   function drawCard() {
     var ch = state.chemi, ec = state.user;
     if (!ch || !ec) return null;
@@ -1084,12 +1093,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var head = d.m + "월 " + d.d + "일 " + today.ganjiText + "일 키티 케미";
 
     /* 1. 배경 — 로즈 풀블리드 + 리본 패턴 */
-    x.fillStyle = CC.rose; x.fillRect(0, 0, CC.w, CC.h);
-    for (var gy = 79 - 480; gy < CC.h + 120; gy += 240) {
-      for (var gx = 59 - 480; gx < CC.w + 120; gx += 240) {
-        drawBow(x, gx, gy, 102, 74, -0.06, CC.roseDeep);
-      }
-    }
+    paintBackground(x);
 
     /* 2. 티켓 본체 */
     x.save();
@@ -1099,7 +1103,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
     /* 2-1. 우측 리본 워터마크 */
     drawBow(x, 975, 610, 430, 320, -0.10, CC.rosePale);
-    drawBow(x, 1035, 800, 300, 215, 0.14, CC.rosePale);
+    drawBow(x, 1058, 828, 270, 196, 0.14, CC.rosePale);
 
     /* 2-2. 헤더 */
     drawBow(x, 172, 240, 98, 68, -0.10, CC.rose);
@@ -1140,8 +1144,12 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     x.beginPath(); x.moveTo(CC.x0, py); x.lineTo(CC.x1, py); x.stroke();
     x.restore();
     x.fillStyle = CC.rose;
-    x.beginPath(); x.arc(CC.tx, py, 40, 0, Math.PI * 2); x.fill();
-    x.beginPath(); x.arc(CC.tx + CC.tw, py, 40, 0, Math.PI * 2); x.fill();
+    [CC.tx, CC.tx + CC.tw].forEach(function (nx) {
+      x.save();
+      x.beginPath(); x.arc(nx, py, 40, 0, Math.PI * 2); x.clip();
+      paintBackground(x);
+      x.restore();
+    });
 
     /* 4. 오늘의 내 운세 */
     x.fillStyle = CC.rose; x.font = cfont("800", 34);
