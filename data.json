@@ -15497,7 +15497,7 @@
       "image": "./assets/items/popup-bitme-busan.jpg?v=20261214",
       "imageCredit": "바잇미(BITE ME)",
       "store": "롯데백화점 광복점",
-      "price": "",
+      "price": "29,900~79,900원",
       "icon": "🎄",
       "link": "https://popply.co.kr/popup/6997",
       "link_label": "팝업 상세 (팝플리)",
@@ -15694,7 +15694,7 @@
       "image": "./assets/items/popup-hk-sweets-nagoya.jpg?v=20261214",
       "imageCredit": "대마루 마츠자쿠야 / 산리오",
       "store": "마츠자쿠야 나고야점",
-      "price": "",
+      "price": "550~3,850엔",
       "icon": "🍫",
       "link": "https://prtimes.jp/main/html/rd/p/000004105.000025003.html",
       "link_label": "공식 발표 (PR TIMES)",
@@ -16359,6 +16359,338 @@
           "imageCredit": "후류(FuRyu)",
           "imageSource": "furyu.jp",
           "source": "furyu.jp (2026-12-14 확인)"
+        }
+      ]
+    },
+    {
+      "id": "popup-haruhi-sanrio-marui",
+      "date": "2026-12-25",
+      "date_label": "12.25~1.10",
+      "badge": "팝업",
+      "category": "팝업·전시",
+      "title": "하루히 X 산리오 캐릭터즈 팝업",
+      "subtitle": "유라쿠초 마루이 8층 · 하루히×헬로키티 굿즈",
+      "image": "./assets/items/popup-haruhi-sanrio-marui.jpg?v=20261214",
+      "imageCredit": "PR TIMES / 중외광업·산리오",
+      "store": "유라쿠초 마루이",
+      "price": "550~3,080엔",
+      "icon": "🎀",
+      "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+      "link_label": "공식 발표 (PR TIMES)",
+      "affiliate_links": {},
+      "coupang_keyword": "하루히 산리오 아크릴 스탠드",
+      "tags": [
+        "팝업",
+        "일본",
+        "도쿄",
+        "콜라보",
+        "하루히",
+        "산리오"
+      ],
+      "sale_method": "현장 방문",
+      "sale_note": "유라쿠초 12.25~1.10 · 난바 2027.1.16~24 · 11:00~19:00",
+      "channel_type": "offline",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-25",
+        "to": "2027-01-10"
+      },
+      "content_type": "popup",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "패션·소품",
+        "선물·파티"
+      ],
+      "dm_keyword": "하루히",
+      "direct_url": "https://todaykitty.kr/#popup-haruhi-sanrio-marui",
+      "price_table": [
+        {
+          "name": "아크릴 스탠드 (전 5종)",
+          "released": "12.25",
+          "price": "2,200엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "키캡 키홀더 (전 5종)",
+          "released": "12.25",
+          "price": "1,650엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "트레이딩 캔배지 (전 10종)",
+          "released": "12.25",
+          "price": "550엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "트레이딩 미니 아크릴 스탠드 (전 5종)",
+          "released": "12.25",
+          "price": "880엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "트레이딩 아크릴 참 (전 5종)",
+          "released": "12.25",
+          "price": "660엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "모티프 긴자쿠",
+          "released": "12.25",
+          "price": "2,200엔",
+          "channel": "현장·온라인"
+        },
+        {
+          "name": "스타비 마스코트 (전 5종)",
+          "released": "12.25",
+          "price": "3,080엔",
+          "channel": "통판 전용"
+        }
+      ],
+      "channels": [
+        {
+          "label": "마루이 이벤트 안내",
+          "url": "https://www.0101.co.jp/405/info/index.html?contents_id=1214"
+        },
+        {
+          "label": "공식 발표 (PR TIMES)",
+          "url": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html"
+        }
+      ],
+      "stock_guide": {
+        "app": "현장 방문",
+        "steps": [
+          "유라쿠초 마루이 8층 스페이스2 · 12.25~1.10 · 11:00~19:00",
+          "난바 마루이 5층 이벤트 스페이스 · 2027.1.16~24 · 같은 시간",
+          "12.25·26은 일부 시간대 LINE 사전예약(선착순)제",
+          "온라인은 12.25 12:00부터 마루이노아니메에서 판매"
+        ],
+        "tip": "연말연시 영업은 시설 기준. 트레이딩 상품은 종류를 고를 수 없음."
+      },
+      "specs": [
+        [
+          "기간",
+          "유라쿠초 2026.12.25~2027.1.10 / 난바 2027.1.16~1.24"
+        ],
+        [
+          "장소",
+          "도쿄 유라쿠초 마루이 8층 스페이스2 · 오사카 난바 마루이 5층"
+        ],
+        [
+          "운영 시간",
+          "11:00~19:00 (양 회장 동일)"
+        ],
+        [
+          "입장",
+          "무료 · 12.25·26 일부 시간대 LINE 사전예약제"
+        ],
+        [
+          "웹 판매",
+          "2026.12.25 12:00경~2027.1.31 (마루이노아니메 온라인숍)"
+        ],
+        [
+          "라인업",
+          "하루히×헬로키티, 쿄온×쿠로미, 미쿠루×마이스위트피아노, 유키×시나모롤, 이쓰키×마이멜로디"
+        ]
+      ],
+      "products": [
+        {
+          "id": "haruhi-acryl-stand",
+          "name": "아크릴 스탠드 (하루히×헬로키티 외 5종)",
+          "category": "아크릴 스탠드",
+          "store": "유라쿠초 마루이",
+          "price": "2,200엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+          "image": "./assets/items/hk-haruhi-acryl.jpg",
+          "imageCredit": "PR TIMES / 중외광업·산리오",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "haruhi-keycap",
+          "name": "키캡 키홀더 (전 5종)",
+          "category": "키홀더",
+          "store": "유라쿠초 마루이",
+          "price": "1,650엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+          "image": "./assets/items/hk-haruhi-keycap.jpg",
+          "imageCredit": "PR TIMES / 중외광업·산리오",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "haruhi-canbadge",
+          "name": "트레이딩 캔배지 (전 10종)",
+          "category": "캔배지",
+          "store": "유라쿠초 마루이",
+          "price": "550엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+          "image": "./assets/items/hk-haruhi-canbadge.jpg",
+          "imageCredit": "PR TIMES / 중외광업·산리오",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "haruhi-stubby",
+          "name": "스타비 마스코트 (전 5종 · 통판)",
+          "category": "마스코트",
+          "store": "마루이노아니메 온라인숍",
+          "price": "3,080엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+          "image": "./assets/items/hk-haruhi-stubby.jpg",
+          "imageCredit": "PR TIMES / 중외광업·산리오",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        },
+        {
+          "id": "haruhi-memo",
+          "name": "파타파타 메모",
+          "category": "문구",
+          "store": "유라쿠초 마루이",
+          "price": "1,650엔",
+          "priceStatus": "확인",
+          "link": "https://prtimes.jp/main/html/rd/p/000000921.000059072.html",
+          "image": "./assets/items/hk-haruhi-memo.jpg",
+          "imageCredit": "PR TIMES / 중외광업·산리오",
+          "imageSource": "prtimes.jp",
+          "source": "prtimes.jp (2026-12-14 확인)"
+        }
+      ]
+    },
+    {
+      "id": "jp-sanrio-house-mystars",
+      "date": "2026-12-17",
+      "date_label": "12.17 발매",
+      "badge": "발매",
+      "category": "굿즈·신상",
+      "title": "산리오하우스 12별자리 아이섀도우",
+      "subtitle": "양자리 헬로키티 포함 12색 · 1색 2,200엔",
+      "image": "./assets/items/jp-sanrio-house-mystars.jpg?v=20261214",
+      "imageCredit": "WWDJAPAN / 산리오하우스",
+      "store": "산리오하우스",
+      "price": "2,200엔",
+      "icon": "💄",
+      "link": "https://www.wwdjapan.com/articles/2575189",
+      "link_label": "보도 (WWDJAPAN)",
+      "affiliate_links": {},
+      "coupang_keyword": "산리오 아이섀도우 팔레트",
+      "tags": [
+        "일본",
+        "신상",
+        "산리오하우스",
+        "화장품",
+        "발매"
+      ],
+      "sale_method": "매장·온라인",
+      "sale_note": "산리오하우스 5개 매장 12.17 오픈 시 · 온라인 같은 날 12:00",
+      "channel_type": "online",
+      "dday": {
+        "type": "until",
+        "from": "2026-12-17",
+        "to": "2026-12-17"
+      },
+      "content_type": "global",
+      "role": "differentiation",
+      "season_themes": [
+        "연말 선물"
+      ],
+      "curation_themes": [
+        "뷰티·스킨케어",
+        "선물·파티"
+      ],
+      "dm_keyword": "아이섀도우",
+      "direct_url": "https://todaykitty.kr/#jp-sanrio-house-mystars",
+      "price_table": [
+        {
+          "name": "마이 스타즈 섀도우 (전 12색)",
+          "released": "12.17",
+          "price": "2,200엔",
+          "channel": "매장·온라인"
+        },
+        {
+          "name": "액세서리 파우치 (전 12색)",
+          "released": "12.17",
+          "price": "5,390엔",
+          "channel": "매장·온라인"
+        },
+        {
+          "name": "핸드타월 (전 12색)",
+          "released": "12.17",
+          "price": "1,540엔",
+          "channel": "매장·온라인"
+        }
+      ],
+      "channels": [
+        {
+          "label": "보도 (WWDJAPAN)",
+          "url": "https://www.wwdjapan.com/articles/2575189"
+        }
+      ],
+      "stock_guide": {
+        "app": "산리오하우스 온라인",
+        "steps": [
+          "12.17 매장 오픈 시간부터 판매 (루미네 신주쿠2·시부야 파르코·나고야 파르코·루크아 오사카)",
+          "공식 온라인숍은 12.17 12:00부터",
+          "매장은 혼잡 완화를 위해 정리권 배포",
+          "12색 중 양자리는 헬로키티, 염소자리는 슈가바니즈 등 캐릭터가 다름"
+        ],
+        "tip": "같은 날 파우치·핸드타월도 같이 나옴. 정리권 안내는 공식 SNS에서."
+      },
+      "specs": [
+        [
+          "발매일",
+          "2026.12.17(목)"
+        ],
+        [
+          "가격",
+          "아이섀도우 2,200엔 · 액세서리 파우치 5,390엔 · 핸드타월 1,540엔 (세금 포함)"
+        ],
+        [
+          "구성",
+          "싱글 아이섀도우 전 12색 · 파우치 전 12색 · 핸드타월 전 12색"
+        ],
+        [
+          "판매처",
+          "산리오하우스 매장 5곳 + 공식 온라인숍"
+        ],
+        [
+          "캐릭터",
+          "양자리 헬로키티 · 물병자리 시나모롤 등 별자리마다 다른 캐릭터"
+        ]
+      ],
+      "products": [
+        {
+          "id": "mystars-shadow",
+          "name": "마이 스타즈 섀도우 (양자리 헬로키티)",
+          "category": "아이섀도우",
+          "store": "산리오하우스",
+          "price": "2,200엔",
+          "priceStatus": "확인",
+          "link": "https://www.wwdjapan.com/articles/2575189",
+          "image": "./assets/items/jp-sanrio-house-mystars.jpg",
+          "imageCredit": "WWDJAPAN / 산리오하우스",
+          "imageSource": "wwdjapan.com",
+          "source": "wwdjapan.com (2026-12-14 확인)"
+        },
+        {
+          "id": "mystars-shadow-2",
+          "name": "마이 스타즈 섀도우 (전 12색)",
+          "category": "아이섀도우",
+          "store": "산리오하우스",
+          "price": "2,200엔",
+          "priceStatus": "확인",
+          "link": "https://www.wwdjapan.com/articles/2575189",
+          "image": "./assets/items/jp-sanrio-house-mystars-2.jpg",
+          "imageCredit": "WWDJAPAN / 산리오하우스",
+          "imageSource": "wwdjapan.com",
+          "source": "wwdjapan.com (2026-12-14 확인)"
         }
       ]
     }
