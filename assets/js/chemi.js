@@ -572,6 +572,92 @@
     return (aff && labels[aff.key]) || it.store || "판매처";
   }
 
+  /* ---------- 오늘의 내 운세 ------------------------------------------------
+     내 원국(일주·부족 오행)과 오늘 일진을 겹쳐 3줄을 만든다.
+     · 1줄: 오늘 천간 오행이 내 일간과 맺는 관계(생·극·비화) → 오늘의 기운 진단
+     · 2줄: 오늘 지지가 내 일지와 맺는 관계(합·충·형·해) → 오늘의 생활 팁
+     · 3줄: 내 원국에서 비어 있는 오행을 오늘 채우는 방법 → 마무리 제안
+     같은 사람이라도 날마다, 같은 날이라도 사람마다 다른 줄이 나온다.
+     겁주지 않고 오늘 할 수 있는 일로만 쓴다. 상품 추천은 넣지 않는다. */
+  var FORT_OPEN = {
+    gives: ["오늘 {t} 기운이 내 뒤를 밀어 줘요.", "내 {m}이 오늘 {t}을 받아 힘이 붙어요.",
+            "기운이 잘 붙는 날이라 하나를 끝내요."],
+    takes: ["내 기운이 밖으로 나가는 날이에요.", "오후엔 페이스가 조금 처질 수 있어요.",
+            "{m} 기운을 아껴 쓰면 편한 하루예요."],
+    over: ["오늘은 내가 흐름을 쥐는 날이에요.", "결정을 미는 힘이 붙는 하루예요.",
+           "기준이 분명해져 정리가 잘 돼요."],
+    beaten: ["오늘 기운이 조금 버거울 수 있어요.", "무리하지 않으면 금방 지나가요.",
+             "일정은 가볍게, 마음은 천천히."],
+    same: ["오늘은 내 결이 그대로 드러나요.", "같은 기운이 겹쳐 기분이 또렷해요.",
+           "내 색이 조금 진해지는 날이에요."]
+  };
+  var FORT_MID = {
+    hap: ["연락 한 줄이 잘 통하는 하루예요.", "사람 만나기 좋은 날, 약속 하나.", "말이 잘 풀리니 미뤄 둔 이야기를."],
+    clash: ["일정은 하나만, 이동은 여유 있게.", "급한 일은 오전에 끝내 두세요.", "약속 시간은 넉넉히 잡아 두세요."],
+    friction: ["말은 한 박자 쉬고 꺼내면 좋아요.", "서두르면 말이 날카로워져요.", "짧게 말하고 오래 듣는 날이에요."],
+    same: ["생각이 반복돼요. 하나만 고르세요.", "확인 한 번이 실수를 막아 줘요.", "같은 자리에서 한 번 더 점검해요."],
+    plain: ["미뤄 둔 일 하나 꺼내기 좋아요.", "무난하게 흐르니 작은 일을 해요.", "손이 잘 가는 날, 하나만 정리해요."]
+  };
+  /* 부족 오행을 오늘 채우는 방법 (목 0 · 화 1 · 토 2 · 금 3 · 수 4) */
+  var FORT_CLOSE = {
+    0: ["창가 자리에서 잠깐 쉬어 가세요.", "초록 화분 곁에서 숨을 골라요.", "산책길 나무를 한 번 올려다봐요."],
+    1: ["따뜻한 조명 아래서 마무리해요.", "붉은 소품 하나로 기분을 올려요.", "햇빛 드는 자리에서 쉬어 가세요."],
+    2: ["서랍 하나 정리로 하루를 닫아요.", "식탁을 한 번 닦으면 마음이 놓여요.", "따뜻한 밥 한 끼로 중심을 잡아요."],
+    3: ["가방 정리하면 머리가 맑아져요.", "서류 하나 정리로 하루를 닫아요.", "단단한 소품을 곁에 두고 일해요."],
+    4: ["물 한 잔과 짧은 산책이 잘 맞아요.", "따뜻한 물로 손을 씻고 시작해요.", "저녁엔 미지근한 차로 마무리해요."]
+  };
+  /* 지지 두 글자의 관계: 육합·삼합(반합)·충·형·해·원진 */
+  function pairKey(a, b) { return a < b ? a + "-" + b : b + "-" + a; }
+  var HAP_PAIRS = {}, CLASH_PAIRS = {}, HYUNG_PAIRS = {}, HAE_PAIRS = {};
+  (function () {
+    var i, j;
+    [[0, 1], [2, 11], [3, 10], [4, 9], [5, 8], [6, 7]].forEach(function (p) { HAP_PAIRS[pairKey(p[0], p[1])] = 1; });
+    /* 삼합국 안의 두 글자는 반합으로 본다 */
+    [[8, 0, 4], [11, 3, 7], [2, 6, 10], [5, 9, 1]].forEach(function (set) {
+      for (i = 0; i < set.length; i++) for (j = i + 1; j < set.length; j++) HAP_PAIRS[pairKey(set[i], set[j])] = 1;
+    });
+    [[0, 6], [1, 7], [2, 8], [3, 9], [4, 10], [5, 11]].forEach(function (p) { CLASH_PAIRS[pairKey(p[0], p[1])] = 1; });
+    [[0, 3], [2, 5], [5, 8], [1, 10], [7, 10], [1, 7]].forEach(function (p) { HYUNG_PAIRS[pairKey(p[0], p[1])] = 1; });
+    [[0, 7], [1, 6], [2, 9], [3, 8], [4, 11], [5, 10]].forEach(function (p) { HAE_PAIRS[pairKey(p[0], p[1])] = 1; });
+  }());
+  function branchKind(a, b) {
+    if (a === b) return "same";
+    var k = pairKey(a, b);
+    if (HAP_PAIRS[k]) return "hap";
+    if (CLASH_PAIRS[k]) return "clash";
+    if (HYUNG_PAIRS[k] || HAE_PAIRS[k]) return "friction";
+    return "plain";
+  }
+  function pickOne(list, seed) {
+    if (!list || !list.length) return "";
+    return list[Math.abs(seed) % list.length];
+  }
+  /* user: eightChar() 결과 · today: todayInfo() 결과 · ch: chemi() 결과 */
+  function myFortune(user, today, ch) {
+    if (!user) return null;
+    var t = today || todayInfo();
+    var mine = OH[user.dayMaster.oh];
+    var tOh = t ? OH[t.stemOh] : "";
+    var relation = t ? stemRelation(t.stemOh, user.dayMaster.oh) : "same";
+    var kind = t ? branchKind(t.branch, user.day.branch) : "plain";
+    var dayIso = t ? t.iso : "";
+    var dayNo = dayIso ? jdn(t.date.y, t.date.m, t.date.d) : 0;
+    /* 날마다 · 사람마다 다른 줄이 나오도록 날짜와 내 일주를 함께 섞는다 */
+    var seed = dayNo * 7 + (user.day.stem + 1) * 13 + (user.day.branch + 1) * 5;
+    var lacking = (ch && ch.lacking && ch.lacking.length) ? ch.lacking : ohangSummary(user.counts).lacking;
+    var fill = lacking[0];
+    function line(list, step) {
+      return pickOne(list, seed + step * 11).replace(/\{t\}/g, tOh).replace(/\{m\}/g, mine);
+    }
+    return {
+      lines: [line(FORT_OPEN[relation], 1), line(FORT_MID[kind], 2), line(FORT_CLOSE[fill], 3)],
+      relation: relation, branchKind: kind, fillOh: fill,
+      meta: "내 일주 " + user.day.text + "(" + user.day.textH + ")" +
+        (t ? " · 오늘 " + t.ganjiText + "일" : "") +
+        " · 부족한 " + OH[fill] + " 기운 채우기"
+    };
+  }
+
   root.CHEMI = {
     /* 만세력 */
     jdn: jdn, fromJdn: fromJdn, stamp: stamp, nowKst: nowKst,
@@ -579,9 +665,10 @@
     lunarLeapMonth: lunarLeapMonth, termsOfYear: termsOfYear,
     ohangSummary: ohangSummary, kittyChart: kittyChart,
     /* 콘텐츠 */
-    todayInfo: todayInfo, chemi: chemi, pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
+    todayInfo: todayInfo, chemi: chemi, myFortune: myFortune, branchKind: branchKind,
+    pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
     OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215c"
+    version: "20261215h"
   };
 }(typeof window !== "undefined" ? window : this));

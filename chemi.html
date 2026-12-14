@@ -241,6 +241,12 @@
   .res-box ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
   .res-box li{position:relative;padding-left:11px;font-size:13.5px;color:var(--ink-2);line-height:1.75}
   .res-box li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:var(--rose-line)}
+  .fortune{margin-top:14px;border:1px solid var(--rose-line);border-radius:13px;background:var(--rose-soft);padding:14px 16px}
+  .fortune .fh{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:7px}
+  .fortune h4{margin:0;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--rose)}
+  .fortune .fm{font-size:11px;color:#B4738E}
+  .fortune p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.85;word-break:keep-all;font-weight:500}
+  .fortune p span{display:block}
   .mychart{margin-top:14px;border:1px solid var(--line);border-radius:13px;padding:13px 15px;background:var(--soft);
     display:flex;gap:14px;flex-wrap:wrap;align-items:center}
   .mychart .t{font-size:11.5px;font-weight:800;color:var(--muted);letter-spacing:.02em}
@@ -592,6 +598,11 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           </div>
         </div>
 
+        <div class="fortune" id="fortuneBox">
+          <div class="fh"><h4>오늘의 내 운세</h4><span class="fm" id="resFortuneMeta"></span></div>
+          <p id="resFortune"></p>
+        </div>
+
         <div class="mychart" id="myChart"></div>
 
         <div class="luck-head">
@@ -683,7 +694,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   </div>
 </footer>
 
-<script src="assets/js/chemi.js?v=20261215g"></script>
+<script src="assets/js/chemi.js?v=20261215h"></script>
 <script src="kitty-track.js?v=20261215items"></script>
 <script>
 (function () {
@@ -907,6 +918,14 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       (state.lunarNote ? '<span class="t">' + esc(state.lunarNote) + "</span>" : "");
     $("#myChart").innerHTML = myChart;
 
+    /* 오늘의 내 운세 — 내 원국(일주·부족 오행) + 오늘 일진으로 만든 3줄 */
+    var fort = C.myFortune(ec, today, ch);
+    state.fortune = fort;
+    $("#resFortuneMeta").textContent = fort ? fort.meta : "";
+    $("#resFortune").innerHTML = fort ? fort.lines.map(function (s) {
+      return "<span>" + esc(s) + "</span>";
+    }).join("") : "";
+
     $("#luckTitle").textContent = "오늘의 " + ch.fillNames.join("·") + " 기운을 채우는 러키템";
     $("#luckWhy").textContent = pool.conf.line || "";
     $("#luckItems").innerHTML = pool.items.length
@@ -975,82 +994,175 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     document.body.removeChild(t);
   }
 
-  /* 결과 카드 이미지 (1080×1350) */
-  function drawCard() {
-    var ch = state.chemi, ec = state.user;
-    if (!ch) return null;
-    var cv = document.createElement("canvas");
-    cv.width = 1080; cv.height = 1350;
-    var x = cv.getContext("2d");
-    var ROSE = "#E6004C", INK = "#16151A", SUB = "#6C6A77", LINE = "#EFEFF2";
-    function f(weight, size) { return weight + " " + size + 'px "Pretendard", -apple-system, "Apple SD Gothic Neo", sans-serif'; }
-
-    x.fillStyle = "#FFFFFF"; x.fillRect(0, 0, 1080, 1350);
-    x.fillStyle = "#FFF7FA"; x.fillRect(0, 0, 1080, 232);
-    x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(0, 232); x.lineTo(1080, 232); x.stroke();
-
-    x.fillStyle = ROSE; x.font = f("800", 26);
-    x.fillText("오늘의키티 · 키티와 나의 궁합", 72, 92);
-    x.fillStyle = INK; x.font = f("800", 30);
-    x.fillText(today.date.y + "." + String(today.date.m).padStart(2, "0") + "." +
-      String(today.date.d).padStart(2, "0") + " · " + today.ganjiText + "일", 72, 152);
-    x.fillStyle = SUB; x.font = f("400", 24);
-    x.fillText("키티 일주 병오(丙午) · 내 일주 " + ec.day.text + "(" + ec.day.textH + ")", 72, 198);
-
-    // 유형 이름 (2줄 래핑)
-    x.fillStyle = INK; x.font = f("900", 62);
-    wrapText(x, ch.type.name, 72, 340, 780, 74);
-    x.fillStyle = SUB; x.font = f("400", 30);
-    x.fillText(ch.type.tag, 72, 470);
-
-    // 점수
-    x.fillStyle = ROSE; x.font = f("900", 150);
-    x.fillText(String(ch.score), 72, 650);
-    var w = x.measureText(String(ch.score)).width;
-    x.font = f("800", 44); x.fillText("점", 72 + w + 12, 650);
-    x.fillStyle = "#F0E2E8"; roundRect(x, 72, 686, 560, 14, 7);
-    x.fillStyle = ROSE; roundRect(x, 72, 686, Math.max(28, 560 * ch.score / 100), 14, 7);
-
-    // 잘 맞는 점
-    x.fillStyle = ROSE; x.font = f("800", 26); x.fillText("잘 맞는 점", 72, 790);
-    x.fillStyle = "#33323B"; x.font = f("400", 30);
-    wrapText(x, ch.type.good[0], 72, 840, 900, 44, 2);
-
-    // 럭키템
-    var lucky = (state.items && state.items.items[0]) ? state.items.items[0].it : null;
-    if (lucky) {
-      x.fillStyle = ROSE; x.font = f("800", 26);
-      x.fillText("오늘의 럭키템 · " + ch.lackingNames.join("·") + " 기운", 72, 960);
-      x.fillStyle = INK; x.font = f("800", 32);
-      wrapText(x, lucky.title, 72, 1008, 900, 44, 1);
-      x.fillStyle = ROSE; x.font = f("900", 34);
-      x.fillText(lucky.price || "가격 확인", 72, 1092);
-    }
-
-    x.strokeStyle = LINE; x.beginPath(); x.moveTo(72, 1180); x.lineTo(1008, 1180); x.stroke();
-    x.fillStyle = INK; x.font = f("800", 28); x.fillText("todaykitty.kr/chemi.html", 72, 1236);
-    x.fillStyle = SUB; x.font = f("400", 22);
-    x.fillText("생년월일로 보는 키티와의 케미 · 재미로 보는 사주 콘텐츠", 72, 1278);
-    return cv;
-
-    function roundRect(c, rx, ry, rw, rh, r) {
-      c.beginPath();
-      c.moveTo(rx + r, ry); c.arcTo(rx + rw, ry, rx + rw, ry + rh, r);
-      c.arcTo(rx + rw, ry + rh, rx, ry + rh, r); c.arcTo(rx, ry + rh, rx, ry, r);
-      c.arcTo(rx, ry, rx + rw, ry, r); c.closePath(); c.fill();
+  /* ======================================================================
+     결과 카드 이미지 — 로즈 티켓형 (1080×1920 · 인스타 스토리 9:16)
+     · 배경: 키티 시그니처 로즈 풀블리드 + 어두운 로즈 리본 패턴(240px 격자)
+     · 티켓: 흰 둥근 사각 + 좌우 반원 펀칭 노치 + 점선 절취선
+     · 안쪽: 연핑크 리본 워터마크, 오늘의 케미 · 내 사주 · 오늘의 내 운세
+     · 상품·아이템 추천은 넣지 않는다
+     ====================================================================== */
+  var CC = {
+    w: 1080, h: 1920,
+    rose: "#E6004C", roseDeep: "#D40045", rosePale: "#FFF0F5",
+    ink: "#16151A", ink2: "#33323B", sub: "#6C6A77", muted: "#9B99A5",
+    boxFill: "#FFF6F9", boxLine: "#F3D6DF", dash: "#F0DCE2",
+    tx: 76, ty: 144, tw: 928, th: 1632, rad: 44,
+    x0: 146, x1: 934, perf: 1056
+  };
+  function cfont(weight, size) {
+    return weight + " " + size + 'px "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+  }
+  function roundPath(c, rx, ry, rw, rh, r) {
+    c.beginPath();
+    c.moveTo(rx + r, ry);
+    c.lineTo(rx + rw - r, ry); c.quadraticCurveTo(rx + rw, ry, rx + rw, ry + r);
+    c.lineTo(rx + rw, ry + rh - r); c.quadraticCurveTo(rx + rw, ry + rh, rx + rw - r, ry + rh);
+    c.lineTo(rx + r, ry + rh); c.quadraticCurveTo(rx, ry + rh, rx, ry + rh - r);
+    c.lineTo(rx, ry + r); c.quadraticCurveTo(rx, ry, rx + r, ry);
+    c.closePath();
+  }
+  /* 시그니처 리본 — 두 고리 + 가운데 매듭 */
+  function drawBow(c, cx, cy, w, h, rot, color) {
+    c.save(); c.translate(cx, cy); c.rotate(rot || 0); c.fillStyle = color;
+    var rx = w * 0.255, ry = h * 0.40;
+    c.beginPath(); c.ellipse(-w * 0.245, h * 0.16, rx, ry, -0.5, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(w * 0.245, -h * 0.16, rx, ry, -0.5, 0, Math.PI * 2); c.fill();
+    c.beginPath(); c.ellipse(0, 0, w * 0.135, h * 0.21, -0.5, 0, Math.PI * 2); c.fill();
+    c.restore();
+  }
+  function drawTracked(c, text, x0, y, tracking) {
+    var cx = x0;
+    for (var i = 0; i < text.length; i++) {
+      c.fillText(text.charAt(i), cx, y);
+      cx += c.measureText(text.charAt(i)).width + tracking;
     }
   }
-  function wrapText(ctx, text, x0, y0, maxW, lh, maxLines) {
-    maxLines = maxLines || 2;
-    var words = String(text || "").split(/\s+/), line = "", lines = [];
+  function wrapLines(c, text, maxW) {
+    var words = String(text || "").split(/\s+/), out = [], line = "";
     for (var i = 0; i < words.length; i++) {
-      var test = line ? line + " " + words[i] : words[i];
-      if (ctx.measureText(test).width > maxW && line) { lines.push(line); line = words[i]; }
-      else line = test;
-      if (lines.length === maxLines) break;
+      var t = line ? line + " " + words[i] : words[i];
+      if (c.measureText(t).width > maxW && line) { out.push(line); line = words[i]; }
+      else line = t;
     }
-    if (lines.length < maxLines && line) lines.push(line);
-    lines.forEach(function (t, i) { ctx.fillText(t, x0, y0 + i * lh); });
+    if (line) out.push(line);
+    return out;
+  }
+  /* 이름이 길면 한 줄에 들어오도록 글자 크기를 줄인다 */
+  function fitFont(c, text, weight, base, min, maxW) {
+    var s = base;
+    for (; s > min; s -= 2) {
+      c.font = cfont(weight, s);
+      if (c.measureText(text).width <= maxW) break;
+    }
+    s = Math.max(min, s);
+    c.font = cfont(weight, s);
+    return s;
+  }
+  /* 내 원국 오행 요약 — 0인 글자는 빼고 "원국 토3 · 금2 · 화1" */
+  function chartLine(ec) {
+    var parts = [];
+    C.OH.forEach(function (o, i) { if (ec.counts[i] > 0) parts.push(o + ec.counts[i]); });
+    return "원국 " + parts.join(" · ");
+  }
+  function drawCard() {
+    var ch = state.chemi, ec = state.user;
+    if (!ch || !ec) return null;
+    var fort = state.fortune;
+    var cv = document.createElement("canvas");
+    cv.width = CC.w; cv.height = CC.h;
+    var x = cv.getContext("2d");
+    var d = today.date;
+    var head = d.m + "월 " + d.d + "일 " + today.ganjiText + "일 키티 케미";
+
+    /* 1. 배경 — 로즈 풀블리드 + 리본 패턴 */
+    x.fillStyle = CC.rose; x.fillRect(0, 0, CC.w, CC.h);
+    for (var gy = 79 - 480; gy < CC.h + 120; gy += 240) {
+      for (var gx = 59 - 480; gx < CC.w + 120; gx += 240) {
+        drawBow(x, gx, gy, 102, 74, 0, CC.roseDeep);
+      }
+    }
+
+    /* 2. 티켓 본체 */
+    x.save();
+    roundPath(x, CC.tx, CC.ty, CC.tw, CC.th, CC.rad);
+    x.fillStyle = "#FFFFFF"; x.fill();
+    x.clip();
+
+    /* 2-1. 우측 리본 워터마크 */
+    drawBow(x, 930, 640, 560, 420, -0.10, CC.rosePale);
+    drawBow(x, 1010, 850, 360, 260, 0.16, CC.rosePale);
+
+    /* 2-2. 헤더 */
+    drawBow(x, 178, 240, 104, 50, 0, CC.rose);
+    x.fillStyle = CC.rose; x.font = cfont("800", 26);
+    drawTracked(x, "TODAYKITTY DAILY PASS", 254, 249, 2);
+
+    /* 2-3. 날짜 · 일진 */
+    x.fillStyle = CC.ink; x.font = cfont("800", 54);
+    x.fillText(head, CC.x0, 356);
+
+    /* 2-4. 점수 */
+    var sc = String(ch.score);
+    x.fillStyle = CC.rose; x.font = cfont("900", 138);
+    x.fillText(sc, CC.x0, 576);
+    var sw = x.measureText(sc).width;
+    x.font = cfont("800", 62);
+    x.fillText("점", CC.x0 + sw + 10, 574);
+
+    /* 2-5. 오늘의 케미 이름 */
+    x.fillStyle = CC.ink;
+    fitFont(x, ch.type.name, "700", 50, 34, CC.x1 - CC.x0);
+    x.fillText(ch.type.name, CC.x0, 668);
+
+    /* 2-6. 내 사주 요약 */
+    x.fillStyle = CC.sub; x.font = cfont("500", 35);
+    x.fillText("내 일주 " + ec.day.text + "(" + ec.day.textH + ") × 키티 병오(丙午)", CC.x0, 744);
+    x.fillStyle = CC.muted; x.font = cfont("500", 33);
+    x.fillText(chartLine(ec) + " | 보충 기운 " + ch.fillNames.join("·"), CC.x0, 824);
+    x.fillStyle = CC.rose; x.font = cfont("600", 32);
+    x.fillText("오늘 행운 컬러 : " + today.color, CC.x0, 900);
+
+    x.restore();
+
+    /* 3. 절취선 · 펀칭 노치 */
+    var py = CC.perf;
+    x.save();
+    x.strokeStyle = CC.dash; x.lineWidth = 3; x.setLineDash([12, 12]);
+    x.beginPath(); x.moveTo(CC.x0, py); x.lineTo(CC.x1, py); x.stroke();
+    x.restore();
+    x.fillStyle = CC.rose;
+    x.beginPath(); x.arc(CC.tx, py, 40, 0, Math.PI * 2); x.fill();
+    x.beginPath(); x.arc(CC.tx + CC.tw, py, 40, 0, Math.PI * 2); x.fill();
+
+    /* 4. 오늘의 내 운세 */
+    x.fillStyle = CC.rose; x.font = cfont("800", 34);
+    x.fillText("오늘의 내 운세", CC.x0, 1160);
+
+    var src = (fort && fort.lines && fort.lines.length) ? fort.lines
+      : ["오늘의 운세를 불러오지 못했어요."];
+    var maxW = 692, lines = [], k, wr;
+    x.font = cfont("500", 41);
+    for (k = 0; k < src.length; k++) {
+      wr = wrapLines(x, src[k], maxW);
+      if (lines.length + wr.length > 4) break;   /* 네 줄을 넘으면 상자를 넘치므로 멈춘다 */
+      lines = lines.concat(wr);
+    }
+    if (!lines.length) lines = wrapLines(x, src[0], maxW).slice(0, 4);
+
+    var boxTop = 1196, lineH = 60;
+    var boxH = 88 + (lines.length - 1) * lineH + 78;
+    roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, boxH, 16);
+    x.fillStyle = CC.boxFill; x.fill();
+    x.strokeStyle = CC.boxLine; x.lineWidth = 2; x.stroke();
+    x.fillStyle = CC.ink2; x.font = cfont("500", 41);
+    for (k = 0; k < lines.length; k++) x.fillText(lines[k], CC.x0 + 48, boxTop + 88 + k * lineH);
+
+    /* 5. 푸터 */
+    x.fillStyle = CC.sub; x.font = cfont("400", 34);
+    x.fillText("매일 자정마다 새로운 케미가 열려요", CC.x0, boxTop + boxH + 112);
+    x.fillStyle = CC.rose; x.font = cfont("700", 42);
+    x.fillText("todaykitty.kr/chemi.html", CC.x0, boxTop + boxH + 180);
+    return cv;
   }
   $("#saveCard").addEventListener("click", function () {
     var btn = this;
