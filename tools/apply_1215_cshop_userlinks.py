@@ -71,6 +71,8 @@ def main() -> int:
             if det["options"]:
                 rows.insert(3, ["색상", det["options"]])
             it["specs"] = rows
+            # 상세 페이지 표에서 '판매처' 칸은 store 값으로 채워지므로, 실제 판매 스토어는 sale_note 에 남긴다
+            it["sale_note"] = f"2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 {det['seller']}"
             if det["shipping"] != "3,000원" and "무료배송" not in it["subtitle"]:
                 it["subtitle"] = it["subtitle"].replace("배송비 3,000원", "배송비 3,000원 (3만 원 이상 무료)")
         changed += 1
