@@ -36,6 +36,12 @@
   var STEM_OH = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4];
   /* 자축인묘진사오미신유술해 → 수 토 목 목 토 화 화 토 금 금 토 수 */
   var BRANCH_OH = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4];
+  /* 천간 색 — 갑을 푸른 · 병정 붉은 · 무기 황금 · 경신 하얀 · 임계 검은 */
+  var STEM_COLOR = ["푸른", "푸른", "붉은", "붉은", "황금", "황금", "하얀", "하얀", "검은", "검은"];
+  /* 지지 동물 — 자 쥐 · 축 소 · 인 호랑이 · 묘 토끼 · 진 용 · 사 뱀 · 오 말 · 미 양 · 신 원숭이 · 유 닭 · 술 개 · 해 돼지 */
+  var BRANCH_ANIMAL = ["쥐", "소", "호랑이", "토끼", "용", "뱀", "말", "양", "원숭이", "닭", "개", "돼지"];
+  /* 오행 표시색 — 목 청록 · 화 로즈 · 토 황금 · 금 실버 · 수 남청 (막대·게이지용) */
+  var OH_HEX = ["#4F8B72", "#E6004C", "#C08A1E", "#98A0AC", "#3F6C8E"];
   /* 12절: 소한 입춘 경칩 청명 입하 망종 소서 입추 백로 한로 입동 대설 */
   var TERM_NAMES = ["소한", "입춘", "경칩", "청명", "입하", "망종", "소서", "입추", "백로", "한로", "입동", "대설"];
   /* 12절이 여는 월지: 축 인 묘 진 사 오 미 신 유 술 해 자 */
@@ -159,12 +165,18 @@
 
   /* ---------- 사주(8자) -------------------------------------------------- */
   function pil(stem, branch) {
+    var colorName = STEM_COLOR[stem], animal = BRANCH_ANIMAL[branch];
+    var text = STEM.charAt(stem) + BRANCH.charAt(branch);
+    var textH = STEM_H.charAt(stem) + BRANCH_H.charAt(branch);
     return {
       stem: stem, branch: branch,
       stemH: STEM_H.charAt(stem), branchH: BRANCH_H.charAt(branch),
-      text: STEM.charAt(stem) + BRANCH.charAt(branch),
-      textH: STEM_H.charAt(stem) + BRANCH_H.charAt(branch),
-      ganji: STEM.charAt(stem) + BRANCH.charAt(branch) + "(" + STEM_H.charAt(stem) + BRANCH_H.charAt(branch) + ")"
+      text: text, textH: textH,
+      ganji: text + "(" + textH + ")",
+      color: colorName, colorHex: OH_HEX[STEM_OH[stem]],
+      animal: animal,
+      name: colorName + " " + animal,              /* 황금 원숭이 */
+      label: text + "(" + textH + ") · " + colorName + " " + animal   /* 무신(戊申) · 황금 원숭이 */
     };
   }
   /* hasTime=false 면 시주 없이 3주로 계산한다. 시각은 한국 기준 벽시계. */
@@ -211,6 +223,21 @@
     var order = [4, 3, 0, 1, 2];
     lacking.sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
     return { total: total, zeros: zeros, lacking: lacking, min: min };
+  }
+  /* 오행 밸런스 — 막대 비율과 강한 기운·비어 있는 기운을 함께 돌려준다 */
+  function balanceOf(counts) {
+    var max = 0, i, strong = [], weak = [], total = 0;
+    for (i = 0; i < 5; i++) { total += counts[i]; if (counts[i] > max) max = counts[i]; }
+    for (i = 0; i < 5; i++) if (counts[i] === max && max > 0) strong.push(i);
+    var lack = ohangSummary(counts);
+    weak = lack.zeros.length ? lack.zeros : [counts.indexOf(lack.min)];
+    return {
+      counts: counts, max: max || 1, total: total,
+      strong: strong, weak: weak,
+      strongNames: strong.map(function (k) { return OH[k]; }),
+      weakNames: weak.map(function (k) { return OH[k]; }),
+      pct: function (i) { return Math.round(counts[i] / (max || 1) * 100); }
+    };
   }
 
   /* ---------- 키티 원국 -------------------------------------------------- */
@@ -573,35 +600,87 @@
   }
 
   /* ---------- 오늘의 내 운세 ------------------------------------------------
-     내 원국(일주·부족 오행)과 오늘 일진을 겹쳐 3줄을 만든다.
-     · 1줄: 오늘 천간 오행이 내 일간과 맺는 관계(생·극·비화) → 오늘의 기운 진단
-     · 2줄: 오늘 지지가 내 일지와 맺는 관계(합·충·형·해) → 오늘의 생활 팁
-     · 3줄: 내 원국에서 비어 있는 오행을 오늘 채우는 방법 → 마무리 제안
-     같은 사람이라도 날마다, 같은 날이라도 사람마다 다른 줄이 나온다.
+     내 원국(일주·부족 오행)과 오늘 일진을 겹쳐 네 칸으로 나눠 쓴다 (2026-12-15 보강).
+     · 총운        : 오늘 천간 오행이 내 일간과 맺는 관계(생·극·비화) + 오늘의 온도
+     · 일·집중     : 같은 관계를 일과 집중 쪽으로 옮긴 문장
+     · 관계·기분   : 오늘 지지가 내 일지와 맺는 관계(합·충·형·해)
+     · 오늘의 한 팁 : 내 원국에서 비어 있는 오행을 오늘 채우는 방법 + 하루 마무리
+     날짜와 내 일주를 섞은 seed 로 문장을 골라, 같은 날에도 사람마다,
+     같은 사람이라도 날마다 다른 글이 나온다.
      겁주지 않고 오늘 할 수 있는 일로만 쓴다. 상품 추천은 넣지 않는다. */
-  var FORT_OPEN = {
-    gives: ["오늘 {t} 기운이 내 뒤를 밀어 줘요.", "내 {mi} 오늘 {teul} 받아 힘이 붙어요.",
-            "기운이 잘 붙는 날이라 하나를 끝내요."],
-    takes: ["내 기운이 밖으로 나가는 날이에요.", "오후엔 페이스가 조금 처질 수 있어요.",
-            "{m} 기운을 아껴 쓰면 편한 하루예요."],
-    over: ["오늘은 내가 흐름을 쥐는 날이에요.", "결정을 미는 힘이 붙는 하루예요.",
-           "기준이 분명해져 정리가 잘 돼요."],
-    beaten: ["오늘 기운이 조금 버거울 수 있어요.", "무리하지 않으면 금방 지나가요.",
-             "일정은 가볍게, 마음은 천천히."],
-    same: ["오늘은 내 결이 그대로 드러나요.", "같은 기운이 겹쳐 기분이 또렷해요.",
-           "내 색이 조금 진해지는 날이에요."]
+  var FORT_SUM = {
+    gives: ["오늘 {t} 기운이 내 {m} 일간을 살려 주는 날이에요.",
+            "내 {m을} 키워 주는 {t} 기운이 도는 날입니다.",
+            "오늘 {t}의 기운이 내 {m} 쪽으로 흘러 들어와요."],
+    takes: ["오늘은 내 {m} 기운이 밖으로 나가는 날이에요.",
+            "내 {m을} 나눠 쓰는 날이라 오후가 조금 처져요.",
+            "오늘 {t} 기운이 내 {m을} 쓰게 하는 날입니다."],
+    over: ["오늘은 내가 흐름을 쥐는 날이에요.",
+           "내 {m} 기운이 {t을} 눌러 주는 날입니다.",
+           "내 {m} 기운이 앞에 서는 날이에요."],
+    beaten: ["오늘은 {t} 기운이 조금 세게 들어오는 날이에요.",
+             "평소보다 몸과 마음이 무겁게 느껴질 수 있어요.",
+             "오늘은 새 일보다 마무리에 어울리는 하루예요."],
+    same: ["오늘은 같은 {m} 기운이 겹치는 날이에요.",
+           "내 {m} 기운이 두 배로 올라오는 날입니다.",
+           "오늘은 내 결이 그대로 보이는 날이에요."]
   };
-  var FORT_MID = {
-    hap: ["연락 한 줄이 잘 통하는 하루예요.", "사람 만나기 좋은 날, 약속 하나.", "말이 잘 풀리니 미뤄 둔 이야기를."],
-    clash: ["일정은 하나만, 이동은 여유 있게.", "급한 일은 오전에 끝내 두세요.", "약속 시간은 넉넉히 잡아 두세요."],
-    friction: ["말은 한 박자 쉬고 꺼내면 좋아요.", "서두르면 말이 날카로워져요.", "짧게 말하고 오래 듣는 날이에요."],
-    same: ["생각이 반복돼요. 하나만 고르세요.", "확인 한 번이 실수를 막아 줘요.", "같은 자리에서 한 번 더 점검해요."],
-    plain: ["미뤄 둔 일 하나 꺼내기 좋아요.", "무난하게 흐르니 작은 일을 해요.", "손이 잘 가는 날, 하나만 정리해요."]
+  /* 오늘의 온도(점수 밴드) — 총운 둘째 문장 */
+  var FORT_FLOW = {
+    up: ["하나를 골라 끝까지 밀면 결과가 남습니다.",
+         "오전에 중요한 약속을 두면 잘 풀려요.",
+         "한 걸음 더 나가도 괜찮습니다."],
+    mid: ["하던 일을 그대로 이어 가면 됩니다.",
+          "새로 벌이기보다 다지는 쪽이 잘 맞아요.",
+          "차분하게 정리되는 편이에요."],
+    down: ["속도는 늦추고 큰 결정은 내일로 미뤄 두세요.",
+           "무리하지 않으면 금방 지나갑니다.",
+           "잠깐 자리를 비우면 흐름이 바뀝니다."]
   };
-  /* 오늘의 온도(점수 밴드)와 지지 관계가 서로 어긋날 때를 메우는 중간 줄 */
+  /* 일·집중 — 오늘 천간과 내 일간의 관계별 */
+  var FORT_WORK = {
+    gives: ["집중이 잘 붙으니 머리 쓰는 일을 오전에 끝내 두세요.",
+            "미뤄 둔 보고나 메일 하나를 오늘 정리하면 좋아요.",
+            "문서·정리처럼 손이 가는 일이 술술 풀립니다."],
+    takes: ["한 번에 한 가지씩만 처리하는 게 좋아요.",
+            "오후 두 시쯤 짧게 쉬면 저녁까지 집중이 버팁니다.",
+            "중요한 일은 오전에 몰아 하고 나머지는 내일로."],
+    over: ["미뤄 둔 선택 하나를 오늘 정리해 두세요.",
+           "우선순위가 또렷해져 결정이 빨라집니다.",
+           "방향을 잡는 역할이 잘 어울리는 날이에요."],
+    beaten: ["일은 하나만 골라 가볍게 끝내는 게 좋아요.",
+             "집중이 흔들리면 자리를 바꾸거나 물 한 잔 마셔 보세요.",
+             "새 일보다 하던 일을 마무리하는 쪽이 잘 맞아요."],
+    same: ["오늘 할 일을 하나만 정해 두세요.",
+           "혼자 집중하는 한 시간이 하루를 바꿉니다.",
+           "하고 싶은 일이 많아도 하나만 끝내는 쪽이 좋아요."]
+  };
+  /* 관계·기분 — 오늘 지지와 내 일지의 관계별 */
+  var FORT_HEART = {
+    hap: ["연락 한 줄이 잘 통하는 날이라 안부를 보내 보세요.",
+          "사람 만나는 자리에서 말이 부드럽게 풀립니다.",
+          "고마웠던 일을 한 번 말해 보세요. 오래 남아요."],
+    clash: ["일정이 겹치기 쉬우니 약속은 하나만 잡으세요.",
+            "말이 엇갈릴 수 있으니 한 번 더 확인해 주세요.",
+            "급한 연락은 짧게, 답장은 천천히 해도 괜찮아요."],
+    friction: ["말은 한 박자 쉬고 꺼내면 부드럽게 풀려요.",
+               "서두르면 말이 날카로워지니 조금만 천천히.",
+               "기분이 상했어도 그날 안에 짧게 풀어 두세요."],
+    same: ["같은 생각이 반복되기 쉬우니 확인 한 번이면 충분해요.",
+           "남과 비교하기보다 내 속도대로 가는 게 좋아요.",
+           "혼자 있는 시간이 충전이 되는 날이에요."],
+    plain: ["무난하게 흐르는 날이라 편한 사람에게 먼저 인사해요.",
+            "기분이 잔잔해서 곁에 있는 사람도 편안해요.",
+            "작은 칭찬 한마디가 관계를 부드럽게 만듭니다."]
+  };
+  /* 오늘의 온도와 지지 관계가 서로 어긋날 때를 메우는 관계·기분 문장 */
   var FORT_TONE = {
-    up: ["먼저 말을 걸어 보기 좋은 날이에요.", "미뤄 둔 연락 하나 보내 보세요.", "약속을 잡으면 잘 풀려요."],
-    down: ["약속은 하나만, 나머지는 내일로.", "연락은 짧게, 대신 다정하게.", "한 박자 쉬어 가는 편이 좋아요."]
+    up: ["먼저 말을 걸어 보기 좋은 날이에요.",
+         "미뤄 둔 연락 하나를 오늘 보내 보세요.",
+         "약속을 잡으면 잘 풀리는 날입니다."],
+    down: ["약속은 하나만, 나머지는 내일로 미뤄 두세요.",
+           "연락은 짧게, 대신 다정하게 해 보세요.",
+           "한 박자 쉬어 가는 편이 좋아요."]
   };
   /* 부족 오행을 오늘 채우는 방법 (목 0 · 화 1 · 토 2 · 금 3 · 수 4) */
   var FORT_CLOSE = {
@@ -610,6 +689,18 @@
     2: ["서랍 하나 정리로 하루를 닫아요.", "식탁을 한 번 닦으면 마음이 놓여요.", "따뜻한 밥 한 끼로 중심을 잡아요."],
     3: ["가방 정리하면 머리가 맑아져요.", "서류 하나 정리로 하루를 닫아요.", "단단한 소품을 곁에 두고 일해요."],
     4: ["물 한 잔과 짧은 산책이 잘 맞아요.", "따뜻한 물로 손을 씻고 시작해요.", "저녁엔 미지근한 차로 마무리해요."]
+  };
+  /* 오늘의 온도별 마무리 한마디 — 오늘의 한 팁 둘째 문장 */
+  var FORT_TIP = {
+    up: ["기운이 좋은 날일수록 저녁엔 한 번 쉬어 가세요.",
+         "좋은 흐름은 무리하지 않을 때 오래갑니다.",
+         "어깨를 한 번 펴고 크게 숨을 쉬어 보세요."],
+    mid: ["자세 한 번 펴고 어깨를 돌리면 오후가 가벼워져요.",
+          "눈을 잠깐 감고 숨을 고르면 집중이 돌아옵니다.",
+          "저녁엔 좋아하는 노래 한 곡으로 마무리해 보세요."],
+    down: ["오늘은 일찍 불을 끄고 푹 쉬는 게 가장 좋은 보충이에요.",
+           "잠들기 전 화면을 조금만 줄여 보세요.",
+           "내일 할 일은 메모만 남기고 오늘은 접어 두세요."]
   };
   /* 지지 두 글자의 관계: 육합·삼합(반합)·충·형·해·원진 */
   function pairKey(a, b) { return a < b ? a + "-" + b : b + "-" + a; }
@@ -652,29 +743,36 @@
     var kind = t ? branchKind(t.branch, user.day.branch) : "plain";
     var dayIso = t ? t.iso : "";
     var dayNo = dayIso ? jdn(t.date.y, t.date.m, t.date.d) : 0;
-    /* 날마다 · 사람마다 다른 줄이 나오도록 날짜와 내 일주를 함께 섞는다 */
+    /* 날마다 · 사람마다 다른 문장이 나오도록 날짜와 내 일주를 함께 섞는다 */
     var seed = dayNo * 7 + (user.day.stem + 1) * 13 + (user.day.branch + 1) * 5;
     var missing = (ch && ch.lacking && ch.lacking.length) ? ch.lacking : ohangSummary(user.counts).lacking;
     var fill = missing[0];
-    /* 2줄: 합·무난한 날은 오늘 온도(점수 밴드)를 먼저 따르고,
-       부딪히는 날(충·형·해)은 조심 문구를 그대로 둔다 */
     var band = (ch && ch.band) || "mid";
-    var midList = FORT_MID[kind];
-    if (kind === "hap" || kind === "plain") {
-      if (band === "down") midList = FORT_TONE.down;
-      else if (band === "up") midList = FORT_TONE.up;
-    }
-    function line(list, step) {
+    function pick(list, step) {
       return pickOne(list, seed + step * 11)
-        .replace(/\{mi\}/g, josaEl(mine, "i")).replace(/\{teul\}/g, josaEl(tOh, "eul"))
+        .replace(/\{m을\}/g, josaEl(mine, "eul"))
+        .replace(/\{m이\}/g, josaEl(mine, "i"))
+        .replace(/\{t을\}/g, josaEl(tOh, "eul"))
+        .replace(/\{t이\}/g, josaEl(tOh, "i"))
         .replace(/\{t\}/g, tOh).replace(/\{m\}/g, mine);
     }
+    /* 합·무난한 날은 오늘 온도(점수 밴드)를 먼저 따르고, 부딪히는 날은 그 문장을 둔다 */
+    var heart = FORT_HEART[kind];
+    if (kind === "hap" || kind === "plain") {
+      if (band === "down") heart = FORT_TONE.down;
+      else if (band === "up") heart = FORT_TONE.up;
+    }
+    var sections = [
+      { k: "총운", text: pick(FORT_SUM[relation], 1) + " " + pick(FORT_FLOW[band], 2) },
+      { k: "일·집중", text: pick(FORT_WORK[relation], 3) },
+      { k: "관계·기분", text: pick(heart, 4) },
+      { k: "오늘의 한 팁", text: pick(FORT_CLOSE[fill], 5) + " " + pick(FORT_TIP[band], 6) }
+    ];
     return {
-      lines: [line(FORT_OPEN[relation], 1), line(midList, 2), line(FORT_CLOSE[fill], 3)],
-      relation: relation, branchKind: kind, fillOh: fill,
-      meta: "내 일주 " + user.day.text + "(" + user.day.textH + ")" +
-        (t ? " · 오늘 " + t.ganjiText + "일" : "") +
-        " · 부족한 " + OH[fill] + " 기운 채우기"
+      sections: sections,
+      lines: sections.map(function (s) { return s.text; }),
+      relation: relation, branchKind: kind, fillOh: fill, band: band,
+      meta: "내 일주 " + user.day.label + (t ? " · 오늘 " + t.ganjiText + "일" : "")
     };
   }
 
@@ -683,12 +781,13 @@
     jdn: jdn, fromJdn: fromJdn, stamp: stamp, nowKst: nowKst,
     eightChar: eightChar, solarToLunar: solarToLunar, lunarToSolar: lunarToSolar,
     lunarLeapMonth: lunarLeapMonth, termsOfYear: termsOfYear,
-    ohangSummary: ohangSummary, kittyChart: kittyChart,
+    ohangSummary: ohangSummary, balanceOf: balanceOf, kittyChart: kittyChart,
     /* 콘텐츠 */
     todayInfo: todayInfo, chemi: chemi, myFortune: myFortune, branchKind: branchKind,
     pickItems: pickItems, linkFor: linkFor, BALANCE: BALANCE,
     vendorLabel: vendorLabel, OHANG_KEYS: OHANG_KEYS, TYPES: TYPES,
-    OH: OH, OH_H: OH_H, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
-    version: "20261215l"
+    OH: OH, OH_H: OH_H, OH_HEX: OH_HEX, STEM: STEM, BRANCH: BRANCH, STEM_H: STEM_H, BRANCH_H: BRANCH_H,
+    STEM_COLOR: STEM_COLOR, BRANCH_ANIMAL: BRANCH_ANIMAL,
+    version: "20261215m"
   };
 }(typeof window !== "undefined" ? window : this));

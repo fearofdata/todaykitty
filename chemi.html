@@ -245,16 +245,22 @@
   .res-box li{position:relative;padding-left:11px;font-size:13.5px;color:var(--ink-2);line-height:1.75}
   .res-box li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:var(--rose-line)}
   .fortune{margin-top:14px;border:1px solid var(--rose-line);border-radius:13px;background:var(--rose-soft);padding:14px 16px}
-  .fortune .fh{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:7px}
+  .fortune .fh{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:9px}
   .fortune h4{margin:0;font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--rose)}
   .fortune .fm{font-size:11px;color:#B4738E}
-  .fortune p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.85;word-break:keep-all;font-weight:500}
-  .fortune p span{display:block}
+  .fortune .fsecs{display:flex;flex-direction:column;gap:9px}
+  .fortune .fsec{border-top:1px dashed #F3D6DF;padding-top:9px}
+  .fortune .fsec:first-child{border-top:0;padding-top:0}
+  .fortune .fsec b{display:block;font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--rose);margin-bottom:3px}
+  .fortune .fsec p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.85;word-break:keep-all;font-weight:500}
   .mychart{margin-top:14px;border:1px solid var(--line);border-radius:13px;padding:13px 15px;background:var(--soft);
     display:flex;gap:14px;flex-wrap:wrap;align-items:center}
   .mychart .t{font-size:11.5px;font-weight:800;color:var(--muted);letter-spacing:.02em}
   .mychart .p{font-size:13px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .mychart .p i{font-style:normal;font-weight:600;color:var(--muted);font-size:11.5px;margin-left:3px}
+  /* 내 오행 밸런스 (2026-12-15) */
+  .ohbox.my{margin-top:10px}
+  .ohbox .t .tag{font-weight:800;color:var(--rose);font-size:11.5px}
   .luck-head{margin:20px 0 10px;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
   .luck-head h4{font-size:14px;font-weight:900;letter-spacing:-.03em;margin:0}
   .luck-head span{font-size:11.5px;color:var(--muted)}
@@ -603,10 +609,14 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
         <div class="fortune" id="fortuneBox">
           <div class="fh"><h4>오늘의 내 운세</h4><span class="fm" id="resFortuneMeta"></span></div>
-          <p id="resFortune"></p>
+          <div class="fsecs" id="resFortune"></div>
         </div>
 
         <div class="mychart" id="myChart"></div>
+        <div class="ohbox my">
+          <div class="t"><b>내 오행 밸런스</b><span id="myOhangNote"></span></div>
+          <div class="obars" id="myOhang"></div>
+        </div>
 
         <div class="luck-head">
           <h4 id="luckTitle">오늘의 키티 럭키템</h4>
@@ -697,7 +707,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   </div>
 </footer>
 
-<script src="assets/js/chemi.js?v=20261215l"></script>
+<script src="assets/js/chemi.js?v=20261215m"></script>
 <script src="kitty-track.js?v=20261215items"></script>
 <script>
 (function () {
@@ -789,7 +799,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     $("#kittyOhang").innerHTML = k.counts.map(function (n, i) {
       return '<div class="obar' + (n === 0 ? " zero" : "") + '">' +
         '<p class="l">' + C.OH[i] + " <i>" + C.OH_H[i] + "</i></p>" +
-        '<div class="track"><span class="fill" style="width:' + Math.round(n / max * 100) + '%"></span></div>' +
+        '<div class="track"><span class="fill" style="width:' + Math.round(n / max * 100) + "%;background:" + C.OH_HEX[i] + '"></span></div>' +
         '<p class="n">' + n + "개</p></div>";
     }).join("");
     var lacking = C.ohangSummary(k.counts);
@@ -913,7 +923,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     $("#resBar").style.width = Math.max(4, Math.min(100, ch.score)) + "%";
     var meta = [];
     meta.push("기본 궁합 " + ch.baseScore + "점 · " + ch.type.baseName);
-    meta.push("내 일주 " + ec.day.text + "(" + ec.day.textH + ")");
+    meta.push("내 일주 " + ec.day.text + "(" + ec.day.textH + ") · " + ec.day.name);
     meta.push("키티 일주 " + ch.kittyDay);
     if (ch.meta) meta.push(ch.meta);
     $("#resMeta").innerHTML = meta.map(esc).join(' <i>|</i> ');
@@ -926,19 +936,27 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var myChart = '<span class="t">내 원국</span>' + parts.map(function (p) {
       return '<span class="p">' + p[0] + " " + esc(p[1].text) + "<i>" + esc(p[1].textH) + "</i></span>";
     }).join("") +
-      '<span class="t">오행</span>' + C.OH.map(function (o, i) {
-        return '<span class="p">' + o + "<i>" + ec.counts[i] + "</i></span>";
-      }).join("") +
       '<span class="t">부족</span><span class="p" style="color:#E6004C">' + ch.lackingNames.join("·") + "</span>" +
       (state.lunarNote ? '<span class="t">' + esc(state.lunarNote) + "</span>" : "");
     $("#myChart").innerHTML = myChart;
 
-    /* 오늘의 내 운세 — 내 원국(일주·부족 오행) + 오늘 일진으로 만든 3줄 */
+    /* 내 오행 밸런스 — 목·화·토·금·수 막대 (2026-12-15) */
+    var bal = C.balanceOf(ec.counts);
+    $("#myOhangNote").textContent = "원국 " + bal.total + "글자 · 강점 " + bal.strongNames.join("·") +
+      " · 보충 " + ch.fillNames.join("·");
+    $("#myOhang").innerHTML = ec.counts.map(function (n, i) {
+      return '<div class="obar' + (n === 0 ? " zero" : "") + '">' +
+        '<p class="l">' + C.OH[i] + " <i>" + C.OH_H[i] + "</i></p>" +
+        '<div class="track"><span class="fill" style="width:' + bal.pct(i) + "%;background:" + C.OH_HEX[i] + '"></span></div>' +
+        '<p class="n">' + n + "개</p></div>";
+    }).join("");
+
+    /* 오늘의 내 운세 — 총운 · 일·집중 · 관계·기분 · 오늘의 한 팁 (2026-12-15) */
     var fort = C.myFortune(ec, today, ch);
     state.fortune = fort;
     $("#resFortuneMeta").textContent = fort ? fort.meta : "";
-    $("#resFortune").innerHTML = fort ? fort.lines.map(function (s) {
-      return "<span>" + esc(s) + "</span>";
+    $("#resFortune").innerHTML = fort ? fort.sections.map(function (s) {
+      return '<div class="fsec"><b>' + esc(s.k) + "</b><p>" + esc(s.text) + "</p></div>";
     }).join("") : "";
 
     $("#luckTitle").textContent = "오늘의 " + ch.fillNames.join("·") + " 기운을 채우는 러키템";
@@ -1022,7 +1040,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     ink: "#16151A", ink2: "#33323B", sub: "#6C6A77", muted: "#9B99A5",
     boxFill: "#FFF6F9", boxLine: "#F3D6DF", dash: "#F0DCE2",
     tx: 76, ty: 144, tw: 928, th: 1632, rad: 44,
-    x0: 146, x1: 934, perf: 1056
+    x0: 146, x1: 934, perf: 1024
   };
   function cfont(weight, size) {
     return weight + " " + size + 'px "Pretendard", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
@@ -1082,11 +1100,64 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     c.font = cfont(weight, s);
     return s;
   }
-  /* 내 원국 오행 요약 — 0인 글자는 빼고 "원국 토3 · 금2 · 화1" */
-  function chartLine(ec) {
-    var parts = [];
-    C.OH.forEach(function (o, i) { if (ec.counts[i] > 0) parts.push(o + ec.counts[i]); });
-    return "원국 " + parts.join(" · ");
+  /* 일주 한 줄 — 라벨 + 갑자 + 무슨 동물인지 (2026-12-15) */
+  function drawPillarLine(x, y, label, p, labelSize, textSize, animalSize, animalColor) {
+    x.fillStyle = CC.muted; x.font = cfont("700", labelSize);
+    x.fillText(label, CC.x0, y);
+    var cx = CC.x0 + x.measureText(label).width + 16;
+    var ganz = p.text + "(" + p.textH + ")";
+    x.fillStyle = CC.ink; x.font = cfont("900", textSize);
+    x.fillText(ganz, cx, y);
+    cx += x.measureText(ganz).width + 14;
+    x.fillStyle = CC.muted; x.font = cfont("600", Math.round(textSize * 0.7));
+    x.fillText("·", cx, y);
+    cx += x.measureText("·").width + 14;
+    x.fillStyle = animalColor; x.font = cfont("800", animalSize);
+    x.fillText(p.name, cx, y);
+  }
+  /* 오행 밸런스 — 목·화·토·금·수 다섯 칸 가로 막대 + 숫자 (2026-12-15) */
+  function drawBalance(x, counts, y, rightText) {
+    var max = 1, i;
+    for (i = 0; i < 5; i++) if (counts[i] > max) max = counts[i];
+    x.fillStyle = CC.rose; x.font = cfont("800", 26);
+    x.fillText("오행 밸런스", CC.x0, y);
+    if (rightText) {
+      x.fillStyle = CC.muted; x.font = cfont("600", 24);
+      x.textAlign = "right"; x.fillText(rightText, CC.x1, y); x.textAlign = "left";
+    }
+    var colW = (CC.x1 - CC.x0 - 18 * 4) / 5;
+    var nameY = y + 44, trackY = nameY + 12;
+    for (i = 0; i < 5; i++) {
+      var cx = CC.x0 + i * (colW + 18);
+      x.textAlign = "left";
+      x.fillStyle = CC.ink; x.font = cfont("800", 26);
+      x.fillText(C.OH[i], cx, nameY);
+      x.fillStyle = CC.muted; x.font = cfont("600", 20);
+      x.fillText(C.OH_H[i], cx + 28, nameY);
+      x.textAlign = "right";
+      x.fillStyle = counts[i] > 0 ? CC.ink : CC.muted;
+      x.font = cfont("800", 24);
+      x.fillText(String(counts[i]), cx + colW, nameY);
+      x.textAlign = "left";
+      roundPath(x, cx, trackY, colW, 14, 7);
+      x.fillStyle = "#F3EEF1"; x.fill();
+      if (counts[i] > 0) {
+        roundPath(x, cx, trackY, Math.max(18, colW * counts[i] / max), 14, 7);
+        x.fillStyle = C.OH_HEX[i]; x.fill();
+      }
+    }
+    return trackY + 14;
+  }
+  /* 첫 줄은 라벨 뒤에서 시작하고, 다음 줄부터는 왼쪽 끝에서 채우는 줄바꿈 */
+  function wrapFirst(c, text, firstW, restW) {
+    var words = String(text || "").split(/\s+/), out = [], line = "", w = firstW;
+    for (var i = 0; i < words.length; i++) {
+      var t = line ? line + " " + words[i] : words[i];
+      if (c.measureText(t).width > w && line) { out.push(line); line = words[i]; w = restW; }
+      else line = t;
+    }
+    if (line) out.push(line);
+    return out;
   }
   /* 배경 — 로즈 풀블리드 + 리본 패턴 (노치 안쪽에도 같은 결로 다시 칠한다) */
   function paintBackground(c) {
@@ -1106,6 +1177,8 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var x = cv.getContext("2d");
     var d = today.date;
     var head = d.m + "월 " + d.d + "일 " + today.ganjiText + "일 키티 케미";
+    var bal = C.balanceOf(ec.counts);
+    var kitty = C.kittyChart();
 
     /* 1. 배경 — 로즈 풀블리드 + 리본 패턴 */
     paintBackground(x);
@@ -1126,29 +1199,33 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     drawTracked(x, "TODAYKITTY DAILY PASS", 254, 249, 2);
 
     /* 2-3. 날짜 · 일진 */
-    x.fillStyle = CC.ink; x.font = cfont("800", 54);
-    x.fillText(head, CC.x0, 356);
+    x.fillStyle = CC.ink;
+    fitFont(x, head, "800", 52, 38, CC.x1 - CC.x0);
+    x.fillText(head, CC.x0, 342);
 
     /* 2-4. 점수 */
     var sc = String(ch.score);
-    x.fillStyle = CC.rose; x.font = cfont("900", 138);
-    x.fillText(sc, CC.x0, 576);
+    x.fillStyle = CC.rose; x.font = cfont("900", 126);
+    x.fillText(sc, CC.x0, 532);
     var sw = x.measureText(sc).width;
-    x.font = cfont("800", 54);
-    x.fillText("점", CC.x0 + sw + 8, 576);
+    x.font = cfont("800", 48);
+    x.fillText("점", CC.x0 + sw + 8, 532);
 
     /* 2-5. 오늘의 케미 이름 */
     x.fillStyle = CC.ink;
-    fitFont(x, ch.type.name, "700", 50, 34, CC.x1 - CC.x0);
-    x.fillText(ch.type.name, CC.x0, 668);
+    fitFont(x, ch.type.name, "700", 46, 32, CC.x1 - CC.x0);
+    x.fillText(ch.type.name, CC.x0, 612);
 
-    /* 2-6. 내 사주 요약 */
-    x.fillStyle = CC.sub; x.font = cfont("500", 35);
-    x.fillText("내 일주 " + ec.day.text + "(" + ec.day.textH + ") × 키티 병오(丙午)", CC.x0, 744);
-    x.fillStyle = CC.muted; x.font = cfont("500", 33);
-    x.fillText(chartLine(ec) + " | 보충 기운 " + ch.fillNames.join("·"), CC.x0, 824);
-    x.fillStyle = CC.rose; x.font = cfont("600", 32);
-    x.fillText("오늘 행운 컬러 : " + today.color, CC.x0, 900);
+    /* 2-6. 내 일주 · 키티 일주 — 무슨 동물인지까지 */
+    var yA = 694, yB = yA + 56;
+    drawPillarLine(x, yA, "내 일주", ec.day, 26, 38, 36, CC.rose);
+    drawPillarLine(x, yB, "키티 일주", kitty.day, 24, 30, 28, CC.sub);
+
+    /* 2-7. 오행 밸런스 막대 + 강점·보충 기운 */
+    var balEnd = drawBalance(x, ec.counts, yB + 66,
+      "강점 " + bal.strongNames.join("·") + " · 보충 " + ch.fillNames.join("·"));
+    x.fillStyle = CC.rose; x.font = cfont("600", 29);
+    x.fillText("오늘 행운 컬러 : " + today.color, CC.x0, balEnd + 62);
 
     x.restore();
 
@@ -1166,34 +1243,75 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       x.restore();
     });
 
-    /* 4. 오늘의 내 운세 */
-    x.fillStyle = CC.rose; x.font = cfont("800", 34);
-    x.fillText("오늘의 내 운세", CC.x0, 1160);
+    /* 4. 오늘의 내 운세 — 절취선 아래 (총운 · 일·집중 · 관계·기분 · 오늘의 한 팁) */
+    var fTitleY = py + 64;
+    x.fillStyle = CC.rose; x.font = cfont("900", 38);
+    x.fillText("오늘의 내 운세", CC.x0, fTitleY);
+    x.fillStyle = CC.muted; x.font = cfont("600", 24);
+    x.textAlign = "right";
+    x.fillText(ec.day.text + "(" + ec.day.textH + ") · " + ec.day.name, CC.x1, fTitleY);
+    x.textAlign = "left";
 
-    var src = (fort && fort.lines && fort.lines.length) ? fort.lines
-      : ["오늘의 운세를 불러오지 못했어요."];
-    var maxW = 692, lines = [], k, wr;
-    x.font = cfont("500", 41);
-    for (k = 0; k < src.length; k++) {
-      wr = wrapLines(x, src[k], maxW);
-      if (lines.length + wr.length > 4) break;   /* 네 줄을 넘으면 상자를 넘치므로 멈춘다 */
-      lines = lines.concat(wr);
+    var secs = (fort && fort.sections && fort.sections.length) ? fort.sections.slice()
+      : [{ k: "총운", text: "오늘의 운세를 불러오지 못했어요. 새로고침하면 다시 볼 수 있어요." }];
+    var boxTop = fTitleY + 28, boxMax = 1622;
+    var padX = 46, padTop = 42, padBot = 38;
+    var innerW = (CC.x1 - CC.x0) - padX * 2;
+    var sizes = [33, 32, 31, 30, 29, 28], B = null, si, fs, lh, gapB, labelFs, labelW, firstW, blocks, totalLines, boxH, k, li;
+    for (si = 0; si < sizes.length && !B; si++) {
+      fs = sizes[si];
+      lh = Math.round(fs * 1.44);
+      gapB = Math.round(fs * 0.48);
+      labelFs = Math.round(fs * 0.82);
+      x.font = cfont("800", labelFs);
+      labelW = 0;
+      for (k = 0; k < secs.length; k++) labelW = Math.max(labelW, x.measureText(secs[k].k).width);
+      firstW = innerW - labelW - 20;
+      x.font = cfont("500", fs);
+      blocks = []; totalLines = 0;
+      for (k = 0; k < secs.length; k++) {
+        var ls = wrapFirst(x, secs[k].text, firstW, innerW);
+        blocks.push(ls); totalLines += ls.length;
+      }
+      boxH = padTop + fs + (totalLines - 1) * lh + (secs.length - 1) * gapB + Math.round(fs * 0.45) + padBot;
+      if (boxTop + boxH <= boxMax || si === sizes.length - 1) {
+        B = { fs: fs, lh: lh, gap: gapB, labelFs: labelFs, labelW: labelW, blocks: blocks };
+      }
     }
-    if (!lines.length) lines = wrapLines(x, src[0], maxW).slice(0, 4);
+    /* 마지막 크기에서도 넘치면 아래 줄을 덜어 낸다 (겹침·잘림 방지) */
+    function heightOf(b) {
+      var n = 0, i;
+      for (i = 0; i < b.blocks.length; i++) n += b.blocks[i].length;
+      return padTop + b.fs + (n - 1) * b.lh + (b.blocks.length - 1) * b.gap + Math.round(b.fs * 0.45) + padBot;
+    }
+    while (boxTop + heightOf(B) > boxMax && B.blocks.length > 1) {
+      var lastB = B.blocks[B.blocks.length - 1];
+      if (lastB.length > 1) lastB.pop(); else { B.blocks.pop(); secs.pop(); }
+    }
+    boxH = heightOf(B);
 
-    var boxTop = 1196, lineH = 60;
-    var boxH = 88 + (lines.length - 1) * lineH + 78;
-    roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, boxH, 16);
+    roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, boxH, 20);
     x.fillStyle = CC.boxFill; x.fill();
     x.strokeStyle = CC.boxLine; x.lineWidth = 2; x.stroke();
-    x.fillStyle = CC.ink2; x.font = cfont("500", 41);
-    for (k = 0; k < lines.length; k++) x.fillText(lines[k], CC.x0 + 48, boxTop + 88 + k * lineH);
+
+    var ty = boxTop + padTop + B.fs;
+    for (k = 0; k < B.blocks.length; k++) {
+      var bl = B.blocks[k];
+      x.fillStyle = CC.rose; x.font = cfont("800", B.labelFs);
+      x.fillText(secs[k].k, CC.x0 + padX, ty);
+      x.fillStyle = CC.ink2; x.font = cfont("500", B.fs);
+      for (li = 0; li < bl.length; li++) {
+        x.fillText(bl[li], CC.x0 + padX + (li === 0 ? B.labelW + 20 : 0), ty);
+        if (li < bl.length - 1) ty += B.lh;
+      }
+      ty += B.gap + B.lh;
+    }
 
     /* 5. 푸터 */
-    x.fillStyle = CC.sub; x.font = cfont("400", 34);
-    x.fillText("매일 자정마다 새로운 케미가 열려요", CC.x0, boxTop + boxH + 112);
-    x.fillStyle = CC.rose; x.font = cfont("700", 42);
-    x.fillText("todaykitty.kr/chemi.html", CC.x0, boxTop + boxH + 180);
+    x.fillStyle = CC.sub; x.font = cfont("500", 30);
+    x.fillText("매일 자정마다 새로운 케미가 열려요", CC.x0, 1686);
+    x.fillStyle = CC.rose; x.font = cfont("800", 40);
+    x.fillText("todaykitty.kr/chemi.html", CC.x0, 1746);
     return cv;
   }
   $("#saveCard").addEventListener("click", function () {
