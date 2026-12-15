@@ -826,16 +826,12 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     if (b) setCal(b.getAttribute("data-cal"));
   });
   $("#noTime").addEventListener("click", function () { setNoTime(!state.noTime); });
-  ["pointerdown", "touchstart", "click", "focus", "input", "change", "keydown"]
+  /* 입력칸 자체에서만 잠금을 푼다. 부모 요소에 click 리스너를 달면 iOS WebKit 이
+     네이티브 시간 휠을 안 열어주는 버그가 있어(WebKit 294649) 달지 않는다. */
+  ["pointerdown", "touchstart", "focus", "input", "change", "keydown"]
     .forEach(function (ev) {
       $("#birthTime").addEventListener(ev, unlockTime, ev === "touchstart" ? { passive: true } : false);
     });
-  /* 라벨·주변 여백을 탭해도 입력칸으로 포커스 */
-  $("#birthTime").closest(".field").addEventListener("click", function (e) {
-    if (e.target === $("#noTime") || e.target.closest("#noTime")) return;
-    unlockTime();
-    $("#birthTime").focus();
-  });
 
   function parseDate(v) {
     var s = String(v || "").replace(/[^0-9]/g, "");
