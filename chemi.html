@@ -1094,15 +1094,15 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   function layoutSections(c, secs, labelFs, bodyFs, maxW) {
     var out = [];
     for (var i = 0; i < secs.length; i++) {
-      var words = [{ t: secs[i].k, l: true }], ws = String(secs[i].text).split(/\s+/);
-      for (var j = 0; j < ws.length; j++) if (ws[j]) words.push({ t: ws[j], l: false });
+      var words = [{ t: secs[i].k, l: true, gap: 10 }], ws = String(secs[i].text).split(/\s+/);
+      for (var j = 0; j < ws.length; j++) if (ws[j]) words.push({ t: ws[j], l: false, gap: 0 });
       var lines = [], line = [], w = 0;
       for (var k = 0; k < words.length; k++) {
         var wd = words[k];
         c.font = cfont(wd.l ? "800" : "500", wd.l ? labelFs : bodyFs);
-        var sp = line.length ? c.measureText(" ").width : 0;
+        var sp = line.length ? c.measureText(" ").width + line[line.length - 1].gap : 0;
         var ww = c.measureText(wd.t).width;
-        if (line.length && w + sp + ww > maxW) { lines.push(line); line = []; sp = 0; }
+        if (line.length && w + sp + ww > maxW) { lines.push(line); line = []; w = 0; sp = 0; }
         line.push(wd);
         w += sp + ww;
       }
@@ -1295,7 +1295,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           x.font = cfont(wd.l ? "800" : "500", wd.l ? B.labelFs : B.fs);
           x.fillStyle = wd.l ? CC.rose : CC.ink2;
           x.fillText(wd.t, px, ty);
-          px += x.measureText(wd.t).width + (wi < lines[li].length - 1 ? x.measureText(" ").width : 0);
+          px += x.measureText(wd.t).width + (wi < lines[li].length - 1 ? x.measureText(" ").width + wd.gap : 0);
         }
         if (li < lines.length - 1) ty += B.lh;
       }
