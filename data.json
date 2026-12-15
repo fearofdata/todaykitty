@@ -20533,6 +20533,788 @@
    "role": "revenue",
    "note": "2026-12-15 쿠팡 상품 페이지에서 확인한 가격입니다. 같은 날 07:19 스텔로라 유한회사 26,900원 → 09:07 회리슈 유한회사 28,900원(정가 37,700원)으로 판매자가 바뀌어, 특정 금액 대신 '2만 원대'로 표기합니다.",
    "coupang_keyword": "씨플 사무실 방석 키티 허리 쿠션"
+  },
+  {
+   "id": "cshop-pouch-baggu-lunchbag-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "크리에이터샵",
+   "category": "크리에이터샵",
+   "title": "BAGGU 바쿠 런치백 산리오 헬로키티",
+   "subtitle": "53,200원 · 배송비 3,000원 · 보냉 런치백",
+   "image": "./assets/items/cshop-pouch-baggu-lunchbag-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "53,200원",
+   "icon": "🎒",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114473?channelProductNo=12651422370&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAALyFWKiYBQP-Zc7VSk"
+   },
+   "search_keyword": "BAGGU 바쿠 런치백 산리오 헬로키티 보냉백 패딩 가방 귀여운 도시락 가방",
+   "tags": [
+    "BAGGU",
+    "런치백",
+    "보냉백",
+    "가방"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "BAGGU 바쿠 런치백 산리오 헬로키티",
+     "released": "12.15 등록",
+     "price": "53,200원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "53,200원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티) · 스마트스토어 N펀키보이"
+    ],
+    [
+     "상품명(원문)",
+     "BAGGU 바쿠 런치백 산리오 헬로키티 보냉백 패딩 가방 귀여운 도시락 가방"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-cosmetic-large-purple",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "크리에이터샵",
+   "category": "크리에이터샵",
+   "title": "헬로키티 대용량 화장품파우치 (퍼플)",
+   "subtitle": "17,000원 · 배송비 3,000원 · 대용량 메이크업박스",
+   "image": "./assets/items/cshop-pouch-cosmetic-large-purple.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "17,000원",
+   "icon": "👛",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114472?channelProductNo=13436725653&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAMg5CmVTwmeqBFug7U"
+   },
+   "search_keyword": "키티 헬로키티 대용량 화장품파우치 여행용파우치 퍼플 메이크업박스",
+   "tags": [
+    "파우치",
+    "화장품",
+    "대용량",
+    "퍼플"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 대용량 화장품파우치 (퍼플)",
+     "released": "12.15 등록",
+     "price": "17,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "17,000원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "키티 헬로키티 대용량 화장품파우치 여행용파우치 퍼플 메이크업박스"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-multi-daithouse-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "크리에이터샵",
+   "category": "크리에이터샵",
+   "title": "다잇하우스 헬로키티 멀티 파우치",
+   "subtitle": "18,500원 · 배송비 3,000원 · 여행용 멀티 수납",
+   "image": "./assets/items/cshop-pouch-multi-daithouse-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "18,500원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114471?channelProductNo=12574579581&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAALtgNt91jzoeQGn-8A"
+   },
+   "search_keyword": "다잇하우스 헬로키티 멀티 대용량 여행용 휴대용 화장품 파우치 패턴",
+   "tags": [
+    "파우치",
+    "여행",
+    "멀티수납"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "다잇하우스 헬로키티 멀티 파우치",
+     "released": "12.15 등록",
+     "price": "18,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "18,500원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "다잇하우스 헬로키티 멀티 대용량 여행용 휴대용 화장품 파우치 패턴"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-square-simple-2color",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "11% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 심플 사각 파우치 2컬러",
+   "subtitle": "정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-square-simple-2color.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "15,000원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114470?channelProductNo=12696457318&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAL0xJBm_souP5lOmwY"
+   },
+   "search_keyword": "헬로키티 키티 심플 사각 화장품 여행용 휴대용 메이크업 파우치 2컬러",
+   "tags": [
+    "파우치",
+    "사각",
+    "2컬러"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 심플 사각 파우치 2컬러",
+     "released": "12.15 등록",
+     "price": "15,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "15,000원 (정가 17,000원, 11% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 심플 사각 화장품 여행용 휴대용 메이크업 파우치 2컬러"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-mesh-mini-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "11% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 메쉬 미니 파우치",
+   "subtitle": "정가 10,000원 → 8,900원 (11% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-mesh-mini-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "8,900원",
+   "icon": "👛",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114469?channelProductNo=13734316391&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAMyoQln4-Ot8PGwvqg"
+   },
+   "search_keyword": "헬로키티 파우치 메쉬 미니 여행용 화장품파우치 산리오 키티가방",
+   "tags": [
+    "파우치",
+    "메쉬",
+    "미니"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 메쉬 미니 파우치",
+     "released": "12.15 등록",
+     "price": "8,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "8,900원 (정가 10,000원, 11% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 파우치 메쉬 미니 여행용 화장품파우치 산리오 키티가방"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-square-pattern-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "11% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 패턴 사각 파우치",
+   "subtitle": "정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-square-pattern-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "15,000원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114468?channelProductNo=12669471913&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAALzKMypWKhX-qIkpzs"
+   },
+   "search_keyword": "헬로키티 키티 패턴 사각 화장품 여행용 휴대용 메이크업 파우치",
+   "tags": [
+    "파우치",
+    "사각",
+    "패턴"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 패턴 사각 파우치",
+     "released": "12.15 등록",
+     "price": "15,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "15,000원 (정가 17,000원, 11% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 패턴 사각 화장품 여행용 휴대용 메이크업 파우치"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-pvc-large-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "16% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 PVC 대용량 파우치",
+   "subtitle": "정가 12,000원 → 10,000원 (16% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-pvc-large-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "10,000원",
+   "icon": "👛",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114467?channelProductNo=12611833180&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAALvuU1cP1zstP7cDLU"
+   },
+   "search_keyword": "헬로키티 키티 PVC 대용량 다용도 화장품 파우치",
+   "tags": [
+    "파우치",
+    "PVC",
+    "대용량"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 PVC 대용량 파우치",
+     "released": "12.15 등록",
+     "price": "10,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "10,000원 (정가 12,000원, 16% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 PVC 대용량 다용도 화장품 파우치"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-star-pattern-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "11% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 별패턴 파우치",
+   "subtitle": "정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-star-pattern-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "15,000원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114466?channelProductNo=13166159380&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAMQw6YUVZYVVVtbbJo"
+   },
+   "search_keyword": "헬로키티 키티 화장품 파우치 여행용 메이크업 가방 별패턴",
+   "tags": [
+    "파우치",
+    "별패턴",
+    "여행"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 별패턴 파우치",
+     "released": "12.15 등록",
+     "price": "15,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "15,000원 (정가 17,000원, 11% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 화장품 파우치 여행용 메이크업 가방 별패턴"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-foam-handle-kitty",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "8% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 폼 핸들 파우치",
+   "subtitle": "정가 24,500원 → 22,500원 (8% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-foam-handle-kitty.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "22,500원",
+   "icon": "👜",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114465?channelProductNo=13165433559&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAMQuJLXuqCRqpp3y6w"
+   },
+   "search_keyword": "헬로키티 키티 폼 핸들 화장품 파우치 여행용 대용량 메이크업 손잡이 가방",
+   "tags": [
+    "파우치",
+    "손잡이",
+    "대용량"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 폼 핸들 파우치",
+     "released": "12.15 등록",
+     "price": "22,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "22,500원 (정가 24,500원, 8% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 폼 핸들 화장품 파우치 여행용 대용량 메이크업 손잡이 가방"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-leopard-pink-jp",
+   "date": "2026-12-15",
+   "date_label": "상시 판매 · 12.15 확인",
+   "badge": "25% 할인",
+   "category": "크리에이터샵",
+   "title": "일본식 레오파드핑크 파우치",
+   "subtitle": "정가 16,820원 → 12,610원 (25% 할인) · 무료배송",
+   "image": "./assets/items/cshop-pouch-leopard-pink-jp.jpg?v=2026121502",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "12,610원",
+   "icon": "👛",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028073012114464?channelProductNo=13292118148&ac=crtshp&cid=1027120044737248&t=AWsgjnkAA6YpBWiC4AAAAAMYRaCEtW_3WB9NFbs"
+   },
+   "search_keyword": "일본식 파우치 가방 표범 무늬 헬로키티 대용량 대학생 여성 레오파드핑크 피글렛",
+   "tags": [
+    "파우치",
+    "레오파드",
+    "일본"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "일본식 레오파드핑크 파우치",
+     "released": "12.15 등록",
+     "price": "12,610원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "12,610원 (정가 16,820원, 25% 할인)"
+    ],
+    [
+     "배송비",
+     "무료배송"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "일본식 파우치 가방 표범 무늬 헬로키티 대용량 대학생 여성 레오파드핑크 피글렛"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
   }
  ]
 }
