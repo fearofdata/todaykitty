@@ -181,6 +181,9 @@
   /* iOS Safari 는 <input type="time"> 기본 min-width 가 커서 카드 밖으로 넘친다 (2026-12-15) */
   .field input[type="time"]{min-height:44px;text-align:left}
   .field input[type="time"]::-webkit-date-and-time-value{text-align:left;min-width:0}
+  /* 시간 모름이 켜져도 실제로 잠그지 않고 흐리게만 (2026-12-15) */
+  .field input[type="time"].is-dim{opacity:.45}
+  .field input[type="time"].is-dim:focus{opacity:1}
   .field input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(230,0,76,.09)}
   .field .help{font-size:11px;color:var(--muted);font-weight:500}
   .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:10px;padding:3px;gap:3px;background:var(--soft)}
@@ -549,10 +552,10 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       <div class="frow" style="margin-top:14px">
         <div class="field">
           <label for="birthTime">태어난 시간 (선택)</label>
-          <input id="birthTime" name="birthTime" type="time" step="600" disabled>
+          <input id="birthTime" name="birthTime" type="time" step="600" aria-describedby="timeHelp">
           <div class="timetoggle">
-            <button type="button" id="noTime" aria-pressed="true">시간 모름</button>
-            <span class="help">시간을 넣으면 시주까지 4주로 계산해요</span>
+            <button type="button" id="noTime" aria-pressed="false">시간 모름</button>
+            <span class="help" id="timeHelp">시간을 넣으면 시주까지 4주로 계산해요</span>
           </div>
         </div>
         <div class="field">
@@ -704,7 +707,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var today = C.todayInfo();
   var ITEMS = [];
-  var state = { cal: "s", noTime: true, user: null, chemi: null, items: null, todayPick: null };
+  var state = { cal: "s", noTime: false, user: null, chemi: null, items: null, todayPick: null };
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -805,18 +808,34 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     });
     $("#leapWrap").classList.toggle("on", v === "l");
   }
+  /* 시간 모름: 입력칸을 잠그지 않는다. 켜지면 값만 비우고 흐리게 표시하고,
+     입력칸을 탭·포커스·입력하는 순간 스스로 꺼져 바로 입력된다 (2026-12-15) */
   function setNoTime(v) {
-    state.noTime = v;
-    $("#noTime").setAttribute("aria-pressed", String(v));
+    state.noTime = !!v;
+    $("#noTime").setAttribute("aria-pressed", String(state.noTime));
     var t = $("#birthTime");
-    t.disabled = v;
-    if (v) t.value = "";
+    t.disabled = false;
+    t.classList.toggle("is-dim", state.noTime);
+    if (state.noTime) t.value = "";
+  }
+  function unlockTime() {
+    if (state.noTime) setNoTime(false);
   }
   $("#calSeg").addEventListener("click", function (e) {
     var b = e.target.closest("button[data-cal]");
     if (b) setCal(b.getAttribute("data-cal"));
   });
   $("#noTime").addEventListener("click", function () { setNoTime(!state.noTime); });
+  ["pointerdown", "touchstart", "click", "focus", "input", "change", "keydown"]
+    .forEach(function (ev) {
+      $("#birthTime").addEventListener(ev, unlockTime, ev === "touchstart" ? { passive: true } : false);
+    });
+  /* 라벨·주변 여백을 탭해도 입력칸으로 포커스 */
+  $("#birthTime").closest(".field").addEventListener("click", function (e) {
+    if (e.target === $("#noTime") || e.target.closest("#noTime")) return;
+    unlockTime();
+    $("#birthTime").focus();
+  });
 
   function parseDate(v) {
     var s = String(v || "").replace(/[^0-9]/g, "");
@@ -1228,7 +1247,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   renderToday();
   renderKitty();
   setCal("s");
-  setNoTime(true);
+  setNoTime(false);
 
   var seed = today.date.d + today.date.m;
   fetch("assets/data/chemi-items.json", { cache: "no-cache" })
