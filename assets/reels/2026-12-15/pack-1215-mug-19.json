@@ -17,7 +17,7 @@
   "keyword": "키티",
   "hook": {
     "main": "키티 텀블러·머그\n4종 값 정리",
-    "sub": "1만 2,900원부터 · 전부 제휴 직링크",
+    "sub": "30% 할인 머그부터 보온 텀블러까지",
     "chips": [
       "연말 선물"
     ],
@@ -52,7 +52,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 14.4,
-    "bytes": 3711726,
+    "bytes": 3711843,
     "stills": [
       "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-mug-19-check/frame-1-0.0s.jpg",
       "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-mug-19-check/frame-2-0.5s.jpg",
@@ -61,8 +61,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 221.0,
-      "ink_ratio": 0.1677,
+      "mean": 220.99,
+      "ink_ratio": 0.168,
       "practical": {
         "practical": "12,900원부터 25,600원 · 쿠팡",
         "size": 54,
@@ -73,7 +73,7 @@
           1016,
           824
         ],
-        "accent_ratio": 0.1838,
+        "accent_ratio": 0.1839,
         "ok": true
       }
     },
@@ -83,10 +83,10 @@
       1920
     ],
     "cover_stats": {
-      "mean": 221.0,
-      "ink_ratio": 0.1677
+      "mean": 220.99,
+      "ink_ratio": 0.168
     },
-    "motion_diff_0.4s": 12.27,
+    "motion_diff_0.4s": 12.28,
     "cut_timing": {
       "per_cut": 2.4,
       "cuts": 6,
