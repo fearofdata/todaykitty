@@ -47,6 +47,8 @@
     margin:0;background:var(--bg);color:var(--ink);
     font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
     line-height:1.6;-webkit-font-smoothing:antialiased;letter-spacing:-.005em;
+    /* 한글 단어 중간에서 줄이 끊기지 않게 (2026-12-15) — 넘칠 때만 글자 단위로 떨어진다 */
+    word-break:keep-all;overflow-wrap:anywhere;
   }
   a{color:inherit;text-decoration:none}
   button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -211,7 +213,9 @@
 
   /* 결과 */
   .result[hidden]{display:none}
-  .result{margin-top:22px;border:1px solid var(--rose-line);border-radius:18px;background:#fff;overflow:hidden}
+  .result{margin-top:22px;border:1px solid var(--rose-line);border-radius:18px;background:#fff;overflow:hidden;
+    /* 제출·공유 링크 진입 후 스크롤할 때 스티키 헤더(53px)가 킥커·날짜 배지를 덮지 않게 (2026-12-15) */
+    scroll-margin-top:72px}
   .res-top{display:grid;grid-template-columns:1fr 152px;gap:0;border-bottom:1px solid var(--line)}
   .res-top .l{padding:22px}
   .res-top .kick{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--rose)}
@@ -226,13 +230,14 @@
     font-weight:800;letter-spacing:.06em;color:var(--rose);vertical-align:1px}
   .revisit{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--rose-line);border-radius:11px;
     background:var(--rose-soft);font-size:12px;color:#A2325C;line-height:1.75;word-break:keep-all}
-  .res-top .meta{margin-top:12px;font-size:11.5px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .res-top .meta{margin-top:12px;font-size:11.5px;color:#666470;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
   .res-top .meta i{font-style:normal;color:var(--line-2)}
   .score{background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;
     padding:18px;border-left:1px solid var(--line);text-align:center}
-  .score .n{font-size:44px;font-weight:900;letter-spacing:-.06em;color:var(--rose);line-height:1;
-    font-variant-numeric:tabular-nums}
-  .score .n small{font-size:14px;font-weight:800;color:#C56A87;letter-spacing:0;margin-left:1px}
+  .score .n{font-size:44px;font-weight:900;letter-spacing:-.04em;color:var(--rose);line-height:1;
+    font-variant-numeric:tabular-nums;padding-right:2px}
+  /* 마이너스 자간이 마지막 숫자까지 당겨 '점'이 겹치던 문제 — 단위 앞 여백을 확보 (2026-12-15) */
+  .score .n small{font-size:14px;font-weight:800;color:#C56A87;letter-spacing:0;margin-left:6px}
   .score .l{font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--muted);margin-top:6px}
   .score .bar{width:96px;height:6px;border-radius:99px;background:#F0E2E8;margin-top:10px;overflow:hidden}
   .score .bar i{display:block;height:100%;border-radius:99px;background:var(--rose)}
@@ -424,7 +429,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   <section class="hero">
     <span class="kicker" id="todayKicker">키티의 오늘</span>
     <h1>키티와 나의 <em>궁합</em></h1>
-    <p class="lead">1974년 11월 1일생, 병오(丙午) 일주 키티의 사주로 오늘의 컨디션을 읽고,
+    <p class="lead">1974년 11월 1일생, 병오(丙午) · 붉은 말 일주 키티의 사주로 오늘의 컨디션을 읽고,
       내 생년월일로 키티와의 케미를 계산합니다. 마지막엔 부족한 기운을 채우는 키티 럭키템까지.</p>
     <p class="note">재미로 보는 페이지예요. <b>생년월일은 서버로 보내지 않고</b> 이 브라우저에서만 계산합니다.</p>
   </section>
@@ -444,7 +449,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         <span class="d" id="todayDate">—</span>
         <span class="g" id="todayGanji">—</span>
         <span class="gh" id="todayGanjiH">—</span>
-        <span class="w">키티 일주 · 병오(丙午)</span>
+        <span class="w">키티 일주 · 병오(丙午) · 붉은 말</span>
       </div>
       <div class="body">
         <h3 id="todayTone">오늘의 컨디션을 읽는 중…</h3>
@@ -681,7 +686,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
     <noscript>
       <div class="nojs">
-        <b>키티의 사주</b> — 1974년 11월 1일생, 연주 갑인(甲寅) · 월주 갑술(甲戌) · 일주 병오(丙午) · 시주 미상.
+        <b>키티의 사주</b> — 1974년 11월 1일생, 연주 갑인(甲寅) · 월주 갑술(甲戌) · 일주 병오(丙午) · 붉은 말 · 시주 미상.
         오행은 목 3 · 화 2 · 토 1 (금·수 없음)입니다.
         <a href="index.html" style="color:#E6004C;font-weight:700">전체 상품</a> ·
         <a href="calendar.html" style="color:#E6004C;font-weight:700">신상 캘린더</a>에서 이어 보세요.
@@ -707,7 +712,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   </div>
 </footer>
 
-<script src="assets/js/chemi.js?v=20261215n"></script>
+<script src="assets/js/chemi.js?v=20261215o"></script>
 <script src="kitty-track.js?v=20261215items"></script>
 <script>
 (function () {
@@ -791,7 +796,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           '<span class="h">출생 시간 미공개</span></div>';
       }
       return '<div class="pillar' + (r.day ? " day" : "") + '"><span class="k">' + r.k + '</span>' +
-        '<p class="v">' + esc(r.p.text) + '</p><span class="h">' + esc(r.p.textH) + '</span>' +
+        '<p class="v">' + esc(r.p.text) + '</p><span class="h">' + esc(r.p.textH + " · " + r.p.animal) + '</span>' +
         '<p class="oh">' + esc(r.oh) + "</p></div>";
     }).join("");
 
@@ -806,7 +811,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     $("#kittyOhangNote").textContent = "3주 6글자 · " +
       (lacking.zeros.length ? C.OH[lacking.zeros[0]] + "·" + C.OH[lacking.zeros[1]] + " 비어 있음" : "고른 편");
 
-    $("#kittyDefine").innerHTML = "한낮의 햇살 같은 <b>병오(丙午) 일주</b> — 곁에 있으면 마음이 밝아지는 친구";
+    $("#kittyDefine").innerHTML = "한낮의 햇살 같은 <b>병오(丙午) · 붉은 말 일주</b> — 곁에 있으면 마음이 밝아지는 친구";
   }
 
   /* ---------- 3. 폼 ---------- */
@@ -924,7 +929,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     var meta = [];
     meta.push("기본 궁합 " + ch.baseScore + "점 · " + ch.type.baseName);
     meta.push("내 일주 " + ec.day.text + "(" + ec.day.textH + ") · " + ec.day.name);
-    meta.push("키티 일주 " + ch.kittyDay);
+    meta.push("키티 일주 " + C.kittyChart().day.label);
     if (ch.meta) meta.push(ch.meta);
     $("#resMeta").innerHTML = meta.map(esc).join(' <i>|</i> ');
 
@@ -970,7 +975,18 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     $("#saveCard").classList.remove("done");
     $("#saveCard").textContent = "결과 카드 저장";
     setMsg("계산 완료 · 아래 결과를 확인하세요.");
-    if (!fromLink) $("#result").scrollIntoView({ behavior: "smooth", block: "start" });
+    /* 스티키 헤더에 가리지 않도록 #result 의 scroll-margin-top(72px)만큼 띄워 놓는다.
+       공유 링크로 들어온 경우에는 결과를 바로 보여 준다 (2026-12-15) */
+    function scrollToResult() {
+      var box = $("#result");
+      if (!box || box.hidden) return;
+      box.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    if (fromLink) {
+      requestAnimationFrame(function () { setTimeout(scrollToResult, 80); });
+    } else {
+      scrollToResult();
+    }
   }
 
   /* ---------- 공유 ---------- */
@@ -1350,7 +1366,14 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         setTimeout(function () { btn.classList.remove("done"); btn.textContent = "결과 카드 저장"; }, 2400);
       }, "image/png");
     }
-    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(go); } else { go(); }
+    /* Pretendard CDN 이 늦거나 차단되면 fonts.ready 가 영영 안 풀려 저장이 무반응이 된다.
+       1.2초 안에 준비되지 않으면 시스템 폰트로 그린다 (2026-12-15) */
+    if (window.Promise && document.fonts && document.fonts.ready) {
+      Promise.race([
+        document.fonts.ready,
+        new Promise(function (res) { setTimeout(res, 1200); })
+      ]).then(go, go);
+    } else { go(); }
   });
 
   /* ---------- 제출 · 주소 복원 ---------- */
