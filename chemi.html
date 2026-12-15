@@ -1321,12 +1321,12 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       ty += B.gap + B.lh;
     }
 
-    /* 5. 푸터 — 티켓 가운데 정렬, 안내문은 '오늘의 내 운세' 라벨에 맞춘 크기 */
+    /* 5. 푸터 — 티켓 가운데 정렬, '오늘의 내 운세' 라벨과 같은 결로 */
     var cMid = (CC.x0 + CC.x1) / 2;
     x.textAlign = "center";
-    x.fillStyle = "#C25C82"; x.font = cfont("800", 28);
-    x.fillText("매일 자정마다 새로운 케미가 열려요", cMid, 1710);
-    x.fillStyle = CC.muted; x.font = cfont("600", 23);
+    x.fillStyle = CC.rose; x.font = cfont("800", 32);
+    x.fillText("매일 자정마다 새로운 케미가 열려요", cMid, 1706);
+    x.fillStyle = "#C25C82"; x.font = cfont("700", 24);
     x.fillText("todaykitty.kr/chemi.html", cMid, 1748);
     x.textAlign = "left";
     return cv;
