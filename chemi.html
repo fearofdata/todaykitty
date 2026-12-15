@@ -1257,10 +1257,10 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
     var secs = (fort && fort.sections && fort.sections.length) ? fort.sections.slice()
       : [{ k: "총운", text: "오늘의 운세를 불러오지 못했어요. 새로고침하면 다시 볼 수 있어요." }];
-    var boxTop = fTitleY + 28, boxMax = 1626;
+    var boxTop = fTitleY + 28, boxMax = 1664;
     var padX = 46, padTop = 40, padBot = 36;
-    var innerW = (CC.x1 - CC.x0) - padX * 2;
-    var sizes = [33, 32, 31, 30, 29, 28], B = null, si, k, li, wi;
+    var innerW = (CC.x1 - CC.x0) - padX * 2 - 8;   /* 오른쪽 여유 8px */
+    var sizes = [34, 33, 32, 31, 30, 29, 28], B = null, si, k, li, wi;
     function heightFor(fs, lh, gapB, n) {
       return padTop + fs + (n - 1) * lh + (secs.length - 1) * gapB + Math.round(fs * 0.45) + padBot;
     }
@@ -1273,12 +1273,18 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         B = { fs: fs, lh: lh, gap: gapB, labelFs: labelFs, blocks: blocks, h: h };
       }
     }
-    /* 마지막 크기에서도 넘치면 마지막 줄부터 덜어 낸다 (겹침·잘림 방지) */
+    /* 마지막 크기에서도 넘치면 마지막 줄부터 덜어 내고, 잘린 자리에 …를 남긴다 */
+    var cut = false;
     while (boxTop + B.h > boxMax && B.blocks.length > 1) {
       var lastBl = B.blocks[B.blocks.length - 1];
       if (lastBl.lines.length > 1) lastBl.lines.pop(); else { B.blocks.pop(); secs.pop(); }
+      cut = true;
       B.h = padTop + B.fs + (countLines(B.blocks) - 1) * B.lh + (B.blocks.length - 1) * B.gap +
         Math.round(B.fs * 0.45) + padBot;
+    }
+    if (cut && B.blocks.length) {
+      var tail = B.blocks[B.blocks.length - 1].lines, lastLine = tail[tail.length - 1];
+      if (lastLine && lastLine[lastLine.length - 1].t !== "…") lastLine.push({ t: "…", l: false, gap: 0 });
     }
 
     roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, B.h, 20);
@@ -1302,11 +1308,11 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       ty += B.gap + B.lh;
     }
 
-    /* 5. 푸터 */
-    x.fillStyle = CC.sub; x.font = cfont("500", 30);
-    x.fillText("매일 자정마다 새로운 케미가 열려요", CC.x0, 1686);
-    x.fillStyle = CC.rose; x.font = cfont("800", 40);
-    x.fillText("todaykitty.kr/chemi.html", CC.x0, 1746);
+    /* 5. 푸터 — 주소는 작게, 은은하게 */
+    x.fillStyle = CC.muted; x.font = cfont("500", 24);
+    x.fillText("매일 자정마다 새로운 케미가 열려요", CC.x0, 1704);
+    x.fillStyle = "#C25C82"; x.font = cfont("600", 24);
+    x.fillText("todaykitty.kr/chemi.html", CC.x0, 1742);
     return cv;
   }
   $("#saveCard").addEventListener("click", function () {
