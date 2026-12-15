@@ -1,0 +1,18 @@
+{
+ "topic": "HELLO KITTY'S SWEETS MARKET 나고야 가격 정리 (12/16 개막)",
+ "video": "pack-muse-2026-12-16-sweets-price.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-b1-sweets-price.jpg (원천 키비주얼 그대로 사용, 제목·가격·@todaykitty.kr 오버레이)",
+ "recommended_slot": "11시",
+ "growth_score": 88,
+ "recommendation_reason": "오늘 개막 당일 가격 총정리, 대표 상품 가격·가격대 검증 완료",
+ "source": "PR Times 보도자료 25003/4105, kachicollect 2026년 12월 콜라보 정리, 2026-12-16 웹 검증",
+ "source_image": "build/src/sweets-market-kv.png (PR Times 보도자료 대표 이미지) / https://prcdn.freetls.fastly.net/release_image/25003/4105/25003-4105-b43e7996890bc3380a7804e83fe57b4d-980x516.png",
+ "verified_facts": [
+  "2026-12-16(수)~12-30(수), 마츠자카야 나고야점 본관 7층 대최사장, 입장료 무료",
+  "가격대 220~4,620엔, 가격은 모두 세금 포함(PR Times 본문 명시)",
+  "헬로키티 마스코트 초코 2,640엔, 나고야 한정 캔버스 파우치 1,760엔, 나고야 한정 백운석 흡수 코스터 1,320엔",
+  "영업 10:00~18:00, 최종일 17시 폐장, 회기 중 무휴",
+  "1회계 세금 포함 5,500엔 이상 구매 시 선착순 오리지널 미니 자 증정"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-16/pack-muse-2026-12-16-sweets-price.mp4"
+}
