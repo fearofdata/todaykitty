@@ -1133,12 +1133,10 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       x.fillStyle = CC.ink; x.font = cfont("800", 26);
       x.fillText(C.OH[i], cx, nameY);
       x.fillStyle = CC.muted; x.font = cfont("600", 20);
-      x.fillText(C.OH_H[i], cx + 28, nameY);
-      x.textAlign = "right";
+      x.fillText(C.OH_H[i], cx + 29, nameY);
       x.fillStyle = counts[i] > 0 ? CC.ink : CC.muted;
       x.font = cfont("800", 24);
-      x.fillText(String(counts[i]), cx + colW, nameY);
-      x.textAlign = "left";
+      x.fillText(String(counts[i]), cx + 54, nameY);
       roundPath(x, cx, trackY, colW, 14, 7);
       x.fillStyle = "#F3EEF1"; x.fill();
       if (counts[i] > 0) {
@@ -1261,7 +1259,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     for (si = 0; si < sizes.length && !B; si++) {
       fs = sizes[si];
       lh = Math.round(fs * 1.44);
-      gapB = Math.round(fs * 0.48);
+      gapB = Math.round(fs * 0.62);
       labelFs = Math.round(fs * 0.82);
       x.font = cfont("800", labelFs);
       labelW = 0;
@@ -1298,7 +1296,9 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     for (k = 0; k < B.blocks.length; k++) {
       var bl = B.blocks[k];
       x.fillStyle = CC.rose; x.font = cfont("800", B.labelFs);
-      x.fillText(secs[k].k, CC.x0 + padX, ty);
+      x.textAlign = "right";
+      x.fillText(secs[k].k, CC.x0 + padX + B.labelW, ty);
+      x.textAlign = "left";
       x.fillStyle = CC.ink2; x.font = cfont("500", B.fs);
       for (li = 0; li < bl.length; li++) {
         x.fillText(bl[li], CC.x0 + padX + (li === 0 ? B.labelW + 20 : 0), ty);
