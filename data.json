@@ -1,7 +1,7 @@
 {
  "title": "헬로키티 신상 허브",
- "updated": "2026-12-15 가격·재고·행사 기간은 2026-12-15 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 이번에 추가한 상품은 쿠팡파트너스·오늘의집 큐레이터·네이버 쇼핑커넥트 제휴 링크와 올리브영 공식 상품 링크로 연결됩니다.",
- "notice": "가격·재고·행사 기간은 2026-12-13 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다. 이번에 추가한 12종은 오늘의집 큐레이터(3%)·링크프라이스(교보문고·클룩 자동 승인 머천트) 제휴 직링크로 연결됩니다.",
+ "updated": "2026-12-16",
+ "notice": "가격·재고·행사 기간은 2026-12-16 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
  "categories": [
   "편의점·마트",
   "카페·푸드",
@@ -21421,6 +21421,1809 @@
    "role": "bait",
    "note": "2026-12-15 13:42 다이소몰 상품 페이지에서 확인한 판매가입니다.",
    "search_keyword": "다이소 헬로키티 코듀로이 파우치 대형"
+  },
+  {
+   "id": "jp-shimamura-happybag-kitty-6set",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 헬로키티 레이디스 6점 세트 해피백",
+   "subtitle": "3,300엔 · 매장 12.16~ / 온라인 15:00~",
+   "image": "./assets/items/jp-shimamura-happybag-kitty-6set.jpg?v=2026121601",
+   "imageCredit": "시마무라",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "3,300엔",
+   "icon": "🎀",
+   "link": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=4",
+   "link_label": "시마무라 공식 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "해피백",
+    "산리오",
+    "어패럴"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 점수 제한 있음",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 레이디스 6점 세트",
+     "released": "12.16",
+     "price": "3,300엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 상품 페이지",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=4"
+    },
+    {
+     "label": "시마무라 해피백 안내",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-ku-shimamura-20261214/"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "점수 제한이 있어 12/16 전단의 매장별 안내를 확인",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "사이즈는 공식 상품 페이지가 M·L·LL·3L·4L, 전단 품번표가 5L까지라 매장에서 재확인하는 편이 안전합니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,300엔 (본체 3,000엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 온라인 15:00"
+    ],
+    [
+     "구성",
+     "토트백, 트레이너 2종(아이보리 총무늬·핑크), 반팔 티셔츠, 네이비 팬츠, 슈슈 — 6점"
+    ],
+    [
+     "사이즈",
+     "M·L·LL·3L·4L (공식 상품 페이지) · 전단 품번표에는 5L도 있음"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 해피백 상품 페이지와 산리오 공식 발표(2026.12.14)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-happybag-kuromi-6set",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 쿠로미 레이디스 6점 세트 해피백",
+   "subtitle": "3,300엔 · 키티 세트와 별개 캐릭터",
+   "image": "./assets/items/jp-shimamura-happybag-kuromi-6set.jpg?v=2026121601",
+   "imageCredit": "시마무라",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "3,300엔",
+   "icon": "🖤",
+   "link": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=5",
+   "link_label": "시마무라 공식 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "해피백",
+    "쿠로미",
+    "어패럴"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 점수 제한 있음",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "쿠로미 레이디스 6점 세트",
+     "released": "12.16",
+     "price": "3,300엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 상품 페이지",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=5"
+    },
+    {
+     "label": "시마무라 해피백 안내",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-ku-shimamura-20261214/"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "점수 제한이 있어 12/16 전단의 매장별 안내를 확인",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "헬로키티와 같은 가격·같은 구성 수의 별개 세트입니다. 캐릭터가 쿠로미이므로 키티 상품으로 표기하지 않습니다."
+   },
+   "specs": [
+    [
+     "캐릭터",
+     "쿠로미 (헬로키티 상품 아님)"
+    ],
+    [
+     "가격",
+     "3,300엔 (본체 3,000엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 온라인 15:00"
+    ],
+    [
+     "구성",
+     "토트백, 집업 파카, 긴팔 티셔츠, 반팔 티셔츠, 쇼트팬츠, 슈슈 — 6점"
+    ],
+    [
+     "사이즈",
+     "M·L·LL·3L·4L (공식 상품 페이지) · 전단 품번표에는 5L도 있음"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 해피백 상품 페이지와 산리오 공식 발표(2026.12.14)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-socks6-sanrio",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 한정",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 산리오 캐릭터즈 양말 6족 세트 (긴차쿠 파우치 포함)",
+   "subtitle": "1,100엔 · 매장만 · 레이디스 23~25cm",
+   "image": "./assets/items/jp-shimamura-socks6-sanrio.jpg?v=2026121601",
+   "imageCredit": "시마무라",
+   "store": "시마무라 매장",
+   "price": "1,100엔",
+   "icon": "🧦",
+   "link": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=17",
+   "link_label": "시마무라 공식 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "해피백",
+    "양말",
+    "산리오"
+   ],
+   "sale_method": "현장 판매",
+   "sale_note": "2026-12-16 확인 · 전국 시마무라 매장만 (공식 안내에 온라인 판매 없음)",
+   "channel_type": "offline",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "산리오 캐릭터즈 양말 6족 (레이디스)",
+     "released": "12.16",
+     "price": "1,100엔",
+     "channel": "시마무라 매장"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 상품 페이지",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/item/?no=17"
+    },
+    {
+     "label": "시마무라 해피백 안내",
+     "url": "https://www.shimamura.gr.jp/shimamura/2026_27year/happybag/"
+    }
+   ],
+   "stock_guide": {
+    "app": "현장 방문",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "양말 6족과 긴차쿠 파우치가 한 세트",
+     "매장별 입고 수량이 달라 오전에 도는 편이 안전",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "헬로키티·쿠로미 어패럴 세트와 달리 온라인 판매 안내가 없습니다. 매장에서만 확인된 상품입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,100엔 (본체 1,000엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16"
+    ],
+    [
+     "구성",
+     "양말 6족 + 긴차쿠(조임주머니) 파우치"
+    ],
+    [
+     "사이즈",
+     "레이디스 23~25cm · 키즈 15~20cm / 19~24cm"
+    ],
+    [
+     "캐릭터",
+     "레이디스 10종 (헬로키티, 쿠로미, 행귀동, 포챠코, 슈가바니즈, 폼폼푸린, 시나모롤, 마론크림, 패티&지미, 마이멜로디)"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장 (온라인 판매 안내 없음)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 해피백 상품 페이지(2026.12.16 확인) 기준입니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-plush-s",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 봉제인형 S (체리)",
+   "subtitle": "3,960엔 · 파티 데코레이팅 16종 중 최고가",
+   "image": "./assets/items/jp-kiddyland-etoile-plush-s.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,960엔",
+   "icon": "🧸",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032309.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "봉제인형"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "봉제인형 S (체리)",
+     "released": "12.18",
+     "price": "3,960엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032309.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,960엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "약 H170mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-pair-mascot",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 봉제인형 페어 마스코트 (체리)",
+   "subtitle": "3,630엔 · 2개 1조 마스코트",
+   "image": "./assets/items/jp-kiddyland-etoile-pair-mascot.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,630엔",
+   "icon": "🍒",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032316.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "봉제인형",
+    "마스코트"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~ · 온라인은 12/16 08:20 기준 품절",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "봉제인형 페어 마스코트 (체리)",
+     "released": "12.18",
+     "price": "3,630엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032316.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,630엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "약 H170mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-heart-canbadge",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 트레이딩 하트 캔배지 (5종 랜덤)",
+   "subtitle": "660엔 · 블라인드 5종",
+   "image": "./assets/items/jp-kiddyland-etoile-heart-canbadge.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "660엔",
+   "icon": "📛",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032323.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "트레이딩",
+    "캔배지"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "트레이딩 하트 캔배지 (5종 랜덤)",
+     "released": "12.18",
+     "price": "660엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032323.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "660엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 5점(1세트)"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-marker-charm",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 트레이딩 아크릴 마커 참 (4종 랜덤)",
+   "subtitle": "990엔 · 블라인드 4종",
+   "image": "./assets/items/jp-kiddyland-etoile-marker-charm.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "990엔",
+   "icon": "🔖",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032330.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "트레이딩",
+    "참"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "트레이딩 아크릴 마커 참 (4종 랜덤)",
+     "released": "12.18",
+     "price": "990엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032330.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "990엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W37~50mm × H40~50mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 4점(1세트)"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-carabiner",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 트레이딩 아크릴 카라비너 (4종 랜덤)",
+   "subtitle": "1,320엔 · 블라인드 4종",
+   "image": "./assets/items/jp-kiddyland-etoile-carabiner.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "1,320엔",
+   "icon": "🔗",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032347.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "트레이딩",
+    "카라비너"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "트레이딩 아크릴 카라비너 (4종 랜덤)",
+     "released": "12.18",
+     "price": "1,320엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032347.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,320엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W42~60mm × H57~60mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 4점(1세트)"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-clear-multi-sticker",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 클리어 멀티 스티커",
+   "subtitle": "770엔 · 파티 데코레이팅 최저가",
+   "image": "./assets/items/jp-kiddyland-etoile-clear-multi-sticker.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "770엔",
+   "icon": "🌈",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032354.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "스티커"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~ · 온라인은 12/16 08:20 기준 품절",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "클리어 멀티 스티커",
+     "released": "12.18",
+     "price": "770엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032354.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "770엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-pair-keyholder",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 페어 아크릴 키홀더 (2개 세트)",
+   "subtitle": "1,650엔 · 2개 1세트",
+   "image": "./assets/items/jp-kiddyland-etoile-pair-keyholder.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "1,650엔",
+   "icon": "🗝️",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032361.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "키홀더"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "페어 아크릴 키홀더 (2개 세트)",
+     "released": "12.18",
+     "price": "1,650엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032361.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,650엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W35mm × H65mm (1개)"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-beads-charm",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 비즈 참",
+   "subtitle": "2,750엔 · 체인 참 장식",
+   "image": "./assets/items/jp-kiddyland-etoile-beads-charm.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "2,750엔",
+   "icon": "📿",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032378.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "참"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "비즈 참",
+     "released": "12.18",
+     "price": "2,750엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032378.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,750엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-clear-pouch",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 클리어 파우치",
+   "subtitle": "3,080엔 · 투명 파우치",
+   "image": "./assets/items/jp-kiddyland-etoile-clear-pouch.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,080엔",
+   "icon": "👝",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032385.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "파우치"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "클리어 파우치",
+     "released": "12.18",
+     "price": "3,080엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032385.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,080엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W70mm × H115mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-mini-pouch",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 스냅 버튼 미니 파우치",
+   "subtitle": "2,420엔 · 스냅 버튼 여밈",
+   "image": "./assets/items/jp-kiddyland-etoile-mini-pouch.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "2,420엔",
+   "icon": "👛",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032392.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "파우치"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "스냅 버튼 미니 파우치",
+     "released": "12.18",
+     "price": "2,420엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032392.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,420엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W110mm × H90mm × D20mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-kinchaku-tote",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 긴차쿠 토트",
+   "subtitle": "3,850엔 · 조임주머니형 토트",
+   "image": "./assets/items/jp-kiddyland-etoile-kinchaku-tote.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,850엔",
+   "icon": "👜",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032408.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "가방",
+    "토트"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "긴차쿠 토트",
+     "released": "12.18",
+     "price": "3,850엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032408.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,850엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W410mm × H380mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-cutlery",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 커트러리 세트 (포크·스푼)",
+   "subtitle": "1,870엔 · 포크와 스푼 2개",
+   "image": "./assets/items/jp-kiddyland-etoile-cutlery.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "1,870엔",
+   "icon": "🍴",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032415.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "커트러리",
+    "주방"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "커트러리 세트 (포크·스푼)",
+     "released": "12.18",
+     "price": "1,870엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032415.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,870엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "포크 W21×H100mm · 스푼 W17×H102mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-plate",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 플레이트",
+   "subtitle": "3,630엔 · 지름 165mm",
+   "image": "./assets/items/jp-kiddyland-etoile-plate.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,630엔",
+   "icon": "🍽️",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032422.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "플레이트",
+    "주방"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "플레이트",
+     "released": "12.18",
+     "price": "3,630엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032422.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,630엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "지름 165mm × H17mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-postcard",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 포스트카드 세트 (4장)",
+   "subtitle": "660엔 · 4장 1세트",
+   "image": "./assets/items/jp-kiddyland-etoile-postcard.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "660엔",
+   "icon": "✉️",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032439.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "문구",
+    "엽서"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "포스트카드 세트 (4장)",
+     "released": "12.18",
+     "price": "660엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032439.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "660엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-eco-bag",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 에코백",
+   "subtitle": "2,750엔 · W390×H300×D130mm",
+   "image": "./assets/items/jp-kiddyland-etoile-eco-bag.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "2,750엔",
+   "icon": "🛍️",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032446.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "가방",
+    "에코백"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "에코백",
+     "released": "12.18",
+     "price": "2,750엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032446.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,750엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "사이즈",
+     "W390mm × H300mm × D130mm"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-kiddyland-etoile-thermo-bottle",
+   "date": "2026-12-18",
+   "date_label": "12.14 예약 · 12.18 매장",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "헬로키티 × 에투알 에 그리오트 서모 보틀",
+   "subtitle": "3,520엔 · 보온 병",
+   "image": "./assets/items/jp-kiddyland-etoile-thermo-bottle.jpg?v=2026121601",
+   "imageCredit": "키디랜드 / 산리오",
+   "store": "키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인",
+   "price": "3,520엔",
+   "icon": "🥤",
+   "link": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032453.html",
+   "link_label": "하라주쿠 키디랜드 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "키디랜드",
+    "에투알 에 그리오트",
+    "산리오",
+    "보틀",
+    "리빙"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "서모 보틀",
+     "released": "12.18",
+     "price": "3,520엔",
+     "channel": "키디랜드"
+    }
+   ],
+   "channels": [
+    {
+     "label": "하라주쿠 키디랜드 온라인 상품 페이지",
+     "url": "https://store.shopping.yahoo.co.jp/harajuku-kiddyland/4580873032453.html"
+    },
+    {
+     "label": "키디랜드 행사 안내",
+     "url": "https://www.kiddyland.co.jp/event/kitty_etoile/"
+    },
+    {
+     "label": "산리오 공식 발표",
+     "url": "https://www.sanrio.co.jp/news/goods/kt-etoile-et-griotte-20261125/"
+    }
+   ],
+   "stock_guide": {
+    "app": "키디랜드",
+    "steps": [
+     "하라주쿠 키디랜드 온라인에서 선행예약 (12/14 12:00~)",
+     "매장은 12/18부터 키디랜드 24개 매장에서 판매",
+     "2,500엔 이상 구매하면 홀로그램 스티커 1장 (4종 랜덤)",
+     "매장별로 취급하지 않는 상품이 있음"
+    ],
+    "tip": "트레이딩 상품은 블라인드 포장이라 그림을 고를 수 없습니다. 온라인 발송은 12/18 이후 순차입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,520엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.18 매장 · 온라인 선행예약 12.14 12:00~"
+    ],
+    [
+     "판매처",
+     "키디랜드 24개 매장, 하라주쿠 키디랜드 온라인"
+    ],
+    [
+     "구매 제한",
+     "1회 결제 1점"
+    ],
+    [
+     "특전",
+     "2,500엔 이상 구매 시 홀로그램 스티커 1장 (4종 랜덤, 1회 최대 4장)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
   }
  ]
 }
