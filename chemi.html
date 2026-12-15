@@ -1079,16 +1079,6 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       cx += c.measureText(text.charAt(i)).width + tracking;
     }
   }
-  function wrapLines(c, text, maxW) {
-    var words = String(text || "").split(/\s+/), out = [], line = "";
-    for (var i = 0; i < words.length; i++) {
-      var t = line ? line + " " + words[i] : words[i];
-      if (c.measureText(t).width > maxW && line) { out.push(line); line = words[i]; }
-      else line = t;
-    }
-    if (line) out.push(line);
-    return out;
-  }
   /* 이름이 길면 한 줄에 들어오도록 글자 크기를 줄인다 */
   function fitFont(c, text, weight, base, min, maxW) {
     var s = base;
@@ -1099,6 +1089,32 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
     s = Math.max(min, s);
     c.font = cfont(weight, s);
     return s;
+  }
+  /* 라벨 + 본문을 한 흐름으로 줄바꿈한다 — 라벨은 굵은 로즈로 문장 앞에 이어 붙는다 */
+  function layoutSections(c, secs, labelFs, bodyFs, maxW) {
+    var out = [];
+    for (var i = 0; i < secs.length; i++) {
+      var words = [{ t: secs[i].k, l: true }], ws = String(secs[i].text).split(/\s+/);
+      for (var j = 0; j < ws.length; j++) if (ws[j]) words.push({ t: ws[j], l: false });
+      var lines = [], line = [], w = 0;
+      for (var k = 0; k < words.length; k++) {
+        var wd = words[k];
+        c.font = cfont(wd.l ? "800" : "500", wd.l ? labelFs : bodyFs);
+        var sp = line.length ? c.measureText(" ").width : 0;
+        var ww = c.measureText(wd.t).width;
+        if (line.length && w + sp + ww > maxW) { lines.push(line); line = []; sp = 0; }
+        line.push(wd);
+        w += sp + ww;
+      }
+      if (line.length) lines.push(line);
+      out.push({ lines: lines });
+    }
+    return out;
+  }
+  function countLines(blocks) {
+    var n = 0, i;
+    for (i = 0; i < blocks.length; i++) n += blocks[i].lines.length;
+    return n;
   }
   /* 일주 한 줄 — 라벨 + 갑자 + 무슨 동물인지 (2026-12-15) */
   function drawPillarLine(x, y, label, p, labelSize, textSize, animalSize, animalColor) {
@@ -1145,17 +1161,6 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       }
     }
     return trackY + 14;
-  }
-  /* 첫 줄은 라벨 뒤에서 시작하고, 다음 줄부터는 왼쪽 끝에서 채우는 줄바꿈 */
-  function wrapFirst(c, text, firstW, restW) {
-    var words = String(text || "").split(/\s+/), out = [], line = "", w = firstW;
-    for (var i = 0; i < words.length; i++) {
-      var t = line ? line + " " + words[i] : words[i];
-      if (c.measureText(t).width > w && line) { out.push(line); line = words[i]; w = restW; }
-      else line = t;
-    }
-    if (line) out.push(line);
-    return out;
   }
   /* 배경 — 로즈 풀블리드 + 리본 패턴 (노치 안쪽에도 같은 결로 다시 칠한다) */
   function paintBackground(c) {
@@ -1252,57 +1257,47 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
 
     var secs = (fort && fort.sections && fort.sections.length) ? fort.sections.slice()
       : [{ k: "총운", text: "오늘의 운세를 불러오지 못했어요. 새로고침하면 다시 볼 수 있어요." }];
-    var boxTop = fTitleY + 28, boxMax = 1622;
-    var padX = 46, padTop = 42, padBot = 38;
+    var boxTop = fTitleY + 28, boxMax = 1626;
+    var padX = 46, padTop = 40, padBot = 36;
     var innerW = (CC.x1 - CC.x0) - padX * 2;
-    var sizes = [33, 32, 31, 30, 29, 28], B = null, si, fs, lh, gapB, labelFs, labelW, firstW, blocks, totalLines, boxH, k, li;
+    var sizes = [33, 32, 31, 30, 29, 28], B = null, si, k, li, wi;
+    function heightFor(fs, lh, gapB, n) {
+      return padTop + fs + (n - 1) * lh + (secs.length - 1) * gapB + Math.round(fs * 0.45) + padBot;
+    }
     for (si = 0; si < sizes.length && !B; si++) {
-      fs = sizes[si];
-      lh = Math.round(fs * 1.44);
-      gapB = Math.round(fs * 0.62);
-      labelFs = Math.round(fs * 0.82);
-      x.font = cfont("800", labelFs);
-      labelW = 0;
-      for (k = 0; k < secs.length; k++) labelW = Math.max(labelW, x.measureText(secs[k].k).width);
-      firstW = innerW - labelW - 20;
-      x.font = cfont("500", fs);
-      blocks = []; totalLines = 0;
-      for (k = 0; k < secs.length; k++) {
-        var ls = wrapFirst(x, secs[k].text, firstW, innerW);
-        blocks.push(ls); totalLines += ls.length;
-      }
-      boxH = padTop + fs + (totalLines - 1) * lh + (secs.length - 1) * gapB + Math.round(fs * 0.45) + padBot;
-      if (boxTop + boxH <= boxMax || si === sizes.length - 1) {
-        B = { fs: fs, lh: lh, gap: gapB, labelFs: labelFs, labelW: labelW, blocks: blocks };
+      var fs = sizes[si], lh = Math.round(fs * 1.44), gapB = Math.round(fs * 0.6);
+      var labelFs = Math.round(fs * 0.80);
+      var blocks = layoutSections(x, secs, labelFs, fs, innerW);
+      var h = heightFor(fs, lh, gapB, countLines(blocks));
+      if (boxTop + h <= boxMax || si === sizes.length - 1) {
+        B = { fs: fs, lh: lh, gap: gapB, labelFs: labelFs, blocks: blocks, h: h };
       }
     }
-    /* 마지막 크기에서도 넘치면 아래 줄을 덜어 낸다 (겹침·잘림 방지) */
-    function heightOf(b) {
-      var n = 0, i;
-      for (i = 0; i < b.blocks.length; i++) n += b.blocks[i].length;
-      return padTop + b.fs + (n - 1) * b.lh + (b.blocks.length - 1) * b.gap + Math.round(b.fs * 0.45) + padBot;
+    /* 마지막 크기에서도 넘치면 마지막 줄부터 덜어 낸다 (겹침·잘림 방지) */
+    while (boxTop + B.h > boxMax && B.blocks.length > 1) {
+      var lastBl = B.blocks[B.blocks.length - 1];
+      if (lastBl.lines.length > 1) lastBl.lines.pop(); else { B.blocks.pop(); secs.pop(); }
+      B.h = padTop + B.fs + (countLines(B.blocks) - 1) * B.lh + (B.blocks.length - 1) * B.gap +
+        Math.round(B.fs * 0.45) + padBot;
     }
-    while (boxTop + heightOf(B) > boxMax && B.blocks.length > 1) {
-      var lastB = B.blocks[B.blocks.length - 1];
-      if (lastB.length > 1) lastB.pop(); else { B.blocks.pop(); secs.pop(); }
-    }
-    boxH = heightOf(B);
 
-    roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, boxH, 20);
+    roundPath(x, CC.x0, boxTop, CC.x1 - CC.x0, B.h, 20);
     x.fillStyle = CC.boxFill; x.fill();
     x.strokeStyle = CC.boxLine; x.lineWidth = 2; x.stroke();
 
     var ty = boxTop + padTop + B.fs;
     for (k = 0; k < B.blocks.length; k++) {
-      var bl = B.blocks[k];
-      x.fillStyle = CC.rose; x.font = cfont("800", B.labelFs);
-      x.textAlign = "right";
-      x.fillText(secs[k].k, CC.x0 + padX + B.labelW, ty);
-      x.textAlign = "left";
-      x.fillStyle = CC.ink2; x.font = cfont("500", B.fs);
-      for (li = 0; li < bl.length; li++) {
-        x.fillText(bl[li], CC.x0 + padX + (li === 0 ? B.labelW + 20 : 0), ty);
-        if (li < bl.length - 1) ty += B.lh;
+      var lines = B.blocks[k].lines;
+      for (li = 0; li < lines.length; li++) {
+        var px = CC.x0 + padX;
+        for (wi = 0; wi < lines[li].length; wi++) {
+          var wd = lines[li][wi];
+          x.font = cfont(wd.l ? "800" : "500", wd.l ? B.labelFs : B.fs);
+          x.fillStyle = wd.l ? CC.rose : CC.ink2;
+          x.fillText(wd.t, px, ty);
+          px += x.measureText(wd.t).width + (wi < lines[li].length - 1 ? x.measureText(" ").width : 0);
+        }
+        if (li < lines.length - 1) ty += B.lh;
       }
       ty += B.gap + B.lh;
     }
