@@ -1107,6 +1107,19 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         w += sp + ww;
       }
       if (line.length) lines.push(line);
+      /* 마지막 줄에 짧은 단어 하나만 남으면 앞 줄에서 한 단어를 내려 균형을 맞춘다 */
+      if (lines.length > 1) {
+        var lastL = lines[lines.length - 1], prevL = lines[lines.length - 2];
+        if (lastL.length === 1 && prevL.length > 2) {
+          var cand = prevL[prevL.length - 1];
+          c.font = cfont(lastL[0].l ? "800" : "500", lastL[0].l ? labelFs : bodyFs);
+          var wLast = c.measureText(lastL[0].t).width + lastL[0].gap;
+          c.font = cfont(cand.l ? "800" : "500", cand.l ? labelFs : bodyFs);
+          var wCand = c.measureText(cand.t).width;
+          c.font = cfont("500", bodyFs);
+          if (wCand + c.measureText(" ").width + wLast <= maxW) { prevL.pop(); lastL.unshift(cand); }
+        }
+      }
       out.push({ lines: lines });
     }
     return out;
