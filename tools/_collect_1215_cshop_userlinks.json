@@ -1,0 +1,38 @@
+{
+  "note": "사용자가 2026-12-15 직접 전달한 쇼핑커넥트 제휴 직링크 10개와, 각 링크를 브라우저로 열어 확인한 실제 도착 상품 페이지(스마트스토어) 정보",
+  "items": [
+    {
+      "n": 1,
+      "id": "cshop-pouch-baggu-lunchbag-kitty",
+      "given_link": "https://brandconnect.naver.com/affiliates/1028073012114473?channelProductNo=12075211247&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMOaK6sYwTq7f1QzY",
+      "dest": "https://smartstore.naver.com/funkeyboy/products/12651422370",
+      "store": "N펀키보이",
+      "page_title": "BAGGU 바쿠 런치백 산리오 헬로키티 보냉백 패딩 가방 귀여운 도시락 가방",
+      "price": "53,200원",
+      "shipping": "3,000원",
+      "og_image": "https://shop-phinf.pstatic.net/20260626_199/17824459553393iEX1_JPEG/11645034462010489_888577587.JPG?type=o1000"
+    },
+    {
+      "n": 2,
+      "id": "cshop-pouch-cosmetic-large-purple",
+      "given_link": "https://brandconnect.naver.com/affiliates/1028073012114472?channelProductNo=12583041035&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMOe4b4e6d5bU0W6I",
+      "dest": "https://smartstore.naver.com/daithouse/products/13436725653",
+      "store": "다잇하우스",
+      "page_title": "키티 헬로키티 대용량 화장품파우치 여행용파우치 퍼플 메이크업박스",
+      "price": "17,000원",
+      "shipping": "3,000원",
+      "og_image": "https://shop-phinf.pstatic.net/20260422_26/17768355769145b51U_JPEG/131664131808314964_562916225.jpg?type=o1000"
+    },
+    {
+      "n": 3,
+      "id": "cshop-pouch-multi-daithouse-kitty",
+      "given_link": "https://brandconnect.naver.com/affiliates/1028073012114471?channelProductNo=12583201830&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMTnnJcCw6b8e8aY0",
+      "dest": "https://smartstore.naver.com/daithouse/products/12574579581",
+      "store": "다잇하우스",
+      "page_title": "다잇하우스 헬로키티 멀티 대용량 여행용 휴대용 화장품 파우치 패턴",
+      "price": "18,500원",
+      "shipping": "3,000원 (30,000원 이상 무료배송)",
+      "og_image": "https://shop-phinf.pstatic.net/20261026_287/1792997201230eIbUc_PNG/127130103306167729_1088097180.png?type=o1000"
+    }
+  ]
+}
