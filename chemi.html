@@ -796,7 +796,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
           '<span class="h">출생 시간 미공개</span></div>';
       }
       return '<div class="pillar' + (r.day ? " day" : "") + '"><span class="k">' + r.k + '</span>' +
-        '<p class="v">' + esc(r.p.text) + '</p><span class="h">' + esc(r.p.textH + " · " + r.p.animal) + '</span>' +
+        '<p class="v">' + esc(r.p.text) + '</p><span class="h">' + esc(r.p.textH + " · " + r.p.name) + '</span>' +
         '<p class="oh">' + esc(r.oh) + "</p></div>";
     }).join("");
 
