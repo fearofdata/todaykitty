@@ -1,0 +1,18 @@
+{
+ "topic": "시마무라 산리오캐릭터즈 해피백 가격 정리 (12/16 오늘 발매)",
+ "video": "pack-muse-2026-12-16-shimamura-price.mp4, 1080x1920, 12초, 오디오 트랙 1개(단일 음성)",
+ "cover": "cover-a1-shimamura-price.jpg (원천 전단지 그대로 사용, 제목·가격·@todaykitty.kr 오버레이)",
+ "recommended_slot": "07시",
+ "growth_score": 90,
+ "recommendation_reason": "오늘 발매 당일 가격 총정리, 양말·어패럴 가격 모두 검증 완료",
+ "source": "inside-games 2026-12-15 기사(어패럴), inside-games 2026-12-14 기사(양말), excite/니지멘, 2026-12-16 웹 검증",
+ "source_image": "build/src/shimamura-socks-1.jpg (시마무라 공식 전단지, excite 경유) / https://imgc.eximg.jp/i=https%253A%252F%252Fs.eximg.jp%252Fexnews%252Ffeed%252FNijimen%252F66%252FNijimen_0000000000685318%252FNijimen_0000000000685318_4.jpg,quality=70,type=jpg",
+ "verified_facts": [
+  "양말 6족 세트 + 킨차쿠 파우치 1,100엔(세금 포함), 본체 1,000엔",
+  "어패럴 6점 세트 3,300엔(세금 포함), 키티·크로미 2종",
+  "2026-12-16(수) 발매, 전국 시마무라 매장 + 온라인 시마무라 파크 당일 15시부터",
+  "부인 양말 10종 캐릭터(키티·크로미·한교돈·포차코·슈가버니즈·폼폼푸린·시나모롤·마론크림·패티&지미·마이멜로디), 부인 23~25cm, 키즈 15~24cm",
+  "일부 점포 입고 없음(후쿠오카 텐진점 등)"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-16/pack-muse-2026-12-16-shimamura-price.mp4"
+}
