@@ -1,0 +1,51 @@
+{
+ "item_id": "pack-1215-beauty-13",
+ "title": "1만 원대 키티 뷰티 4종",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "21",
+ "growth_score": 76,
+ "growth_reason": "연말 뷰티 소비 시즌에 맞춘 1만 원대 4종 — 데일리 소모품이라 저장·재구매 전환이 좋고, 쿠팡 제휴 직링크 포함",
+ "slides": 6,
+ "video": "pack-1215-beauty-13.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오 · 커버 pack-1215-beauty-13-cover.jpg",
+ "caption_file": "pack-1215-beauty-13.caption.txt",
+ "dm_keyword": "키티",
+ "theme": "뷰티·스킨케어 (1만 원대 데일리 소품)",
+ "products": [
+  {
+   "name": "아텍스 산리오캐릭터즈 립케어 헬로키티",
+   "price": "10,160원 (정가 12,900원, 21% 할인) · 4.5g 2개",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/judnDG8rJc",
+   "affiliate": "쿠팡파트너스 직링크"
+  },
+  {
+   "name": "플르부아 퍼퓸 핸드크림·핸드선스크린 6종",
+   "price": "11,500원 (정가 12,800원, 10% 할인)",
+   "store": "올리브영",
+   "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001009149",
+   "affiliate": "없음(올리브영 공식 상품 페이지)"
+  },
+  {
+   "name": "멕리듬 온열 스팀 아이마스크 12매 (산리오)",
+   "price": "12,900원 (정가 14,900원, 13% 할인)",
+   "store": "올리브영",
+   "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263629",
+   "affiliate": "없음(올리브영 공식 상품 페이지)"
+  },
+  {
+   "name": "웨이크메이크 쉬어 브리즈 블러셔 (레오파드 키티)",
+   "price": "14,000원",
+   "store": "올리브영",
+   "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000223261",
+   "affiliate": "없음(올리브영 공식 상품 페이지)"
+  }
+ ],
+ "verified_facts": [
+  "가격 4종 모두 2026-12-15 오늘의키티 사이트 등록값(올리브영·쿠팡 당일 확인분) 기준 — 10,160 / 11,500 / 12,900 / 14,000원",
+  "쿠팡 립케어 1종은 쿠팡파트너스 제휴 직링크로 연결(lptag=AF4426026 확인), 올리브영 3종은 공식 상품 페이지",
+  "영상 0초 밴드 표기 '10,160원~14,000원'은 4종 가격 범위 그대로",
+  "올리브영 앱 쿠폰·재고에 따라 결제가가 달라질 수 있다는 문구를 캡션에 명시"
+ ],
+ "source": "올리브영 공식 상품 페이지 · 쿠팡 상품 페이지 (2026-12-15 확인)",
+ "revision_note": "2026-12-15 13:30 회차 신규 제작. 13:30 수집에서 확인한 뷰티 후보 중 1만 원대·실물 사진·가격이 모두 확인된 4종만 사용. 릴스 1편당 제휴 직링크 1개 이상 기준은 쿠팡 립케어 1종으로 충족."
+}

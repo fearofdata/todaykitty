@@ -1,0 +1,59 @@
+{
+ "item_id": "pack-1215-pouch-13",
+ "title": "키티 파우치 5종 값 정리 (3,000원부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "17",
+ "growth_score": 78,
+ "growth_reason": "3,000원 다이소부터 2만 원대 대용량까지 같은 용도 5종을 한 표로 정리 — 저장과 구매가 같이 붙는 구성, 5종 모두 판매처 링크 보유",
+ "slides": 6,
+ "video": "pack-1215-pouch-13.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오 · 커버 pack-1215-pouch-13-cover.jpg",
+ "caption_file": "pack-1215-pouch-13.caption.txt",
+ "dm_keyword": "파우치",
+ "theme": "여행·수납 / 뷰티·리빙 데일리 소품 (판매처 묶음 아님)",
+ "products": [
+  {
+   "name": "다이소 헬로키티 코듀로이 파우치 (대형, 품번 1088213)",
+   "price": "3,000원",
+   "store": "다이소",
+   "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088213",
+   "affiliate": "없음(다이소 공식 상품 페이지)"
+  },
+  {
+   "name": "헬로키티 메쉬 미니 파우치",
+   "price": "8,900원 (정가 10,000원)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114469?channelProductNo=12668750013&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "헬로키티 PVC 대용량 파우치",
+   "price": "10,000원 (정가 12,000원)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114467?channelProductNo=12611833180&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "헬로키티 화장품 파우치 S·M",
+   "price": "14,500원 (정가 14,900원)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027130413991046?channelProductNo=12827654878&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "헬로키티 윈도우 사각 파우치",
+   "price": "20,500원",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027127713546818?channelProductNo=13753792326&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  }
+ ],
+ "verified_facts": [
+  "다이소몰 상품 페이지 2026-12-15 13:42 확인: 헬로키티 코듀로이 파우치 대형 브라운 3,000원 · 품번 1088213 · 상품 이미지 다이소몰 제공",
+  "크리에이터샵 4종 가격은 2026-12-15 사이트 등록값 기준(8,900 / 10,000 / 14,500 / 20,500원), 3만 원 이상 배송비 무료",
+  "5종 중 4종은 네이버 쇼핑커넥트 제휴 직링크, 다이소 1종은 공식 상품 페이지",
+  "배지·가격·품번은 확인된 값만 사용 — 영상 0초 밴드에 '3,000원부터 20,500원 · 다이소' 표기",
+  "매장 재고는 지점별로 달라 캡션·영상에 그 사실을 명시"
+ ],
+ "source": "다이소몰 상품 페이지 · 네이버 크리에이터샵 (2026-12-15 확인)",
+ "revision_note": "2026-12-15 13:30 회차 신규 제작. 13:30 수집(네이버 뉴스·구글 뉴스·네이버 쇼핑·산리오 재팬·팝플리)에서 나온 파우치 후보 중 판매처·가격·실물 사진이 모두 확인된 5종만 사용."
+}

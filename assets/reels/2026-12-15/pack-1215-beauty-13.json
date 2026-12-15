@@ -1,0 +1,141 @@
+{
+  "item": "pack-1215-beauty-13",
+  "title": "1만 원대 키티 뷰티 4종",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티",
+  "hook": {
+    "main": "1만 원대\n키티 뷰티 4종",
+    "sub": "올리브영 · 쿠팡",
+    "chips": [
+      "1만 원대"
+    ],
+    "practical": "10,160원~14,000원"
+  },
+  "products": [
+    "아텍스 산리오캐릭터즈 립케어 헬로키티",
+    "플르부아 퍼퓸 핸드크림·핸드선스크린 6종",
+    "멕리듬 온열 스팀 아이마스크 12매 (산리오)",
+    "웨이크메이크 쉬어 브리즈 블러셔 (레오파드 키티)"
+  ],
+  "recommended_slot": "13",
+  "growth_score": 76,
+  "growth_reason": "연말 뷰티 소비 시즌에 맞춘 1만 원대 4종 — 부담 없는 가격·데일리 소모품이라 저장·재구매 전환이 좋고, 쿠팡 제휴 직링크 포함",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 5815842,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.1,
+      "ink_ratio": 0.1529,
+      "practical": {
+        "practical": "10,160원~14,000원",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1218,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.1,
+      "ink_ratio": 0.1529
+    },
+    "motion_diff_0.4s": 15.6,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 226.5,
+          "before": 207.9,
+          "up": 18.6,
+          "down": 19.7
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 232.7,
+          "before": 204.3,
+          "up": 28.4,
+          "down": 14.7
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 229.5,
+          "before": 217.7,
+          "up": 11.9,
+          "down": 16.9
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 236.2,
+          "before": 208.9,
+          "up": 27.3,
+          "down": 11.8
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 222.0,
+          "up": 20.4,
+          "down": 8.2
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-15/pack-1215-beauty-13-check"
+  }
+}
