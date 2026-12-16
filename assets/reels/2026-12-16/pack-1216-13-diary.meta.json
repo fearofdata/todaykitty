@@ -1,0 +1,53 @@
+{
+ "item_id": "pack-1216-13-diary",
+ "title": "2027 다이어리 준비 4종 (3천 원부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "13",
+ "growth_score": 77,
+ "growth_reason": "12월 말은 2027년 다이어리 수요가 몰리는 시기다. 3,000원 먼슬리 다이어리부터 1만 원대 후반 거울 빗 세트까지 가격 사다리를 만들어 첫 구매와 함께 담기를 같이 노렸고, 4종 모두 제휴 직링크(네이버 쇼핑커넥트 3 · 쿠팡파트너스 1)가 있다.",
+ "slides": 6,
+ "video": "pack-1216-13-diary.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오 · 커버 pack-1216-13-diary-cover.jpg",
+ "caption_file": "pack-1216-13-diary.caption.txt",
+ "dm_keyword": "키티",
+ "theme": "굿즈 (2027 다이어리·스티커·북클립·거울 빗 세트)",
+ "template": "classic",
+ "products": [
+  {
+   "name": "2027년 키티 다이어리 (먼슬리)",
+   "price": "3,000원 (정가 3,500원, 12.15 확인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027741935899363?channelProductNo=13729271206&ac=crtshp&cid=1027120044737248&t=AWsgZLgAA6YpBWiC4AAAAAMyVA2mWIBd7wYbmkY",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "산리오 키티 다이어리 스티커",
+   "price": "5,400원 (정가 8,900원 39% 할인, 12.12 등록)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027131053413253?channelProductNo=12646845272&ac=crtshp&cid=1027120044737248&t=AWsdDCAAA6YpBWiC4AAAAALxz4tYabaJ9gAaAEI",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "산리오 북클립 마이스케쥴 다이어리 3P세트",
+   "price": "9,500원 무료배송 (12.12 등록)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027130413991041?channelProductNo=7540964854&ac=crtshp&cid=1027120044737248&t=AWsdDCAAA6YpBWiC4AAAAAHBef32kBmMv6GgQ_0",
+   "affiliate": "네이버 쇼핑커넥트 직링크"
+  },
+  {
+   "name": "산리오 다이어리 거울 빗 세트",
+   "price": "1만 원대 후반 (정가 28,000원 → 17,800원, 36% 할인, 12.15 확인)",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/judrJQ4HUy",
+   "affiliate": "쿠팡파트너스 직링크"
+  }
+ ],
+ "verified_facts": [
+  "3종은 네이버 크리에이터샵(오늘의키티) 등록 상품 — 가격은 2026-12-12~15 등록·확인값",
+  "거울 빗 세트는 2026-12-15 쿠팡 확인값(정가 28,000 → 17,800원, 36% 할인)",
+  "4종 모두 제휴 직링크 보유(4/4) — 네이버 쇼핑커넥트 3 · 쿠팡파트너스 1",
+  "스티커는 배송비 3,000원 별도, 북클립은 무료배송",
+  "0초 밴드 '3,000원부터 1만 원대 후반 · 무료배송'은 4종 가격대와 배송 조건 그대로"
+ ],
+ "source": "크리에이터샵(cshop.naver.com/todaykitty) 등록 상품 · 쿠팡 상품 8975048928 · 2026-12-12~16 확인",
+ "revision_note": "2026-12-16 13:00 회차 신규 제작. 연말 2027 다이어리 수요를 겨냥해 3천 원대 본체부터 1만 원대 후반 선물 세트까지 가격 사다리로 편성. 쿠팡 페이지 접근이 차단되어 쿠팡 상품은 최근 확인값과 범위 표기를 썼다."
+}
