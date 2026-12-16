@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}} — 오늘의키티 저장형 카드뉴스 미리보기</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  오늘의키티 저장형 카드뉴스(1080×1350) 미리보기 템플릿.
+  카드 PNG는 tools/render_saved_cards.py 가 Pillow 로 직접 그린다(이 환경에는 Chromium 없음).
+  이 HTML은 같은 내용을 브라우저에서 한눈에 검수하기 위한 시트이며, PPT/웹 공유용으로도 쓴다.
+-->
+<style>
+  :root{
+    --mint:#e2f4ee; --ink:#1b2436; --pink:#ee587a; --yellow:#ffe976; --muted:#7a888e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:32px;background:#f4faf8;color:var(--ink);
+       font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif}
+  h1{font-size:22px;margin:0 0 6px}
+  p.meta{margin:0 0 24px;color:#66727c;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:24px}
+  figure{margin:0;background:#fff;border-radius:16px;padding:12px;
+         box-shadow:0 6px 24px rgba(20,40,45,.08)}
+  figure img{width:100%;height:auto;border-radius:10px;display:block;background:var(--mint)}
+  figcaption{margin-top:8px;font-size:13px;color:#55606a}
+  pre{white-space:pre-wrap;background:#fff;border-radius:16px;padding:20px;
+      margin-top:28px;font-size:14px;line-height:1.65}
+  h2{font-size:16px;margin:28px 0 0}
+</style>
+</head>
+<body>
+<h1>{{TITLE}}</h1>
+<p class="meta">{{SUBTITLE}} · {{COUNT}}장(1080×1350 PNG) · {{DATE}} 기준</p>
+<div class="grid">
+{{SLIDES}}
+</div>
+<h2>캡션</h2>
+<pre>{{CAPTION}}</pre>
+</body>
+</html>

@@ -21,6 +21,7 @@
 | `kitty-track.js` | 클릭 트래킹 공통 모듈 (`localStorage` + `window.trackClick` 훅) |
 | `collect_news.py` | 뉴스·X·쇼핑 자동 수집 → `collected/<날짜>.json` 후보 큐 (+ `--apply`로 `data.json` 병합, `daily/` 초안) |
 | `render_cards.py` | 아이템 1건 → `assets/cards/<날짜>/1~5.jpg` (1080×1350 JPEG) 서버 렌더 · 팩(`items[]`)이 있으면 표지+N장+마무리(N+2장) · `--verify`로 규격 검사 |
+| `tools/render_saved_cards.py` | **저장형 일정·마감 카드뉴스**(표지 + 본문 4장 + `저장해 두기 / 날짜만 한눈에` 요약) → `assets/cards/<날짜>/<팩 id>/1~6.png` (1080×1350 PNG) + `caption.txt`·`meta.json`·`preview.html` · `data.json` 팩트 토큰 자동 검증 |
 | `publish_instagram.py` | 카드 5장 → 인스타그램 캐러셀 발행 (기본 dry-run, `--live`로 실제 발행) |
 | `assets/cards/<날짜>/` | 날짜별 카드 JPEG·`caption.txt`·`meta.json`·발행 미리보기/로그 |
 | `INSTAGRAM_SETUP.md` | 인스타 계정·토큰·GitHub Pages 배포·오류 대응 |
@@ -231,6 +232,20 @@ window.KITTY_GA.ready();   // gtag 로드 여부
 - 기본 테마는 **밀크 화이트 라이트**(`--theme milk`, 거의 순수 흰 배경 + 다크 차콜 본문 + 로즈 레드 `#E6004C`). 진한 다크는 `--theme dark`.
 - 팩은 `assets/cards/<날짜>/<편 id>/`로 저장되고, `caption.txt`·`meta.json`(slides 수 포함)이 함께 나옵니다.
 - `card-generator.html`의 5장 프리셋과는 별개 경로입니다(단일 아이템은 기존 5장 구성 유지).
+
+### 저장형 일정·마감 카드뉴스 (`tools/render_saved_cards.py`)
+`@monggeul.talk` 스타일의 저장형 총정리 카드뉴스(2026-12-16 첫 시안). 편 데이터는 루트의 `insta-pack-<날짜>-saved-roundup.json`에 둔다.
+
+| 장 | 내용 |
+|---|---|
+| 1 (표지) | 로고·기준 알약 + 큰 타이틀(예: `키티 덕후들 12월 일정·마감 총정리`) + 4건 목차 + `6번 사진` 안내 |
+| 2~5 (본문) | 상단 실물 사진(좌상단 출처 갈무리, 필요 시 `오늘 마감`/`일시품절` 오버레이) + 번호·브랜드 배지 + 핵심 헤드라인 + 흰색 라운드 요약표(`기간`/`굿즈`/`판매처·가격`/`꿀팁`) + 기준일 각주 |
+| 6 (저장용 요약) | `저장해 두기` 배지 + `날짜만 한눈에` 타이틀 + 날짜별 타임라인 + 각주 |
+
+- `data.json`의 `source_item_ids`·`verify_tokens`로 팩트와 이미지 파일을 렌더 전에 검증한다(`--verify-only`).
+- 실행: `python3 tools/render_saved_cards.py --pack insta-pack-2026-12-16-saved-roundup.json`
+- 출력: `assets/cards/<날짜>/<팩 id>/1.png~6.png` + `caption.txt` + `meta.json` + `preview.html`(HTML 시트, 템플릿 `tools/templates/saved_roundup_preview.html`).
+- 인스타그램 직접 발행은 하지 않는다(검수용 시안·초편).
 
 ### 발행 문구 패널 (캔버스 아래)
 | 탭 | 내용 |

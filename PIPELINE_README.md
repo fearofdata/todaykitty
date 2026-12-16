@@ -15,6 +15,7 @@
 | `build.py` | `data.json`을 두 HTML의 인라인 폴백 블록에 주입 (로컬 미리보기용) |
 | `collect_news.py` | 뉴스/X/쇼핑 수집 → `collected/YYYY-MM-DD.json` 후보 큐 + (선택) `data.json` 병합 + `daily/` 초안 |
 | `render_cards.py` | 아이템 1건 → `assets/cards/YYYY-MM-DD/1~5.jpg` (1080×1350 JPEG) 서버 렌더 |
+| `tools/render_saved_cards.py` | 저장형 일정·마감 카드뉴스(표지+본문 4장+저장 요약) → `assets/cards/<날짜>/<팩 id>/1~6.png` (1080×1350 PNG) + `caption.txt`·`meta.json`·`preview.html` · `data.json` 팩트 검증 |
 | `publish_instagram.py` | 카드 5장 → 인스타그램 캐러셀 발행 (기본 dry-run, `--live`로 실제 발행) |
 | `tools/build_seo.py` | `data.json` → `index.html`의 JSON-LD(WebSite·Organization·ItemList·FAQPage) + `robots.txt` + `sitemap.xml` 재생성. **data.json을 고친 뒤 한 번 돌린다** (`python3 tools/build_seo.py`, 검증은 `--check`) |
 | `tools/build_chemi.py` | `data.json` → `assets/data/chemi-items.json`(키티 궁합 럭키템 후보: 제휴 직링크+사진 보유 상품) + `assets/js/chemi.js`의 만세력 표 블록. **data.json을 고친 뒤 `python3 tools/build_chemi.py` 한 번**이면 궁합 페이지 럭키템이 새 상품까지 잡는다 |
