@@ -1340,7 +1340,7 @@
       <a href="https://www.instagram.com/todaykitty.kr/" class="hide-sm" id="navInsta" target="_blank" rel="noopener"><span class="lbl-full">인스타그램</span><span class="lbl-sm">인스타</span></a>
       <a href="#" class="ask" id="btnContactTop"><span class="lbl-full">광고·제휴 문의</span><span class="lbl-sm">문의</span></a>
     </nav>
-    <a class="nav-cur" href="#guide" id="navCuration" aria-label="큐레이션 가이드 12편으로 이동">큐레이션</a>
+    <a class="nav-cur" href="#guide" id="navCuration" aria-label="큐레이션 가이드 13편으로 이동">큐레이션</a>
   </div>
 </header>
 
@@ -1410,15 +1410,21 @@
   </section>
   </div>
 
-  <!-- 가이드 12편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
+  <!-- 가이드 13편: 인스타에서 넘어온 방문자가 상품 그리드보다 먼저 읽는 스토리 섹션 -->
   <section class="guide-sec" id="guide" aria-label="에디터 큐레이션">
     <div class="sec-head">
       <h2>에디터 큐레이션</h2>
-      <p>인스타에서 이어 읽는 실전 가이드 12편 · 옆으로 넘겨 보세요, 카드를 누르면 전체가 열립니다</p>
-      <button class="sec-more" type="button" id="guideMore" aria-label="큐레이션 가이드 카드 더 보기">전체 12편 <span class="ar" aria-hidden="true">›</span></button>
+      <p>인스타에서 이어 읽는 실전 가이드 13편 · 옆으로 넘겨 보세요, 카드를 누르면 전체가 열립니다</p>
+      <button class="sec-more" type="button" id="guideMore" aria-label="큐레이션 가이드 카드 더 보기">전체 13편 <span class="ar" aria-hidden="true">›</span></button>
     </div>
     <div class="guide-grid">
-    <!-- 노출 순서 규칙: 최신 편이 맨 왼쪽(12 → 01). 새 가이드는 이 줄 맨 앞에 넣는다. -->
+    <!-- 노출 순서 규칙: 최신 편이 맨 왼쪽(13 → 01). 새 가이드는 이 줄 맨 앞에 넣는다. -->
+      <article class="gcard" role="button" tabindex="0" data-guide="home-party-tableware" aria-label="가이드 13편 연말 홈파티 상차림 열기">
+        <span class="gcov" data-cov="ohou-kitty-bread-plate-mug,ohou-kitty-cutlery-set,cp-kitty-lid-mug" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">13</span><span class="gkick">연말 홈파티 식기</span></span><h3>연말 홈파티 상차림</h3></div>
+        <p class="gsub">식빵 플레이트·삼절접시부터 머그·텀블러·식탁 소품까지, 키티 식기 21종 가격 그대로</p>
+        <span class="gfoot"><span class="gline">오늘의집 8종 · 쿠팡 8종 · 크리에이터샵 5종</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
       <article class="gcard" role="button" tabindex="0" data-guide="holiday-gift" aria-label="가이드 12편 크리스마스·연말 파티와 선물 열기">
         <span class="gcov" data-cov="cp-kitty-heart-doll-gift-set,cp-kitty-balloon-party,cp-angel-kitty-mug-280" aria-hidden="true"></span>
         <div class="ghead"><span class="gtop"><span class="gnum">12</span><span class="gkick">연말 선물·파티</span></span><h3>크리스마스·연말 파티와 선물</h3></div>
@@ -1595,7 +1601,7 @@
       <ul>
         <li><a href="calendar.html">신상 캘린더</a></li>
         <li><a href="#grid">신상 목록·가격표</a></li>
-        <li><a href="#guide">큐레이션 12편</a></li>
+        <li><a href="#guide">큐레이션 13편</a></li>
         <li><a href="items/index.html">상품 전체 목록</a></li>
         <li><a href="#faq">자주 묻는 질문</a></li>
         <li><a href="archive.html">2026 키티소식</a></li>
@@ -3595,7 +3601,8 @@
     "home-living": "헬로키티 홈리빙·방꾸미기",
     "puroland-trip": "산리오 퓨로랜드 여행과 키티 굿즈북",
     "winter-room": "키티 겨울방 꾸미기",
-    "holiday-gift": "크리스마스·연말 파티와 선물"
+    "holiday-gift": "크리스마스·연말 파티와 선물",
+    "home-party-tableware": "연말 홈파티 상차림"
   };
   var GUIDE_SUB = {
     verish: "정가 낮은 순 · 2026.12.12 확인",
@@ -3609,14 +3616,16 @@
     "home-living": "오늘의집 5종 · G마켓 2종 · 2026.12.13 확인",
     "puroland-trip": "클룩 2종 · 교보문고 3종 · 2026.12.13 확인",
     "winter-room": "쿠팡 16종 · 담요·러그·무드등·수납 · 12.16 확인",
-    "holiday-gift": "쿠팡 14종 · 파티 소품·머그·인형 · 12.16 확인"
+    "holiday-gift": "쿠팡 14종 · 파티 소품·머그·인형 · 12.16 확인",
+    "home-party-tableware": "오늘의집 8종 · 쿠팡 8종 · 크리에이터샵 5종 · 12.16 확인"
   };
   var GUIDE_KICK = {
     verish: ["01", "품목 비교표"], stock: ["02", "품절템 공략"], popup: ["03", "팝업 체크리스트"],
     "gift-budget": ["04", "2만 원 이하 선물"], magsafe: ["05", "맥세이프 비교"],
     "japan-dec": ["06", "일본 12월 발매"], beauty: ["07", "올리브영·뷰티"], desk: ["08", "데스크테리어"],
     "home-living": ["09", "홈리빙·방꾸미기"], "puroland-trip": ["10", "퓨로랜드·굿즈북"],
-    "winter-room": ["11", "겨울방 홈데코"], "holiday-gift": ["12", "연말 선물·파티"]
+    "winter-room": ["11", "겨울방 홈데코"], "holiday-gift": ["12", "연말 선물·파티"],
+    "home-party-tableware": ["13", "연말 홈파티 식기"]
   };
   /* 독립 URL 페이지 — 에드센스·검색 유입용. 모달과 같은 데이터로 그렸다. */
   var GUIDE_PAGE = {
@@ -3631,7 +3640,8 @@
     "home-living": { slug: "home-living", label: "헬로키티 홈리빙·방꾸미기 7종" },
     "puroland-trip": { slug: "puroland-trip", label: "산리오 퓨로랜드 여행과 키티 굿즈북" },
     "winter-room": { slug: "winter-room", label: "키티 겨울방 꾸미기 16종" },
-    "holiday-gift": { slug: "holiday-gift", label: "크리스마스·연말 파티와 선물 14종" }
+    "holiday-gift": { slug: "holiday-gift", label: "크리스마스·연말 파티와 선물 14종" },
+    "home-party-tableware": { slug: "home-party-tableware", label: "연말 홈파티 상차림 21종" }
   };
   var VG_CAT = {
     "verish-hk-bralette": "언더웨어", "verish-hk-pushup-bra": "언더웨어",
@@ -3776,11 +3786,12 @@
   }
   function gState(it) {
     if (!it) return "";
-    var bad = it.badge === "일시품절";
+    var badge = String(it.badge || "");
+    var bad = badge === "일시품절" || badge.indexOf("판매정지") > -1;
     ((it && it.specs) || []).forEach(function (r) {
       if (r[0] === "재고" && String(r[1]).indexOf("일시품절") > -1) bad = true;
     });
-    if (bad) return '<span class="gflag">일시품절</span>';
+    if (bad) return '<span class="gflag">' + (badge === "일시품절" ? "일시품절" : "일시 판매정지") + '</span>';
     var d = (it && it.dday) || {};
     if (d.type === "upcoming" && d.from) {
       var p = String(d.from).split("-");
@@ -4315,10 +4326,11 @@
     "gift-budget": gBodyGiftBudget, magsafe: gBodyMagsafe,
     "japan-dec": gBodyJapanDec, beauty: gBodyBeauty, desk: gBodyDesk,
     "home-living": gBodyHomeLiving, "puroland-trip": gBodyPurolandTrip,
-    "winter-room": gBodyWinterRoom, "holiday-gift": gBodyHolidayGift
+    "winter-room": gBodyWinterRoom, "holiday-gift": gBodyHolidayGift,
+    "home-party-tableware": gBodyTableware
   };
 
-  /* ---------- 가이드 11편·12편 (2026-12-16) ----------
+  /* ---------- 가이드 11~13편 (2026-12-16) ----------
      쿠팡파트너스 상품 묶음. 값은 data.json 그대로, 줄을 누르면 상품 상세가 열린다. */
   function gCpGroup(title, meta, ids, note) {
     var rows = "";
@@ -4385,7 +4397,60 @@
     return h;
   }
 
-  /* 기존 가이드 1~10편(12편 제외)에도 쿠팡파트너스 상품을 붙인다 — 본문 끝 안내문 앞에 넣는다(2026-12-16) */
+  /* ---------- 가이드 13편 연말 홈파티 식기 (2026-12-16) ----------
+     판매처가 오늘의집·쿠팡·크리에이터샵으로 섞여 있어 줄마다 판매처를 붙인다. */
+  var TW_PLATES = ["ohou-kitty-bread-plate-mug", "ohou-kitty-vintage-brunch-set",
+    "ohou-kitty-coral-tri-plate", "ohou-kitty-cutlery-set"];
+  var TW_MUGS = ["cp-kitty-lid-mug", "cshop-mug-ceramic-kitty", "cp-angel-kitty-mug-280"];
+  var TW_CUPS = ["cp-dainiz-cereal-bowl", "cshop-cup-straw-kitty-250", "cshop-tumbler-steel-350-kitty",
+    "cp-kitty-straw-tumbler-500", "cp-sanrio-tumbler-700"];
+  var TW_CUTLERY = ["cshop-chopsticks-big-ribbon", "cshop-chopsticks-bamboo-mashugumi-kitty"];
+  var TW_DECOR = ["ohou-kitty-tissue-cover-red", "cp-kitty-christmas-ornament",
+    "cp-kitty-hand-towel-4", "cp-kitty-balloon-party"];
+  var TW_CLEAN = ["ohou-kitty-sponge-scrubber", "ohou-kitty-compact-scrubber", "ohou-kitty-handwash-set"];
+
+  function gVendorGroup(title, ids, note) {
+    var rows = "", vendors = {};
+    for (var i = 0; i < ids.length; i++) {
+      var it = gItem(ids[i]);
+      if (!it) continue;
+      vendors[it.store || ""] = 1;
+      rows += gRow(it, gShort(it), it.store || "");
+    }
+    if (!rows) return "";
+    return '<div class="gsec"><div class="gsec-h"><h3>' + esc(title) + '</h3><span class="m">' +
+      esc(Object.keys(vendors).join(" · ") + " · " + ids.length + "종") + '</span></div>' +
+      (note ? '<p class="gintro">' + note + '</p>' : "") + '<div class="gtbl">' + rows + "</div></div>";
+  }
+
+  function gBodyTableware() {
+    var h = '<p class="gintro">크리스마스와 연말 모임에 꺼낼 상차림 21종입니다. 오늘의집·쿠팡·네이버 크리에이터샵에서 12월 16일 확인한 표시가 그대로이고, 줄을 누르면 상품 상세가 열립니다.</p>';
+    h += gVendorGroup("식기 4종 — 접시와 한 상 세트", TW_PLATES,
+      "식빵 플레이트 앤 머그세트는 접시 160×195×22mm에 머그 270ml, 식기세척기·전자레인지·오븐 사용 가능입니다. 코렐 삼절접시는 12월 16일 확인 시 일시 판매정지였습니다.");
+    h += gVendorGroup("머그 3종 — 손님 수만큼 맞추기", TW_MUGS,
+      "같은 상품을 여러 개 사면 식탁이 정돈돼 보입니다. 뚜껑 머그가 12,900원으로 가장 낮고, 엔젤 키티 다이컷 머그는 280ml·12×10cm입니다.");
+    h += gVendorGroup("볼·텀블러 5종 — 물과 간식", TW_CUPS,
+      "시리얼볼은 과일·간식 그릇으로도 쓰고, 250ml 빨대컵은 아이 손님 몫입니다. 스텐 350ml·빨대 보냉 500ml·700ml 텀블러는 소재와 용량이 다릅니다.");
+    h += gVendorGroup("수저·젓가락 2종 — 1인 세팅", TW_CUTLERY,
+      "수저세트에 젓가락만 더하면 1인 세팅이 끝납니다. 둘 다 크리에이터샵 상품이라 배송비 3,000원이 붙습니다.");
+    h += gVendorGroup("식탁 소품 4종 — 티슈·장식·타월·풍선", TW_DECOR,
+      "레드클래식 티슈커버는 무료배송으로 12/18 도착 예정이고 아직 리뷰는 없습니다. 풍선 세트는 숫자풍선이 빠진 구성입니다.");
+    h += gVendorGroup("뒷정리 3종 — 설거지와 손 씻기", TW_CLEAN,
+      "스펀지 수세미·압축 수세미·핸드워시 세트입니다. 핸드워시는 용기 490ml에 리필 450ml가 3개 들어 있습니다.");
+    h += '<div class="gsec"><div class="gsec-h"><h3>손님 넷 상차림 예시</h3><span class="m">7종 · 표시가 합계 104,860원</span></div>' +
+      '<p class="gintro">식빵 세트 24,900원 + 수저세트 22,900원 + 뚜껑 머그 12,900원 + 시리얼볼 8,960원 + 티슈커버 19,000원 + 핸드타월 10,900원 + 수세미 5,300원입니다. 쿠폰을 쓰면 식빵 세트 21,165원·수저세트 19,465원으로 더 내려갑니다.</p></div>';
+    h += '<ol class="gsteps">' +
+      "<li>손님 수부터 셉니다. 접시·머그·수저는 1인 1개씩, 볼과 텀블러는 두세 명이 나눠 씁니다</li>" +
+      "<li>한 상 세트를 먼저 고릅니다. 식빵 세트와 빈티지 브런치 세트는 접시와 머그가 같이 옵니다</li>" +
+      "<li>배송일을 확인합니다. 무료배송 상품도 12/18 전후 도착이 많고 수저세트는 22일 이내입니다</li>" +
+      "<li>식기세척기·전자레인지 사용 표시를 봅니다. 표에 적힌 것은 식빵 세트뿐입니다</li>" +
+      "<li>식탁 소품과 뒷정리는 한 주문에 묶습니다. 값이 낮아 배송비 비중이 커집니다</li>" +
+      "</ol>";
+    h += '<p class="gnote">가격·구성·배송은 2026.12.16 오늘의집·쿠팡·네이버 크리에이터샵 상품 페이지에서 확인한 값입니다. 표시가와 도착 예정일은 판매자·옵션에 따라 자주 바뀝니다.</p>';
+    return h;
+  }
+
+  /* 기존 가이드 1~10편(12·13편 제외)에도 쿠팡파트너스 상품을 붙인다 — 본문 끝 안내문 앞에 넣는다(2026-12-16) */
   var COUPANG_ADD = {
     verish: ["cp-sanrio-fur-slipper", "cp-cpple-bath-slipper", "cp-kitty-wool-muffler"],
     stock: ["cp-sanrio-2027-desktop-calendar", "cp-kitty-christmas-ornament", "cp-motemote-sanrio-note-b5"],

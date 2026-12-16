@@ -1,6 +1,6 @@
-"""가이드 12편 트래킹 태그 전수 검사 (배포 전 로컬 검증용)
+"""가이드 13편 트래킹 태그 전수 검사 (배포 전 로컬 검증용)
 
-guides/*.html 12편에 GA4(G-Q8MB34WJS9) 스니펫·kitty-track.js·클릭 트래킹 속성이
+guides/*.html 13편에 GA4(G-Q8MB34WJS9) 스니펫·kitty-track.js·클릭 트래킹 속성이
 빠짐없이 들어갔는지, 기존 head/본문 구조가 그대로인지 확인합니다.
 
     python3 tools/test_guide_pages.py
@@ -13,8 +13,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GUIDES = ROOT / "guides"
 GA_ID = "G-Q8MB34WJS9"
 SLUGS = [
-    "beauty", "desk", "gift-budget", "holiday-gift", "home-living", "japan-dec",
-    "magsafe", "popup", "puroland-trip", "stock", "verish", "winter-room",
+    "beauty", "desk", "gift-budget", "holiday-gift", "home-living", "home-party-tableware",
+    "japan-dec", "magsafe", "popup", "puroland-trip", "stock", "verish", "winter-room",
 ]
 
 GA_LOAD = '<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>' % GA_ID

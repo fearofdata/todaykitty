@@ -426,6 +426,7 @@ footer .foot a{text-decoration:underline;text-decoration-color:var(--line2);colo
 # 노출 순서 규칙: 최신 편이 맨 앞(08 → 01). 새 가이드는 이 목록 맨 위에, 번호는 다음 차례(09)로 붙인다.
 # index.html 의 .guide-grid 카드 순서도 같은 최신순으로 맞춘다.
 GUIDES = [
+    ("home-party-tableware", "13", "연말 홈파티 식기", "연말 홈파티 상차림 키티 식기·머그·소품 21종"),
     ("holiday-gift", "12", "연말 선물·파티", "크리스마스·연말 파티와 선물 키티 14종"),
     ("winter-room", "11", "겨울방 홈데코", "키티 겨울방 꾸미기 담요·러그·무드등 16종"),
     ("puroland-trip", "10", "퓨로랜드·굿즈북", "산리오 퓨로랜드 여행과 키티 굿즈북"),
@@ -1500,6 +1501,189 @@ def page_holiday_gift():
         hero=img(BY["cp-kitty-heart-doll-gift-set"]), hero_credit=credit(BY["cp-kitty-heart-doll-gift-set"]), body=body)
 
 
+# ---------------------------------------------------------------- 13 연말 홈파티 식기
+TABLEWARE_ROLE = {
+    "ohou-kitty-bread-plate-mug": "식빵 접시 + 270ml 머그",
+    "ohou-kitty-vintage-brunch-set": "머그 + 플레이트 1인세트",
+    "ohou-kitty-coral-tri-plate": "22cm 삼절접시",
+    "ohou-kitty-cutlery-set": "수저 + 젓가락 + 받침",
+    "cp-kitty-lid-mug": "뚜껑 머그 (레드)",
+    "cshop-mug-ceramic-kitty": "도자기 머그잔",
+    "cp-angel-kitty-mug-280": "다이컷 머그 280ml",
+    "cp-dainiz-cereal-bowl": "시리얼볼 1개",
+    "cshop-cup-straw-kitty-250": "빨대컵 250ml",
+    "cshop-tumbler-steel-350-kitty": "스텐 텀블러 350ml",
+    "cp-kitty-straw-tumbler-500": "빨대 보온보냉 500ml",
+    "cp-sanrio-tumbler-700": "텀블러 700ml",
+    "cshop-chopsticks-big-ribbon": "슬라이드 젓가락 16.5cm",
+    "cshop-chopsticks-bamboo-mashugumi-kitty": "대나무 젓가락 3P",
+    "ohou-kitty-tissue-cover-red": "티슈커버 (레드클래식)",
+    "cp-kitty-christmas-ornament": "인형 장식·가방걸이",
+    "cp-kitty-hand-towel-4": "극세사 핸드타월 4장",
+    "cp-kitty-balloon-party": "링커벌룬 세트",
+    "ohou-kitty-sponge-scrubber": "스펀지 수세미",
+    "ohou-kitty-compact-scrubber": "압축 수세미",
+    "ohou-kitty-handwash-set": "핸드워시 용기 + 리필 3",
+}
+
+TABLEWARE_NOTE = {
+    "ohou-kitty-bread-plate-mug": "접시 + 270ml 머그 · 무료배송 12/18 · 쿠폰가 21,165원",
+    "ohou-kitty-vintage-brunch-set": "머그 1P + 플레이트 1P · 12/18 이내 도착",
+    "ohou-kitty-coral-tri-plate": "배송비 3,000원(3만 원 이상 무료) · 12.16 일시 판매정지",
+    "ohou-kitty-cutlery-set": "수저 + 젓가락 + 받침 · 무료배송 · 쿠폰가 19,465원",
+    "cp-kitty-lid-mug": "레드 한 색 · 하트 손잡이 뚜껑",
+    "cshop-mug-ceramic-kitty": "도자기 · 배송비 2,500원",
+    "cp-angel-kitty-mug-280": "280ml · 다이컷 (핑크)",
+    "cp-dainiz-cereal-bowl": "시리얼볼 1개 (헬로키티)",
+    "cshop-cup-straw-kitty-250": "250ml · 배송비 3,000원",
+    "cshop-tumbler-steel-350-kitty": "이중 스텐 · 무료배송",
+    "cp-kitty-straw-tumbler-500": "500ml 보온보냉",
+    "cp-sanrio-tumbler-700": "700ml 대용량",
+    "cshop-chopsticks-big-ribbon": "16.5cm 슬라이드 · 배송비 3,000원",
+    "cshop-chopsticks-bamboo-mashugumi-kitty": "16cm 대나무 3P · 배송비 3,000원",
+    "ohou-kitty-tissue-cover-red": "무료배송 12/18 · 리뷰 0개",
+    "cp-kitty-christmas-ornament": "인형 장식·가방걸이",
+    "cp-kitty-hand-towel-4": "극세사 핸드타월 4장",
+    "cp-kitty-balloon-party": "숫자풍선 없음",
+    "ohou-kitty-sponge-scrubber": "주방 스펀지 수세미",
+    "ohou-kitty-compact-scrubber": "주방·욕실 겸용 압축 수세미",
+    "ohou-kitty-handwash-set": "용기 490ml + 리필 450ml 3개",
+}
+TABLEWARE_TAG = {
+    "ohou-kitty-bread-plate-mug": "한 상 세트",
+    "ohou-kitty-vintage-brunch-set": "1인 세트",
+    "ohou-kitty-coral-tri-plate": "판매정지",
+    "ohou-kitty-cutlery-set": "수저 세트",
+    "cp-kitty-lid-mug": "가장 낮은 가격",
+    "cshop-mug-ceramic-kitty": "도자기",
+    "cp-angel-kitty-mug-280": "프리미엄",
+    "cp-dainiz-cereal-bowl": "간식·과일",
+    "cshop-cup-straw-kitty-250": "아이 손님",
+    "cshop-tumbler-steel-350-kitty": "스텐",
+    "cp-kitty-straw-tumbler-500": "보냉",
+    "cp-sanrio-tumbler-700": "대용량",
+    "cshop-chopsticks-big-ribbon": "1인 세팅",
+    "cshop-chopsticks-bamboo-mashugumi-kitty": "3P",
+    "ohou-kitty-tissue-cover-red": "무료배송",
+    "cp-kitty-christmas-ornament": "장식",
+    "cp-kitty-hand-towel-4": "손님용",
+    "cp-kitty-balloon-party": "파티",
+    "ohou-kitty-sponge-scrubber": "주방",
+    "ohou-kitty-compact-scrubber": "욕실·주방",
+    "ohou-kitty-handwash-set": "화장실·주방",
+}
+
+TABLEWARE_GROUPS = [
+    ("식기", ["ohou-kitty-bread-plate-mug", "ohou-kitty-vintage-brunch-set",
+             "ohou-kitty-coral-tri-plate", "ohou-kitty-cutlery-set"]),
+    ("머그", ["cp-kitty-lid-mug", "cshop-mug-ceramic-kitty", "cp-angel-kitty-mug-280"]),
+    ("볼·텀블러", ["cp-dainiz-cereal-bowl", "cshop-cup-straw-kitty-250", "cshop-tumbler-steel-350-kitty",
+                "cp-kitty-straw-tumbler-500", "cp-sanrio-tumbler-700"]),
+    ("수저·젓가락", ["cshop-chopsticks-big-ribbon", "cshop-chopsticks-bamboo-mashugumi-kitty"]),
+    ("식탁 소품", ["ohou-kitty-tissue-cover-red", "cp-kitty-christmas-ornament",
+                "cp-kitty-hand-towel-4", "cp-kitty-balloon-party"]),
+    ("뒷정리", ["ohou-kitty-sponge-scrubber", "ohou-kitty-compact-scrubber", "ohou-kitty-handwash-set"]),
+]
+# 손님 넷 상차림 예시 — 표시가 합계를 코드로 더해 문장에 넣는다(손으로 계산하지 않는다)
+TABLEWARE_CART = ["ohou-kitty-bread-plate-mug", "ohou-kitty-cutlery-set", "cp-kitty-lid-mug",
+                  "cp-dainiz-cereal-bowl", "ohou-kitty-tissue-cover-red", "cp-kitty-hand-towel-4",
+                  "ohou-kitty-sponge-scrubber"]
+
+
+def tw_row(it):
+    name = ('<a class="cpk" href="%s" target="_blank" %s>%s</a>'
+            % (esc(buy_url(it)), rel_attr(it) + " " + track_attrs(it), esc(it["title"])))
+    return [tdhtml(name, "nm"), td(price(it), "pr"), td(it.get("store") or "-", "mu"),
+            td(TABLEWARE_ROLE.get(it["id"], "-"), "mu")]
+
+
+def page_home_party_tableware():
+    groups = [(name, cp_ids(ids)) for name, ids in TABLEWARE_GROUPS]
+    ids = [i for _, g in groups for i in g]
+    plates = dict(groups)["식기"]
+    mugs = dict(groups)["머그"]
+    cups = dict(groups)["볼·텀블러"]
+    cutlery = dict(groups)["수저·젓가락"]
+    decor = dict(groups)["식탁 소품"]
+    clean = dict(groups)["뒷정리"]
+    lo, hi = cp_range(ids)
+    cart = cp_ids(TABLEWARE_CART)
+    cart_sum = sum(price_int(BY[i]) for i in cart)
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — %d종, %s부터 %s까지</h2>" % (len(ids), won(lo), won(hi))
+    body += ("<p>연말 모임에 꺼낼 상차림을 <b>식기·머그·볼과 텀블러·수저·식탁 소품·뒷정리</b> 여섯 갈래로 나눠 %d종을 모았습니다. "
+             "값은 2026년 12월 16일 각 판매처 상품 페이지의 표시가 그대로이고, 쿠폰가가 따로 붙는 상품은 본문에 함께 적었습니다. "
+             "접시와 머그가 한 벌로 오는 세트부터 젓가락 6,000원대까지, 손님 수와 예산에 맞춰 고르는 순서로 정리했습니다.</p>") % len(ids)
+    body += table(["상품", "가격", "판매처", "쓰임"], [tw_row(BY[i]) for i in ids])
+    body += callout("<b>배송비·쿠폰을 같이 보세요</b> — 오늘의집 코렐 삼절접시, 크리에이터샵 세 상품은 배송비가 따로 붙습니다. "
+                    "식빵 세트와 빈티지 브런치 세트는 쿠폰가가 각 21,165원, 수저세트는 19,465원으로 표시됩니다.")
+
+    body += "<h2>식기 4종 — 접시와 한 상 세트</h2>"
+    body += ("<p>상차림의 뼈대는 접시와 한 상 세트입니다. 보프렌즈 식빵 플레이트 앤 머그세트는 접시가 160×195×22mm로 파여 있고 "
+             "머그가 270ml라 빵과 과일을 올려 두기 좋습니다. 정가 39,000원에서 36% 내린 24,900원이고, 식기세척기·전자레인지·오븐에 "
+             "넣을 수 있습니다. 리뷰는 362개에 평점 4.9입니다.</p>")
+    body += ("<p>빈티지 브런치 1인세트는 머그 1P와 플레이트 1P 구성으로 정가 35,000원에서 28% 내린 24,900원입니다. "
+             "수저세트는 수저·젓가락·받침까지 오고 수저는 304 스테인리스, 받침은 도자기입니다. 12월 17일 순차 출고라 22일 이내 도착합니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in plates])
+    body += callout("<b>코렐 삼절접시는 지금 구매 버튼이 닫혀 있습니다</b> — 22cm 한 접시에 세 칸이 나뉜 모델(KI0426012)이지만, "
+                    "2026년 12월 16일 22:05 확인 시 일시 판매정지 상태였습니다. 재개 여부는 상품 페이지에서 확인하세요.")
+
+    body += "<h2>머그 3종 — 손님 수만큼 맞추기</h2>"
+    body += ("<p>잔은 같은 상품을 여러 개 사는 편이 식탁이 정돈돼 보입니다. 값이 가장 낮은 뚜껑 머그는 레드 한 색에 하트 손잡이와 "
+             "뚜껑이 붙어 있어 마시다 남은 음료를 덮어 둘 수 있습니다. 엔젤 키티 다이컷 머그는 280ml·12×10cm로 이 목록에서 가장 비싸지만, "
+             "손님 한 사람 몫으로 눈에 띄는 잔입니다. 크리에이터샵 도자기 머그잔은 커플컵으로 묶어 파는 상품이라 2개를 맞추기 좋습니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in mugs])
+
+    body += "<h2>볼·텀블러 5종 — 물과 간식</h2>"
+    body += ("<p>음료는 무엇을 담느냐로 갈립니다. 시리얼볼은 과일·간식 그릇으로도 쓰고, 250ml 빨대컵은 아이 손님 몫입니다. "
+             "스텐 텀블러 350ml와 빨대 보온보냉 500ml, 700ml 텀블러는 소재와 용량이 달라 같은 식탁에 놓아도 쓰임이 겹치지 않습니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in cups])
+
+    body += "<h2>수저·젓가락 2종 — 1인 세팅</h2>"
+    body += ("<p>수저세트를 골랐다면 젓가락만 더하면 1인 세팅이 끝납니다. 빅리본 슬라이드 젓가락은 16.5cm, 마슈구미는 16cm 대나무 "
+             "3P 세트입니다. 둘 다 6,000원대지만 크리에이터샵 상품이라 배송비 3,000원이 붙습니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in cutlery])
+
+    body += "<h2>식탁 위 소품 4종 — 티슈·장식·타월·풍선</h2>"
+    body += ("<p>상차림은 그릇만으로 완성되지 않습니다. 레드클래식 티슈커버는 무료배송으로 12월 18일 도착 예정이고, 아직 리뷰는 없습니다(스크랩 86). "
+             "크리스마스 인형 장식은 식탁 한쪽이나 트리에 걸고, 핸드타월 4장은 손님 손 닦이용으로 나눠 둘 수 있습니다. "
+             "링커벌룬 세트는 숫자풍선이 빠진 구성이라 나이 표시가 필요하면 따로 사야 합니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in decor])
+
+    body += "<h2>뒷정리 3종 — 설거지와 손 씻기</h2>"
+    body += ("<p>파티가 끝나면 설거지가 남습니다. 스펀지 수세미 5,300원과 압축 수세미 6,900원은 주방에서 쓰고, 핸드워시 세트는 용기 490ml에 "
+             "리필 450ml가 3개 들어 있어 손님을 받는 동안 화장실·주방에 나눠 둘 수 있습니다. 세 상품 모두 오늘의집 공식 상품 페이지로 "
+             "바로 연결됩니다.</p>")
+    body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in clean])
+
+    body += "<h2>손님 넷 상차림 예시 — %d종, 표시가 합계 %s</h2>" % (len(cart), won(cart_sum))
+    body += ("<p>네 명이 앉는 식탁을 처음부터 맞춘다면 이렇게 담습니다. 접시와 머그가 한 벌씩 오는 세트에 공용으로 쓸 수저세트와 볼, "
+             "손님이 오기 전에 꺼내 둘 티슈커버와 핸드타월, 끝나고 쓸 수세미까지입니다. 같은 상품을 두 개씩 늘리면 그만큼 금액이 올라갑니다.</p>")
+    body += "<ul>" + "".join("<li>%s · %s</li>" % (esc(BY[i]["title"]), esc(price(BY[i]))) for i in cart) + "</ul>"
+    body += callout("<b>표시가 합계 %s</b> · 쿠폰을 쓰면 식빵 세트 21,165원·수저세트 19,465원으로 더 내려갑니다. "
+                    "배송비는 판매처와 주문 단위에 따라 따로 붙으니 결제 화면의 총액으로 확인하세요." % won(cart_sum))
+
+    body += "<h2>사는 순서</h2>"
+    body += steps([
+        "<b>손님 수</b>부터 셉니다. 접시·머그·수저는 1인 1개씩 늘어나고, 볼과 텀블러는 두세 명이 나눠 씁니다.",
+        "<b>한 상 세트</b>를 먼저 고릅니다. 식빵 플레이트 앤 머그세트와 빈티지 브런치 세트는 접시와 머그가 같이 와 개수를 맞추기 쉽습니다.",
+        "<b>배송일</b>을 확인합니다. 무료배송 상품도 12월 18일 전후 도착이 많고, 수저세트는 22일 이내입니다. 파티 날짜에서 거꾸로 계산하세요.",
+        "<b>식기세척기·전자레인지</b> 사용 가능 표시를 봅니다. 표에 적힌 것은 식빵 세트뿐이니, 나머지는 상품 페이지 설명을 직접 확인하세요.",
+        "마지막에 <b>식탁 소품과 뒷정리</b>를 담습니다. 티슈커버·핸드타월·수세미는 값이 낮아 배송비 비중이 커지니 한 주문에 묶는 편이 낫습니다.",
+    ])
+    body += note_box("가격·구성·배송은 2026.12.16 오늘의집·쿠팡·네이버 크리에이터샵 상품 페이지에서 확인한 값입니다. "
+                     "표시가·재고·도착 예정일은 판매자와 옵션에 따라 자주 바뀌고, 코렐 삼절접시는 확인 시점에 일시 판매정지였습니다. "
+                     "제휴 표기가 있는 링크로 구매하면 오늘의키티가 수수료를 받고, 구매 가격은 판매처와 같습니다.")
+    return dict(
+        slug="home-party-tableware", num="13", kick="연말 홈파티 식기", upd="2026-12-16",
+        h1="연말 홈파티 상차림 — 키티 식기·머그·소품 21종",
+        seo_title="연말 홈파티 키티 식기 21종 (식빵 플레이트·삼절접시·머그 가격)",
+        desc="연말 홈파티 상차림에 쓰는 키티 식기·머그·텀블러·식탁 소품 21종. 식빵 플레이트 앤 머그세트 24,900원, 코렐 삼절접시 19,900원, 빨대 보냉 텀블러 500ml 16,750원까지 2026년 12월 16일 판매처 표시가로 정리했습니다.",
+        lead=("크리스마스와 연말 모임에 꺼낼 키티 상차림 21종입니다. 접시·수저 같은 식기 4종, 머그 3종, 볼과 텀블러 5종, "
+              "수저·젓가락 2종, 식탁 소품 4종, 파티 뒤 설거지까지 3종을 판매처 표시가 그대로 담았습니다."),
+        hero=img(BY["ohou-kitty-bread-plate-mug"]), hero_credit=credit(BY["ohou-kitty-bread-plate-mug"]), body=body)
+
+
 # ---------------------------------------------------------------- privacy
 def page_privacy():
     body = """
@@ -1597,6 +1781,7 @@ BUILDERS = {
     "japan-dec": page_japan_dec, "beauty": page_beauty, "desk": page_desk,
     "home-living": page_home_living, "puroland-trip": page_puroland_trip,
     "winter-room": page_winter_room, "holiday-gift": page_holiday_gift,
+    "home-party-tableware": page_home_party_tableware,
 }
 
 

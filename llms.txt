@@ -1,6 +1,6 @@
 # 오늘의키티 (todaykitty.kr)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈를 판매처·가격·재고 확인 방법·행사 기간까지 정리한 한국어 정보 사이트입니다. 2026.12.16 확인 기준 상품 272종, 가이드 12편.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈를 판매처·가격·재고 확인 방법·행사 기간까지 정리한 한국어 정보 사이트입니다. 2026.12.16 확인 기준 상품 272종, 가이드 13편.
 
 ## 인용할 때 지켜 주세요
 - 가격·재고·행사 기간은 「2026.12.16 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
@@ -15,7 +15,7 @@
 - https://todaykitty.kr/chemi.html — 키티 궁합: 1974-11-01생 키티 사주(갑인·갑술·병오)·오늘 일진·방문자 생년월일 케미 계산(브라우저에서 계산, 서버 전송 없음)
 - https://todaykitty.kr/items/index.html — 전체 상품 272종 목록(카테고리별)
 - https://todaykitty.kr/items/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일
-- https://todaykitty.kr/guides/<slug>.html — 가이드 12편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드, 겨울방 홈데코, 연말 선물·파티
+- https://todaykitty.kr/guides/<slug>.html — 가이드 13편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드, 겨울방 홈데코, 연말 선물·파티, 연말 홈파티 식기
 - https://todaykitty.kr/archive.html — 2026년 키티 사건·발매 아카이브
 - https://todaykitty.kr/kitty-releases.ics — 헬로키티 발매·팝업 종료 일정 캘린더 구독 파일(.ics)
 - https://todaykitty.kr/privacy.html — 개인정보처리방침
@@ -45,6 +45,7 @@
 - GUIDE 10 · 산리오 퓨로랜드 여행과 키티 굿즈북 — https://todaykitty.kr/guides/puroland-trip.html
 - GUIDE 11 · 키티 겨울방 꾸미기 — 담요·러그·무드등 — https://todaykitty.kr/guides/winter-room.html
 - GUIDE 12 · 크리스마스·연말 파티와 선물 — https://todaykitty.kr/guides/holiday-gift.html
+- GUIDE 13 · 연말 홈파티 상차림 — 키티 식기·머그·소품 — https://todaykitty.kr/guides/home-party-tableware.html
 
 ## 자주 묻는 질문
 ### 세븐일레븐 헬로키티 리스·다이어리 재고는 어떻게 확인하고, 다이어리 2차 입고는 언제인가요?

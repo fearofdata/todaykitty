@@ -99,7 +99,7 @@ def header_html(prefix, active=None, curation=False, insta_id=None, contact_moda
 
     prefix: "index.html" 이 있는 곳까지의 상대 경로 ("" 또는 "./" 또는 "../")
     active: 활성 탭 키 — grid / calendar / stores / archive
-    curation: 큐레이션 CTA 를 현재 페이지로 표시 (가이드 12편)
+    curation: 큐레이션 CTA 를 현재 페이지로 표시 (가이드 13편)
     insta_id: 인스타 링크에 붙일 id (메인은 "navInsta" 로 config 값을 반영)
     contact_modal: 메인의 문의 모달 버튼(id="btnContactTop")으로 만들지 여부
             False 면 서브페이지용 mailto 링크
@@ -145,7 +145,7 @@ def header_html(prefix, active=None, curation=False, insta_id=None, contact_moda
     cur_cls = ' class="nav-cur active"' if curation else ' class="nav-cur"'
     cur_aria = ' aria-current="page"' if curation else ''
     lines.append(
-        '    <a%s href="%sindex.html#guide"%s aria-label="큐레이션 가이드 12편으로 이동">큐레이션</a>'
+        '    <a%s href="%sindex.html#guide"%s aria-label="큐레이션 가이드 13편으로 이동">큐레이션</a>'
         % (cur_cls, prefix, cur_aria))
     lines.append('  </div>')
     lines.append('</header>')
