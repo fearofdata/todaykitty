@@ -1,0 +1,141 @@
+{
+  "item": "pack-1216-22-phonegear",
+  "title": "키티 폰꾸·맥세이프 4종 (1만 8천 원대부터)",
+  "file": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear.mp4",
+  "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티폰꾸",
+  "hook": {
+    "main": "연말 선물 키티 폰꾸\n4종 모음",
+    "sub": "그립톡 18,400원부터 · 카드지갑 케이스 · 보조배터리",
+    "chips": [
+      "12.17 발송"
+    ],
+    "practical": "1만 8천 원대부터 3만 원대"
+  },
+  "products": [
+    "스토리너스 산리오 맥세이프 그립톡 헬로키티",
+    "빅쏘갤러리 산리오 윙크 키티 아크릴 맥세이프 그립톡",
+    "빅쏘갤러리 산리오 빼꼼 헬로 키티 범퍼 카드지갑 맥세이프 케이스",
+    "산리오 20W 맥세이프 무선 보조배터리 5000mAh"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 80,
+  "growth_reason": "연말 선물·폰꾸 수요를 노린 맥세이프 소품 4종. 12월 16일 저녁 크리에이터샵에서 그립톡 2종·카드지갑 케이스의 가격·재고·발송일을 직접 확인했고, 3종 모두 지금 결제 시 12월 17일 발송 예정이다. 4종 모두 제휴 직링크(네이버 쇼핑커넥트 3 · 쿠팡파트너스 1)가 있고, 쿠팡 상품은 범위 표기.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3543228,
+    "stills": [
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 217.1,
+      "ink_ratio": 0.1463,
+      "practical": {
+        "practical": "1만 8천 원대부터 3만 원대",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.161,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 217.1,
+      "ink_ratio": 0.1463
+    },
+    "motion_diff_0.4s": 12.83,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 232.8,
+          "before": 204.6,
+          "up": 28.3,
+          "down": 14.4
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 238.8,
+          "before": 214.7,
+          "up": 24.1,
+          "down": 10.4
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 209.8,
+          "before": 227.2,
+          "up": -17.4,
+          "down": 35.1
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 240.7,
+          "before": 170.3,
+          "up": 70.5,
+          "down": 8.6
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 230.2,
+          "up": 12.1,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-phonegear-check"
+  }
+}

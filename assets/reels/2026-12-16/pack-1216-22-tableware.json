@@ -1,0 +1,141 @@
+{
+  "item": "pack-1216-22-tableware",
+  "title": "키티 연말 홈파티 식기 4종 (8천 원대부터)",
+  "file": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware.mp4",
+  "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티식기",
+  "hook": {
+    "main": "키티 연말 홈파티\n식기 4종",
+    "sub": "브런치 세트 24,900원 · 수저세트 · 시리얼볼 · 젓가락",
+    "chips": [
+      "12/18 도착"
+    ],
+    "practical": "8천 원대부터 2만 원대 · 오늘의집"
+  },
+  "products": [
+    "보퀴진 헬로키티 빈티지 브런치 1인세트 (머그 1P + 플레이트 1P)",
+    "보퀴진 산리오 헬로키티 수저세트+수저받침",
+    "데이니즈 산리오캐릭터즈 시리얼볼 (헬로키티)",
+    "헬로키티 마슈구미 대나무젓가락 16cm 3P세트"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 78,
+  "growth_reason": "연말 홈파티·집들이 수요를 노린 식기 4종. 12월 16일 오늘의집에서 브런치 세트(24,900원·쿠폰가 21,165원·12/18 도착)와 수저세트(22,900원·쿠폰가 19,465원·12/22 이내 도착)를 직접 확인했고, 시리얼볼·젓가락까지 4종 모두 제휴 직링크(오늘의집 2 · 쿠팡파트너스 1 · 네이버 쇼핑커넥트 1)가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 4065187,
+    "stills": [
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 221.92,
+      "ink_ratio": 0.1491,
+      "practical": {
+        "practical": "8천 원대부터 2만 원대 · 오늘의집",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.2035,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 221.92,
+      "ink_ratio": 0.1491
+    },
+    "motion_diff_0.4s": 12.36,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 228.3,
+          "before": 211.7,
+          "up": 16.6,
+          "down": 18.4
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 237.2,
+          "before": 207.5,
+          "up": 29.7,
+          "down": 10.4
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 235.4,
+          "before": 224.9,
+          "up": 10.5,
+          "down": 12.5
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 233.4,
+          "before": 221.9,
+          "up": 11.6,
+          "down": 14.1
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 215.7,
+          "up": 26.7,
+          "down": 8.6
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/tools/assets/reels/2026-12-16/pack-1216-22-tableware-check"
+  }
+}
