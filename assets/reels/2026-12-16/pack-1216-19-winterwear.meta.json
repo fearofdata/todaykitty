@@ -1,0 +1,51 @@
+{
+ "item_id": "pack-1216-19-winterwear",
+ "title": "키티 겨울 방한 4종 (3천 원 양말부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "19",
+ "growth_score": 79,
+ "growth_reason": "12월 중순 한파에 검색이 몰리는 겨울 방한 소품으로만 묶었다. 3,000원 수면양말로 진입 가격을 낮추고 1만 원대 목도리·털 슬리퍼·무릎담요로 장바구니 금액을 올리는 구성이며, 4종 모두 제휴 직링크(쿠팡파트너스 3 · 네이버 쇼핑커넥트 1)가 있다. 쿠팡 판매가는 자주 바뀌므로 영상·캡션 모두 범위 표기.",
+ "slides": 6,
+ "video": "pack-1216-19-winterwear.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오(평균 -45dB) · 커버 pack-1216-19-winterwear-cover.jpg",
+ "caption_file": "pack-1216-19-winterwear.caption.txt",
+ "dm_keyword": "키티방한",
+ "theme": "뷰티·리빙 (수면양말 3,000원 · 목도리·털 슬리퍼·무릎담요)",
+ "template": "dynamic_zoom",
+ "products": [
+  {
+   "name": "산리오 겨울 수면양말",
+   "price": "3,000원 (배송비 3,500원)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027127915217568?channelProductNo=13895701396&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "헬로키티 울 양모 목도리",
+   "price": "1만 원대 후반 (19,900원)",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/jqlcQXaf6q",
+   "affiliate": "쿠팡파트너스"
+  },
+  {
+   "name": "산리오 털 슬리퍼 (발핫팩 포함)",
+   "price": "1만 원대 후반 (19,720원)",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/jqhj0Wah4u",
+   "affiliate": "쿠팡파트너스"
+  },
+  {
+   "name": "산리오 헬로키티 무릎담요",
+   "price": "1만 원대 (13,010원)",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/jqhoVPVEnQ",
+   "affiliate": "쿠팡파트너스"
+  }
+ ],
+ "verified_facts": [
+  "수면양말은 크리에이터샵 등록가 3,000원·배송비 3,500원(12.12 등록)",
+  "목도리·털 슬리퍼·무릎담요는 쿠팡 판매가가 수시로 바뀌어 영상·캡션 모두 범위 표기(12.12~15 확인)",
+  "4종 모두 제휴 직링크 보유(쿠팡파트너스 3 · 네이버 쇼핑커넥트 1)"
+ ],
+ "source": "오늘의집 상품 페이지(store.ohou.se/goods/4290699·4325227) · 쿠팡 상품 페이지 · 2026-12-16 19시 확인",
+ "revision_note": "2026-12-16 19:30 회차 신규 제작. 같은 날 07:30(책상 수납·크리스마스 인형)·13:00(겨울방 3종·2027 다이어리)과 소재가 겹치지 않는 '겨울 방한'·'욕실·현관 정리' 축으로 편성. 쿠팡 상품 페이지가 '사용권한 제한'으로 열리지 않아 쿠팡 상품은 범위 표기만 사용."
+}
