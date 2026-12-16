@@ -20139,86 +20139,6 @@
    "search_keyword": "2027년 시나모롤 다이어리 산리오"
   },
   {
-   "id": "cshop-9090-gal-kitty-keychain",
-   "date": "2026-12-15",
-   "date_label": "상시 판매 · 12.15 확인",
-   "badge": "해외 구매대행",
-   "category": "크리에이터샵",
-   "title": "9090 girl HELLO KITTY Gal Kitty 키링",
-   "subtitle": "73,610원 · 무료배송 · 9090girl 콜라보",
-   "image": "./assets/items/cshop-9090-gal-kitty-keychain.jpg?v=2026121501",
-   "imageCredit": "네이버 크리에이터샵",
-   "store": "크리에이터샵",
-   "price": "73,610원",
-   "icon": "🔑",
-   "link": "https://cshop.naver.com/todaykitty",
-   "link_label": "크리에이터샵에서 보기",
-   "affiliate_links": {
-    "naver": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236515?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM28pZKv_xMyhFyvCA"
-   },
-   "tags": [
-    "9090girl",
-    "키링",
-    "Gal",
-    "일본"
-   ],
-   "sale_method": "온라인 판매",
-   "sale_note": "2026-12-15 크리에이터샵 등록 확인 · 무료배송",
-   "channel_type": "online",
-   "dday": {
-    "type": "always"
-   },
-   "price_table": [
-    {
-     "name": "9090 girl HELLO KITTY Gal Kitty 키링",
-     "released": "12.15 확인",
-     "price": "73,610원",
-     "channel": "크리에이터샵"
-    }
-   ],
-   "channels": [
-    {
-     "label": "크리에이터샵에서 보기",
-     "url": "https://cshop.naver.com/todaykitty"
-    }
-   ],
-   "stock_guide": {
-    "app": "네이버 크리에이터샵",
-    "steps": [
-     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
-     "이동한 판매처에서 옵션·배송비·재고를 확인",
-     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
-    ],
-    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
-   },
-   "specs": [
-    [
-     "가격",
-     "73,610원"
-    ],
-    [
-     "판매가",
-     "73,610원 (2026.12.15 확인)"
-    ],
-    [
-     "판매처",
-     "네이버 크리에이터샵"
-    ],
-    [
-     "판매처",
-     "스마트스토어(mercari-sazo) 구매대행"
-    ],
-    [
-     "비고",
-     "네이버 쇼핑커넥트 제휴 링크로 연결"
-    ]
-   ],
-   "content_type": "sale",
-   "role": "differentiation",
-   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다.",
-   "search_keyword": "9090 girl HELLO KITTY Gal Kitty Keychain"
-  },
-  {
    "id": "cshop-9090gal-kitty-keychain",
    "date": "2026-12-15",
    "date_label": "상시 판매 · 12.15 확인",
@@ -23224,6 +23144,838 @@
    ],
    "content_type": "global",
    "note": "산리오 공식 발표(2026.11.25)와 하라주쿠 키디랜드 온라인 상품 페이지(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-candy-pouch",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 캔디형 포치 (키티·쿠로미)",
+   "subtitle": "1,639엔 · 사탕 모양 멀티 포치 · 12.16 매장·15시 온라인",
+   "image": "./assets/items/jp-shimamura-milky-candy-pouch.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "1,639엔",
+   "icon": "🍬",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "파우치"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "캔디형 포치 (키티·쿠로미)",
+     "released": "12.16",
+     "price": "1,639엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "가방 안 소품 정리용으로 나온 사탕 모양 포치입니다. 공식 온라인숍에서는 '멀티 포치'로 올라와 있습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,639엔 (본체 1,490엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "사탕 포장지 모양 포치 1종 · 키티·쿠로미 2캐릭터 (공식 온라인숍 상품명은 'マルチポーチ')"
+    ],
+    [
+     "사이즈",
+     "가로 약 20cm (사탕 양끝 리본 포함) · 공식 온라인숍 표기 'F'"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-clear-pouch",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 키라키라 클리어 포치",
+   "subtitle": "1,419엔 · 반짝이는 투명 포치 · 12.16 매장·15시 온라인",
+   "image": "./assets/items/jp-shimamura-milky-clear-pouch.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "1,419엔",
+   "icon": "✨",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "파우치"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "키라키라 클리어 포치",
+     "released": "12.16",
+     "price": "1,419엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "투명 포치라 안이 보입니다. 밀키 포장지에 든 키티·쿠로미가 인쇄돼 있습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,419엔 (본체 1,290엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "키라키라 클리어 포치 1종 · 키티·쿠로미 2캐릭터"
+    ],
+    [
+     "사이즈",
+     "공식 온라인숍 표기 'F'"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-keyholder",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 아크릴 키홀더",
+   "subtitle": "759엔 · 캐릭터 윤곽 그대로 자른 아크릴 · 12.16",
+   "image": "./assets/items/jp-shimamura-milky-keyholder.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "759엔",
+   "icon": "🗝️",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "키홀더"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "아크릴 키홀더",
+     "released": "12.16",
+     "price": "759엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "캐릭터 윤곽을 그대로 딴 아크릴 키홀더입니다. 라인업 중 가장 저렴한 700엔대입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "759엔 (본체 690엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "아크릴 키홀더 1종 · 키티·쿠로미·폼폼푸린·시나모롤 4캐릭터"
+    ],
+    [
+     "사이즈",
+     "캐릭터 실루엣 다이컷 · 공식 온라인숍 표기 'F'"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-sticker",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 스티커",
+   "subtitle": "429엔 · milky 라인 최저가 · 12.16 매장·15시 온라인",
+   "image": "./assets/items/jp-shimamura-milky-sticker.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "429엔",
+   "icon": "🌈",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "스티커"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "스티커",
+     "released": "12.16",
+     "price": "429엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "다이어리·노트에 붙이는 다이컷 스티커입니다. 밀키 라인에서 가장 저렴합니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "429엔 (본체 390엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "스티커 1종 · 키티·쿠로미 2캐릭터"
+    ],
+    [
+     "사이즈",
+     "캐릭터 윤곽 다이컷 · 공식 온라인숍 표기 'F'"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-pullover",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 레이디스 풀오버",
+   "subtitle": "1,639엔 · 가슴 한 점 자수 · 12.16 매장·15시 온라인",
+   "image": "./assets/items/jp-shimamura-milky-pullover.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "1,639엔",
+   "icon": "👕",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "풀오버",
+    "어패럴"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "레이디스 풀오버",
+     "released": "12.16",
+     "price": "1,639엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "캐릭터를 크게 넣지 않고 가슴 한 점으로만 넣은 무난한 풀오버입니다. 사이즈 표기가 보도마다 달라 매장에서 확인하는 편이 안전합니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,639엔 (본체 1,490엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "레이디스 풀오버 1종 · 화이트·그레이 계열 바탕에 작은 원포인트"
+    ],
+    [
+     "사이즈",
+     "M·L (보도 기준) · 공식 온라인숍에는 큰 사이즈(3L·4L) 상품도 따로 올라와 있음"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-sagara-pullover",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 사가라 자수 풀오버",
+   "subtitle": "2,189엔 · 등판까지 자수 디자인 · 12.16",
+   "image": "./assets/items/jp-shimamura-milky-sagara-pullover.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "2,189엔",
+   "icon": "🧵",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "풀오버",
+    "어패럴"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "사가라 자수 풀오버",
+     "released": "12.16",
+     "price": "2,189엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "밀키 라인에서 가장 비싼 2,000엔대 풀오버입니다. 등판에도 디자인이 들어갑니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,189엔 (본체 1,990엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "사가라 자수(相良刺繍) 풀오버 1종 · 앞면에 밀키 키티 프린트, 등판에도 디자인"
+    ],
+    [
+     "사이즈",
+     "M·L·3L·4L (보도 기준)"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-shimamura-milky-relaxing-pants",
+   "date": "2026-12-16",
+   "date_label": "12.16 매장 · 온라인 15:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "시마무라 milky × 산리오캐릭터즈 레이디스 릴랙싱 팬츠",
+   "subtitle": "1,639엔 · 전면 총무늬 · 12.16 매장·15시 온라인",
+   "image": "./assets/items/jp-shimamura-milky-relaxing-pants.jpg?v=2026121601",
+   "imageCredit": "시마무라 / 후지야",
+   "store": "시마무라 (전국 매장 · 시마무라 파크)",
+   "price": "1,639엔",
+   "icon": "👖",
+   "link": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA",
+   "link_label": "시마무라 공식 온라인숍 (밀키×산리오)",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "시마무라",
+    "milky",
+    "산리오",
+    "팬츠",
+    "룸웨어"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고",
+   "channel_type": "both",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-16"
+   },
+   "price_table": [
+    {
+     "name": "레이디스 릴랙싱 팬츠",
+     "released": "12.16",
+     "price": "1,639엔",
+     "channel": "시마무라"
+    }
+   ],
+   "channels": [
+    {
+     "label": "시마무라 공식 온라인숍 (밀키×산리오 검색)",
+     "url": "https://www.shop-shimamura.com/disp/itemlist/?b=shimamura&q=milky%E3%82%B5%E3%83%B3%E3%83%AA%E3%82%AA"
+    },
+    {
+     "label": "시마무라 공식 X 게시물",
+     "url": "https://x.com/shimamura_gr/status/2132687094388564045"
+    },
+    {
+     "label": "보도 (にじめん)",
+     "url": "https://nijimen.kusuguru.co.jp/topics/686270"
+    }
+   ],
+   "stock_guide": {
+    "app": "시마무라 파크",
+    "steps": [
+     "12/16부터 전국 시마무라 매장에서 판매",
+     "온라인은 같은 날 15:00부터 시마무라 파크에서 판매",
+     "밀키 라인은 키티·쿠로미 두 캐릭터로 나옴 (캐릭터별 색상 차이)",
+     "후쿠오카 텐진점은 입고되지 않은 상품이 있음"
+    ],
+    "tip": "전체에 패턴이 들어간 편한 팬츠입니다. 풀오버와 세트로 입을 수 있습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,639엔 (본체 1,490엔 + 세금)"
+    ],
+    [
+     "발매",
+     "2026.12.16 매장 · 시마무라 파크 온라인 15:00"
+    ],
+    [
+     "구성",
+     "레이디스 릴랙싱 팬츠 1종 · 전체에 밀키 키티 패턴"
+    ],
+    [
+     "사이즈",
+     "M·L (보도 기준) · 공식 온라인숍에는 큰 사이즈 상품도 따로 올라와 있음"
+    ],
+    [
+     "판매처",
+     "전국 시마무라 매장, 시마무라 파크(온라인)"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "시마무라 공식 온라인숍과 보도(にじめん 2026.12.15)에서 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "jp-sanrio-house-mystars-accessory-pouch",
+   "date": "2026-12-17",
+   "date_label": "12.17 발매 · 온라인 12:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "산리오하우스 My Stars 액세서리 포치 (전 12색)",
+   "subtitle": "5,390엔 · 12별자리 캐릭터 자수 · 12.17 매장·12시 온라인",
+   "image": "./assets/items/jp-sanrio-house-mystars-accessory-pouch.jpg?v=2026121601",
+   "imageCredit": "sanrio house / 마쉬스타일라보",
+   "store": "산리오하우스 (매장 4곳 · 공식 온라인숍)",
+   "price": "5,390엔",
+   "icon": "👝",
+   "link": "https://mashstylelab.jp/sanriohouse/Form/Product/ProductList.aspx?shop=0&pgi=SRH261214constellation&plan=SRH261214constellation",
+   "link_label": "산리오하우스 공식 온라인숍 상품 목록",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "산리오하우스",
+    "My Stars",
+    "산리오",
+    "발매"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/17 오픈 시각~ (정리권 배포) · 공식 온라인숍 12/17 12:00~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-17",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "액세서리 포치 (전 12색)",
+     "released": "12.17",
+     "price": "5,390엔",
+     "channel": "매장·온라인"
+    }
+   ],
+   "channels": [
+    {
+     "label": "산리오하우스 공식 온라인숍 상품 목록",
+     "url": "https://mashstylelab.jp/sanriohouse/Form/Product/ProductList.aspx?shop=0&pgi=SRH261214constellation&plan=SRH261214constellation"
+    },
+    {
+     "label": "보도자료 (PR TIMES 2026.12.14)",
+     "url": "https://prtimes.jp/main/html/rd/p/000004678.000018505.html"
+    },
+    {
+     "label": "보도 (WWDJAPAN)",
+     "url": "https://www.wwdjapan.com/articles/2575189"
+    }
+   ],
+   "stock_guide": {
+    "app": "산리오하우스 온라인",
+    "steps": [
+     "12/17 매장 오픈 시각부터 판매 (루미네 신주쿠2·시부야 PARCO 11:00, 나고야 PARCO 10:00, 루쿠아 오사카 10:30)",
+     "공식 온라인숍은 12/17 12:00부터",
+     "매장은 혼잡 완화를 위해 정리권을 배포 (자세한 안내는 공식 SNS)",
+     "12색이라 캐릭터·별자리별로 고를 수 있음"
+    ],
+    "tip": "목걸이·귀걸이·링을 모아 넣는 크기의 포치입니다. 별자리·캐릭터별로 12색입니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "5,390엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.17(목) 매장 오픈 시각 · 공식 온라인숍 12:00"
+    ],
+    [
+     "구성",
+     "액세서리 포치 전 12색 · 캐릭터 자수, 색마다 속지 색이 다름"
+    ],
+    [
+     "사이즈",
+     "F (12색 공통)"
+    ],
+    [
+     "캐릭터",
+     "헬로키티, 포챠코, 리틀트윈스타즈, 코기뮨, 폼폼푸린, 마론크림, 마이멜로디, 쿠로미, 차미키티, 슈가바니즈, 시나모롤, 마이스위트피아노"
+    ],
+    [
+     "판매처",
+     "산리오하우스 루미네 신주쿠2·시부야 PARCO·나고야 PARCO·루쿠아 오사카, 공식 온라인숍"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오하우스 보도자료(2026.12.14)와 공식 온라인숍 상품 목록(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다. 같은 My Stars 시리즈 아이섀도우(2,200엔)는 별도 항목(jp-sanrio-house-mystars)으로 등록돼 있습니다."
+  },
+  {
+   "id": "jp-sanrio-house-mystars-hand-towel",
+   "date": "2026-12-17",
+   "date_label": "12.17 발매 · 온라인 12:00",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "산리오하우스 My Stars 핸드타월 (전 12색)",
+   "subtitle": "1,540엔 · 네이비 바탕 별무늬 자수 · 12.17 매장·12시 온라인",
+   "image": "./assets/items/jp-sanrio-house-mystars-hand-towel.jpg?v=2026121601",
+   "imageCredit": "sanrio house / 마쉬스타일라보",
+   "store": "산리오하우스 (매장 4곳 · 공식 온라인숍)",
+   "price": "1,540엔",
+   "icon": "🧺",
+   "link": "https://mashstylelab.jp/sanriohouse/Form/Product/ProductList.aspx?shop=0&pgi=SRH261214constellation&plan=SRH261214constellation",
+   "link_label": "산리오하우스 공식 온라인숍 상품 목록",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "산리오하우스",
+    "My Stars",
+    "산리오",
+    "발매"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2026-12-16 확인 · 매장 12/17 오픈 시각~ (정리권 배포) · 공식 온라인숍 12/17 12:00~",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-17",
+    "label": "매장 판매"
+   },
+   "price_table": [
+    {
+     "name": "핸드타월 (전 12색)",
+     "released": "12.17",
+     "price": "1,540엔",
+     "channel": "매장·온라인"
+    }
+   ],
+   "channels": [
+    {
+     "label": "산리오하우스 공식 온라인숍 상품 목록",
+     "url": "https://mashstylelab.jp/sanriohouse/Form/Product/ProductList.aspx?shop=0&pgi=SRH261214constellation&plan=SRH261214constellation"
+    },
+    {
+     "label": "보도자료 (PR TIMES 2026.12.14)",
+     "url": "https://prtimes.jp/main/html/rd/p/000004678.000018505.html"
+    },
+    {
+     "label": "보도 (WWDJAPAN)",
+     "url": "https://www.wwdjapan.com/articles/2575189"
+    }
+   ],
+   "stock_guide": {
+    "app": "산리오하우스 온라인",
+    "steps": [
+     "12/17 매장 오픈 시각부터 판매 (루미네 신주쿠2·시부야 PARCO 11:00, 나고야 PARCO 10:00, 루쿠아 오사카 10:30)",
+     "공식 온라인숍은 12/17 12:00부터",
+     "매장은 혼잡 완화를 위해 정리권을 배포 (자세한 안내는 공식 SNS)",
+     "12색이라 캐릭터·별자리별로 고를 수 있음"
+    ],
+    "tip": "같은 시리즈에서 가장 저렴한 1,500엔대 아이템입니다. 선물용으로 한 장만 사기 좋습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "1,540엔 (세금 포함)"
+    ],
+    [
+     "발매",
+     "2026.12.17(목) 매장 오픈 시각 · 공식 온라인숍 12:00"
+    ],
+    [
+     "구성",
+     "핸드타월 전 12색 · 네이비 바탕에 별무늬와 캐릭터 자수"
+    ],
+    [
+     "사이즈",
+     "F (12색 공통)"
+    ],
+    [
+     "캐릭터",
+     "헬로키티, 포챠코, 리틀트윈스타즈, 코기뮨, 폼폼푸린, 마론크림, 마이멜로디, 쿠로미, 차미키티, 슈가바니즈, 시나모롤, 마이스위트피아노"
+    ],
+    [
+     "판매처",
+     "산리오하우스 루미네 신주쿠2·시부야 PARCO·나고야 PARCO·루쿠아 오사카, 공식 온라인숍"
+    ],
+    [
+     "구분",
+     "일본 현지 판매 정보 · 국내 제휴 링크 없음"
+    ]
+   ],
+   "content_type": "global",
+   "note": "산리오하우스 보도자료(2026.12.14)와 공식 온라인숍 상품 목록(2026.12.16 확인)에서 확인했습니다. 가격은 세금 포함 엔화입니다. 같은 My Stars 시리즈 아이섀도우(2,200엔)는 별도 항목(jp-sanrio-house-mystars)으로 등록돼 있습니다."
   }
  ]
 }
