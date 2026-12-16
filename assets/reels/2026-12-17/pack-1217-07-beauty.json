@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-07-beauty",
+  "title": "키티 겨울 손관리·뷰티 4종 (9,900원부터)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티뷰티",
+  "hook": {
+    "main": "키티 뷰티\n손관리 4종",
+    "sub": "핸드크림 9,900원부터 · 립케어 · 헤어브러쉬 · 핸드타월",
+    "chips": [
+      "겨울 손관리"
+    ],
+    "practical": "9,900원부터 1만 원대 · 쿠팡"
+  },
+  "products": [
+    "아텍스 헬로키티 핸드크림 3개 (체리블러쉬향 50ml)",
+    "아텍스 산리오캐릭터즈 립케어 헬로키티 (4.5g 2개)",
+    "산리오 헬로키티 입체 헤어브러쉬",
+    "헬로키티 핸드타월 4장 세트"
+  ],
+  "recommended_slot": "07",
+  "growth_score": 70,
+  "growth_reason": "건조한 겨울철 손·입술 관리 수요를 노린 키티 뷰티 소품 4종. 쿠팡 상품 페이지에서 확인한 가격(12.12~12.15)으로 아텍스 헬로키티 핸드크림 3개 9,900원(정가 12,900원, 23% 할인), 아텍스 산리오캐릭터즈 립케어 헬로키티 10,160원(정가 12,900원, 21% 할인), 산리오 헬로키티 입체 헤어브러쉬 10,780원, 헬로키티 핸드타월 4장 세트 10,900원(정가 50,000원, 78% 할인). 4종 모두 쿠팡파트너스 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 4998208,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 218.44,
+      "ink_ratio": 0.1531,
+      "practical": {
+        "practical": "9,900원부터 1만 원대 · 쿠팡",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1693,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 218.44,
+      "ink_ratio": 0.1531
+    },
+    "motion_diff_0.4s": 16.64,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 233.4,
+          "before": 206.5,
+          "up": 27.0,
+          "down": 14.5
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 225.9,
+          "before": 215.4,
+          "up": 10.5,
+          "down": 20.5
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 235.4,
+          "before": 203.4,
+          "up": 31.9,
+          "down": 11.9
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 224.9,
+          "before": 220.3,
+          "up": 4.6,
+          "down": 20.2
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 205.9,
+          "up": 36.5,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-beauty-check"
+  }
+}

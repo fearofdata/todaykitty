@@ -1,0 +1,54 @@
+{
+ "item_id": "pack-1217-07-pouch",
+ "title": "키티 파우치 4종 (8,900원부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "07",
+ "growth_score": 72,
+ "growth_reason": "겨울 여행·화장품 소분 수요를 노린 키티 파우치 4종. 2026-12-17 07:40 크리에이터샵 상품 목록에서 메쉬 미니 파우치 8,900원(정가 10,000원, 11% 할인), PVC 대용량 파우치 10,000원(정가 12,000원, 16% 할인), 별패턴 파우치 15,000원(정가 17,000원, 11% 할인), 폼 핸들 파우치 22,500원(정가 24,500원, 8% 할인)을 직접 확인했다. 4종 모두 배송비 3,000원이고 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+ "slides": 6,
+ "video": "pack-1217-07-pouch.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오(--ambient 0.05) · 커버 pack-1217-07-pouch-cover.jpg",
+ "caption_file": "pack-1217-07-pouch.caption.txt",
+ "dm_keyword": "키티파우치",
+ "theme": "패션·소품 (메쉬 미니 8,900원 · PVC 대용량 · 별패턴 · 폼 핸들)",
+ "template": "classic",
+ "products": [
+  {
+   "name": "헬로키티 메쉬 미니 파우치",
+   "price": "8,900원 (정가 10,000원, 11% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114469?channelProductNo=12668750013&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMO0E3qZtG2fV1wDg",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "헬로키티 PVC 대용량 파우치",
+   "price": "10,000원 (정가 12,000원, 16% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114467?channelProductNo=12611833180&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAALvuU1cuow35JKye1M",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "헬로키티 별패턴 파우치",
+   "price": "15,000원 (정가 17,000원, 11% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114466?channelProductNo=13166159380&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMQw6YUdfi3OzL_tMw",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "헬로키티 폼 핸들 파우치",
+   "price": "22,500원 (정가 24,500원, 8% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114465?channelProductNo=13165433559&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMQuJLXp7KWn2NG8Dk",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  }
+ ],
+ "verified_facts": [
+  "2026-12-17 07:40 크리에이터샵(오늘의키티) 상품 목록에서 직접 확인",
+  "헬로키티 메쉬 미니 파우치: 10,000원 → 8,900원(11% 할인), 배송비 3,000원",
+  "헬로키티 PVC 대용량 파우치: 12,000원 → 10,000원(16% 할인), 배송비 3,000원",
+  "헬로키티 별패턴 파우치: 17,000원 → 15,000원(11% 할인), 배송비 3,000원",
+  "헬로키티 폼 핸들 파우치: 24,500원 → 22,500원(8% 할인), 배송비 3,000원",
+  "4종 모두 제휴 직링크 보유(네이버 쇼핑커넥트 4)"
+ ],
+ "source": "크리에이터샵(오늘의키티) 상품 목록 직접 열람 · 2026-12-17 07:40 확인",
+ "revision_note": "2026-12-17 07:30 회차 신규 제작. 04:00 키링·홈카페, 01:00 겨울방학 놀이·연말 여행, 12/16 회차와 겹치지 않는 '파우치' 축으로 편성."
+}

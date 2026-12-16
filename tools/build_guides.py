@@ -451,7 +451,7 @@ def related_block(slug):
     return ('<section class="related"><h2>다른 가이드</h2><ul>' + "".join(rows[:4]) + "</ul></section>")
 
 
-def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_credit, upd=None):
+def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_credit, upd=None, extra=""):
     upd = upd or UPD
     upd_dot = upd.replace("-", ".")
     url = BASE + "guides/" + slug + ".html"
@@ -528,7 +528,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <p class="kicker">GUIDE {num} · {esc(kick)}</p>
     <h1>{esc(h1)}</h1>
     <p class="lead">{lead}</p>
-    <p class="meta"><span>{upd_dot} 확인 기준</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·일정은 판매처 공지가 우선</span></p>
+    <p class="meta"><span>{upd_dot} 확인 기준{extra}</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·일정은 판매처 공지가 우선</span></p>
     {hero_html}
     {body}
     <div class="cta-box">
@@ -775,7 +775,7 @@ def page_gift_budget():
     body = ""
     body += "<h2 class=\"first\">예산별로 고르는 %d종</h2>" % total
     body += ("<p>연말 선물로 부담 없는 1~2만 원대 키티 상품만 모았습니다. 대부분 배송비가 따로 붙으니 "
-             "<b>상품 가격 + 배송비</b>로 총액을 계산해 예산별로 나누세요. 가격은 2026.12.12 크리에이터샵 표시가 기준.</p>")
+             "<b>상품 가격 + 배송비</b>로 총액을 계산해 예산별로 나누세요. 가격은 2026.12.17 크리에이터샵 표시가 기준.</p>")
     for k, ids in GIFT_BUDGET.items():
         rows = []
         for i in ids:
@@ -814,9 +814,9 @@ def page_gift_budget():
         "배송비부터 더하세요. 1만 원 이하 상품 대부분이 배송비 3,000~3,500원이라 <b>총액이 한 단계 올라갑니다</b>.",
         "무료배송 상품을 섞으면 같은 예산에서 한 개 더 고릅니다. 포켓지갑 10,900원, 제니 슬리퍼 12,000원, 스텐 텀블러 21,600원이 무료배송.",
         "받는 사람이 쓰는 물건인지 봅니다. 카드지갑·그립톡은 기기와 카드 수납 방식을, 양말은 사이즈를 확인하세요.",
-        "2만 원을 넘는 상품(텀블러 21,600원·카드지갑 22,000원대·얼굴쿠션 25,000원)은 이 가이드에서 뺐습니다. 예산이 늘면 허브 목록에서 고르세요.",
+        "2만 원을 넘는 상품(텀블러 21,600원·카드지갑 22,000원대)은 이 가이드에서 뺐습니다. 예산이 늘면 허브 목록에서 고르세요.",
     ])
-    body += note_box("가격·배송비·할인은 2026.12.12 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. "
+    body += note_box("가격·배송비·할인은 2026.12.17 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. "
                      "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립되고, 가격은 원래 판매처와 같습니다.")
     return dict(
         slug="gift-budget", num="04", kick="2만 원 이하 선물",
@@ -825,7 +825,8 @@ def page_gift_budget():
         desc="1만 원 이하부터 2만 원까지, 크리에이터샵 키티 선물 %d종을 배송비까지 더한 총액으로 비교했습니다. 카드지갑·그립톡·키링·수면양말 가격과 정가 할인 정리." % total,
         lead=("연말 선물 예산 1~2만 원. 카드지갑·그립톡부터 키링·수면양말까지 %d종을 골라 상품 가격과 배송비를 함께 적었습니다. "
               "1만 원짜리 선물도 배송비를 더하면 총액이 달라지니, 결제 전에 표의 배송비 열을 먼저 보세요.") % total,
-        hero=img(BY["cshop-wallet-roomtour-kitty-magsafe"]), hero_credit=credit(BY["cshop-wallet-roomtour-kitty-magsafe"]), body=body)
+        hero=img(BY["cshop-wallet-roomtour-kitty-magsafe"]), hero_credit=credit(BY["cshop-wallet-roomtour-kitty-magsafe"]), body=body,
+        upd="2026-12-17", extra=" · 쿠팡 상품 12.12 확인")
 
 
 # ---------------------------------------------------------------- 05 맥세이프
@@ -886,15 +887,16 @@ def page_magsafe():
         "<b>총액</b> — 모든 상품 배송비가 3,000원입니다. 15,900원 카드지갑은 결제액 18,900원, 22,000원 케이스는 25,000원으로 계산하세요.",
         "<b>할인 폭</b> — 정가 25,000원에서 36% 내려온 카드지갑이 이 표에서 할인 폭이 가장 큽니다.",
     ])
-    body += note_box("가격·정가·할인·배송비는 2026.12.12 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. 표시가는 판매처 사정에 따라 바뀔 수 있습니다.")
+    body += note_box("가격·정가·할인·배송비는 2026.12.17 네이버 크리에이터샵(오늘의키티) 공개 페이지 기준입니다. 표시가는 판매처 사정에 따라 바뀔 수 있습니다.")
     return dict(
         slug="magsafe", num="05", kick="맥세이프 비교",
         h1="아이폰·맥세이프 키티 그립톡·카드지갑 비교 — 12종 가격표",
         seo_title="아이폰 맥세이프 키티 그립톡·카드지갑 비교 (12종 가격·배송비)",
-        desc="크리에이터샵에서 판매 중인 맥세이프 키티 그립톡 4종, 카드지갑 6종, 케이스 2종의 가격과 정가 할인, 배송비를 2026년 12월 12일 기준으로 비교했습니다.",
+        desc="크리에이터샵에서 판매 중인 맥세이프 키티 그립톡 4종, 카드지갑 6종, 케이스 2종의 가격과 정가 할인, 배송비를 2026년 12월 17일 기준으로 비교했습니다.",
         lead=("아이폰 뒤에 붙이는 키티 액세서리를 그립톡·카드지갑·케이스로 나눠 비교했습니다. 같은 크리에이터샵 상품이라도 "
               "정가 할인 폭과 배송비가 달라, 결제액은 표 순서와 같지 않을 수 있으니 결제 직전 금액을 확인하세요."),
-        hero=img(BY["cshop-griptok-magsafe-kitty"]), hero_credit=credit(BY["cshop-griptok-magsafe-kitty"]), body=body)
+        hero=img(BY["cshop-griptok-magsafe-kitty"]), hero_credit=credit(BY["cshop-griptok-magsafe-kitty"]), body=body,
+        upd="2026-12-17", extra=" · 쿠팡 상품 12.12 확인")
 
 
 # ---------------------------------------------------------------- 06 일본
@@ -1612,7 +1614,7 @@ def page_home_party_tableware():
     body = ""
     body += "<h2 class=\"first\">한눈에 — %d종, %s부터 %s까지</h2>" % (len(ids), won(lo), won(hi))
     body += ("<p>연말 모임에 꺼낼 상차림을 <b>식기·머그·볼과 텀블러·수저·식탁 소품·뒷정리</b> 여섯 갈래로 나눠 %d종을 모았습니다. "
-             "값은 2026년 12월 16일 각 판매처 상품 페이지의 표시가 그대로이고, 쿠폰가가 따로 붙는 상품은 본문에 함께 적었습니다. "
+             "값은 2026년 12월 16~17일 각 판매처 상품 페이지의 표시가 그대로이고, 쿠폰가가 따로 붙는 상품은 본문에 함께 적었습니다. "
              "접시와 머그가 한 벌로 오는 세트부터 젓가락 6,000원대까지, 손님 수와 예산에 맞춰 고르는 순서로 정리했습니다.</p>") % len(ids)
     body += table(["상품", "가격", "판매처", "쓰임"], [tw_row(BY[i]) for i in ids])
     body += callout("<b>배송비·쿠폰을 같이 보세요</b> — 오늘의집 코렐 삼절접시, 크리에이터샵 세 상품은 배송비가 따로 붙습니다. "
@@ -1621,12 +1623,12 @@ def page_home_party_tableware():
     body += "<h2>식기 4종 — 접시와 한 상 세트</h2>"
     body += ("<p>상차림의 뼈대는 접시와 한 상 세트입니다. 보프렌즈 식빵 플레이트 앤 머그세트는 접시가 160×195×22mm로 파여 있고 "
              "머그가 270ml라 빵과 과일을 올려 두기 좋습니다. 정가 39,000원에서 36% 내린 24,900원이고, 식기세척기·전자레인지·오븐에 "
-             "넣을 수 있습니다. 리뷰는 362개에 평점 4.9입니다.</p>")
+             "넣을 수 있습니다. 리뷰는 364개에 평점 4.9입니다(12.17 확인).</p>")
     body += ("<p>빈티지 브런치 1인세트는 머그 1P와 플레이트 1P 구성으로 정가 35,000원에서 28% 내린 24,900원입니다. "
              "수저세트는 수저·젓가락·받침까지 오고 수저는 304 스테인리스, 받침은 도자기입니다. 12월 17일 순차 출고라 22일 이내 도착합니다.</p>")
     body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in plates])
     body += callout("<b>코렐 삼절접시는 지금 구매 버튼이 닫혀 있습니다</b> — 22cm 한 접시에 세 칸이 나뉜 모델(KI0426012)이지만, "
-                    "2026년 12월 16일 22:05 확인 시 일시 판매정지 상태였습니다. 재개 여부는 상품 페이지에서 확인하세요.")
+                    "2026년 12월 17일 08:00 확인 시에도 일시 판매정지 상태였습니다. 재개 여부는 상품 페이지에서 확인하세요.")
 
     body += "<h2>머그 3종 — 손님 수만큼 맞추기</h2>"
     body += ("<p>잔은 같은 상품을 여러 개 사는 편이 식탁이 정돈돼 보입니다. 값이 가장 낮은 뚜껑 머그는 레드 한 색에 하트 손잡이와 "
@@ -1645,7 +1647,7 @@ def page_home_party_tableware():
     body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in cutlery])
 
     body += "<h2>식탁 위 소품 4종 — 티슈·장식·타월·풍선</h2>"
-    body += ("<p>상차림은 그릇만으로 완성되지 않습니다. 레드클래식 티슈커버는 무료배송으로 12월 18일 도착 예정이고, 아직 리뷰는 없습니다(스크랩 86). "
+    body += ("<p>상차림은 그릇만으로 완성되지 않습니다. 레드클래식 티슈커버는 무료배송으로 12월 18일 도착 예정이고, 아직 리뷰는 없습니다(스크랩 90). "
              "크리스마스 인형 장식은 식탁 한쪽이나 트리에 걸고, 핸드타월 4장은 손님 손 닦이용으로 나눠 둘 수 있습니다. "
              "링커벌룬 세트는 숫자풍선이 빠진 구성이라 나이 표시가 필요하면 따로 사야 합니다.</p>")
     body += picks([(i, TABLEWARE_NOTE.get(i, ""), TABLEWARE_TAG.get(i, "")) for i in decor])
@@ -1671,14 +1673,14 @@ def page_home_party_tableware():
         "<b>식기세척기·전자레인지</b> 사용 가능 표시를 봅니다. 표에 적힌 것은 식빵 세트뿐이니, 나머지는 상품 페이지 설명을 직접 확인하세요.",
         "마지막에 <b>식탁 소품과 뒷정리</b>를 담습니다. 티슈커버·핸드타월·수세미는 값이 낮아 배송비 비중이 커지니 한 주문에 묶는 편이 낫습니다.",
     ])
-    body += note_box("가격·구성·배송은 2026.12.16 오늘의집·쿠팡·네이버 크리에이터샵 상품 페이지에서 확인한 값입니다. "
+    body += note_box("가격·구성·배송은 오늘의집·네이버 크리에이터샵 2026.12.17, 쿠팡 2026.12.16 상품 페이지에서 확인한 값입니다. "
                      "표시가·재고·도착 예정일은 판매자와 옵션에 따라 자주 바뀌고, 코렐 삼절접시는 확인 시점에 일시 판매정지였습니다. "
                      "제휴 표기가 있는 링크로 구매하면 오늘의키티가 수수료를 받고, 구매 가격은 판매처와 같습니다.")
     return dict(
         slug="home-party-tableware", num="13", kick="연말 홈파티 식기", upd="2026-12-16",
         h1="연말 홈파티 상차림 — 키티 식기·머그·소품 21종",
         seo_title="연말 홈파티 키티 식기 21종 (식빵 플레이트·삼절접시·머그 가격)",
-        desc="연말 홈파티 상차림에 쓰는 키티 식기·머그·텀블러·식탁 소품 21종. 식빵 플레이트 앤 머그세트 24,900원, 코렐 삼절접시 19,900원, 빨대 보냉 텀블러 500ml 16,750원까지 2026년 12월 16일 판매처 표시가로 정리했습니다.",
+        desc="연말 홈파티 상차림에 쓰는 키티 식기·머그·텀블러·식탁 소품 21종. 식빵 플레이트 앤 머그세트 24,900원, 코렐 삼절접시 19,900원, 빨대 보냉 텀블러 500ml 16,750원까지 2026년 12월 16~17일 판매처 표시가로 정리했습니다.",
         lead=("크리스마스와 연말 모임에 꺼낼 키티 상차림 21종입니다. 접시·수저 같은 식기 4종, 머그 3종, 볼과 텀블러 5종, "
               "수저·젓가락 2종, 식탁 소품 4종, 파티 뒤 설거지까지 3종을 판매처 표시가 그대로 담았습니다."),
         hero=img(BY["ohou-kitty-bread-plate-mug"]), hero_credit=credit(BY["ohou-kitty-bread-plate-mug"]), body=body)
@@ -1800,7 +1802,7 @@ def main():
         meta = builder()
         page = render_page(meta["slug"], meta["num"], meta["kick"], meta["h1"], meta["seo_title"],
                            meta["desc"], meta["lead"], meta["hero"], meta["body"], meta["hero_credit"],
-                           meta.get("upd"))
+                           meta.get("upd"), meta.get("extra", ""))
         chars = len(body_text(meta["body"]))
         total += chars
         print("guides/%-12s %6d자  %s" % (slug + ".html", chars, meta["h1"]))

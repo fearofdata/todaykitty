@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-07-pouch",
+  "title": "키티 파우치 4종 (8,900원부터)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티파우치",
+  "hook": {
+    "main": "키티 파우치\n4종",
+    "sub": "8,900원부터 · 메쉬 미니 · PVC · 별패턴 · 폼 핸들",
+    "chips": [
+      "파우치"
+    ],
+    "practical": "8,900원부터 2만 원대 · 크리에이터샵"
+  },
+  "products": [
+    "헬로키티 메쉬 미니 파우치",
+    "헬로키티 PVC 대용량 파우치",
+    "헬로키티 별패턴 파우치",
+    "헬로키티 폼 핸들 파우치"
+  ],
+  "recommended_slot": "07",
+  "growth_score": 72,
+  "growth_reason": "겨울 여행·화장품 소분 수요를 노린 키티 파우치 4종. 2026-12-17 07:40 크리에이터샵 상품 목록에서 메쉬 미니 파우치 8,900원(정가 10,000원, 11% 할인), PVC 대용량 파우치 10,000원(정가 12,000원, 16% 할인), 별패턴 파우치 15,000원(정가 17,000원, 11% 할인), 폼 핸들 파우치 22,500원(정가 24,500원, 8% 할인)을 직접 확인했다. 4종 모두 배송비 3,000원이고 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 7002266,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 216.79,
+      "ink_ratio": 0.1859,
+      "practical": {
+        "practical": "8,900원부터 2만 원대 · 크리에이터샵",
+        "size": 54,
+        "lines": 2,
+        "box": [
+          64,
+          712,
+          1016,
+          887
+        ],
+        "accent_ratio": 0.1341,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 216.79,
+      "ink_ratio": 0.1859
+    },
+    "motion_diff_0.4s": 16.36,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 234.4,
+          "before": 204.3,
+          "up": 30.1,
+          "down": 12.7
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 224.8,
+          "before": 218.6,
+          "up": 6.2,
+          "down": 20.5
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 222.2,
+          "before": 201.7,
+          "up": 20.5,
+          "down": 22.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 226.5,
+          "before": 200.0,
+          "up": 26.6,
+          "down": 19.0
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 206.3,
+          "up": 36.1,
+          "down": 8.9
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-07-pouch-check"
+  }
+}
