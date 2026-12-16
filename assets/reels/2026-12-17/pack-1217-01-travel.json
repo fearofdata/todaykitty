@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-01-travel",
+  "title": "키티 연말 여행·기내 4종 (1만 원대부터)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티여행",
+  "hook": {
+    "main": "키티 연말 여행\n기내 4종",
+    "sub": "레디백 19,200원 · 어깨끈 물통 · 양치컵 · 캔버스백",
+    "chips": [
+      "연말 여행"
+    ],
+    "practical": "1만 원대부터 2만 원 이하"
+  },
+  "products": [
+    "헬로키티 산리오 미니 스트랩 레디백 보조 가방 캐릭터 기내용",
+    "산리오 캐릭터즈 원터치 어깨끈물통 480ml (헬로키티 프렌즈)",
+    "헬로키티 여행용 양치컵",
+    "헬로키티 캔버스 토트백 대용량 숄더백"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 76,
+  "growth_reason": "연말 여행·기내 수요를 노린 4종. 미니 스트랩 레디백(19,200원, 정가 24,000원 20% 할인)과 원터치 어깨끈 물통 480ml(13,700원, 정가 19,320원 29% 할인)을 12월 17일 새벽 크리에이터샵에서 직접 확인했고, 여행용 양치컵과 캔버스 토트백은 쿠팡 제휴 상품으로 1만 원대다. 4종 모두 제휴 직링크(네이버 쇼핑커넥트 2 · 쿠팡파트너스 2)가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3863388,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 218.96,
+      "ink_ratio": 0.1747,
+      "practical": {
+        "practical": "1만 원대부터 2만 원 이하",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1482,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 218.96,
+      "ink_ratio": 0.1747
+    },
+    "motion_diff_0.4s": 12.64,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 225.4,
+          "before": 206.0,
+          "up": 19.3,
+          "down": 21.0
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 239.0,
+          "before": 202.1,
+          "up": 37.0,
+          "down": 10.2
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 233.8,
+          "before": 225.6,
+          "up": 8.2,
+          "down": 13.1
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 220.5,
+          "before": 219.4,
+          "up": 1.1,
+          "down": 24.1
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 195.8,
+          "up": 46.6,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-01-travel-check"
+  }
+}
