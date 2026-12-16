@@ -1348,7 +1348,7 @@
   <section class="hero">
     <span class="kicker">2026년 12월 · 확인 상품 <span id="kickerCount">—</span></span>
     <h1>12월 헬로키티 <br><em>신상 · 판매처</em></h1>
-    <p class="lead">편의점·뷰티·다이소부터 성수 베리시 키티 콜라보, 용산 팝업, 일본 발매까지</p>
+    <p class="lead">편의점·뷰티·다이소부터 성수 베리시 콜라보, 용산 팝업, 일본 발매, 쿠팡에서 바로 사는 상시 굿즈까지</p>
     <p class="hero-note"><b id="heroNote">2026.12.12</b> 확인 기준</p>
     <div class="search-row">
       <label class="search">
@@ -1414,11 +1414,23 @@
   <section class="guide-sec" id="guide" aria-label="에디터 큐레이션">
     <div class="sec-head">
       <h2>에디터 큐레이션</h2>
-      <p>인스타에서 이어 읽는 실전 가이드 10편 · 옆으로 넘겨 보세요, 카드를 누르면 전체가 열립니다</p>
-      <button class="sec-more" type="button" id="guideMore" aria-label="큐레이션 가이드 카드 더 보기">전체 10편 <span class="ar" aria-hidden="true">›</span></button>
+      <p>인스타에서 이어 읽는 실전 가이드 12편 · 옆으로 넘겨 보세요, 카드를 누르면 전체가 열립니다</p>
+      <button class="sec-more" type="button" id="guideMore" aria-label="큐레이션 가이드 카드 더 보기">전체 12편 <span class="ar" aria-hidden="true">›</span></button>
     </div>
     <div class="guide-grid">
-    <!-- 노출 순서 규칙: 최신 편이 맨 왼쪽(10 → 01). 새 가이드는 이 줄 맨 앞에 넣는다. -->
+    <!-- 노출 순서 규칙: 최신 편이 맨 왼쪽(12 → 01). 새 가이드는 이 줄 맨 앞에 넣는다. -->
+      <article class="gcard" role="button" tabindex="0" data-guide="holiday-gift" aria-label="가이드 12편 크리스마스·연말 파티와 선물 열기">
+        <span class="gcov" data-cov="cp-kitty-heart-doll-gift-set,cp-kitty-balloon-party,cp-angel-kitty-mug-280" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">12</span><span class="gkick">연말 선물·파티</span></span><h3>크리스마스·연말 파티와 선물</h3></div>
+        <p class="gsub">파티 소품·식탁 머그·선물용 인형까지, 쿠팡 키티 14종 가격 그대로</p>
+        <span class="gfoot"><span class="gline">쿠팡 14종 · 12.16 확인</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
+      <article class="gcard" role="button" tabindex="0" data-guide="winter-room" aria-label="가이드 11편 키티 겨울방 꾸미기 열기">
+        <span class="gcov" data-cov="cp-kitty-peekaboo-lamp,cp-sanrio-knee-blanket,cp-acm-kitty-rug" aria-hidden="true"></span>
+        <div class="ghead"><span class="gtop"><span class="gnum">11</span><span class="gkick">겨울방 홈데코</span></span><h3>키티 겨울방 꾸미기</h3></div>
+        <p class="gsub">담요·러그·쿠션·무드등·수납 16종, 값이 가장 많이 빠진 것부터</p>
+        <span class="gfoot"><span class="gline">쿠팡 16종 · 12.16 확인</span><span class="gopen">열어 보기 <span class="ar" aria-hidden="true">→</span></span></span>
+      </article>
       <article class="gcard" role="button" tabindex="0" data-guide="puroland-trip" aria-label="가이드 10편 산리오 퓨로랜드 여행과 키티 굿즈북 열기">
         <span class="gcov" data-cov="klook-puroland-ticket,kyobo-osyare-techo-kitty-tote-bag,kyobo-inred-kitty-pouch" aria-hidden="true"></span>
         <div class="ghead"><span class="gtop"><span class="gnum">10</span><span class="gkick">퓨로랜드·굿즈북</span></span><h3>산리오 퓨로랜드 여행과 키티 굿즈북</h3></div>
@@ -3581,7 +3593,9 @@
     beauty: "올리브영·뷰티 키티 콜라보 모음",
     desk: "헬로키티 데스크테리어 셋업",
     "home-living": "헬로키티 홈리빙·방꾸미기",
-    "puroland-trip": "산리오 퓨로랜드 여행과 키티 굿즈북"
+    "puroland-trip": "산리오 퓨로랜드 여행과 키티 굿즈북",
+    "winter-room": "키티 겨울방 꾸미기",
+    "holiday-gift": "크리스마스·연말 파티와 선물"
   };
   var GUIDE_SUB = {
     verish: "정가 낮은 순 · 2026.12.12 확인",
@@ -3593,13 +3607,16 @@
     beauty: "올리브영 7종 · 29CM 2종 · 2026.12.12 확인",
     desk: "쿠팡 15종 · 책상 위 9종 + 연말 선물 6종",
     "home-living": "오늘의집 5종 · G마켓 2종 · 2026.12.13 확인",
-    "puroland-trip": "클룩 2종 · 교보문고 3종 · 2026.12.13 확인"
+    "puroland-trip": "클룩 2종 · 교보문고 3종 · 2026.12.13 확인",
+    "winter-room": "쿠팡 16종 · 담요·러그·무드등·수납 · 12.16 확인",
+    "holiday-gift": "쿠팡 14종 · 파티 소품·머그·인형 · 12.16 확인"
   };
   var GUIDE_KICK = {
     verish: ["01", "품목 비교표"], stock: ["02", "품절템 공략"], popup: ["03", "팝업 체크리스트"],
     "gift-budget": ["04", "2만 원 이하 선물"], magsafe: ["05", "맥세이프 비교"],
     "japan-dec": ["06", "일본 12월 발매"], beauty: ["07", "올리브영·뷰티"], desk: ["08", "데스크테리어"],
-    "home-living": ["09", "홈리빙·방꾸미기"], "puroland-trip": ["10", "퓨로랜드·굿즈북"]
+    "home-living": ["09", "홈리빙·방꾸미기"], "puroland-trip": ["10", "퓨로랜드·굿즈북"],
+    "winter-room": ["11", "겨을방 홈데코"], "holiday-gift": ["12", "연말 선물·파티"]
   };
   /* 독립 URL 페이지 — 에드센스·검색 유입용. 모달과 같은 데이터로 그렸다. */
   var GUIDE_PAGE = {
@@ -3612,7 +3629,9 @@
     beauty: { slug: "beauty", label: "올리브영·뷰티 키티 콜라보 모음" },
     desk: { slug: "desk", label: "헬로키티 데스크테리어 셋업" },
     "home-living": { slug: "home-living", label: "헬로키티 홈리빙·방꾸미기 7종" },
-    "puroland-trip": { slug: "puroland-trip", label: "산리오 퓨로랜드 여행과 키티 굿즈북" }
+    "puroland-trip": { slug: "puroland-trip", label: "산리오 퓨로랜드 여행과 키티 굿즈북" },
+    "winter-room": { slug: "winter-room", label: "키티 겨을방 꾸미기 16종" },
+    "holiday-gift": { slug: "holiday-gift", label: "크리스마스·연말 파티와 선물 14종" }
   };
   var VG_CAT = {
     "verish-hk-bralette": "언더웨어", "verish-hk-pushup-bra": "언더웨어",
@@ -4295,8 +4314,111 @@
     verish: gBodyVerish, stock: gBodyStock, popup: gBodyPopup,
     "gift-budget": gBodyGiftBudget, magsafe: gBodyMagsafe,
     "japan-dec": gBodyJapanDec, beauty: gBodyBeauty, desk: gBodyDesk,
-    "home-living": gBodyHomeLiving, "puroland-trip": gBodyPurolandTrip
+    "home-living": gBodyHomeLiving, "puroland-trip": gBodyPurolandTrip,
+    "winter-room": gBodyWinterRoom, "holiday-gift": gBodyHolidayGift
   };
+
+  /* ---------- 가이드 11편·12편 (2026-12-16) ----------
+     쿠팡파트너스 상품 묶음. 값은 data.json 그대로, 줄을 누르면 상품 상세가 열린다. */
+  function gCpGroup(title, meta, ids, note) {
+    var rows = "";
+    for (var i = 0; i < ids.length; i++) {
+      var it = gItem(ids[i]);
+      if (it) rows += gRow(it, gShort(it), "쿠팡");
+    }
+    if (!rows) return "";
+    return '<div class="gsec"><div class="gsec-h"><h3>' + esc(title) + '</h3><span class="m">' + esc(meta) + '</span></div>' +
+      (note ? '<p class="gintro">' + note + '</p>' : "") + '<div class="gtbl">' + rows + "</div></div>";
+  }
+
+  var ROOM_BED = ["cp-sanrio-knee-blanket", "cp-rokiki-kitty-rug", "cp-acm-kitty-rug", "cp-kitty-body-pillow-blue"];
+  var ROOM_SEAT = ["cp-kitty-mandu-cushion", "cp-kitty-chair-cushion", "cp-siple-kitty-seat-cushion"];
+  var ROOM_LIGHT = ["cp-kitty-peekaboo-lamp", "cp-kitty-moodlight-tv", "cp-kitty-hinoki-diffuser"];
+  var ROOM_FEET = ["cp-sanrio-fur-slipper", "cp-cpple-bath-slipper"];
+  var ROOM_KEEP = ["cp-sanrio-mini-2drawer", "cp-kitty-storage-box", "cp-kitty-hairtie-organizer", "cp-kitty-digital-clock"];
+
+  function gBodyWinterRoom() {
+    var h = '<p class="gintro">겨울에 방에서 보내는 시간이 길어지면 큰 가구보다 <b>바닥·발·불빛</b>이 먼저 눈에 들어옵니다. ' +
+      '쿠팡에서 상시 판매 중인 16종을 바닥·앉는 자리·불빛·발과 수납으로 나펴 담았습니다. 줄을 누르면 가격표·제휴 링크가 열립니다.</p>';
+    h += gCpGroup("바닥부터 — 담요·러그·바디필로우", "4종 · 쿠팡", ROOM_BED,
+      "침대 가장자리에 까는 카펫, 미끄럼방지 러그, 소파에 두는 무릎담요, 안고 자는 바디필로우 순서입니다.");
+    h += gCpGroup("앉는 자리 — 쿠션 3종", "3종 · 쿠팡", ROOM_SEAT,
+      "쓰는 자리가 다릅니다. 소파에는 만두 쿠션, 의자 등받이까지 덮으려면 일체형, 사무실 의자는 허리 쿠션 일체형입니다.");
+    h += gCpGroup("불빛과 향 — 방의 온도를 바꾸는 3종", "3종 · 쿠팡", ROOM_LIGHT,
+      "조명과 향은 같은 방이라도 다른 장면을 만듭니다. 무드등·오브제는 콘센트 위치를 먼저 보세요.");
+    h += gCpGroup("발과 정리 — 실내화·수납 6종", "6종 · 쿠팡", ROOM_FEET.concat(ROOM_KEEP),
+      "실내화 2종에 수납 3종, 탁상시계입니다. 머리끈 수납함은 2개 세트입니다.");
+    h += '<ol class="gsteps">' +
+      "<li>발밑부터 바꿉니다. 러그·카펫은 방 크기를 재고 침대 옆인지 창가인지 자리를 먼저 정하세요</li>" +
+      "<li>다음은 앉는 자리입니다. 의자에 얹을지 소파에 둘지를 정하면 쿠션 종류가 하나로 좁혀집니다</li>" +
+      "<li>불빛은 콘센트 위치를 확인합니다. 상품마다 전원 방식이 다릅니다</li>" +
+      "<li>마지막에 수납을 넣습니다. 서랍·수납함은 놓을 자리의 폭을 재고 사세요</li>" +
+      "<li>배송비를 더해 총액을 봅니다. 상품마다 판매자가 달라 한 주문에 묶이지 않는 경우가 많습니다</li>" +
+      "</ol>";
+    h += '<p class="gnote">가격·구성은 2026.12.12~12.16 쿠팡 상품 페이지에서 확인한 값입니다. 쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀌고, 재고·배송 조건도 상품마다 다릅니다.</p>';
+    return h;
+  }
+
+  var PARTY_IDS = ["cp-kitty-balloon-party", "cp-kitty-christmas-ornament"];
+  var TBL_IDS = ["cp-angel-kitty-mug-280", "cp-kitty-lid-mug", "cp-dainiz-cereal-bowl",
+    "cp-kitty-straw-tumbler-500", "cp-sanrio-tumbler-700"];
+  var GIFT_IDS = ["cp-morian-sanrio-doll-bouquet", "cp-kitty-heart-doll-gift-set",
+    "cp-atess-hand-cream-3", "cp-atess-sanrio-lipcare", "cp-lucatan-figure-keyring",
+    "cp-duroma-keycap-keyring", "cp-kitty-hand-towel-4"];
+
+  function gBodyHolidayGift() {
+    var h = '<p class="gintro">12월 16일 확인 기준, 크리스마스까지 9일입니다. 파티 전날 필요한 소품과 손에 쥐여 줄 선물은 고르는 기준이 다릅니다. ' +
+      '쿠팡에서 상시 판매 중인 <b>14종</b>을 파티 소품·식탁·선물로 나펴 담았습니다.</p>';
+    h += gCpGroup("파티 소품 2종", "쿠팡", PARTY_IDS,
+      "풍선 세트는 숫자풍선이 빠진 구성이라 나이 표시가 필요하면 따로 사야 합니다. 인형 장식은 가방걸이로도 씁니다.");
+    h += gCpGroup("식탁과 음료 5종", "쿠팡", TBL_IDS,
+      "머그 2종(280ml·뚜껑형), 시리얼볼, 빨대 텀블러 500ml, 텀블러 700ml입니다. 커피잔인지 물병인지로 갈립니다.");
+    h += gCpGroup("선물 7종", "쿠팡 · 포장·개수 확인", GIFT_IDS,
+      "포장이 붙은 것부터. 선물봉투와 보관함이 같이 오는 상품은 하트 인형 선물세트뿐입니다. 핸드크림 3개·립케어 2개·핸드타월 4장은 나펴 줄 수 있습니다.");
+    h += '<ol class="gsteps">' +
+      "<li>날짜부터 정합니다. 파티 소품은 당일 아침에 써야 하니 도착 예정일을 먼저 봅니다</li>" +
+      "<li>식탁은 인원수로 정합니다. 머그·텀블러는 280ml인지 500·700ml인지 용량을 확인하세요</li>" +
+      "<li>선물은 포장과 개수로 가릅니다. 나펴 줄 수 있는 상품이 여러 개면 한 번에 사서 나누면 됩니다</li>" +
+      "<li>결제 직전 배송비와 도착일을 다시 봅니다. 판매자가 상품마다 달라 도착일이 갈릴 수 있습니다</li>" +
+      "</ol>";
+    h += '<p class="gnote">가격·구성은 2026.12.12~12.16 쿠팡 상품 페이지에서 확인한 값입니다. 1~2만 원 예산이면 GUIDE 04가 먼저입니다.</p>';
+    return h;
+  }
+
+  /* 기존 가이드 1~10편에도 쿠팡파트너스 상품을 붙인다 — 본문 끝 안내문 앞에 넣는다(2026-12-16) */
+  var COUPANG_ADD = {
+    verish: ["cp-sanrio-fur-slipper", "cp-cpple-bath-slipper", "cp-kitty-wool-muffler"],
+    stock: ["cp-sanrio-2027-desktop-calendar", "cp-kitty-christmas-ornament", "cp-motemote-sanrio-note-b5"],
+    popup: ["cp-sanrio-flat-pouch", "cp-lucatan-figure-keyring", "cp-sanrio-diary-mirror-comb", "cp-kitty-christmas-ornament"],
+    "gift-budget": ["cp-atess-hand-cream-3", "cp-kitty-lid-mug", "cp-motemote-sanrio-note-b5", "cp-lucatan-figure-keyring",
+      "cp-duroma-keycap-keyring", "cp-kitty-phone-stand", "cp-sanrio-mini-2drawer", "cp-kitty-moodlight-tv"],
+    magsafe: ["cp-sanrio-magsafe-case", "cp-tyreus-kitty-glass-film", "cp-kitty-watch-dock", "cp-kitty-watch-strap",
+      "cp-kitty-phone-stand", "cp-sanrio-magsafe-powerbank", "cp-sanrio-cable-protector"],
+    "japan-dec": ["cp-sanrio-diary-mirror-comb", "cp-sanrio-flat-pouch", "cp-otamatone-kitty", "cp-sanrio-2027-desktop-calendar"],
+    beauty: ["cp-atess-hand-cream-3", "cp-atess-sanrio-lipcare", "cp-sanrio-hair-brush", "cp-sanrio-diary-mirror-comb",
+      "cp-kitty-travel-cup", "cp-kitty-hand-towel-4"],
+    desk: ["cp-duroma-keycap-keyring", "cp-kitty-pen-holder", "cp-kitty-phone-stand", "cp-motemote-sanrio-note-b5",
+      "cp-sanrio-retro-keyboard-mouse", "cp-sanrio-palmrest-keyboard-mouse", "cp-sanrio-mini-2drawer",
+      "cp-kitty-storage-box", "cp-sanrio-2027-desktop-calendar", "cp-kitty-watch-dock"],
+    "home-living": ["cp-acm-kitty-rug", "cp-rokiki-kitty-rug", "cp-sanrio-knee-blanket", "cp-kitty-mandu-cushion",
+      "cp-kitty-chair-cushion", "cp-kitty-body-pillow-blue", "cp-angel-kitty-mug-280", "cp-dainiz-cereal-bowl",
+      "cp-kitty-hinoki-diffuser", "cp-sanrio-mini-2drawer", "cp-kitty-storage-box"],
+    "puroland-trip": ["cp-kitty-canvas-tote", "cp-kitty-travel-cup", "cp-sanrio-flat-pouch", "cp-sanrio-cable-protector"]
+  };
+
+  function gCoupangAdd(key) {
+    var ids = COUPANG_ADD[key];
+    if (!ids || !ids.length) return "";
+    var rows = "";
+    for (var i = 0; i < ids.length; i++) {
+      var it = gItem(ids[i]);
+      if (it) rows += gRow(it, gShort(it), "쿠팡 제휴");
+    }
+    if (!rows) return "";
+    return '<div class="gsec"><div class="gsec-h"><h3>쿠팡에서 함께 담기</h3><span class="m">쿠팡파트너스 · ' + ids.length +
+      '종</span></div><p class="gintro">이 가이드와 같이 보는 쿠팡 상품입니다. 링크를 거쳐 구매해도 결제 금액은 쿠팡 표시가와 같습니다.</p>' +
+      '<div class="gtbl">' + rows + "</div></div>";
+  }
 
   function openGuide(key, force) {
     if (!gWrap || !GUIDE_TITLE[key]) return;
@@ -4304,6 +4426,7 @@
     if (same && !force) return;
     var builder = GUIDE_BODY[key];
     var body = builder ? builder() : "";
+    body += gCoupangAdd(key);
     if (!body) return;
     setPageLink(key);
     var kick = GUIDE_KICK[key] || ["", ""];

@@ -131,9 +131,12 @@ def track_attrs(it):
 
 
 def discount(it):
-    s = spec(it, "가격")
-    a, b = s.find("("), s.rfind(")")
-    return s[a + 1:b] if a > -1 and b > a else ""
+    """정가·할인 줄 — specs '가격'·'판매가'의 괄호 안에서 '할인'이 들어간 조각만 뽑는다."""
+    for key in ("가격", "판매가"):
+        m = re.search(r"\(([^()]*할인[^()]*)\)", spec(it, key))
+        if m:
+            return m.group(1)
+    return ""
 
 
 def ship(it):
@@ -194,6 +197,129 @@ def note_box(text):
     return '<p class="note-box">%s</p>' % text
 
 
+# ---------------------------------------------------------------- 쿠팡파트너스 묶음 (2026-12-16)
+# 모든 가이드에 쿠팡파트너스 직링크 상품을 붙인다. 값은 data.json 에 있는 것만 쓰고, 새로 만들지 않는다.
+def cp_ids(ids):
+    return [i for i in ids if i in BY]
+
+
+# 표의 '특징' 칸 — 상품명에 없는 쓰임만 짧게. data.json specs·상품명에 있는 말만 적는다.
+CP_ROLE = {
+    "cp-sanrio-cable-protector": "케이블 선 보호캡",
+    "cp-motemote-sanrio-note-b5": "B5 노트",
+    "cp-kitty-squishy": "말랑이 스퀴시 (빅사이즈)",
+    "cp-kitty-glassdeco-winter": "글라스데코 세트 4색",
+    "cp-lucatan-figure-keyring": "피규어 키링",
+    "cp-sanrio-2027-desktop-calendar": "2027 스케줄러 탁상달력",
+    "cp-sanrio-flat-pouch": "플랫 파우치",
+    "cp-kitty-pen-holder": "다용도 꽂이함 펜홀더",
+    "cp-sanrio-mini-2drawer": "2단 서랍 · 상단 칸막이",
+    "cp-duroma-keycap-keyring": "LED 키캡키링 키티 2구",
+    "cp-kitty-phone-stand": "미끄럼틀 폰 거치대",
+    "cp-dainiz-cereal-bowl": "시리얼볼 1개",
+    "cp-kitty-moodlight-tv": "TV 오브제 무드등",
+    "cp-atess-hand-cream-3": "핸드크림 50ml 3개",
+    "cp-atess-sanrio-lipcare": "립케어 4.5g 2개",
+    "cp-sanrio-hair-brush": "입체 헤어브러쉬",
+    "cp-kitty-hand-towel-4": "극세사 핸드타월 4장",
+    "cp-kitty-travel-cup": "여행용 양치컵",
+    "cp-kitty-lid-mug": "뚜껑 세라믹 머그 (레드)",
+    "cp-sanrio-knee-blanket": "극세사 무릎담요",
+    "cp-kitty-canvas-tote": "캔버스 토트백",
+    "cp-kitty-ribbon-hairpin": "리본 머리핀",
+    "cp-kitty-wool-muffler": "울 양모 목도리",
+    "cp-sanrio-fur-slipper": "털 슬리퍼 (발핫팩 포함)",
+    "cp-cpple-bath-slipper": "욕실화·거실화",
+    "cp-sanrio-magsafe-case": "맥세이프 마그네틱 케이스",
+    "cp-tyreus-kitty-glass-film": "지문방지 강화유리 필름",
+    "cp-kitty-watch-dock": "애플워치 충전 거치대",
+    "cp-kitty-watch-strap": "실리콘 밴드 + TPU 케이스",
+    "cp-sanrio-magsafe-powerbank": "맥세이프 보조배터리 5000mAh",
+    "cp-sanrio-diary-mirror-comb": "거울 + 빗 + 메모·배지",
+    "cp-otamatone-kitty": "오타마톤 키링 장난감",
+    "cp-sanrio-retro-keyboard-mouse": "무선 키보드 + 마우스",
+    "cp-sanrio-palmrest-keyboard-mouse": "팜레스트 무선 콤보",
+    "cp-kitty-storage-box": "대형 수납정리함",
+    "cp-acm-kitty-rug": "미끄럼방지 러그 겸 발매트",
+    "cp-rokiki-kitty-rug": "침대 가장자리 카펫",
+    "cp-kitty-mandu-cushion": "만두 쿠션 베개",
+    "cp-kitty-chair-cushion": "등받이+방석 일체형",
+    "cp-siple-kitty-seat-cushion": "허리 쿠션 일체형 방석",
+    "cp-kitty-body-pillow-blue": "바디필로우 (블루)",
+    "cp-angel-kitty-mug-280": "다이컷 머그 280ml",
+    "cp-kitty-hinoki-diffuser": "히노끼 향 디퓨저 200ml",
+    "cp-kitty-balloon-party": "링커벌룬 세트 (숫자풍선 없음)",
+    "cp-kitty-christmas-ornament": "크리스마스 인형 장식·가방걸이",
+    "cp-kitty-straw-tumbler-500": "빨대 보온보냉 500ml",
+    "cp-sanrio-tumbler-700": "텀블러 700ml",
+    "cp-morian-sanrio-doll-bouquet": "인형 꽃다발 1개",
+    "cp-kitty-heart-doll-gift-set": "선물봉투+악세사리보관함",
+    "cp-kitty-hairtie-organizer": "머리끈·악세사리 정리함 2개",
+    "cp-kitty-digital-clock": "무소음 디지털 탁상시계",
+    "cp-kitty-peekaboo-lamp": "실리콘 무드등·터치·리모컨",
+    "cp-kitty-keyboard": "유선 USB·저소음",
+    "cp-kitty-wireless-mouse": "블루투스 무소음",
+    "cp-kitty-roomtour-deskmat": "800×300 기본 장패드",
+    "cp-kitty-pixel-deskmat": "픽셀 도트 패턴",
+    "cp-sanrio-wireless-charge-pad": "패드 위에서 무선충전",
+    "cp-kitty-flower-vase-figure": "화병 피규어 오브제",
+    "cp-kitty-memo-holder": "메모·카드 꽂이",
+}
+
+
+def cp_role(it):
+    r = CP_ROLE.get(it.get("id"))
+    if r:
+        return r
+    for k in ("형태", "구성", "특징", "색상"):
+        v = spec(it, k)
+        if v:
+            return v[:26]
+    return "-"
+
+
+def cp_table(ids, extra=None):
+    rows = []
+    for i in cp_ids(ids):
+        it = BY[i]
+        name = ('<a class="cpk" href="%s" target="_blank" %s>%s</a>'
+                % (esc(buy_url(it)), rel_attr(it) + " " + track_attrs(it), esc(it["title"])))
+        rows.append([
+            tdhtml(name, "nm"),
+            td(price(it), "pr"),
+            td(discount(it) or "-", "mu"),
+            td((extra or {}).get(i) or cp_role(it), "mu"),
+        ])
+    return table(["상품", "가격", "정가·할인", "특징"], rows)
+
+
+def cp_picks(trio, tag="쿠팡 제휴"):
+    return picks([(i, note, tag) for i, note in trio])
+
+
+def cp_range(ids):
+    ps = [price_int(BY[i]) for i in cp_ids(ids)
+          if re.fullmatch(r"[\d,]+원", (BY[i].get("price") or "").strip())]
+    return (min(ps), max(ps)) if ps else (0, 0)
+
+
+def won(n):
+    return "{:,}원".format(n)
+
+
+def cp_block(title, intro, trio, ids=None, extra=None, foot=""):
+    """쿠팡 묶음 한 칸 — 대표 3픽 카드 + (품목이 더 있으면) 전 품목 가격표."""
+    ids = cp_ids(ids if ids is not None else [i for i, _ in trio])
+    h = "<h2>%s</h2>" % title
+    h += "<p>%s</p>" % intro
+    h += cp_picks(trio)
+    if len(ids) > len(trio):
+        h += cp_table(ids, extra)
+    if foot:
+        h += note_box(foot)
+    return h
+
+
 # ---------------------------------------------------------------- 공통 틀
 def logo(prefix):
     """헤더 로고 — 리본 + A안 젤리체 '오늘의키티' 가로형 로고(인스타와 같은 모양)."""
@@ -252,6 +378,8 @@ b,strong{color:var(--ink)}
 .gtbl thead th{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;border-bottom:1px solid var(--line2);white-space:nowrap}
 .gtbl td.pr{color:var(--rose);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gtbl td.nm{font-weight:700;word-break:keep-all}
+.gtbl td.nm a.cpk{border-bottom:1px solid #FFD3E1}
+.gtbl td.nm a.cpk:hover{border-bottom-color:#E6004C;color:#C90043}
 .gtbl td.mu{color:var(--sub);font-size:12px}
 .gtbl tbody tr:hover{background:#FFFAFB}
 @media(max-width:640px){.gtbl{font-size:12px}.gtbl th,.gtbl td{padding:8px 6px}.gtbl thead th{font-size:10px}}
@@ -298,6 +426,8 @@ footer .foot a{text-decoration:underline;text-decoration-color:var(--line2);colo
 # 노출 순서 규칙: 최신 편이 맨 앞(08 → 01). 새 가이드는 이 목록 맨 위에, 번호는 다음 차례(09)로 붙인다.
 # index.html 의 .guide-grid 카드 순서도 같은 최신순으로 맞춘다.
 GUIDES = [
+    ("holiday-gift", "12", "연말 선물·파티", "크리스마스·연말 파티와 선물 키티 14종"),
+    ("winter-room", "11", "겨울방 홈데코", "키티 겨울방 꾸미기 담요·러그·무드등 16종"),
     ("puroland-trip", "10", "퓨로랜드·굿즈북", "산리오 퓨로랜드 여행과 키티 굿즈북"),
     ("home-living", "09", "홈리빙·방꾸미기", "헬로키티 홈리빙·방꾸미기 7종"),
     ("desk", "08", "데스크테리어", "헬로키티 데스크테리어 셋업"),
@@ -320,7 +450,9 @@ def related_block(slug):
     return ('<section class="related"><h2>다른 가이드</h2><ul>' + "".join(rows[:4]) + "</ul></section>")
 
 
-def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_credit):
+def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_credit, upd=None):
+    upd = upd or UPD
+    upd_dot = upd.replace("-", ".")
     url = BASE + "guides/" + slug + ".html"
     hero_abs = BASE + hero[3:] if hero.startswith("../") else BASE + hero.lstrip("./")
     art = {
@@ -329,8 +461,8 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
         "headline": h1,
         "description": desc,
         "image": [hero_abs],
-        "datePublished": UPD,
-        "dateModified": UPD,
+        "datePublished": upd,
+        "dateModified": upd,
         "inLanguage": "ko-KR",
         "author": {"@type": "Organization", "name": "오늘의키티", "url": BASE},
         "publisher": {
@@ -355,8 +487,8 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     hero_html = ""
     if hero:
         hero_html = ('<figure style="margin:0"><div class="hero"><img src="%s" alt="%s" decoding="async"></div>'
-                     '<figcaption>대표 사진 · %s (2026.12.12 확인)</figcaption></figure>'
-                     % (esc(hero), esc(h1), esc(hero_credit)))
+                     '<figcaption>대표 사진 · %s (%s 확인)</figcaption></figure>'
+                     % (esc(hero), esc(h1), esc(hero_credit), upd_dot))
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -395,7 +527,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <p class="kicker">GUIDE {num} · {esc(kick)}</p>
     <h1>{esc(h1)}</h1>
     <p class="lead">{lead}</p>
-    <p class="meta"><span>2026.12.12 확인 기준</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·일정은 판매처 공지가 우선</span></p>
+    <p class="meta"><span>{upd_dot} 확인 기준</span><span class="dot"></span><span>오늘의키티 편집부</span><span class="dot"></span><span>가격·일정은 판매처 공지가 우선</span></p>
     {hero_html}
     {body}
     <div class="cta-box">
@@ -411,7 +543,7 @@ def render_page(slug, num, kick, h1, seo_title, desc, lead, hero, body, hero_cre
     <p><b>오늘의키티</b> · 헬로키티·산리오 신상 매거진 (개인 운영)</p>
     <p>© 2026 오늘의키티. 산리오·각 브랜드와 공식 제휴 관계가 아닙니다. 가격·재고·행사는 확인 시점 기준이며 판매처 안내가 우선입니다.</p>
     <p>대가성 고지 · <b>제휴</b> 표기가 있는 링크는 쿠팡파트너스·네이버 쇼핑커넥트 등 제휴 프로그램 활동의 일환으로, 구매가 이루어지면 일정액의 수수료를 받을 수 있습니다. 구매 가격에는 영향이 없습니다.</p>
-    <p>이미지 출처 · 코리아세븐·이마트24·스타벅스 코리아·올리브영·다이소몰·서주·산리오코리아·산리오 재팬·베리시·KREAM·무신사·컬리·29CM·에이블리·CASETiFY·Urban Sophistication·OJAGA DESIGN·유니클로·네이버 크리에이터샵. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
+    <p>이미지 출처 · 코리아세븐·이마트24·스타벅스 코리아·올리브영·다이소몰·서주·산리오코리아·산리오 재팬·베리시·KREAM·무신사·컬리·29CM·에이블리·CASETiFY·Urban Sophistication·OJAGA DESIGN·유니클로·쿠팡·오늘의집·G마켓·교보문고·네이버 크리에이터샵. 각 브랜드의 저작물이며 상품 소개 목적으로만 사용합니다.</p>
     <p>문의 <a href="mailto:todaykitty.kr@gmail.com">todaykitty.kr@gmail.com</a> · 인스타그램 <a href="https://www.instagram.com/todaykitty.kr/" target="_blank" rel="noopener">@todaykitty.kr</a> · <a href="../privacy.html">개인정보처리방침</a></p>
   </div>
 </footer>
@@ -469,6 +601,16 @@ def page_verish():
         ("verish-hk-bralette", "핑크·그레이 동일가 · 성수 팝업에서 실물 확인 가능", "베스트 브라렛"),
         ("verish-hk-slip", "그레이 단일 색 · 12.12 KREAM 판매 중", "연말 홈웨어"),
     ])
+
+    body += cp_block(
+        "홈웨어에 더하는 겨울 소품 3종",
+        "베리시 파자마·슬립은 발이 드러나는 홈웨어라 겨울에는 실내화를 같이 찾게 됩니다. 같은 콜라보는 아니지만 집에서 입는 옷과 같이 쓰기 좋은 쿠팡 상품 3종입니다. "
+        "쿠팡 링크를 거쳐 구매해도 결제 금액은 쿠팡 표시가와 같고, 구매가 이루어지면 오늘의키티가 수수료를 받습니다.",
+        [
+            ("cp-sanrio-fur-slipper", "정가 39,500원 → 19,720원 (50% 할인) · 발핫팩 포함 털 슬리퍼"),
+            ("cp-cpple-bath-slipper", "18,880원 · 미끄럼방지 욕실화·거실화"),
+            ("cp-kitty-wool-muffler", "정가 22,000원 → 19,900원 (9% 할인) · 울 양모 목도리"),
+        ])
 
     body += "<h2>구매 전 체크 3가지</h2>"
     body += steps([
@@ -528,6 +670,16 @@ def page_stock():
     body += ("<p>정가가 없는 증정품이라 시세 변동이 큽니다. 1·2차 컵과 뚜껑은 서로 맞지 않고, 전자레인지·식기세척기·냉동실 사용도 안 됩니다. "
              "다음 차수가 열리면 스타벅스 앱 공지로만 알려 줍니다.</p>")
 
+    body += cp_block(
+        "완판됐을 때 — 쿠팡 대체 3종",
+        "세븐일레븐 다이어리는 2차 입고를 기다려야 하고, 크리스마스 인형은 점포별 수량이 적습니다. 기다리지 않고 지금 결제할 수 있는 쿠팡 상품 3종을 대안으로 골랐습니다. "
+        "다이어리 대신 2027 탁상달력, 리스·트리 대신 크리스마스 인형 장식입니다.",
+        [
+            ("cp-sanrio-2027-desktop-calendar", "6,930원 · 2027 스케줄러형 탁상달력"),
+            ("cp-kitty-christmas-ornament", "15,900원 · 크리스마스 인형 장식·가방걸이"),
+            ("cp-motemote-sanrio-note-b5", "3,060원 · B5 노트"),
+        ])
+
     body += "<h2>헛걸음 줄이는 순서</h2>"
     body += steps([
         "오프라인 한정 상품은 <b>앱 재고 → 매장 전화 → 방문</b> 순서로 확인합니다.",
@@ -576,6 +728,16 @@ def page_popup():
     body += "<li>평일은 현장 웨이팅이고, 접수는 매일 09:30부터. 10:30 이전에는 테이스트파크 6F 통로에서 받습니다.</li>"
     body += "<li>호출 후 10분 안에 입장해야 하고, 매장은 현금을 받지 않습니다.</li>"
     body += "<li>크리스마스 한정 굿즈·스티커 19종 픽앤믹스, 럭키백 59,000원, 일일 선착순 1,000명 크리스마스 머리띠가 준비돼 있습니다.</li></ul>"
+
+    body += cp_block(
+        "팝업 굿즈를 놓쳤을 때 — 쿠팡 4종",
+        "물음표 상점 굿즈는 현장에서 고르는 재미가 있지만, 멀어서 못 가거나 원하는 품목이 품절이면 방법이 없습니다. 같은 산리오 라인에서 상시 판매 중인 쿠팡 상품 4종을 대안으로 모았습니다.",
+        [
+            ("cp-sanrio-flat-pouch", "정가 10,000원 → 7,310원 (26% 할인) · 플랫 파우치"),
+            ("cp-lucatan-figure-keyring", "정가 13,900원 → 6,840원 (50% 할인) · 피규어 키링"),
+            ("cp-sanrio-diary-mirror-comb", "17,800원 · 다이어리형 케이스 + 거울 + 빗 세트"),
+        ],
+        ["cp-sanrio-flat-pouch", "cp-lucatan-figure-keyring", "cp-sanrio-diary-mirror-comb", "cp-kitty-christmas-ornament"])
 
     body += "<h2>하루에 둘 다 도는 순서</h2>"
     body += steps([
@@ -629,6 +791,22 @@ def page_gift_budget():
         ("cshop-griptok-bath-kitty-magsafe", "정가 24,000원 → 15,400원 · 배송비 3,000원", "그립톡"),
         ("cshop-keyring-waterball-kitty", "8,900원 (정가 9,900원, 10% 할인) · 배송비 3,500원", "1만 원 이하"),
     ])
+
+    body += cp_block(
+        "쿠팡에서 2만 원 이하 20종",
+        "크리에이터샵과 별개로, 쿠팡에서 2만 원 아래로 살 수 있는 키티 상품 20종입니다. 가격이 낮은 순서로 놓았습니다. "
+        "같은 쿠팡이라도 판매자가 상품마다 달라 배송비와 도착일이 갈리니, 결제 화면의 총액으로 비교하세요.",
+        [
+            ("cp-atess-hand-cream-3", "정가 12,900원 → 9,900원 (23% 할인) · 핸드크림 50ml 3개"),
+            ("cp-kitty-lid-mug", "정가 18,500원 → 12,900원 (30% 할인) · 뚜껑 머그컵"),
+            ("cp-motemote-sanrio-note-b5", "3,060원 · B5 노트"),
+        ],
+        ["cp-sanrio-cable-protector", "cp-motemote-sanrio-note-b5", "cp-kitty-squishy", "cp-kitty-glassdeco-winter",
+         "cp-lucatan-figure-keyring", "cp-sanrio-2027-desktop-calendar", "cp-sanrio-flat-pouch", "cp-kitty-pen-holder",
+         "cp-sanrio-mini-2drawer", "cp-duroma-keycap-keyring", "cp-kitty-phone-stand", "cp-dainiz-cereal-bowl",
+         "cp-kitty-moodlight-tv", "cp-atess-hand-cream-3", "cp-atess-sanrio-lipcare", "cp-sanrio-hair-brush",
+         "cp-kitty-hand-towel-4", "cp-kitty-travel-cup", "cp-kitty-lid-mug", "cp-sanrio-knee-blanket"],
+        foot="쿠팡 판매가는 판매자·옵션·쿠폰에 따라 자주 바뀝니다. 위 표의 가격은 각 상품 페이지에서 확인한 표시가이고, 배송비는 별도로 붙을 수 있습니다.")
 
     body += "<h2>선물 고르는 순서</h2>"
     body += steps([
@@ -686,6 +864,19 @@ def page_magsafe():
         ("cshop-case-card-magsafe-kitty", "22,000원 · 배송비 3,000원 · 범퍼 카드지갑 일체형", "카드지갑 케이스"),
         ("cshop-wallet-roomtour-kitty-magsafe", "15,900원 (정가 25,000원, 36% 할인) · 6종 중 선택", "가장 낮은 카드지갑"),
     ])
+
+    body += cp_block(
+        "쿠팡에서 보는 아이폰 주변기기 7종",
+        "크리에이터샵 그립톡·카드지갑과 별개로, 쿠팡에서 바로 살 수 있는 아이폰 주변기기입니다. 케이스·거치대·필름처럼 폰에 붙는 물건과 워치 줄까지 한 표에 놓았습니다. "
+        "가격 할인 폭이 큰 쪽은 케이스(정가 61,100원 → 17,890원)와 필름(정가 27,800원 → 9,900원)입니다.",
+        [
+            ("cp-sanrio-magsafe-case", "정가 61,100원 → 17,890원 (70% 할인) · 맥세이프 마그네틱 케이스"),
+            ("cp-tyreus-kitty-glass-film", "정가 27,800원 → 9,900원 (64% 할인) · 지문방지 강화유리"),
+            ("cp-kitty-watch-dock", "16,800원 · 애플워치 충전 거치대"),
+        ],
+        ["cp-sanrio-magsafe-case", "cp-tyreus-kitty-glass-film", "cp-kitty-watch-dock", "cp-kitty-watch-strap",
+         "cp-kitty-phone-stand", "cp-sanrio-magsafe-powerbank", "cp-sanrio-cable-protector"],
+        foot="필름은 상품명에 적힌 기종을 먼저 보세요. TYREUS 필름은 아이폰17프로맥스 호환으로 표기돼 있고, 케이스는 산리오캐릭터즈 맥세이프 마그네틱입니다.")
 
     body += "<h2>고르는 순서</h2>"
     body += steps([
@@ -749,6 +940,16 @@ def page_japan_dec():
         ("casetify-hello-kitty-y2k", "케이스 6,380~15,180엔 · 액세서리 3,960~16,060엔", "12.08 세계 동시"),
     ])
 
+    body += cp_block(
+        "기다리는 동안 손에 쥘 쿠팡 대안 4종",
+        "일본 발매는 예약·발송 일정이 길어 연말에 못 쓰는 상품도 있습니다. 같은 산리오 라인에서 국내 쿠팡으로 바로 받을 수 있는 4종을 골뱤습니다.",
+        [
+            ("cp-sanrio-diary-mirror-comb", "17,800원 · 다이어리형 케이스 + 거울 + 빗 세트"),
+            ("cp-sanrio-flat-pouch", "정가 10,000원 → 7,310원 (26% 할인) · 플랫 파우치"),
+            ("cp-otamatone-kitty", "24,990원 · 오타마톤 멜로디 키링 장난감"),
+        ],
+        ["cp-sanrio-diary-mirror-comb", "cp-sanrio-flat-pouch", "cp-otamatone-kitty", "cp-sanrio-2027-desktop-calendar"])
+
     body += "<h2>일본 상품 살 때 확인할 것</h2>"
     body += steps([
         "메조피아노는 <b>발매 첫날 Sanrio+ 우선 판매</b>이고 수량 제한이 있습니다. 앞머리 클립은 12.11부터 순차 발매.",
@@ -804,6 +1005,17 @@ def page_beauty():
         ("cm29-kentroyal-oral-care", "미스트·치약·칫솔 모음 · 11,900원부터 (정가 15,900원)", "29CM 단독"),
         ("cm29-kentroyal-toothpaste", "치약 110g 애플향 · 13,600원 (정가 17,000원)", "선물용"),
     ])
+
+    body += cp_block(
+        "쿠팡 뷰티·리빙 6종",
+        "올리브영·29CM 기획 상품을 놓쳤을 때 쿠팡에서 바로 받는 손·입·머리 관리입니다. 핸드크림·립케어·헤어브러쉬처럼 매일 쓰는 물건이 먼저고, 여행용 양치컵·핸드타올이 뒤를 받칩니다.",
+        [
+            ("cp-atess-hand-cream-3", "정가 12,900원 → 9,900원 (23% 할인) · 체리블러쉬향 50ml 3개"),
+            ("cp-atess-sanrio-lipcare", "10,160원 · 립케어 4.5g 2개"),
+            ("cp-sanrio-hair-brush", "10,780원 · 입체 헤어브러쉬"),
+        ],
+        ["cp-atess-hand-cream-3", "cp-atess-sanrio-lipcare", "cp-sanrio-hair-brush", "cp-sanrio-diary-mirror-comb",
+         "cp-kitty-travel-cup", "cp-kitty-hand-towel-4"])
 
     body += "<h2>올리브영에서 찾는 순서</h2>"
     body += steps([
@@ -887,6 +1099,36 @@ def page_desk():
     body += ("<p>같은 쿠팡 상품 중에서 선물로 넘길 수 있는 것만 모았습니다. 인형 선물세트는 선물봉투와 보관함이 같이 오고, "
              "디퓨저와 목도리는 받는 사람의 취향을 덜 타는 쪽입니다. 판매자가 상품마다 달라 도착일은 갈릴 수 있습니다.</p>")
     body += desk_table(DESK_GIFT, role)
+
+    body += cp_block(
+        "데스크 위 작은 것 5종",
+        "큰 가구를 바꾸지 않아도 책상 인상이 달라지는 것은 작은 물건입니다. 키캡 키링·폰 거치대·펜홀더·노트·케이블 보호캡까지, 전부 1만 원 아래부터 시작합니다.",
+        [
+            ("cp-duroma-keycap-keyring", "정가 21,000원 → 8,690원 (58% 할인) · LED 키캡키링 키티 2구"),
+            ("cp-kitty-pen-holder", "8,470원 · 다용도 꽂이함 펜홀더"),
+            ("cp-kitty-phone-stand", "8,910원 · 미끄럼틀 휴대폰 거치대"),
+        ],
+        ["cp-duroma-keycap-keyring", "cp-kitty-pen-holder", "cp-kitty-phone-stand", "cp-motemote-sanrio-note-b5",
+         "cp-sanrio-cable-protector"])
+
+    body += cp_block(
+        "키보드·마우스 한 벌 더 보기",
+        "위 입력기기와 다른 결을 원할 때 보는 두 세트입니다. 레트로 세트는 키보드와 마우스가 같이 오고, 팜레스트 콤보는 손목받침이 붙은 구성입니다. 값은 유선 단품보다 높지만 두 개를 한 번에 맞춥니다.",
+        [
+            ("cp-sanrio-retro-keyboard-mouse", "39,900원 · 레트로 무선 키보드 + 마우스 세트"),
+            ("cp-sanrio-palmrest-keyboard-mouse", "44,000원 · 팜레스트 무선 콤보"),
+        ])
+
+    body += cp_block(
+        "수납과 2027 캘린더 — 서랍·워치 거치대",
+        "책상이 넓어 보이는 건 수납이 자리를 잡을 때입니다. 미니 서랍은 상단 칸막이와 뚜껑이 있고, 수납정리함은 대형 1개입니다. 12월에 사두면 바로 쓸 수 있는 2027 탁상달력도 같이 놓았습니다.",
+        [
+            ("cp-sanrio-mini-2drawer", "8,500원 · 2단 서랍 · 상단 칸막이 · 뚜껑형"),
+            ("cp-kitty-storage-box", "정가 50,000원 → 15,800원 (68% 할인) · 대형 수납정리함"),
+            ("cp-sanrio-2027-desktop-calendar", "6,930원 · 2027 스케줄러형 탁상달력"),
+        ],
+        ["cp-sanrio-mini-2drawer", "cp-kitty-storage-box", "cp-sanrio-2027-desktop-calendar",
+         "cp-kitty-watch-dock", "cp-kitty-watch-strap"])
 
     body += "<h2>에디터 3픽</h2>"
     body += picks([
@@ -974,6 +1216,21 @@ def page_home_living():
         ("ohou-kitty-pedal-bin", "정가 22,000원 → 15,600원 · 배송비 3,000원", "수납"),
     ])
 
+    body += cp_block(
+        "쿠팡 홈데코 12종 — 러그·쿠션·수납",
+        "오늘의집·G마켓 주문과 별개로, 쿠팡에서 바로 받는 홈데코입니다. 바닥(러그·카펫)과 앉는 자리(쿠션·방석), 식탁 위 머그·시리얼볼, 수납까지 12종입니다. "
+        "사무실 의자에 얹는 방석과 소파에 두는 만두 쿠션은 쓰는 자리가 다르니 용도부터 보세요.",
+        [
+            ("cp-acm-kitty-rug", "13,300원 · 미끄럼방지 발매트 겸용 러그"),
+            ("cp-kitty-mandu-cushion", "정가 32,500원 → 10,070원 (69% 할인) · 만두 쿠션 베개"),
+            ("cp-sanrio-knee-blanket", "정가 15,010원 → 13,010원 (13% 할인) · 극세사 무릎담요"),
+        ],
+        ["cp-acm-kitty-rug", "cp-rokiki-kitty-rug", "cp-sanrio-knee-blanket", "cp-kitty-mandu-cushion",
+         "cp-kitty-chair-cushion", "cp-siple-kitty-seat-cushion", "cp-kitty-body-pillow-blue",
+         "cp-angel-kitty-mug-280", "cp-dainiz-cereal-bowl", "cp-kitty-hinoki-diffuser",
+         "cp-sanrio-mini-2drawer", "cp-kitty-storage-box"],
+        foot="쿠팡 판매가·재고·배송 조건은 판매자와 옵션에 따라 자주 바뀝니다. 특히 씨플 사무실 방석은 판매자가 로테이션되어 2만 원대(26,900~28,900원)로 표시됩니다. 결제 직전 가격을 한 번 더 보세요.")
+
     body += "<h2>방을 바꾸는 순서</h2>"
     body += steps([
         "먼저 <b>잠자리</b>를 정합니다. 차렵이불 색을 기준으로 방의 밝기를 잡으면 나머지 소품 고르기가 쉬워집니다.",
@@ -1033,6 +1290,16 @@ def page_puroland_trip():
         ("kyobo-inred-kitty-pouch", "17,600원 · 부록 똑딱이 파우치", "12/15 도착"),
     ])
 
+    body += cp_block(
+        "여행 가방에 넣는 쿠팡 4종",
+        "입장권과 굿즈북을 준비했다면, 가방 안에 넣을 것도 짰으면 좋습니다. 여행용 양치컵·캔버스 토트백·플랫 파우치·케이블 보호캡입니다. 기내 반입이나 현지 사용은 판매처 설명을 직접 확인하세요.",
+        [
+            ("cp-kitty-canvas-tote", "정가 50,000원 → 12,900원 (74% 할인) · 캔버스 토트백"),
+            ("cp-kitty-travel-cup", "11,000원 · 여행용 양치컵"),
+            ("cp-sanrio-flat-pouch", "정가 10,000원 → 7,310원 (26% 할인) · 플랫 파우치"),
+        ],
+        ["cp-kitty-canvas-tote", "cp-kitty-travel-cup", "cp-sanrio-flat-pouch", "cp-sanrio-cable-protector"])
+
     body += "<h2>예약에서 입장까지</h2>"
     body += steps([
         "클룩에서 방문일과 인원을 고르고 결제합니다. 결제 직후 모바일 바우처가 발급됩니다.",
@@ -1050,6 +1317,187 @@ def page_puroland_trip():
         lead=("겨울에 퓨로랜드에 갈 계획이라면 입장권과 굿즈북을 함께 준비하는 편이 좋습니다. "
               "클룩 입장권 2종과 교보문고 키티 잡지 3종을 실제 판매가로 정리했습니다."),
         hero=img(BY["klook-puroland-ticket"]), hero_credit=credit(BY["klook-puroland-ticket"]), body=body)
+
+
+# ---------------------------------------------------------------- 11 겨울방
+WINTER_BED = ["cp-sanrio-knee-blanket", "cp-rokiki-kitty-rug", "cp-acm-kitty-rug", "cp-kitty-body-pillow-blue"]
+WINTER_SEAT = ["cp-kitty-mandu-cushion", "cp-kitty-chair-cushion", "cp-siple-kitty-seat-cushion"]
+WINTER_LIGHT = ["cp-kitty-peekaboo-lamp", "cp-kitty-moodlight-tv", "cp-kitty-hinoki-diffuser"]
+WINTER_FEET = ["cp-sanrio-fur-slipper", "cp-cpple-bath-slipper"]
+WINTER_KEEP = ["cp-sanrio-mini-2drawer", "cp-kitty-storage-box", "cp-kitty-hairtie-organizer", "cp-kitty-digital-clock"]
+WINTER_ALL = WINTER_BED + WINTER_SEAT + WINTER_LIGHT + WINTER_FEET + WINTER_KEEP
+
+
+def page_winter_room():
+    role = {
+        "cp-sanrio-knee-blanket": "극세사 무릎담요",
+        "cp-rokiki-kitty-rug": "침대 가장자리 카펫",
+        "cp-acm-kitty-rug": "미끄럼방지 러그 겸 발매트",
+        "cp-kitty-body-pillow-blue": "바디필로우 (블루)",
+        "cp-kitty-mandu-cushion": "만두 쿠션 베개",
+        "cp-kitty-chair-cushion": "등받이+방석 일체형",
+        "cp-siple-kitty-seat-cushion": "허리 쿠션 일체형 방석",
+        "cp-kitty-peekaboo-lamp": "실리콘 무드등·터치·리모컨",
+        "cp-kitty-moodlight-tv": "TV 오브제 무드등",
+        "cp-kitty-hinoki-diffuser": "히노끼 향 디퓨저 200ml",
+        "cp-sanrio-fur-slipper": "털 슬리퍼 (발핫팩 포함)",
+        "cp-cpple-bath-slipper": "욕실화·거실화",
+        "cp-sanrio-mini-2drawer": "2단 서랍·상단 칸막이",
+        "cp-kitty-storage-box": "대형 수납정리함",
+        "cp-kitty-hairtie-organizer": "머리끈·악세사리 정리함 2개",
+        "cp-kitty-digital-clock": "무소음 디지털 탁상시계",
+    }
+    ids = cp_ids(WINTER_ALL)
+    lo, hi = cp_range(ids)
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — %d종, %s부터 %s까지</h2>" % (len(ids), won(lo), won(hi))
+    body += ("<p>겨울에 방에서 보내는 시간이 길어지면 큰 가구보다 <b>바닥·발·불빛</b>이 먼저 눈에 들어옵니다. "
+             "이번에 모은 %d종은 잠자리 4종, 앉는 자리 3종, 불빛·향 3종, 발 2종, 수납·시계 4종입니다. "
+             "가격은 쿠팡 판매가 그대로이고, 표시가가 자주 바뀌는 상품은 결제 직전 금액을 한 번 더 보세요.</p>") % len(ids)
+    body += cp_table(ids, role)
+    body += callout("<b>배송비를 따로 보세요</b> — 같은 쿠팡이라도 판매자가 상품마다 달라 배송비와 도착일이 갈립니다. "
+                    "8,500원 서랍과 9,630원 오브제 무드등처럼 값이 낮은 상품은 배송비를 더해야 총액이 잡힙니다.")
+
+    body += cp_block(
+        "바닥부터 — 담요·러그·바디필로우",
+        "방이 추울 때 가장 먼저 바뀌는 건 발밑입니다. 침대 가장자리에 까는 카펫, 미끄럼방지 러그, 소파에 두는 무릎담요, 안고 자는 바디필로우 순서로 놓았습니다.",
+        [
+            ("cp-sanrio-knee-blanket", "정가 15,010원 → 13,010원 (13% 할인) · 극세사 무릎담요"),
+            ("cp-rokiki-kitty-rug", "정가 23,600원 → 13,600원 (42% 할인) · 침대 가장자리 카펫"),
+            ("cp-kitty-body-pillow-blue", "17,300원 · 블루 한 가지 색"),
+        ])
+
+    body += cp_block(
+        "앉는 자리 — 쿠션 3종",
+        "방석은 쓰는 자리로 갈립니다. 소파·침대에 두는 만두 쿠션, 의자 등받이까지 덮는 일체형 쿠션, 사무실 의자에 얹는 허리 쿠션 일체형입니다. 의자 쿠션은 등받이와 방석이 붙은 형태인지부터 보세요.",
+        [
+            ("cp-kitty-mandu-cushion", "정가 32,500원 → 10,070원 (69% 할인) · 만두 쿠션"),
+            ("cp-kitty-chair-cushion", "21,000원 · 등받이+방석 일체형"),
+            ("cp-siple-kitty-seat-cushion", "2만 원대 · 판매자 로테이션 · 무료배송·상품평 52개"),
+        ])
+
+    body += cp_block(
+        "불빛과 향 — 방의 온도를 바꾸는 3종",
+        "조명과 향은 같은 방이라도 다른 장면을 만듭니다. 빼꼼 무드등은 실리콘에 터치·리모컨을 같이 쓰고, TV 오브제는 빛이 나오는 소품입니다. 디퓨저는 200ml 히노끼 향입니다.",
+        [
+            ("cp-kitty-peekaboo-lamp", "정가 40,000원 → 24,600원 (38% 할인) · 터치·리모컨"),
+            ("cp-kitty-moodlight-tv", "정가 19,100원 → 9,630원 (49% 할인) · TV 오브제"),
+            ("cp-kitty-hinoki-diffuser", "정가 33,000원 → 29,700원 (10% 할인) · 공식 판매처 200ml"),
+        ])
+
+    body += cp_block(
+        "발과 정리 — 실내화·수납",
+        "실내화 2종과 수납 3종, 탁상시계까지입니다. 머리끈 수납함은 2개 세트라 화장대와 욕실에 나눠 놓기 좋습니다.",
+        [
+            ("cp-sanrio-fur-slipper", "정가 39,500원 → 19,720원 (50% 할인) · 발핫팩 포함"),
+            ("cp-kitty-storage-box", "정가 50,000원 → 15,800원 (68% 할인) · 대형 수납정리함"),
+            ("cp-sanrio-mini-2drawer", "8,500원 · 2단 서랍·상단 칸막이·뚜껑형"),
+        ])
+
+    body += "<h2>값이 가장 많이 빠진 3종</h2>"
+    body += ("<p>정가보다 내려간 폭만 보면 만두 쿠션(69%), 수납정리함(68%), 털 슬리퍼(50%) 순서입니다. "
+             "다만 할인율은 판매자가 정한 정가에 따라 달라지므로, 필요한 물건인지를 먼저 정하는 편이 낫습니다.</p>")
+
+    body += "<h2>방을 바꾸는 순서</h2>"
+    body += steps([
+        "<b>발밑</b>부터 바꿉니다. 러그·카펫은 방 크기를 재 두고, 침대 옆인지 창가인지 자리를 먼저 정하세요.",
+        "다음은 <b>앉는 자리</b>입니다. 의자에 얹을지 소파에 둘지를 정하면 쿠션 종류가 하나로 좁혀집니다.",
+        "<b>불빛</b>은 콘센트 위치를 확인합니다. 무드등·오브제는 전원 방식이 상품마다 다릅니다.",
+        "마지막에 <b>수납</b>을 넣습니다. 서랍과 수납함은 놓을 자리의 폭을 재고 사세요.",
+        "배송비를 더해 총액을 봅니다. 상품마다 판매자가 달라 한 주문에 묶이지 않는 경우가 많습니다.",
+    ])
+    body += note_box("가격·구성은 2026.12.12~12.16 쿠팡 상품 페이지에서 확인한 값입니다. 쿠팡 판매가는 판매자·옵션·쿠폰에 따라 "
+                     "자주 바뀌고, 재고와 배송 조건도 상품마다 다릅니다. 제휴 표기가 있는 링크로 구매하면 오늘의키티가 수수료를 받습니다.")
+    return dict(
+        slug="winter-room", num="11", kick="겨울방 홈데코", upd="2026-12-16",
+        h1="키티 겨울방 꾸미기 — 담요·러그·무드등 16종",
+        seo_title="키티 겨울방 꾸미기 16종 (담요·러그·무드등·수납 쿠팡 가격)",
+        desc="겨울 방에 두는 키티 홈데코 16종. 무릎담요 13,010원, 침대 카펫 13,600원, 빼꼼 무드등 24,600원, 2단 서랍 8,500원까지 2026년 12월 쿠팡 판매가로 정리했습니다.",
+        lead=("겨울에 방에서 보내는 시간이 길어지면 큰 가구보다 바닥과 불빛이 먼저 눈에 들어옵니다. "
+              "담요·러그·쿠션·무드등·수납까지 16종을 쿠팡 판매가 그대로 한 표에 모았습니다."),
+        hero=img(BY["cp-kitty-peekaboo-lamp"]), hero_credit=credit(BY["cp-kitty-peekaboo-lamp"]), body=body)
+
+
+# ---------------------------------------------------------------- 12 연말 선물
+def page_holiday_gift():
+    party = ["cp-kitty-balloon-party", "cp-kitty-christmas-ornament"]
+    table_ids = ["cp-angel-kitty-mug-280", "cp-kitty-lid-mug", "cp-dainiz-cereal-bowl",
+                 "cp-kitty-straw-tumbler-500", "cp-sanrio-tumbler-700"]
+    gift = ["cp-morian-sanrio-doll-bouquet", "cp-kitty-heart-doll-gift-set",
+            "cp-atess-hand-cream-3", "cp-atess-sanrio-lipcare"]
+    small = ["cp-lucatan-figure-keyring", "cp-duroma-keycap-keyring", "cp-kitty-hand-towel-4"]
+    ids = cp_ids(party + table_ids + gift + small)
+    role = {
+        "cp-kitty-balloon-party": "링커벌룬 생일·파티세트",
+        "cp-kitty-christmas-ornament": "크리스마스 인형 장식·가방걸이",
+        "cp-angel-kitty-mug-280": "다이컷 머그 280ml",
+        "cp-kitty-lid-mug": "뚜껑 있는 세라믹 머그 (레드)",
+        "cp-dainiz-cereal-bowl": "시리얼볼 1개",
+        "cp-kitty-straw-tumbler-500": "빨대 보온보냉 500ml",
+        "cp-sanrio-tumbler-700": "텀블러 700ml",
+        "cp-morian-sanrio-doll-bouquet": "인형 꽃다발 1개",
+        "cp-kitty-heart-doll-gift-set": "선물봉투+악세사리보관함",
+        "cp-atess-hand-cream-3": "핸드크림 50ml 3개",
+        "cp-atess-sanrio-lipcare": "립케어 4.5g 2개",
+        "cp-lucatan-figure-keyring": "피규어 키링",
+        "cp-duroma-keycap-keyring": "LED 키캡키링 키티 2구",
+        "cp-kitty-hand-towel-4": "극세사 핸드타월 4장",
+    }
+    lo, hi = cp_range(ids)
+    body = ""
+    body += "<h2 class=\"first\">한눈에 — %d종, %s부터 %s까지</h2>" % (len(ids), won(lo), won(hi))
+    body += ("<p>12월 16일 확인 기준, 크리스마스까지 9일입니다. 파티 전날 필요한 소품과, 손에 쥐여 줄 선물은 고르는 기준이 다릅니다. "
+             "이번 정리는 <b>파티 소품 2종 · 식탁과 음료 5종 · 선물 4종 · 작은 선물 3종</b>으로 나눠 %d종을 담았습니다. "
+             "모두 쿠팡에서 상시 판매 중인 상품이고, 가격은 상품 페이지 표시가 그대로입니다.</p>") % len(ids)
+    body += cp_table(ids, role)
+    body += callout("<b>1~2만 원 예산이면</b> 이 페이지보다 <b>GUIDE 04 「1~2만 원대 키티 선물 베스트」</b>가 먼저입니다. "
+                    "크리에이터샵 20종을 배송비까지 더해 비교해 두었습니다.")
+
+    body += cp_block(
+        "파티 전날 사는 것",
+        "풍선과 트리 장식입니다. 링커벌룬 세트는 숫자풍선이 빠진 구성이라 나이 표시가 필요하면 따로 사야 합니다. 인형 장식은 가방걸이로도 쓸 수 있습니다.",
+        [
+            ("cp-kitty-balloon-party", "정가 22,900원 → 18,900원 (17% 할인) · 숫자풍선 없음"),
+            ("cp-kitty-christmas-ornament", "15,900원 · 인형 장식·가방걸이"),
+        ])
+
+    body += cp_block(
+        "식탁과 음료",
+        "손님이 왔을 때 꺼내는 그릇과 잔입니다. 머그 2종(280ml·뚜껑형), 시리얼볼, 빨대 텀블러 500ml, 텀블러 700ml입니다. "
+        "커피잔으로 쓰는지 물병으로 쓰는지에 따라 고르는 폭이 달라집니다.",
+        [
+            ("cp-angel-kitty-mug-280", "정가 54,100원 → 38,380원 (29% 할인) · 다이컷 280ml"),
+            ("cp-kitty-lid-mug", "정가 18,500원 → 12,900원 (30% 할인) · 뚜껑 머그"),
+            ("cp-kitty-straw-tumbler-500", "16,750원 · 빨대 보온보냉 500ml"),
+        ])
+
+    body += cp_block(
+        "선물로 넘기는 것",
+        "받는 사람이 바로 써도 부담 없는 것부터 골랐습니다. 인형 꽃다발·하트 인형 선물세트는 포장이 붙어 있고, 핸드크림과 립케어는 개수가 여러 개라 나뉘어 줄 수 있습니다.",
+        [
+            ("cp-morian-sanrio-doll-bouquet", "19,530원 · 인형 꽃다발"),
+            ("cp-kitty-heart-doll-gift-set", "26,900원 · 선물봉투 + 악세사리 보관함"),
+            ("cp-atess-hand-cream-3", "정가 12,900원 → 9,900원 (23% 할인) · 50ml 3개"),
+        ])
+
+    body += "<h2>사는 순서</h2>"
+    body += steps([
+        "<b>날짜</b>부터 정합니다. 파티 소품은 당일 아침에 써야 하니 도착 예정일을 먼저 봅니다.",
+        "<b>식탁</b>은 인원수로 정합니다. 머그·텀블러는 용량이 적혀 있으니 280ml인지 500·700ml인지 확인하세요.",
+        "<b>선물</b>은 포장이 붙었는지로 가릅니다. 선물봉투와 보관함이 같이 오는 상품은 하트 인형 선물세트뿐입니다.",
+        "작은 선물은 <b>개수</b>로 계산합니다. 핸드크림 3개·립케어 2개·핸드타월 4장은 나뉘어 줄 수 있습니다.",
+        "결제 직전 배송비와 도착일을 다시 봅니다. 판매자가 상품마다 달라 도착일이 갈릴 수 있습니다.",
+    ])
+    body += note_box("가격·구성은 2026.12.12~12.16 쿠팡 상품 페이지에서 확인한 값입니다. 쿠팡 판매가는 판매자·옵션·쿠폰에 따라 "
+                     "자주 바뀌고, 재고와 배송 조건도 상품마다 다릅니다. 제휴 표기가 있는 링크로 구매하면 오늘의키티가 수수료를 받습니다.")
+    return dict(
+        slug="holiday-gift", num="12", kick="연말 선물·파티", upd="2026-12-16",
+        h1="크리스마스·연말 파티와 선물 — 쿠팡 키티 14종",
+        seo_title="크리스마스·연말 선물 키티 14종 (파티 소품·머그·인형 쿠팡 가격)",
+        desc="크리스마스와 연말 파티에 쓰는 키티 굿즈 14종. 풍선 파티세트 18,900원, 하트 인형 선물세트 26,900원, 인형 꽃다발 19,530원, 핸드크림 3개 9,900원까지 쿠팡 판매가로 정리했습니다.",
+        lead=("12월 16일 확인 기준, 크리스마스까지 9일입니다. 파티 소품·식탁 위 머그·선물용 인형과 작은 키링까지 "
+              "14종을 쿠팡 판매가 그대로 담았습니다."),
+        hero=img(BY["cp-kitty-heart-doll-gift-set"]), hero_credit=credit(BY["cp-kitty-heart-doll-gift-set"]), body=body)
 
 
 # ---------------------------------------------------------------- privacy
@@ -1148,6 +1596,7 @@ BUILDERS = {
     "gift-budget": page_gift_budget, "magsafe": page_magsafe,
     "japan-dec": page_japan_dec, "beauty": page_beauty, "desk": page_desk,
     "home-living": page_home_living, "puroland-trip": page_puroland_trip,
+    "winter-room": page_winter_room, "holiday-gift": page_holiday_gift,
 }
 
 
@@ -1165,7 +1614,8 @@ def main():
     for slug, builder in BUILDERS.items():
         meta = builder()
         page = render_page(meta["slug"], meta["num"], meta["kick"], meta["h1"], meta["seo_title"],
-                           meta["desc"], meta["lead"], meta["hero"], meta["body"], meta["hero_credit"])
+                           meta["desc"], meta["lead"], meta["hero"], meta["body"], meta["hero_credit"],
+                           meta.get("upd"))
         chars = len(body_text(meta["body"]))
         total += chars
         print("guides/%-12s %6d자  %s" % (slug + ".html", chars, meta["h1"]))
