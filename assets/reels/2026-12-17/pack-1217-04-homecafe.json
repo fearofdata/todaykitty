@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-04-homecafe",
+  "title": "키티 겨울 홈카페 4종 (6,800원부터)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티홈카페",
+  "hook": {
+    "main": "키티 겨울\n홈카페 4종",
+    "sub": "빨대컵 6,800원부터 · 텀블러 · 머그잔 · 머그보틀",
+    "chips": [
+      "겨울 홈카페"
+    ],
+    "practical": "6,800원부터 2만 원대 · 크리에이터샵"
+  },
+  "products": [
+    "헬로키티 컵앤스트로 250ml (뚜껑·손잡이·빨대)",
+    "헬로키티 이중 스텐 텀블러 350ml",
+    "헬로키티 도자기 머그잔 (세라믹)",
+    "산리오 퍼피벌룬 스텐 머그보틀"
+  ],
+  "recommended_slot": "04",
+  "growth_score": 69,
+  "growth_reason": "겨울철 집에서 마시는 따뜻한 음료 수요를 노린 컵·텀블러 4종. 2026-12-17 04시 크리에이터샵(오늘의키티) 상품 목록에서 컵앤스트로 250ml 6,800원(정가 8,500원 20% 할인), 이중 스텐 텀블러 350ml 21,600원(정가 30,000원 28% 할인·무료배송), 도자기 머그잔 25,600원(정가 28,200원 9% 할인), 퍼피벌룬 스텐 머그보틀 29,000원(정가 35,000원 17% 할인)을 직접 확인했다. 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3796050,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 219.13,
+      "ink_ratio": 0.1804,
+      "practical": {
+        "practical": "6,800원부터 2만 원대 · 크리에이터샵",
+        "size": 54,
+        "lines": 2,
+        "box": [
+          64,
+          712,
+          1016,
+          887
+        ],
+        "accent_ratio": 0.134,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 219.13,
+      "ink_ratio": 0.1804
+    },
+    "motion_diff_0.4s": 12.38,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 226.5,
+          "before": 206.5,
+          "up": 20.0,
+          "down": 19.7
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 232.2,
+          "before": 206.9,
+          "up": 25.3,
+          "down": 14.7
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 233.9,
+          "before": 215.1,
+          "up": 18.8,
+          "down": 13.5
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 225.2,
+          "before": 214.6,
+          "up": 10.6,
+          "down": 20.0
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 207.8,
+          "up": 34.5,
+          "down": 9.0
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-homecafe-check"
+  }
+}

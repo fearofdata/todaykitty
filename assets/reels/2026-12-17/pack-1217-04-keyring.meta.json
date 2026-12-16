@@ -1,0 +1,55 @@
+{
+ "item_id": "pack-1217-04-keyring",
+ "title": "키티 키링·가방고리 4종 (5,900원부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "04",
+ "growth_score": 71,
+ "growth_reason": "연말 선물 수요를 노린 1만 원 이하 키링·가방고리 4종. 2026-12-17 04시 크리에이터샵(오늘의키티) 상품 목록에서 벌꿀 코스튬 5,900원, 보틀 워터볼 8,900원(정가 9,900원), 우드 태닝키티 9,900원(정가 15,900원 37% 할인), 프린세스 인형 키링 14,900원(정가 20,000원 25% 할인)을 직접 확인했다. 크리에이터샵 상품 수는 82개로 오늘 신규 등록은 없었고, 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+ "slides": 6,
+ "video": "pack-1217-04-keyring.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오(평균 -45.2dB) · 커버 pack-1217-04-keyring-cover.jpg",
+ "caption_file": "pack-1217-04-keyring.caption.txt",
+ "dm_keyword": "키티키링",
+ "theme": "패션·소품 (벌꿀 코스튬 8cm · 보틀 워터볼 · 우드 태닝키티 · 프린세스 인형 키링)",
+ "template": "classic",
+ "products": [
+  {
+   "name": "헬로키티 벌꿀 코스튬 키링",
+   "price": "5,900원",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027127096316353?storeUrl=https://smartstore.naver.com/danchomi&t=AWsdCNIAA6YpBWiC4AAAAALfWVtK0kUndNyRAss",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "산리오 키티 보틀 워터볼 키링",
+   "price": "8,900원 (정가 9,900원, 10% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027129946338560?channelProductNo=11789206662&ac=crtshp&cid=1027120044737248&t=AWsdDCgAA6YpBWiC4AAAAAK-sQSG8V2mAF5hutw",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "우드 태닝키티 인형 키링",
+   "price": "9,900원 (정가 15,900원, 37% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027130413991043?channelProductNo=12264735218&ac=crtshp&cid=1027120044737248&t=AWsdDCAAA6YpBWiC4AAAAALbCQHy3_1RpJ9ysqI",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "헬로키티 프린세스 인형 키링",
+   "price": "14,900원 (정가 20,000원, 25% 할인)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1027128157635107?channelProductNo=11742773371&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  }
+ ],
+ "verified_facts": [
+  "2026-12-17 04:15~04:35 크리에이터샵(오늘의키티) 상품 목록·검색에서 직접 확인",
+  "헬로키티 키링 벌꿀 코스튬(국내 라이선스 8cm): 5,900원, 배송비 3,000원",
+  "산리오 키티 보틀 워터볼 키링: 9,900원 → 8,900원(10% 할인), 배송비 3,500원",
+  "우드 태닝키티 인형 키링: 15,900원 → 9,900원(37% 할인), 배송비 3,000원",
+  "헬로키티 프린세스 인형 키링: 20,000원 → 14,900원(25% 할인), 배송비 3,000원",
+  "크리에이터샵 상품 수 82개 = data.json 크리에이터샵 82종 — 오늘 신규 등록 상품 없음",
+  "4종 모두 제휴 직링크 보유(네이버 쇼핑커넥트 4)"
+ ],
+ "source": "크리에이터샵(오늘의키티) 상품 목록·검색 직접 열람 · 2026-12-17 04시 확인",
+ "revision_note": "2026-12-17 04:00 회차 신규 제작. 같은 날 01:00 회차(겨울방학 집콕 놀이·연말 여행/기내)와 12/16 회차(책상 수납·크리스마스 인형·겨울방·2027 다이어리·겨울 방한·욕실·폰꾸·홈파티 식기)와 겹치지 않는 '키링·가방고리' 축으로 편성."
+}

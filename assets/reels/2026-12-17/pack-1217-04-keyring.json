@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-04-keyring",
+  "title": "키티 키링·가방고리 4종 (5,900원부터)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티키링",
+  "hook": {
+    "main": "키티 키링\n가방고리 4종",
+    "sub": "벌꿀 5,900원부터 · 워터볼 · 태닝키티 · 프린세스",
+    "chips": [
+      "가방고리"
+    ],
+    "practical": "5,900원부터 1만 원대 · 크리에이터샵"
+  },
+  "products": [
+    "헬로키티 키링 벌꿀 코스튬 (국내 라이선스 8cm)",
+    "산리오 키티 보틀 워터볼 키링",
+    "우드 태닝키티 인형 키링",
+    "헬로키티 프린세스 인형 키링 (DIY 드레스)"
+  ],
+  "recommended_slot": "04",
+  "growth_score": 71,
+  "growth_reason": "연말 선물 수요를 노린 1만 원 이하 키링·가방고리 4종. 2026-12-17 04시 크리에이터샵(오늘의키티) 상품 목록에서 벌꿀 코스튬 5,900원, 보틀 워터볼 8,900원(정가 9,900원), 우드 태닝키티 9,900원(정가 15,900원 37% 할인), 프린세스 인형 키링 14,900원(정가 20,000원 25% 할인)을 직접 확인했다. 크리에이터샵 상품 수는 82개로 오늘 신규 등록은 없었고, 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 4142276,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.5,
+      "ink_ratio": 0.1635,
+      "practical": {
+        "practical": "5,900원부터 1만 원대 · 크리에이터샵",
+        "size": 54,
+        "lines": 2,
+        "box": [
+          64,
+          712,
+          1016,
+          887
+        ],
+        "accent_ratio": 0.1323,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.5,
+      "ink_ratio": 0.1635
+    },
+    "motion_diff_0.4s": 13.81,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 237.4,
+          "before": 209.0,
+          "up": 28.4,
+          "down": 10.8
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 227.6,
+          "before": 225.1,
+          "up": 2.5,
+          "down": 18.2
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 223.3,
+          "before": 207.9,
+          "up": 15.5,
+          "down": 21.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 235.2,
+          "before": 200.6,
+          "up": 34.6,
+          "down": 12.5
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 220.3,
+          "up": 22.1,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-17/pack-1217-04-keyring-check"
+  }
+}
