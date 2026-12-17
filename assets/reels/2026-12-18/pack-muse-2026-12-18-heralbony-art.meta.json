@@ -1,0 +1,18 @@
+{
+ "topic": "헬로키티 x 헤랄보니 작가 아트 스토리 (공도 미도리 점묘 《무제(청)》)",
+ "video": "pack-muse-2026-12-18-heralbony-art.mp4, 1080x1920, 12초, 오디오 트랙 1개(TTS 한국어 여성 음성, 전사 검증)",
+ "cover": "cover-a2-heralbony-art.jpg (원천 키 비주얼 그대로 사용, 제목·스펙·@todaykitty.kr 오버레이)",
+ "recommended_slot": "21시",
+ "growth_score": 82,
+ "recommendation_reason": "오늘 발매 아트 스토리, 작가·작품·판매처·기간 한정 검증 완료",
+ "source": "헤랄보니 보도자료 PR Times 000000646.000039365 / WEB DIGVII 기사, 2026-12-18 직접 원문 확인",
+ "source_image": "build/src/heralbony-kv.png (헤랄보니 보도자료 키 비주얼) / https://images.microcms-assets.io/assets/03e5d8205333477eb096d98c1dffe075/d708b910dcd64657a8d0532453059327/main.png",
+ "verified_facts": [
+  "2026-12-18(금) 발매, 산리오 퓨어로랜드 내 숍 3층 엔트런스 왜건에서만 현장 판매",
+  "장애 예술가 공도 미도리(工藤みどり)의 점묘 작품 《무제(청)》 앞에 선 키티 뒷모습 키 비주얼",
+  "티셔츠(M·XL) 4,180엔, 긴팔 파커(후드티, L) 9,900엔 (모두 세금 포함)",
+  "기간 한정, 재고 소진 시 종료",
+  "토트백 가격·온라인 판매·개시 시각 미확인 (릴스·캡션에 언급 없음)"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-18/pack-muse-2026-12-18-heralbony-art.mp4"
+}
