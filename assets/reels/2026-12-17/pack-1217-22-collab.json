@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-22-collab",
+  "title": "9090girl·BAGGU 콜라보 4종 (3만 원대부터)",
+  "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab.mp4",
+  "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티콜라보",
+  "hook": {
+    "main": "9090girl·BAGGU\n콜라보 4종",
+    "sub": "3만 원대부터 · 토트백 79,630원",
+    "chips": [
+      "브랜드 콜라보"
+    ],
+    "practical": "39,500~79,630원 · 크리에이터샵"
+  },
+  "products": [
+    "BAGGU 바쿠 헬로키티 참 키링 미니 파우치",
+    "BAGGU 바쿠 런치백 (보냉백)",
+    "9090girl×HELLO KITTY Gal Kitty 키링",
+    "9090 헬로키티 토트 백"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 69,
+  "growth_reason": "가죽·패브릭 브랜드와 손잡은 헬로키티 콜라보는 가격대가 높아도 검색과 저장이 붙는 축이고, 이번 회차에는 9090 헬로키티 토트 백이 같은 날 19:30 85,330원에서 22:00 79,630원으로 내려간 것을 확인해 새 정보가 있다. 2026-12-17 22:10 크리에이터샵(오늘의키티) 상품 목록에서 BAGGU 참 키링 미니 파우치 39,500원(배송비 3,000원), BAGGU 런치백 53,200원(배송비 3,000원), 9090girl×HELLO KITTY Gal Kitty 키링 75,290원(무료배송), 9090 헬로키티 토트 백 79,630원(무료배송)을 직접 확인했다. 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3938687,
+    "stills": [
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 209.63,
+      "ink_ratio": 0.2043,
+      "practical": {
+        "practical": "39,500~79,630원 · 크리에이터샵",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1981,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 209.63,
+      "ink_ratio": 0.2043
+    },
+    "motion_diff_0.4s": 13.86,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 232.2,
+          "before": 198.0,
+          "up": 34.2,
+          "down": 15.1
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 229.0,
+          "before": 210.5,
+          "up": 18.5,
+          "down": 17.2
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 234.1,
+          "before": 203.4,
+          "up": 30.7,
+          "down": 13.9
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 220.2,
+          "before": 214.2,
+          "up": 5.9,
+          "down": 24.9
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 187.9,
+          "up": 54.4,
+          "down": 9.0
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-collab-check"
+  }
+}

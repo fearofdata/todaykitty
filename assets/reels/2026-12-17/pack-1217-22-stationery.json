@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-22-stationery",
+  "title": "키티 문구·학용품 선물세트 4종 (2,780원부터)",
+  "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery.mp4",
+  "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티문구",
+  "hook": {
+    "main": "키티 문구\n선물세트 4종",
+    "sub": "2,780원부터 · 연말·새학기 선물",
+    "chips": [
+      "문구·학용품"
+    ],
+    "practical": "2,780원부터 5만 원대 · 크리에이터샵"
+  },
+  "products": [
+    "산리오 헬로키티 편지지 세트 G",
+    "헬로키티 클립 북클립",
+    "헬로키티 문구세트 2종",
+    "헬로 키티 문구 학용품 선물 세트"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 71,
+  "growth_reason": "연말 선물과 새학기 준비 수요가 겹치는 12월 넷째 주에 '문구세트·학용품 선물 세트'는 제품명 그대로 검색되는 단품 축이다. 2026-12-17 22:10 크리에이터샵(오늘의키티) 상품 목록 101종에서 산리오 헬로키티 편지지 세트 G 2,780원(배송비 3,000원), 헬로키티 클립 북클립 7,900원→6,800원(배송비 3,000원), 헬로키티 문구세트 2종 39,800원(무료배송), 헬로 키티 문구 학용품 선물 세트 51,900원(무료배송)을 직접 확인했다. 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 5296500,
+    "stills": [
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 221.64,
+      "ink_ratio": 0.1423,
+      "practical": {
+        "practical": "2,780원부터 5만 원대 · 크리에이터샵",
+        "size": 54,
+        "lines": 2,
+        "box": [
+          64,
+          712,
+          1016,
+          887
+        ],
+        "accent_ratio": 0.1315,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 221.64,
+      "ink_ratio": 0.1423
+    },
+    "motion_diff_0.4s": 15.72,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 239.6,
+          "before": 212.0,
+          "up": 27.6,
+          "down": 8.8
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 229.5,
+          "before": 228.8,
+          "up": 0.7,
+          "down": 16.8
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 229.6,
+          "before": 211.9,
+          "up": 17.7,
+          "down": 16.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 230.1,
+          "before": 210.1,
+          "up": 20.0,
+          "down": 16.3
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 212.5,
+          "up": 29.9,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-22-stationery-check"
+  }
+}

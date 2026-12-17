@@ -1,0 +1,54 @@
+{
+ "item_id": "pack-1217-22-collab",
+ "title": "9090girl·BAGGU 콜라보 4종 (3만 원대부터)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "22",
+ "growth_score": 69,
+ "growth_reason": "가죽·패브릭 브랜드와 손잡은 헬로키티 콜라보는 가격대가 높아도 검색과 저장이 붙는 축이고, 이번 회차에는 9090 헬로키티 토트 백이 같은 날 19:30 85,330원에서 22:00 79,630원으로 내려간 것을 확인해 새 정보가 있다. 2026-12-17 22:10 크리에이터샵(오늘의키티) 상품 목록에서 BAGGU 참 키링 미니 파우치 39,500원(배송비 3,000원), BAGGU 런치백 53,200원(배송비 3,000원), 9090girl×HELLO KITTY Gal Kitty 키링 75,290원(무료배송), 9090 헬로키티 토트 백 79,630원(무료배송)을 직접 확인했다. 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+ "slides": 6,
+ "video": "pack-1217-22-collab.mp4 · 1080x1920 · 30fps · 14.4초(2.4초 × 6컷) · H.264 + 무음 방지 앰비언트 오디오(--ambient 0.05) · 커버 pack-1217-22-collab-cover.jpg",
+ "caption_file": "pack-1217-22-collab.caption.txt",
+ "dm_keyword": "키티콜라보",
+ "theme": "패션·소품 (참 키링 미니 파우치 39,500원 · 런치백 53,200원 · Gal Kitty 키링 75,290원 · 토트백 79,630원)",
+ "template": "dynamic_zoom",
+ "products": [
+  {
+   "name": "BAGGU 바쿠 헬로키티 참 키링 미니 파우치",
+   "price": "39,500원 · 배송비 3,000원",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028782773847872?channelProductNo=12651452382&ac=crtshp&cid=1027120044737248",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "BAGGU 바쿠 런치백 산리오 헬로키티",
+   "price": "53,200원 · 배송비 3,000원",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114473?channelProductNo=12075211247&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMOaK6sYwTq7f1QzY",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "9090girl × HELLO KITTY Gal Kitty 키링",
+   "price": "75,290원 · 무료배송",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236514?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM38g8EQGU3MG6djz0",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "9090 헬로키티 토트 백",
+   "price": "79,630원 · 무료배송 (같은 날 19:30 85,330원 → 22:00 79,630원)",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236513?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM3-WGQmgXRLr2iScc",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  }
+ ],
+ "verified_facts": [
+  "2026-12-17 22:10 크리에이터샵(오늘의키티) 상품 목록 101종에서 직접 확인",
+  "BAGGU 바쿠 헬로키티 참 키링 미니 파우치: 39,500원, 배송비 3,000원",
+  "BAGGU 바쿠 런치백: 53,200원, 배송비 3,000원",
+  "9090girl×HELLO KITTY Gal Kitty 키링: 75,290원, 무료배송",
+  "9090 헬로키티 토트 백: 85,330원(19:30) → 79,630원(22:00), 무료배송",
+  "4종 모두 제휴 직링크 보유(네이버 쇼핑커넥트 4)"
+ ],
+ "source": "크리에이터샵(오늘의키티) 상품 목록 직접 열람 · 2026-12-17 22:00 확인",
+ "revision_note": "2026-12-17 22:00 회차 신규 제작. 브랜드 콜라보 축으로 묶었고, 9090 토트 백 가격 인하(19:30 85,330원 → 22:00 79,630원)가 이번 회차 새 정보. 12/17 01:00 여행 편(레디백·캔버스 토트백)과는 상품이 다르다."
+}
