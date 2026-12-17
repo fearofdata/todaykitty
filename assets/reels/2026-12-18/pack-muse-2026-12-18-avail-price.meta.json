@@ -1,0 +1,20 @@
+{
+ "topic": "아베일 산리오캐릭터즈 복주머니 2027 가격 정리 (12/19 내일 매장 발매)",
+ "video": "pack-muse-2026-12-18-avail-price.mp4, 1080x1920, 12초, 오디오 트랙 1개(TTS 한국어 여성 음성, 전사 검증)",
+ "cover": "cover-b1-avail-price.jpg (원천 공식 전단 이미지 그대로 사용, 제목·가격·@todaykitty.kr 오버레이)",
+ "recommended_slot": "17시",
+ "growth_score": 90,
+ "recommendation_reason": "내일 발매 예고 가격 총정리, 8종 가격·같은 3,300엔 구성 비교 검증 완료",
+ "source": "아사히신문 and/w 기사 17084480 / konnanoatta 기사, 2026-12-18 직접 원문 확인",
+ "source_image": "build/src/avail-flyer.webp (konnanoatta 기사 공식 전단 이미지) / https://konnanoatta.com/wp-content/uploads/2026/12/main-1-1.webp",
+ "verified_facts": [
+  "2026-12-19(토)부터 전국 아베일 점포 매장 판매, 온라인 선행 판매(12/1~12/5)는 이미 종료",
+  "레이디스 6점 SET A 7,700엔, 레이디스 6점 SET B 5,500엔 (모두 세금 포함)",
+  "잡화 7점 SET 3,300엔, 잡화 6점 SET 3,300엔, 잡화 4점 SET(모코모코 양) 3,300엔, 룸웨어 3점 SET 3,300엔 (모두 세금 포함)",
+  "샌들 3점 SET 2,200엔, 멘즈 삭스 6점 SET 1,100엔 (모두 세금 포함)",
+  "캐릭터: 헬로키티·쿠로미·시나모롤·마이멜로디·폼폼푸린·차미키티·한교동·배드바츠마루·마이 스위트 피아노 등",
+  "구매 제한: 1개 상품명당 1인 1점까지, 별 표시 복주머니와 레이디스 3L·4L은 온라인 한정",
+  "전단 속 7,000엔은 세금 제외 가격, 세금 포함 7,700엔이 릴스·표지·캡션 기준"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-18/pack-muse-2026-12-18-avail-price.mp4"
+}
