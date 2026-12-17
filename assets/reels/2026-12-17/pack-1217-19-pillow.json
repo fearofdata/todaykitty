@@ -1,0 +1,141 @@
+{
+  "item": "pack-1217-19-pillow",
+  "title": "키티 바디필로우·쿠션 4종 (19,800원부터)",
+  "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow.mp4",
+  "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티필로우",
+  "hook": {
+    "main": "키티 바디필로우\n쿠션 4종",
+    "sub": "19,800원부터 · 겨울 침실에 세우는 키티",
+    "chips": [
+      "겨울 침실"
+    ],
+    "practical": "19,800~27,800원 · 크리에이터샵"
+  },
+  "products": [
+    "헬로키티 통통바디필로우 (레드클래식)",
+    "산리오 사각바디필로우 (버블드림)",
+    "산리오 원형바디필로우",
+    "헬로키티 얼굴쿠션 (레드클래식)"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 73,
+  "growth_reason": "겨울철 침실·소파에 두는 바디필로우와 쿠션은 '제품명으로 검색'되는 단품이라 유입이 꾸준한 축이다. 2026-12-17 19:35~19:50 크리에이터샵(오늘의키티) 상품 목록 101종에서 헬로키티 통통바디필로우 레드클래식 32,000원→27,800원(무료배송), 산리오 사각바디필로우 버블드림 24,900원→19,900원(배송비 3,000원), 산리오 원형바디필로우 23,000원→19,800원(배송비 3,000원), 헬로키티 얼굴쿠션 레드클래식 25,000원→19,800원(배송비 3,000원)을 직접 확인했다. 4종 모두 네이버 쇼핑커넥트 제휴 직링크가 있다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 4578476,
+    "stills": [
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.07,
+      "ink_ratio": 0.172,
+      "practical": {
+        "practical": "19,800~27,800원 · 크리에이터샵",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1971,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.07,
+      "ink_ratio": 0.172
+    },
+    "motion_diff_0.4s": 12.67,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 226.7,
+          "before": 209.7,
+          "up": 17.0,
+          "down": 19.5
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 235.6,
+          "before": 205.4,
+          "up": 30.1,
+          "down": 12.0
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 233.6,
+          "before": 221.6,
+          "up": 12.0,
+          "down": 13.3
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 230.9,
+          "before": 219.6,
+          "up": 11.3,
+          "down": 15.7
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 215.2,
+          "up": 27.2,
+          "down": 9.0
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/tools/assets/reels/2026-12-17/pack-1217-19-pillow-check"
+  }
+}
