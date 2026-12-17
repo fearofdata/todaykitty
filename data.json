@@ -24520,6 +24520,796 @@
    ],
    "content_type": "global",
    "note": "산리오 공식 발표(2026.12.09 게시, 2026.12.16 갱신)를 2026.12.17 01:00에 직접 확인했습니다. 가격은 세금 포함 엔화입니다."
+  },
+  {
+   "id": "cshop-mug-melamine-nordic-270",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "1% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 북유럽 멜라민 머그컵 270ml",
+   "subtitle": "정가 4,760원 → 4,710원 (1% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-mug-melamine-nordic-270.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "4,710원",
+   "icon": "☕",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028784070310112?channelProductNo=13469507859&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 북유럽 멜라민 머그컵 270ml",
+   "coupang_keyword": "헬로키티 북유럽 멜라민 머그컵 270ml",
+   "tags": [
+    "멜라민머그컵",
+    "머그컵",
+    "270ml"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 북유럽 멜라민 머그컵 270ml",
+     "released": "12.17 등록",
+     "price": "4,710원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "4,710원 (정가 4,760원, 1% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 북유럽 멜라민 머그컵 270ml"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 가볍고 깨질 걱정이 적은 멜라민 소재 270ml 머그컵. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-mug-face-240-red",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "1% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 얼굴머그컵 240ml (레드)",
+   "subtitle": "정가 6,970원 → 6,900원 (1% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-mug-face-240-red.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "6,900원",
+   "icon": "☕",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028784070306016?channelProductNo=13469075192&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 얼굴머그컵 240ml 레드",
+   "coupang_keyword": "헬로키티 얼굴머그컵 240ml 레드",
+   "tags": [
+    "머그컵",
+    "얼굴머그컵",
+    "240ml"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 얼굴머그컵 240ml 레드",
+     "released": "12.17 등록",
+     "price": "6,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "6,900원 (정가 6,970원, 1% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 얼굴머그컵 240ml 레드"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 키티 얼굴이 그대로 들어간 레드 원색 240ml 머그컵. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-case-airpods-kitty-keyring",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "43% 할인",
+   "category": "크리에이터샵",
+   "title": "키티 에어팟 케이스 (프로3·전기종 키링 세트)",
+   "subtitle": "정가 13,900원 → 7,900원 (43% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-case-airpods-kitty-keyring.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "7,900원",
+   "icon": "🎧",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028783984752960?channelProductNo=12488833648&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "키티 에어팟 5 케이스 프로3 귀여운 선물 전기종 키링 세트",
+   "coupang_keyword": "키티 에어팟 5 케이스 프로3 귀여운 선물 전기종 키링 세트",
+   "tags": [
+    "에어팟케이스",
+    "키링",
+    "폰꾸"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "키티 에어팟 5 케이스 프로3 귀여운 선물 전기종 키링 세트",
+     "released": "12.17 등록",
+     "price": "7,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "7,900원 (정가 13,900원, 43% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "키티 에어팟 5 케이스 프로3 귀여운 선물 전기종 키링 세트"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 에어팟 프로3까지 맞는 키티 케이스에 키링이 함께 오는 구성. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-stationery-letter-set-kitty",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "산리오 헬로키티 편지지 세트 G",
+   "subtitle": "2,780원 · 배송비 3,000원",
+   "image": "./assets/items/cshop-stationery-letter-set-kitty.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "2,780원",
+   "icon": "✉️",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028783900395840?channelProductNo=12220750709&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 편지지 세트(헬로키티) G",
+   "coupang_keyword": "산리오 편지지 세트(헬로키티) G",
+   "tags": [
+    "편지지",
+    "문구",
+    "답례품"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 편지지 세트(헬로키티) G",
+     "released": "12.17 등록",
+     "price": "2,780원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,780원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 편지지 세트(헬로키티) G"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 손편지·카드로 쓰기 좋은 편지지 세트. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-money-pouch-face-kitty",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "10% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 얼굴 동전지갑 (지퍼 미니 파우치)",
+   "subtitle": "정가 3,500원 → 3,150원 (10% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-money-pouch-face-kitty.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "3,150원",
+   "icon": "👛",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028783727097441?channelProductNo=13936469057&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로 키티 미니 파우치 산리오 정품 얼굴 모양 지퍼 동전지갑",
+   "coupang_keyword": "헬로 키티 미니 파우치 산리오 정품 얼굴 모양 지퍼 동전지갑",
+   "tags": [
+    "동전지갑",
+    "미니파우치",
+    "지갑"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로 키티 미니 파우치 산리오 정품 얼굴 모양 지퍼 동전지갑",
+     "released": "12.17 등록",
+     "price": "3,150원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,150원 (정가 3,500원, 10% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로 키티 미니 파우치 산리오 정품 얼굴 모양 지퍼 동전지갑"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 동전·이어폰·상비약을 담는 얼굴 모양 지퍼 지갑. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-wallet-card-glitter-pvc",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "산리오 글리터 PVC 클리어 파우치",
+   "subtitle": "2,960원 · 배송비 3,000원",
+   "image": "./assets/items/cshop-wallet-card-glitter-pvc.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "2,960원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028783727097442?channelProductNo=13377753178&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 캐릭터즈 글리터 pvc 클리어 파우치 카드 지갑 오파 필통 헬로키티 헬로키티키링",
+   "coupang_keyword": "산리오 캐릭터즈 글리터 pvc 클리어 파우치 카드 지갑 오파 필통 헬로키티 헬로키티키링",
+   "tags": [
+    "클리어파우치",
+    "글리터",
+    "산리오"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 캐릭터즈 글리터 pvc 클리어 파우치 카드 지갑 오파 필통 헬로키티 헬로키티키링",
+     "released": "12.17 등록",
+     "price": "2,960원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,960원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 캐릭터즈 글리터 pvc 클리어 파우치 카드 지갑 오파 필통 헬로키티 헬로키티키링"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 반짝이는 글리터 PVC 소재 클리어 지퍼 파우치(카드·필통 겸용). 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-keyring-baggu-charm-mini-pouch",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "BAGGU 바쿠 헬로키티 참 키링 미니 파우치",
+   "subtitle": "39,500원 · 배송비 3,000원",
+   "image": "./assets/items/cshop-keyring-baggu-charm-mini-pouch.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "39,500원",
+   "icon": "🎒",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028782773847872?channelProductNo=12651452382&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "BAGGU 바쿠 헬로우키티 콜라보 참 키링 미니 파우치 키체인",
+   "coupang_keyword": "BAGGU 바쿠 헬로우키티 콜라보 참 키링 미니 파우치 키체인",
+   "tags": [
+    "BAGGU",
+    "키링",
+    "미니파우치"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "BAGGU 바쿠 헬로우키티 콜라보 참 키링 미니 파우치 키체인",
+     "released": "12.17 등록",
+     "price": "39,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "39,500원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "BAGGU 바쿠 헬로우키티 콜라보 참 키링 미니 파우치 키체인"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 바쿠 콜라보 참 키링으로 달 수 있는 미니 파우치. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-tumbler-one-touch-360",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "헬로키티 원터치 텀블러 360ml",
+   "subtitle": "32,000원 · 무료배송",
+   "image": "./assets/items/cshop-tumbler-one-touch-360.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "32,000원",
+   "icon": "🥤",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028782773843782?channelProductNo=11359452523&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 원터치텀블러 360ml 핑크 화이트 레드 보온 보냉 스텐 보틀",
+   "coupang_keyword": "헬로키티 원터치텀블러 360ml 핑크 화이트 레드 보온 보냉 스텐 보틀",
+   "tags": [
+    "텀블러",
+    "360ml",
+    "보온보냉"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 원터치텀블러 360ml 핑크 화이트 레드 보온 보냉 스텐 보틀",
+     "released": "12.17 등록",
+     "price": "32,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "32,000원"
+    ],
+    [
+     "배송비",
+     "무료배송"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 원터치텀블러 360ml 핑크 화이트 레드 보온 보냉 스텐 보틀"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 한 손으로 여는 원터치 360ml 스텐 텀블러. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-keyring-doll-houndstooth",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "23% 할인",
+   "category": "크리에이터샵",
+   "title": "키티 인형 키링 (하운드투스 패턴)",
+   "subtitle": "정가 9,000원 → 6,900원 (23% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-keyring-doll-houndstooth.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "6,900원",
+   "icon": "🧸",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028782773843781?channelProductNo=12707981654&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "키티 인형키링 컬러패턴 하운드투스 핑크 레드 블랙 타탄 체크 도트 백꾸 산리오 키홀더",
+   "coupang_keyword": "키티 인형키링 컬러패턴 하운드투스 핑크 레드 블랙 타탄 체크 도트 백꾸 산리오 키홀더",
+   "tags": [
+    "인형키링",
+    "백꾸",
+    "키홀더"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "키티 인형키링 컬러패턴 하운드투스 핑크 레드 블랙 타탄 체크 도트 백꾸 산리오 키홀더",
+     "released": "12.17 등록",
+     "price": "6,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "6,900원 (정가 9,000원, 23% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "키티 인형키링 컬러패턴 하운드투스 핑크 레드 블랙 타탄 체크 도트 백꾸 산리오 키홀더"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 하운드투스·타탄 체크 패턴을 고를 수 있는 인형 키링. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-sticker-deco-riseall",
+   "date": "2026-12-17",
+   "date_label": "상시 판매 · 12.17 확인",
+   "badge": "20% 할인",
+   "category": "크리에이터샵",
+   "title": "라이즈올5 헬로키티 데코 스티커",
+   "subtitle": "정가 4,000원 → 3,200원 (20% 할인) · 배송비 3,500원",
+   "image": "./assets/items/cshop-sticker-deco-riseall.jpg?v=2026121713",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "3,200원",
+   "icon": "✨",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1028782773843778?channelProductNo=13627369458&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "라이즈올5 헬로키티 데코 스티커 아이스티커",
+   "coupang_keyword": "라이즈올5 헬로키티 데코 스티커 아이스티커",
+   "tags": [
+    "스티커",
+    "다꾸",
+    "데코"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "라이즈올5 헬로키티 데코 스티커 아이스티커",
+     "released": "12.17 등록",
+     "price": "3,200원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,200원 (정가 4,000원, 20% 할인)"
+    ],
+    [
+     "배송비",
+     "3,500원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "라이즈올5 헬로키티 데코 스티커 아이스티커"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-17 13:00 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 다이어리·폰·키캡에 붙이는 데코 스티커. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
   }
  ]
 }
