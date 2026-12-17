@@ -1,0 +1,19 @@
+{
+ "topic": "TOP TOY 롯데월드몰 팝업 이벤트 (170여 종·추첨 판매·럭키 스크래치·2차 팝업 예고)",
+ "video": "pack-muse-2026-12-18-toptoy-event.mp4, 1080x1920, 12초, 오디오 트랙 1개(TTS 한국어 여성 음성, 전사 검증)",
+ "cover": "cover-c2-toptoy-event.jpg (원천 노미·메이메이 크리스마스 상품 사진 그대로 사용, 제목·스펙·@todaykitty.kr 오버레이)",
+ "recommended_slot": "17시",
+ "growth_score": 80,
+ "recommendation_reason": "오늘 개막 이벤트 정리, 추첨 판매·럭키 스크래치·2차 팝업 예고 검증 완료",
+ "source": "뉴스와이어 보도자료 1049704 (2026-12-17), 2026-12-18 직접 원문 확인",
+ "source_image": "build/src/toptoy-nomi.jpg (뉴스와이어 보도자료 노미·메이메이 크리스마스 상품 사진, TOP TOY 오리지널 IP, 헬로키티 아님) / https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/3552616880_20261216185833_3657940137.jpg",
+ "verified_facts": [
+  "센추리 웨딩 시리즈(헬로키티와 디어다니엘 웨딩 콘셉트) 포함 170여 종",
+  "일부 상품 회차별 한정 수량 추첨 판매, 응모 일정은 TOP TOY 코리아 공식 인스타그램 @toptoy.kr_official 안내 예정",
+  "구매 고객 전원 럭키 스크래치 증정 (꽝 없음)",
+  "2027년 2월 11일부터 더현대 서울에서 두 번째 팝업 예정",
+  "사진은 TOP TOY 오리지널 IP 노미·메이메이 크리스마스 상품 (헬로키티 아님, 캡션·나레이션에 명시)",
+  "개별 상품 가격 미확인 (릴스·캡션·메타 어디에도 가격 숫자 없음, 쿠팡 리셀러가 미사용)"
+ ],
+ "github_url": "https://github.com/fearofdata/todaykitty/blob/main/assets/reels/2026-12-18/pack-muse-2026-12-18-toptoy-event.mp4"
+}
