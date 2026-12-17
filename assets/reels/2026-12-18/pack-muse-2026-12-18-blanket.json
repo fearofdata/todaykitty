@@ -1,0 +1,132 @@
+{
+  "item": "pack-muse-2026-12-18-blanket",
+  "title": "키티 겨울 이불 3종 (차렵이불·이불커버·퀼트)",
+  "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket.mp4",
+  "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티이불",
+  "hook": {
+    "main": "키티 겨울\n이불 3종",
+    "sub": "차렵이불·이불커버·누비 퀼트",
+    "chips": [
+      "겨울 침구"
+    ],
+    "practical": "오늘의집·G마켓 제휴 링크"
+  },
+  "products": [
+    "산리오캐릭터즈 헬로키티 차렵이불 뉴리본",
+    "하트앤솔 헬로키티 블루 면100 이불커버 세트",
+    "헬로키티 양면 누비 미니 퀼트이불"
+  ],
+  "recommended_slot": "17",
+  "growth_score": 74,
+  "growth_reason": "12월 셋째 주부터 한파가 이어지며 '차렵이불·이불커버'처럼 이름 그대로 검색되는 침구 수요가 가장 크게 오른다. 세 상품 모두 오늘의집·G마켓 제휴 직링크와 실물 사진이 확보되어 있고, 최근 회차의 바디필로우·쿠션(키티필로우)과 상품이 겹치지 않는 '침대 위 이불' 축이다. 가격은 이번 회차 원칙대로 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3364401,
+    "stills": [
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 225.32,
+      "ink_ratio": 0.1501,
+      "practical": {
+        "practical": "오늘의집·G마켓 제휴 링크",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1648,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 225.32,
+      "ink_ratio": 0.1501
+    },
+    "motion_diff_0.4s": 3.99,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 236.5,
+          "before": 216.4,
+          "up": 20.1,
+          "down": 10.9
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 228.9,
+          "before": 225.0,
+          "up": 3.9,
+          "down": 17.4
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 226.9,
+          "before": 209.1,
+          "up": 17.9,
+          "down": 18.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 207.8,
+          "up": 34.5,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-muse-2026-12-18-blanket-check"
+  }
+}

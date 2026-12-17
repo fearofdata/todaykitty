@@ -1017,6 +1017,22 @@ def scene_hook(img, cut, u, opts, accent):
             img.paste(crop, (int(box[0]), int(box[1])), rounded_mask(crop.size, 22))
             ImageDraw.Draw(img, "RGBA").rounded_rectangle(slot, radius=22, outline=rgba(accent, 0.26), width=2)
 
+    if getattr(opts, "hub_badge", False):
+        # 2026-12-18 04:00 규칙 ④ — 첫 화면에 채널 주소(todaykitty.kr)를 박아 둔다.
+        # 자막·로고와 같은 정지 레이어라 확대되지 않는다(0초 프레임부터 알파 1).
+        def paint_hub(d2):
+            label = "%s · 매일 키티 신상" % opts.hub_label
+            f = rc.get_fonts().get(24, 800)
+            tw = d2.textlength(label, font=f)
+            x2 = W - PAD
+            x1 = x2 - tw - 44
+            y = 1510
+            d2.rounded_rectangle([x1, y, x2, y + 52], radius=26, fill=rgba(accent, 0.10),
+                                 outline=rgba(accent, 0.52), width=2)
+            d2.text(((x1 + x2) / 2, y + 27), label, font=f, fill=accent, anchor="mm")
+
+        img = with_alpha(img, 1.0, paint_hub)
+
     if opts.date_label:
         ImageDraw.Draw(img, "RGBA").text(
             (PAD, min(1552, SAFE_Y_MAX - 120)), opts.date_label,
@@ -1232,8 +1248,11 @@ def prepare_cuts(item, products, all_products, opts, accent, state):
         photo = rc.load_photo(state, prod.get("image"))
         if photo is not None:
             # 후킹 타일은 좁아서 가로 그래픽(카드 안내물)은 맞춤, 상품 사진은 채움
+            # 편 JSON 이 fit: contain 을 지정한 상품은 후킹 타일에서도 잘라내지 않는다
+            # (제품이 잘려 보이면 첫 화면에서 무엇인지 읽히지 않는다 — 2026-12-18 04:00 검수 규칙)
+            force_contain = str(prod.get("fit") or "").strip().lower() == "contain"
             photos.append(PhotoPrep(photo, box, zmax=zmax,
-                                    contain=want_contain(photo, box, wide=1.30, tall=0.58)))
+                                    contain=want_contain(photo, box, wide=1.30, tall=0.58) or force_contain))
         else:
             photos.append(PhotoPrep(placeholder_tile((960, 860), prod.get("name") or "", icon),
                                     box, zmax=zmax, contain=False))
@@ -1253,7 +1272,9 @@ def prepare_cuts(item, products, all_products, opts, accent, state):
                                         prod.get("name") or "", icon)
             prep = PhotoPrep(fallback, box, zmax=1.06, contain=False)
         else:
-            prep = PhotoPrep(photo, box, zmax=pzmax, contain=want_contain(photo, box))
+            # 편이 fit: contain 을 지정한 상품(흰 배경 제품컷 등)은 상품 컷에서도 잘라내지 않는다
+            force_contain = str(prod.get("fit") or "").strip().lower() == "contain"
+            prep = PhotoPrep(photo, box, zmax=pzmax, contain=want_contain(photo, box) or force_contain)
         cuts.append({"kind": "product", "product": prod, "prep": prep, "mask": mask,
                      "index": i, "total": total, "template": tpl})
 
@@ -1308,8 +1329,9 @@ def render_frames(cuts, per_cut, opts, accent, frames_dir: pathlib.Path):
             img = Image.blend(img, base_cache["hook2"], smooth(u))
 
         img = SCENES[cut["kind"]](img, cut, u, opts, accent)
-        if cut["kind"] == "hook":
+        if cut["kind"] == "hook" and not getattr(opts, "static_overlays", False):
             # 첫 컷은 페이드를 못 쓰므로 전체 화면을 천천히 밀어 넣어 움직임을 만든다.
+            # --static-overlays: 확대는 사진 레이어에만(자막·로고·하단 표시 고정) — 2026-12-18 04:00 규칙 ③
             push = template_spec(cut.get("template"))["push"]
             img = push_in(img, 1.0 + push * smooth(u / 0.85))
 
@@ -1623,6 +1645,10 @@ def main(argv=None):
     parser.add_argument("--bgm", help="BGM 오디오 파일 경로")
     parser.add_argument("--bgm-volume", type=float, default=0.5)
     parser.add_argument("--ambient", type=float, default=0.0040)
+    parser.add_argument("--static-overlays", action="store_true",
+                        help="후킹 컷의 화면 전체 밀어넣기를 끄고 사진 레이어에만 확대를 건다(자막·계정 표시 고정)")
+    parser.add_argument("--hub-badge", action="store_true",
+                        help="후킹 컷 오른쪽 아래에 채널 주소(todaykitty.kr) 고정 배지를 그린다")
     parser.add_argument("--crf", type=int, default=20)
     parser.add_argument("--frames", help="프레임 임시 폴더")
     parser.add_argument("--keep-frames", action="store_true")

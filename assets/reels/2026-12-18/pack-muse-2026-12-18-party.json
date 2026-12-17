@@ -1,0 +1,132 @@
+{
+  "item": "pack-muse-2026-12-18-party",
+  "title": "연말 파티·선물 키티 3종",
+  "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-party.mp4",
+  "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-party-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티파티",
+  "hook": {
+    "main": "연말 파티\n선물 3종",
+    "sub": "풍선·꽃다발·하트 인형 · 3종",
+    "chips": [
+      "연말 파티"
+    ],
+    "practical": "쿠팡 판매"
+  },
+  "products": [
+    "헬로키티 풍선 링커벌룬 파티세트",
+    "모리앤 산리오 인형 꽃다발 (헬로키티)",
+    "산리오 하트 인형 선물세트 (헬로키티)"
+  ],
+  "recommended_slot": "21",
+  "growth_score": 71,
+  "growth_reason": "연말 모임과 크리스마스 선물 교환이 겹치는 주라 '파티 풍선·인형 꽃다발·인형 선물세트'처럼 이름으로 검색되는 선물형 상품이 잘 팔린다. 세 상품 모두 쿠팡 제휴 직링크와 실물 사진이 확보되어 있고, 같은 날 크리스마스 편(키티리스)과 달리 '파티·선물'로 축을 나눠 장식과 겹치지 않는다. 가격은 이번 회차 원칙대로 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-party.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2741135,
+    "stills": [
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-party-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-party-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-party-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-party-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 224.91,
+      "ink_ratio": 0.1297,
+      "practical": {
+        "practical": "쿠팡 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.0628,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-party-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 224.91,
+      "ink_ratio": 0.1297
+    },
+    "motion_diff_0.4s": 3.59,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 231.1,
+          "before": 216.6,
+          "up": 14.5,
+          "down": 15.2
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 232.7,
+          "before": 214.8,
+          "up": 17.9,
+          "down": 14.0
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 232.3,
+          "before": 214.5,
+          "up": 17.7,
+          "down": 14.2
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 215.3,
+          "up": 27.1,
+          "down": 8.6
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-muse-2026-12-18-party-check"
+  }
+}

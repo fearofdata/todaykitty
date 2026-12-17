@@ -1,0 +1,132 @@
+{
+  "item": "pack-muse-2026-12-18-desk",
+  "title": "키티 책상 위 3종 (장패드·무드등·탁상시계)",
+  "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-desk.mp4",
+  "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티데스크",
+  "hook": {
+    "main": "키티 책상\n위 3종",
+    "sub": "장패드·무드등·탁상시계 · 3종",
+    "chips": [
+      "데스크테리어"
+    ],
+    "practical": "쿠팡 판매"
+  },
+  "products": [
+    "헬로키티 룸투어 데스크 장패드",
+    "헬로키티 빼꼼 탁상 무드등",
+    "산리오 디지털 탁상시계 (헬로키티)"
+  ],
+  "recommended_slot": "11",
+  "growth_score": 70,
+  "growth_reason": "겨울 방학과 연말 휴가로 집 책상에 앉는 시간이 늘어 '장패드·무드등·탁상시계' 같은 책상 위 소품 검색이 함께 오른다. 세 상품 모두 이전 회차에서 확보한 쿠팡 제휴 직링크와 실물 사진이 있고, 바로 앞 편(키티키보드)과 상품이 겹치지 않게 입력 장치가 아닌 '책상 위 환경'으로 축을 나눴다. 가격은 이번 회차 원칙대로 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-desk.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2715589,
+    "stills": [
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.18,
+      "ink_ratio": 0.1885,
+      "practical": {
+        "practical": "쿠팡 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.0628,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.18,
+      "ink_ratio": 0.1885
+    },
+    "motion_diff_0.4s": 3.54,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 228.8,
+          "before": 211.2,
+          "up": 17.7,
+          "down": 16.9
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 217.7,
+          "before": 210.7,
+          "up": 7.0,
+          "down": 25.7
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 231.1,
+          "before": 193.6,
+          "up": 37.5,
+          "down": 15.3
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 212.1,
+          "up": 30.3,
+          "down": 8.9
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-muse-2026-12-18-desk-check"
+  }
+}

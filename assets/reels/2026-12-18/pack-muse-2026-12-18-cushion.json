@@ -1,0 +1,132 @@
+{
+  "item": "pack-muse-2026-12-18-cushion",
+  "title": "키티 사무실 방석 3종 (의자·허리·무릎)",
+  "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion.mp4",
+  "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티방석",
+  "hook": {
+    "main": "키티 사무실\n방석 3종",
+    "sub": "의자쿠션·허리방석·무릎담요",
+    "chips": [
+      "사무실·온기"
+    ],
+    "practical": "쿠팡 판매"
+  },
+  "products": [
+    "헬로키티 일체형 의자쿠션 등받이 방석",
+    "씨플 헬로키티 사무실 방석 (허리 쿠션 일체형)",
+    "산리오 헬로키티 무릎담요"
+  ],
+  "recommended_slot": "11",
+  "growth_score": 68,
+  "growth_reason": "겨울에는 사무실·기숙사 의자가 가장 차갑게 느껴지는 자리라 '의자쿠션·허리방석·무릎담요' 검색이 함께 움직인다. 세 상품 모두 이전 회차에 확보한 쿠팡 제휴 직링크와 실물 사진이 있고, 오늘 같은 날 짝을 이룬 키티이불 편과 달리 '앉는 자리'로 축을 나눠 겹치지 않는다. 가격은 이번 회차 원칙대로 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3532355,
+    "stills": [
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 223.52,
+      "ink_ratio": 0.1563,
+      "practical": {
+        "practical": "쿠팡 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.0629,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 223.52,
+      "ink_ratio": 0.1563
+    },
+    "motion_diff_0.4s": 8.65,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 231.1,
+          "before": 214.2,
+          "up": 16.9,
+          "down": 15.2
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 230.2,
+          "before": 215.3,
+          "up": 14.9,
+          "down": 16.2
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 224.4,
+          "before": 214.3,
+          "up": 10.1,
+          "down": 20.3
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 202.4,
+          "up": 40.0,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-muse-2026-12-18-cushion-check"
+  }
+}
