@@ -1,0 +1,132 @@
+{
+  "item": "pack-1218-01-hair",
+  "title": "키티 헤어·리본 소품 3종 (연말 파티 머리)",
+  "file": "assets/reels/2026-12-18/pack-1218-01-hair.mp4",
+  "cover": "assets/reels/2026-12-18/pack-1218-01-hair-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티헤어",
+  "hook": {
+    "main": "키티 헤어\n리본 3종",
+    "sub": "연말 파티 머리 손질 · 3종",
+    "chips": [
+      "헤어·소품"
+    ],
+    "practical": "쿠팡·네이버 판매"
+  },
+  "products": [
+    "산리오 헬로키티 입체 헤어브러쉬",
+    "헬로키티 리본 머리핀",
+    "산리오 접이식 거울빗 (헬로키티)"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 70,
+  "growth_reason": "12월 넷째 주는 연말 모임·파티가 몰리는 시기라 '헤어브러쉬·리본 머리핀'처럼 이름 그대로 검색되는 헤어 소품 수요가 살아난다. 세 상품 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 회차에서 다룬 파우치·다꾸·폰꾸·방한과 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-1218-01-hair.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 4158014,
+    "stills": [
+      "assets/reels/2026-12-18/pack-1218-01-hair-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-hair-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-hair-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-hair-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 222.03,
+      "ink_ratio": 0.1313,
+      "practical": {
+        "practical": "쿠팡·네이버 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1038,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-1218-01-hair-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 222.03,
+      "ink_ratio": 0.1313
+    },
+    "motion_diff_0.4s": 12.9,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 235.8,
+          "before": 210.7,
+          "up": 25.1,
+          "down": 11.2
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 231.6,
+          "before": 222.2,
+          "up": 9.4,
+          "down": 14.7
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 215.6,
+          "before": 213.2,
+          "up": 2.5,
+          "down": 27.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 188.3,
+          "up": 54.0,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-1218-01-hair-check"
+  }
+}

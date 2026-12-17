@@ -1,0 +1,132 @@
+{
+  "item": "pack-1218-01-charge",
+  "title": "키티 애플워치·케이블 3종 (책상 충전 자리)",
+  "file": "assets/reels/2026-12-18/pack-1218-01-charge.mp4",
+  "cover": "assets/reels/2026-12-18/pack-1218-01-charge-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티충전",
+  "hook": {
+    "main": "키티 충전\n케이블 3종",
+    "sub": "애플워치 거치·스트랩·케이블 · 3종",
+    "chips": [
+      "충전·케이블"
+    ],
+    "practical": "쿠팡 판매"
+  },
+  "products": [
+    "키티 애플워치 충전 거치대",
+    "산리오 키티 케이블 프로텍터",
+    "밴드톡 애플워치 키티 스트랩 세트"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 67,
+  "growth_reason": "연말 선물을 '실용템'으로 고르는 수요가 커지는 시기라 워치 거치대·스트랩·케이블 보호캡처럼 이름 그대로 검색되는 전자 소품이 잘 팔린다. 세 상품 모두 이전 회차에서 확보한 쿠팡 제휴 직링크와 실물 사진이 있고, 최근 회차의 폰꾸(그립톡·카드지갑·보조배터리)와는 상품이 겹치지 않는다. 판매 페이지 사진이 마이멜로디 디자인인 무선충전 패드는 캐릭터가 섞여 보여 이번 편에서 뺐다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-1218-01-charge.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2790203,
+    "stills": [
+      "assets/reels/2026-12-18/pack-1218-01-charge-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-charge-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-charge-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-18/pack-1218-01-charge-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 225.72,
+      "ink_ratio": 0.127,
+      "practical": {
+        "practical": "쿠팡 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.063,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-1218-01-charge-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 225.72,
+      "ink_ratio": 0.127
+    },
+    "motion_diff_0.4s": 8.62,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 226.3,
+          "before": 214.6,
+          "up": 11.8,
+          "down": 18.8
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 232.5,
+          "before": 206.5,
+          "up": 26.0,
+          "down": 14.1
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 237.0,
+          "before": 216.1,
+          "up": 20.9,
+          "down": 10.2
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 225.5,
+          "up": 16.9,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-1218-01-charge-check"
+  }
+}
