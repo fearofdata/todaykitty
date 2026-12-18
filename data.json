@@ -25,6 +25,366 @@
  ],
  "items": [
   {
+   "id": "ohou-bokujin-kitty-hansikgi",
+   "date": "2026-12-18",
+   "date_label": "12.18 선런칭 · 12.21부터 출고",
+   "badge": "단독 선런칭",
+   "category": "뷰티·리빙",
+   "title": "보퀴진 헬로키티 엄마와 딸 베리 한식기 세트",
+   "subtitle": "오늘의집 단독 선런칭 · 핑크베리(엄마)·베리 플루티드(아이) 2종 구성",
+   "image": "./assets/items/ohou-bokujin-kitty-hansikgi.jpg?v=2026121801",
+   "imageCredit": "보퀴진 / 오늘의집",
+   "store": "오늘의집",
+   "price": "판매처 확인",
+   "icon": "🍚",
+   "link": "https://store.ohou.se/goods/4380363",
+   "link_label": "오늘의집 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "식기",
+    "한식기",
+    "주방",
+    "선물",
+    "세라믹"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "오늘의집 단독 선런칭 · 12/21(월) 이내 도착 예정 · 무료배송",
+   "channel_type": "online",
+   "dday": {
+    "type": "upcoming",
+    "from": "2026-12-18"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "오늘의집 상품 페이지",
+     "url": "https://store.ohou.se/goods/4380363"
+    }
+   ],
+   "stock_guide": {
+    "app": "오늘의집",
+    "steps": [
+     "오늘의집에서 '보퀴진 헬로키티'로 검색",
+     "옵션에서 엄마용(핑크베리)·아이용(베리 플루티드)·2인 세트 중 선택",
+     "12/21(월) 이내 도착 예정 · 무료배송(제주·도서산간 3,000원)"
+    ],
+    "tip": "가격은 판매처에서 확인하세요. 2026-12-18 원칙에 따라 실시간 가격은 싣지 않습니다."
+   },
+   "specs": [
+    [
+     "구성 1",
+     "베리 플루티드 한식기 — 면 대접 · 소분 공기 · 숟가락 · 젓가락"
+    ],
+    [
+     "구성 2",
+     "핑크 베리 세라믹 볼 앤 커트러리 — 날개볼 · 소분 볼 · 스푼 · 포크"
+    ],
+    [
+     "재질",
+     "그릇 도자기 / 수저 스테인리스"
+    ],
+    [
+     "배송",
+     "무료배송 · 12/21(월) 이내 도착 예정"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-18 오늘의집 상품 페이지에서 확인했습니다. 보퀴진이 오늘의집에서 단독 선런칭한 세트로, 엄마·아이 식기를 한 번에 맞추는 구성입니다. 가격은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "bait",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "리빙·데코",
+    "선물·파티"
+   ],
+   "dm_keyword": "키티한식기",
+   "direct_url": "https://todaykitty.kr/#ohou-bokujin-kitty-hansikgi"
+  },
+  {
+   "id": "musinsa-snowpeak-kitty-fleece",
+   "date": "2026-12-18",
+   "date_label": "2026 FW · 상시 판매",
+   "badge": "무신사",
+   "category": "패션·언더웨어",
+   "title": "[스노우피크 X 헬로키티] 플리스 여성 스탠드넥 자켓",
+   "subtitle": "두 번째 협업 · 아스타리스크·리본 그래픽 플리스 · 라이트핑크 / 라이트블루",
+   "image": "./assets/items/musinsa-snowpeak-kitty-fleece.jpg?v=2026121801",
+   "imageCredit": "스노우피크 어패럴 / 무신사",
+   "store": "무신사",
+   "price": "판매처 확인",
+   "icon": "🧥",
+   "link": "https://www.musinsa.com/products/7226403",
+   "link_label": "무신사 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "아우터",
+    "플리스",
+    "스노우피크",
+    "겨울",
+    "무신사"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "무신사 스토어 · 회원 전 품목 무료배송",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "무신사 상품 페이지 (라이트핑크)",
+     "url": "https://www.musinsa.com/products/7226403"
+    },
+    {
+     "label": "스노우피크 어패럴 브랜드숍",
+     "url": "https://www.musinsa.com/brand/snowpeakapparel"
+    }
+   ],
+   "stock_guide": {
+    "app": "무신사",
+    "steps": [
+     "무신사에서 '스노우피크 헬로키티'로 검색",
+     "같은 품번의 라이트핑크·라이트블루 두 컬러 중 선택",
+     "사이즈는 85(S)·90(M)·92(L) — 실측표는 상품 페이지 '사이즈' 탭에서 확인",
+     "평일 22시 이전 결제 시 다음 날 도착 보장(무배당발)"
+    ],
+    "tip": "가격·할인은 판매처에서 확인하세요. 실시간 가격은 싣지 않습니다."
+   },
+   "specs": [
+    [
+     "품번",
+     "S26WWFFJ85 (라이트핑크 LP · 라이트블루 LB)"
+    ],
+    [
+     "시즌",
+     "2026 FW · 여성"
+    ],
+    [
+     "사이즈",
+     "85(S) · 90(M) · 92(L)"
+    ],
+    [
+     "디자인",
+     "플리스·와플 소재에 아스타리스크와 리본 그래픽"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-18 무신사 상품 페이지에서 확인했습니다. 스노우피크 어패럴과 헬로키티의 두 번째 협업(<작은 정원> 테마)으로, 겨울 아우터 라인입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "bait",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "스노우피크키티",
+   "direct_url": "https://todaykitty.kr/#musinsa-snowpeak-kitty-fleece"
+  },
+  {
+   "id": "jp-pgdesign-3d-charm-pouch",
+   "date": "2026-12-18",
+   "date_label": "2026.11 발매 · 상시 판매",
+   "badge": "일본 신상",
+   "category": "글로벌",
+   "title": "p+g design 3D 참 포치 헬로키티",
+   "subtitle": "실리콘 지퍼 포치 + 카라비너 · 화이트·브라운·모노톤 3색",
+   "image": "./assets/items/jp-pgdesign-3d-charm-pouch.jpg?v=2026121801",
+   "imageCredit": "ピージーデザイン (p+g design)",
+   "store": "p+g design 공식 온라인스토어",
+   "price": "1,870엔",
+   "icon": "🎒",
+   "link": "https://pgdesign.stores.jp/items/6af5645c8d8fb30422258128",
+   "link_label": "p+g design 공식 스토어",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "파우치",
+    "실리콘",
+    "가방참",
+    "잡화"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "공식 온라인스토어 · 일본 전국 잡화점·전문점 병행 판매",
+   "channel_type": "both",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "3D CHARM POUCH HELLO KITTY (화이트·브라운·모노톤)",
+     "released": "2026.11",
+     "price": "1,870엔",
+     "channel": "공식 온라인스토어"
+    }
+   ],
+   "channels": [
+    {
+     "label": "공식 온라인스토어 상품 페이지",
+     "url": "https://pgdesign.stores.jp/items/6af5645c8d8fb30422258128"
+    },
+    {
+     "label": "브랜드 보도자료 (PR TIMES, 2026.12.16)",
+     "url": "https://www.sankei.com/pressrelease/prtimes/XNUCCUI5SBOFNCUF6MYWQTAYCU/"
+    }
+   ],
+   "stock_guide": {
+    "app": "p+g design 온라인스토어",
+    "steps": [
+     "공식 온라인스토어에서 '3D CHARM POUCH'로 검색",
+     "화이트 · 브라운 · 모노톤 3색 중 선택",
+     "해외 배송 여부와 배송비는 결제 화면에서 확인"
+    ],
+    "tip": "립·약·액세서리를 넣고 카라비너로 가방에 다는 미니 포치입니다. 실물 크기는 W59×H82×D43mm."
+   },
+   "specs": [
+    [
+     "발매",
+     "2026년 11월"
+    ],
+    [
+     "크기",
+     "W59 × H82 × D43mm"
+    ],
+    [
+     "소재",
+     "실리콘 (카라비너 포함)"
+    ],
+    [
+     "색상",
+     "화이트 · 브라운 · 모노톤"
+    ],
+    [
+     "가격",
+     "1,870엔 (세금 포함)"
+    ]
+   ],
+   "note": "2026-12-16 브랜드 보도자료와 공식 온라인스토어 상품 페이지(2026-12-18 확인) 기준입니다. 가격은 제조사 공식 가격이며 일본 현지 판매 기준입니다.",
+   "content_type": "global",
+   "role": "bait",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "피지디자인",
+   "direct_url": "https://todaykitty.kr/#jp-pgdesign-3d-charm-pouch"
+  },
+  {
+   "id": "jp-awaji-kitty-xmas-2026",
+   "date": "2026-12-18",
+   "date_label": "12.21 10:00~12.27 18:00",
+   "badge": "무료배송",
+   "category": "글로벌",
+   "title": "AWAJI HELLO KITTY APPLE LAND 크리스마스 캠페인",
+   "subtitle": "5,500엔 이상 무료배송 · 시설 한정 굿즈 (오토히메 인형 등)",
+   "image": "./assets/items/jp-awaji-kitty-xmas-2026.jpg?v=2026121801",
+   "imageCredit": "パソナふるさとインキュベーション / AWAJI HELLO KITTY APPLE LAND",
+   "store": "AWAJI HELLO KITTY APPLE LAND (아와지섬)",
+   "price": "판매처 확인",
+   "icon": "🎁",
+   "link": "https://www.atpress.ne.jp/news/4725594",
+   "link_label": "캠페인 보도자료",
+   "affiliate_links": {},
+   "tags": [
+    "일본",
+    "아와지섬",
+    "온라인숍",
+    "무료배송",
+    "한정 굿즈"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "공식 온라인숍 · 기간 중 5,500엔 이상 구매 시 무료배송",
+   "channel_type": "online",
+   "dday": {
+    "type": "until",
+    "from": "2026-12-21",
+    "to": "2026-12-27"
+   },
+   "price_table": [
+    {
+     "name": "오토히메 의상을 입은 헬로키티 봉제인형",
+     "released": "12.21~",
+     "price": "4,180엔",
+     "channel": "공식 온라인숍"
+    },
+    {
+     "name": "2way 텀블러",
+     "released": "12.21~",
+     "price": "2,640엔",
+     "channel": "공식 온라인숍"
+    },
+    {
+     "name": "3연 아크릴 키홀더",
+     "released": "12.21~",
+     "price": "935엔",
+     "channel": "공식 온라인숍"
+    }
+   ],
+   "channels": [
+    {
+     "label": "공식 온라인숍",
+     "url": "https://awaji-resort.com/online_shop/"
+    },
+    {
+     "label": "캠페인 보도자료 (파소나그룹, 2026.12.17)",
+     "url": "https://www.atpress.ne.jp/news/4725594"
+    }
+   ],
+   "stock_guide": {
+    "app": "AWAJI HELLO KITTY APPLE LAND 온라인숍",
+    "steps": [
+     "12/21(월) 10:00(JST) 캠페인 시작",
+     "5,500엔 이상 담으면 결제 단계에서 배송비가 무료로 바뀌는지 확인",
+     "12/27(일) 18:00(JST) 종료"
+    ],
+    "tip": "오토히메 인형은 HELLO KITTY SMILE, 3연 아크릴 키홀더는 HELLO KITTY APPLE HOUSE에서만 파는 시설 한정 굿즈입니다."
+   },
+   "specs": [
+    [
+     "기간",
+     "2026.12.21(월) 10:00 ~ 12.27(일) 18:00 (JST)"
+    ],
+    [
+     "혜택",
+     "5,500엔(세금 포함) 이상 구매 시 무료배송"
+    ],
+    [
+     "판매처",
+     "AWAJI HELLO KITTY APPLE LAND 공식 온라인숍"
+    ],
+    [
+     "대표 상품",
+     "오토히메 인형 4,180엔 · 2way 텀블러 2,640엔 · 3연 아크릴 키홀더 935엔"
+    ],
+    [
+     "가격",
+     "공식 발표 가격 (판매처 확인)"
+    ]
+   ],
+   "note": "2026-12-17 파소나그룹 보도자료에서 확인했습니다. 아와지섬 시설의 공식 온라인숍 캠페인이며, 국내 배송 여부는 공지되지 않았습니다. 2026-12-18 이 브라우저에서 온라인숍 페이지 본문이 렌더링되지 않아 상품 페이지 링크 대신 보도자료를 대표 링크로 씁니다.",
+   "content_type": "global",
+   "role": "bait",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "선물·파티",
+    "패션·소품"
+   ],
+   "dm_keyword": "아와지키티",
+   "direct_url": "https://todaykitty.kr/#jp-awaji-kitty-xmas-2026"
+  },
+  {
    "id": "emart-kitty-gift-set",
    "date": "2026-12-17",
    "date_label": "12.17~ 한정 1만 개",
