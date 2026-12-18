@@ -1,0 +1,141 @@
+{
+  "item": "pack-1218-22-minipouch",
+  "title": "키티 미니 파우치 4종 (50주년·골드참·레오파드·글리터)",
+  "file": "assets/reels/2026-12-18/pack-1218-22-minipouch.mp4",
+  "cover": "assets/reels/2026-12-18/pack-1218-22-minipouch-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티미니파우치",
+  "hook": {
+    "main": "키티 미니파우치\n4종",
+    "sub": "50주년·골드참·레오파드·글리터 · 4종",
+    "chips": [
+      "미니파우치"
+    ],
+    "practical": "네이버 크리에이터샵 판매"
+  },
+  "products": [
+    "헬로키티 50주년 파우치 (80s 블랙)",
+    "헬로키티 골드참 파우치",
+    "일본식 레오파드핑크 파우치",
+    "산리오 글리터 PVC 클리어 파우치"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 64,
+  "growth_reason": "연말과 새해를 앞두고 작은 가방과 파우치 안을 정리하는 '미니 파우치' 수요를 노린 4종. 네이버 크리에이터샵(오늘의키티) 제휴 직링크와 실물 사진이 있는 상품 중 최근 2주 릴스에 쓰지 않은 미니 파우치만 골랐다(50주년 플랫 파우치·골드참 파우치·레오파드 플러시 파우치·글리터 PVC 클리어 파우치). 12/17 07:00 파우치 편(메쉬 미니·PVC 대용량·별패턴·폼 핸들)과는 상품이 다르다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-18/pack-1218-22-minipouch.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 4319671,
+    "stills": [
+      "assets/reels/2026-12-18/pack-1218-22-minipouch-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-18/pack-1218-22-minipouch-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-18/pack-1218-22-minipouch-check/frame-3-6.5s.jpg",
+      "assets/reels/2026-12-18/pack-1218-22-minipouch-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 215.8,
+      "ink_ratio": 0.1916,
+      "practical": {
+        "practical": "네이버 크리에이터샵 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.1585,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-18/pack-1218-22-minipouch-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 215.8,
+      "ink_ratio": 0.1916
+    },
+    "motion_diff_0.4s": 4.6,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 216.8,
+          "before": 206.7,
+          "up": 10.1,
+          "down": 27.5
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 230.7,
+          "before": 182.2,
+          "up": 48.5,
+          "down": 15.4
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 226.4,
+          "before": 210.2,
+          "up": 16.2,
+          "down": 18.9
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 235.6,
+          "before": 204.4,
+          "up": 31.2,
+          "down": 11.6
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 221.4,
+          "up": 20.9,
+          "down": 9.3
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "assets/reels/2026-12-18/pack-1218-22-minipouch-check"
+  }
+}
