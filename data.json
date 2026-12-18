@@ -27,7 +27,7 @@
   {
    "id": "ohou-bokujin-kitty-hansikgi",
    "date": "2026-12-18",
-   "date_label": "12.18 선런칭 · 12.21부터 출고",
+   "date_label": "12.18 선런칭 · 12.21부터 순차 출고",
    "badge": "단독 선런칭",
    "category": "뷰티·리빙",
    "title": "보퀴진 헬로키티 엄마와 딸 베리 한식기 세트",
@@ -51,7 +51,7 @@
    "sale_note": "오늘의집 단독 선런칭 · 12/21(월) 이내 도착 예정 · 무료배송",
    "channel_type": "online",
    "dday": {
-    "type": "upcoming",
+    "type": "ongoing",
     "from": "2026-12-18"
    },
    "price_table": [],
