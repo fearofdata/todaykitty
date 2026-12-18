@@ -1,0 +1,141 @@
+{
+  "item": "pack-1218-13-mug",
+  "title": "키티 머그컵 4종 (하트 뚜껑·엔젤·북유럽·얼굴)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티머그",
+  "hook": {
+    "main": "키티 머그컵\n4종",
+    "sub": "하트 뚜껑·엔젤·북유럽·얼굴 · 4종",
+    "chips": [
+      "머그컵"
+    ],
+    "practical": "쿠팡·네이버 판매"
+  },
+  "products": [
+    "헬로키티 하트 손잡이 뚜껑 머그컵",
+    "산리오 엔젤 키티 다이컷 머그컵 280ml",
+    "헬로키티 북유럽 멜라민 머그컵 270ml",
+    "헬로키티 얼굴머그컵 240ml (레드)"
+  ],
+  "recommended_slot": "13",
+  "growth_score": 69,
+  "growth_reason": "연말 손님 맞이와 집에서 마시는 커피·차 자리를 챙기는 수요를 노린 키티 머그컵 4종. 쿠팡 2종과 크리에이터샵 2종 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 회차의 홈카페·식기에서 다룬 컵·접시와는 다른 상품(뚜껑 머그·엔젤 다이컷·멜라민·얼굴 머그)으로 구성했다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 2759741,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 227.36,
+      "ink_ratio": 0.1084,
+      "practical": {
+        "practical": "쿠팡·네이버 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.104,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 227.36,
+      "ink_ratio": 0.1084
+    },
+    "motion_diff_0.4s": 2.71,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 232.6,
+          "before": 218.0,
+          "up": 14.6,
+          "down": 14.1
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 237.6,
+          "before": 216.1,
+          "up": 21.5,
+          "down": 10.5
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 231.9,
+          "before": 224.4,
+          "up": 7.4,
+          "down": 15.0
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 238.8,
+          "before": 214.5,
+          "up": 24.4,
+          "down": 9.2
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 227.7,
+          "up": 14.6,
+          "down": 8.6
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-13-mug-check"
+  }
+}
