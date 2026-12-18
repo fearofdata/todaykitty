@@ -1,0 +1,141 @@
+{
+  "item": "pack-1218-1930-room",
+  "title": "키티 겨울밤 방꾸 4종 (TV 무드등·디퓨저·카펫·쿠션담요)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티방꾸",
+  "hook": {
+    "main": "키티 겨울밤\n방꾸 4종",
+    "sub": "TV 무드등·디퓨저·카펫·쿠션담요 · 4종",
+    "chips": [
+      "방꾸"
+    ],
+    "practical": "쿠팡·G마켓 판매"
+  },
+  "products": [
+    "키티 TV 오브제 무드등",
+    "플르부아 헬로키티 히노끼 레더 디퓨저 200ml",
+    "Rokiki 키티 침대 카펫",
+    "헬로키티 네잎클로버 쿠션 담요"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 68,
+  "growth_reason": "해가 짧아진 12월 저녁, 방 안 불빛과 향, 바닥 소품을 함께 바꾸는 '겨울밤 방꾸미기' 수요를 노린 4종. 쿠팡 3종과 G마켓 1종 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 회차에서 다룬 무드등·필로우·인테리어 소품과는 다른 상품(TV 오브제 무드등·히노끼 디퓨저·침대 카펫·네잎클로버 쿠션 담요)으로 구성했다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3636652,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 217.51,
+      "ink_ratio": 0.1719,
+      "practical": {
+        "practical": "쿠팡·G마켓 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.103,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 217.51,
+      "ink_ratio": 0.1719
+    },
+    "motion_diff_0.4s": 4.61,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 235.8,
+          "before": 208.9,
+          "up": 26.9,
+          "down": 11.4
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 215.2,
+          "before": 221.2,
+          "up": -5.9,
+          "down": 28.9
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 235.0,
+          "before": 180.7,
+          "up": 54.3,
+          "down": 11.7
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 230.5,
+          "before": 220.5,
+          "up": 10.0,
+          "down": 15.6
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 212.1,
+          "up": 30.2,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-room-check"
+  }
+}

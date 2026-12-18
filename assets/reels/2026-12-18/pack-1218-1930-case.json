@@ -1,0 +1,141 @@
+{
+  "item": "pack-1218-1930-case",
+  "title": "키티 아이폰·에어팟 꾸미기 4종 (케이스·필름·에어팟)",
+  "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티케이스",
+  "hook": {
+    "main": "키티 아이폰\n꾸미기 4종",
+    "sub": "아이폰 케이스·필름·에어팟 케이스 · 4종",
+    "chips": [
+      "케이스"
+    ],
+    "practical": "쿠팡·네이버 판매"
+  },
+  "products": [
+    "아이폰16 프로 케이스 (헬로키티)",
+    "산리오 맥세이프 마그네틱 케이스",
+    "TYREUS 키티 잠금화면 강화유리 필름",
+    "키티 에어팟 케이스 (프로3·전기종 키링 세트)"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 66,
+  "growth_reason": "매일 손에 들고 다니는 아이폰과 에어팟을 키티로 맞추는 수요를 노린 4종. 쿠팡 2종과 네이버 크리에이터샵(오늘의키티) 2종 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 회차에서 다룬 그립톡·카드지갑·보조배터리(폰꾸)와는 다른 상품(케이스 2종·강화유리 필름·에어팟 케이스)으로 구성했다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3449027,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-check/frame-3-6.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 224.3,
+      "ink_ratio": 0.1179,
+      "practical": {
+        "practical": "쿠팡·네이버 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.104,
+        "ok": true
+      }
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 224.3,
+      "ink_ratio": 0.1179
+    },
+    "motion_diff_0.4s": 2.95,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 242.1,
+          "before": 215.0,
+          "up": 27.1,
+          "down": 6.1
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 234.9,
+          "before": 234.6,
+          "up": 0.3,
+          "down": 12.2
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 223.8,
+          "before": 220.8,
+          "up": 2.9,
+          "down": 21.5
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 231.7,
+          "before": 198.2,
+          "up": 33.6,
+          "down": 15.1
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.3,
+          "before": 214.6,
+          "up": 27.8,
+          "down": 8.9
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2026-12-18/pack-1218-1930-case-check"
+  }
+}
