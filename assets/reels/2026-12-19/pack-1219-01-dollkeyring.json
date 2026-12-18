@@ -1,0 +1,141 @@
+{
+  "item": "pack-1219-01-dollkeyring",
+  "title": "키티 인형·키링 4종 (볼빨간 사운드 인형부터 LED 키캡키링까지)",
+  "file": "assets/reels/2026-12-19/pack-1219-01-dollkeyring.mp4",
+  "cover": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-cover.jpg",
+  "template": "classic",
+  "template_label": "기본 연출",
+  "duration": 14.4,
+  "frames": 432,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 6,
+  "cut_seconds": 2.4,
+  "keyword": "키티인형키링",
+  "hook": {
+    "main": "키티 인형\n키링 4종",
+    "sub": "사운드 인형·하운드투스 키링·LED 키캡 · 4종",
+    "chips": [
+      "인형·키링"
+    ],
+    "practical": "쿠팡·네이버 판매"
+  },
+  "products": [
+    "산리오 볼빨간 헬로키티 사운드 인형",
+    "키티 인형 키링 (하운드투스 패턴)",
+    "루카탄 헬로키티 피규어 키링",
+    "더루마 LED 키캡키링 (키티 2구)"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 69,
+  "growth_reason": "연말 선물 수요가 마지막 주까지 이어지면서 1만 원 안팎의 키링·미니 인형이 '가성비 선물'로 잘 검색된다. 사운드 인형·하운드투스 인형 키링·피규어 키링·LED 키캡키링 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 2주 릴스에 쓰지 않은 상품만 골랐다. 같은 날 22:00의 카드지갑·미니 파우치 편과도 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-19/pack-1219-01-dollkeyring.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "classic",
+    "template_label": "기본 연출",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 14.4,
+    "bytes": 3638489,
+    "stills": [
+      "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-3-6.5s.jpg",
+      "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-4-14.1s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.37,
+      "ink_ratio": 0.1501,
+      "practical": {
+        "practical": "쿠팡·네이버 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.104,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.37,
+      "ink_ratio": 0.1501
+    },
+    "motion_diff_0.4s": 3.52,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 6,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 235.5,
+          "before": 211.3,
+          "up": 24.2,
+          "down": 11.9
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 237.6,
+          "before": 221.8,
+          "up": 15.9,
+          "down": 10.1
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 232.2,
+          "before": 225.6,
+          "up": 6.6,
+          "down": 14.6
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 216.2,
+          "before": 215.2,
+          "up": 1.1,
+          "down": 27.3
+        },
+        {
+          "at": 12.0,
+          "frame": 360,
+          "flash": 242.4,
+          "before": 185.3,
+          "up": 57.1,
+          "down": 9.2
+        }
+      ],
+      "ok": true,
+      "frames": 432
+    },
+    "check_dir": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check"
+  }
+}
