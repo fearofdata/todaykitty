@@ -25,6 +25,957 @@
  ],
  "items": [
   {
+   "id": "cshop-pouch-bokjori-mini-red",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "10% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 복조리 복주머니 미니파우치 3종세트",
+   "subtitle": "정가 18,500원 → 16,500원 (10% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-bokjori-mini-red.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "16,500원",
+   "icon": "🎁",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480970?channelProductNo=12669336845&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 키티 복조리 복주머니 스트링 미니파우치 3종세트 레드",
+   "coupang_keyword": "헬로키티 키티 복조리 복주머니 스트링 미니파우치 3종세트 레드",
+   "tags": [
+    "복주머니",
+    "미니파우치",
+    "스트링파우치"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 키티 복조리 복주머니 스트링 미니파우치 3종세트 레드",
+     "released": "12.19 등록",
+     "price": "16,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "16,500원 (정가 18,500원, 10% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 키티 복조리 복주머니 스트링 미니파우치 3종세트 레드"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 복조리 패턴 스트링 미니파우치 3종세트 (레드). 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-figure-rainbowcandy-blindbox",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "탑토이 헬로키티 레인보우캔디 블라인드 랜덤박스",
+   "subtitle": "27,800원 · 무료배송",
+   "image": "./assets/items/cshop-figure-rainbowcandy-blindbox.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "27,800원",
+   "icon": "🎲",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480969?channelProductNo=13533246341&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "탑토이 산리오 헬로키티 피규어 여름 레인보우캔디 시리즈 블라인드 랜덤박스 해외판 랜덤 블라인드 박스 1개",
+   "coupang_keyword": "탑토이 산리오 헬로키티 피규어 여름 레인보우캔디 시리즈 블라인드 랜덤박스 해외판 랜덤 블라인드 박스 1개",
+   "tags": [
+    "피규어",
+    "블라인드박스",
+    "랜덤박스",
+    "탑토이"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "탑토이 산리오 헬로키티 피규어 여름 레인보우캔디 시리즈 블라인드 랜덤박스 해외판 랜덤 블라인드 박스 1개",
+     "released": "12.19 등록",
+     "price": "27,800원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "27,800원"
+    ],
+    [
+     "배송비",
+     "무료배송"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "탑토이 산리오 헬로키티 피규어 여름 레인보우캔디 시리즈 블라인드 랜덤박스 해외판 랜덤 블라인드 박스 1개"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 탑토이 산리오 헬로키티 레인보우캔디 시리즈 블라인드 랜덤박스 1개. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-silver-ribbon-quilting",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "31% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 실버 리본 퀼팅 파우치",
+   "subtitle": "정가 15,900원 → 10,900원 (31% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-silver-ribbon-quilting.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "10,900원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480968?channelProductNo=12488920018&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 실버 리본 퀼팅 파우치 데일리 화장품 여행용 여성 보조가방",
+   "coupang_keyword": "헬로키티 실버 리본 퀼팅 파우치 데일리 화장품 여행용 여성 보조가방",
+   "tags": [
+    "파우치",
+    "퀼팅",
+    "화장품파우치"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 실버 리본 퀼팅 파우치 데일리 화장품 여행용 여성 보조가방",
+     "released": "12.19 등록",
+     "price": "10,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "10,900원 (정가 15,900원, 31% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 실버 리본 퀼팅 파우치 데일리 화장품 여행용 여성 보조가방"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 실버 리본 포인트의 퀼팅 화장품·여행용 파우치. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-pouch-face-patch-kitty",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "31% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 얼굴패치 파우치",
+   "subtitle": "정가 12,900원 → 8,900원 (31% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-pouch-face-patch-kitty.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "8,900원",
+   "icon": "👝",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480967?channelProductNo=12567206901&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 얼굴패치 파우치 데일리 화장품 보조가방 여성 메이크업박스 산리오",
+   "coupang_keyword": "헬로키티 얼굴패치 파우치 데일리 화장품 보조가방 여성 메이크업박스 산리오",
+   "tags": [
+    "파우치",
+    "화장품파우치",
+    "보조가방"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 얼굴패치 파우치 데일리 화장품 보조가방 여성 메이크업박스 산리오",
+     "released": "12.19 등록",
+     "price": "8,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "8,900원 (정가 12,900원, 31% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 얼굴패치 파우치 데일리 화장품 보조가방 여성 메이크업박스 산리오"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 키티 얼굴 패치가 달린 데일리 화장품·보조 파우치. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-2027-calendar-desk-kitty",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "헬로키티 2027년 탁상 달력",
+   "subtitle": "3,000원 · 배송비 3,500원",
+   "image": "./assets/items/cshop-2027-calendar-desk-kitty.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "3,000원",
+   "icon": "📅",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480966?channelProductNo=13729072080&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 2027년 탁상 달력",
+   "coupang_keyword": "헬로키티 2027년 탁상 달력",
+   "tags": [
+    "달력",
+    "탁상달력",
+    "2027"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 2027년 탁상 달력",
+     "released": "12.19 등록",
+     "price": "3,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,000원"
+    ],
+    [
+     "배송비",
+     "3,500원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 2027년 탁상 달력"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 2027년 1~12월 스프링 탁상 달력. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-sticker-binder-candy-bongbong",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "헬로키티 캔디 봉봉 스티커 바인더",
+   "subtitle": "13,500원 · 배송비 3,000원",
+   "image": "./assets/items/cshop-sticker-binder-candy-bongbong.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "13,500원",
+   "icon": "📒",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480965?channelProductNo=13798420325&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 캔디 봉봉 스티커 바인더",
+   "coupang_keyword": "헬로키티 캔디 봉봉 스티커 바인더",
+   "tags": [
+    "스티커",
+    "바인더",
+    "다꾸"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 캔디 봉봉 스티커 바인더",
+     "released": "12.19 등록",
+     "price": "13,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "13,500원"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 캔디 봉봉 스티커 바인더"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 캔디·봉봉 스티커를 모아 꾸미는 스티커 바인더. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-keyring-keycap-3d-clicker",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "30% 할인",
+   "category": "크리에이터샵",
+   "title": "산리오 헬로키티 피규어 키캡 키링 3D 클리커 2구",
+   "subtitle": "정가 38,290원 → 26,800원 (30% 할인) · 무료배송",
+   "image": "./assets/items/cshop-keyring-keycap-3d-clicker.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "26,800원",
+   "icon": "⌨️",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480964?channelProductNo=13728872879&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 헬로키티 피규어 키캡 키링 3D 클리커 딸깍이 2구",
+   "coupang_keyword": "산리오 헬로키티 피규어 키캡 키링 3D 클리커 딸깍이 2구",
+   "tags": [
+    "키캡",
+    "키링",
+    "키보드",
+    "피규어"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 헬로키티 피규어 키캡 키링 3D 클리커 딸깍이 2구",
+     "released": "12.19 등록",
+     "price": "26,800원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "26,800원 (정가 38,290원, 30% 할인)"
+    ],
+    [
+     "배송비",
+     "무료배송"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 헬로키티 피규어 키캡 키링 3D 클리커 딸깍이 2구"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 누르면 딸깍 소리가 나는 3D 클리커 피규어 키캡 키링 2구. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-keyring-doll-pinktone-sanrio",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "18% 할인",
+   "category": "크리에이터샵",
+   "title": "산리오 키링 인형 (핑크톤)",
+   "subtitle": "정가 8,000원 → 6,500원 (18% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-keyring-doll-pinktone-sanrio.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "6,500원",
+   "icon": "🧸",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480963?channelProductNo=13496083405&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 키링 인형 핑크톤 한교동 시나모롤 포차코 마이멜로디 쿠로미 폼폼푸린 키티 열쇠고리",
+   "coupang_keyword": "산리오 키링 인형 핑크톤 한교동 시나모롤 포차코 마이멜로디 쿠로미 폼폼푸린 키티 열쇠고리",
+   "tags": [
+    "키링",
+    "인형키링",
+    "백꾸"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 키링 인형 핑크톤 한교동 시나모롤 포차코 마이멜로디 쿠로미 폼폼푸린 키티 열쇠고리",
+     "released": "12.19 등록",
+     "price": "6,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "6,500원 (정가 8,000원, 18% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 키링 인형 핑크톤 한교동 시나모롤 포차코 마이멜로디 쿠로미 폼폼푸린 키티 열쇠고리"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 한교동·시나모롤·포차코·마이멜로디·쿠로미·폼폼푸린·키티 핑크톤 인형 키링. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-tumbler-straw-700-kitty",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "25% 할인",
+   "category": "크리에이터샵",
+   "title": "헬로키티 빨대 텀블러 700ml",
+   "subtitle": "정가 41,400원 → 31,000원 (25% 할인) · 무료배송",
+   "image": "./assets/items/cshop-tumbler-straw-700-kitty.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "31,000원",
+   "icon": "🥤",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480962?channelProductNo=12114985432&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 선물 700ML 헬로키티-700ml 컵브러시 포함 + DIY",
+   "coupang_keyword": "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 선물 700ML 헬로키티-700ml 컵브러시 포함 + DIY",
+   "tags": [
+    "텀블러",
+    "빨대",
+    "700ml",
+    "대용량"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 선물 700ML 헬로키티-700ml 컵브러시 포함 + DIY",
+     "released": "12.19 등록",
+     "price": "31,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "31,000원 (정가 41,400원, 25% 할인)"
+    ],
+    [
+     "배송비",
+     "무료배송"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 선물 700ML 헬로키티-700ml 컵브러시 포함 + DIY"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 컵브러시·DIY 스티커가 함께 오는 700ml 빨대형 보온 텀블러. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-tumbler-space-capsule-sanrio",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "33% 할인",
+   "category": "크리에이터샵",
+   "title": "산리오 우주캡슐 보온보냉 텀블러 7종",
+   "subtitle": "정가 30,000원 → 19,900원 (33% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-tumbler-space-capsule-sanrio.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "19,900원",
+   "icon": "🚀",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480961?channelProductNo=10009247686&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 우주캡슐 보온보냉 텀블러 초등학생 쿠로미 헬로키티 텀블러 7종",
+   "coupang_keyword": "산리오 우주캡슐 보온보냉 텀블러 초등학생 쿠로미 헬로키티 텀블러 7종",
+   "tags": [
+    "텀블러",
+    "보온보냉",
+    "산리오"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 우주캡슐 보온보냉 텀블러 초등학생 쿠로미 헬로키티 텀블러 7종",
+     "released": "12.19 등록",
+     "price": "19,900원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "19,900원 (정가 30,000원, 33% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 우주캡슐 보온보냉 텀블러 초등학생 쿠로미 헬로키티 텀블러 7종"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 쿠로미·헬로키티 등 7종 우주캡슐 보온보냉 텀블러. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-socks-fake-sanrio",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "44% 할인",
+   "category": "크리에이터샵",
+   "title": "삭피엔스 산리오 페이크삭스 양말 기획전",
+   "subtitle": "정가 4,500원 → 2,500원 (44% 할인) · 배송비 3,000원",
+   "image": "./assets/items/cshop-socks-fake-sanrio.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "2,500원",
+   "icon": "🧦",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605480960?channelProductNo=8283905645&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "삭피엔스 산리오 시나모롤 쿠로미 마이멜로디 헬로키티 패션 캐주얼 페이크삭스 덧신 발목 캐릭터 양말 기획전",
+   "coupang_keyword": "삭피엔스 산리오 시나모롤 쿠로미 마이멜로디 헬로키티 패션 캐주얼 페이크삭스 덧신 발목 캐릭터 양말 기획전",
+   "tags": [
+    "양말",
+    "페이크삭스",
+    "덧신"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "삭피엔스 산리오 시나모롤 쿠로미 마이멜로디 헬로키티 패션 캐주얼 페이크삭스 덧신 발목 캐릭터 양말 기획전",
+     "released": "12.19 등록",
+     "price": "2,500원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "2,500원 (정가 4,500원, 44% 할인)"
+    ],
+    [
+     "배송비",
+     "3,000원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "삭피엔스 산리오 시나모롤 쿠로미 마이멜로디 헬로키티 패션 캐주얼 페이크삭스 덧신 발목 캐릭터 양말 기획전"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 시나모롤·쿠로미·마이멜로디·헬로키티 발목 페이크삭스 기획전. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
+   "id": "cshop-socks-winter-fullbody-sanrio",
+   "date": "2026-12-19",
+   "date_label": "상시 판매 · 12.19 확인",
+   "badge": "신상",
+   "category": "크리에이터샵",
+   "title": "산리오 전신 겨울 수면양말",
+   "subtitle": "3,000원 · 배송비 3,500원",
+   "image": "./assets/items/cshop-socks-winter-fullbody-sanrio.jpg?v=2026121912",
+   "imageCredit": "네이버 크리에이터샵",
+   "store": "크리에이터샵",
+   "price": "3,000원",
+   "icon": "🧦",
+   "link": "https://cshop.naver.com/todaykitty",
+   "link_label": "크리에이터샵에서 보기",
+   "affiliate_links": {
+    "naver": "https://brandconnect.naver.com/affiliates/1029512605476864?channelProductNo=13895707201&ac=crtshp&cid=1027120044737248"
+   },
+   "search_keyword": "산리오 전신 키티 마이멜로디 한교동 쿠로미 시나모롤 폼푸 겨울 수면양말",
+   "coupang_keyword": "산리오 전신 키티 마이멜로디 한교동 쿠로미 시나모롤 폼푸 겨울 수면양말",
+   "tags": [
+    "양말",
+    "수면양말",
+    "겨울"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "2026-12-19 11:20 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [
+    {
+     "name": "산리오 전신 키티 마이멜로디 한교동 쿠로미 시나모롤 폼푸 겨울 수면양말",
+     "released": "12.19 등록",
+     "price": "3,000원",
+     "channel": "크리에이터샵"
+    }
+   ],
+   "channels": [
+    {
+     "label": "네이버 크리에이터샵 (오늘의키티)",
+     "url": "https://cshop.naver.com/todaykitty"
+    }
+   ],
+   "stock_guide": {
+    "app": "네이버 크리에이터샵",
+    "steps": [
+     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
+     "이동한 판매처에서 옵션·배송비·재고를 확인",
+     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
+    ],
+    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
+   },
+   "specs": [
+    [
+     "가격",
+     "3,000원"
+    ],
+    [
+     "배송비",
+     "3,500원"
+    ],
+    [
+     "판매처",
+     "네이버 크리에이터샵 (오늘의키티)"
+    ],
+    [
+     "상품명(원문)",
+     "산리오 전신 키티 마이멜로디 한교동 쿠로미 시나모롤 폼푸 겨울 수면양말"
+    ],
+    [
+     "비고",
+     "네이버 쇼핑커넥트 제휴 링크로 연결"
+    ]
+   ],
+   "content_type": "sale",
+   "note": "2026-12-19 11:30 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다. 전신 캐릭터 프린트 겨울 수면양말. 배송비·재고·할인은 판매처 사정에 따라 달라질 수 있습니다."
+  },
+  {
    "id": "musinsa-auroraworld-camping-light-keyring",
    "date": "2026-12-19",
    "date_label": "12.17 신상 · 상시 판매",
@@ -22046,86 +22997,6 @@
    "role": "differentiation",
    "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다.",
    "search_keyword": "9090 헬로키티 토트 백"
-  },
-  {
-   "id": "cshop-9090-kitty-can-badge",
-   "date": "2026-12-15",
-   "date_label": "상시 판매 · 12.15 확인",
-   "badge": "해외 구매대행",
-   "category": "크리에이터샵",
-   "title": "9090 HELLO KITTY 콜라보 캔뱃지",
-   "subtitle": "53,290원 · 무료배송 · 9090girl 콜라보",
-   "image": "./assets/items/cshop-9090-kitty-can-badge.jpg?v=2026121501",
-   "imageCredit": "네이버 크리에이터샵",
-   "store": "크리에이터샵",
-   "price": "53,290원",
-   "icon": "📛",
-   "link": "https://cshop.naver.com/todaykitty",
-   "link_label": "크리에이터샵에서 보기",
-   "affiliate_links": {
-    "naver": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236512?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM1M0lrYAtG-ftn3Jc"
-   },
-   "tags": [
-    "9090girl",
-    "캔뱃지",
-    "액세서리",
-    "일본"
-   ],
-   "sale_method": "온라인 판매",
-   "sale_note": "2026-12-17 크리에이터샵 상품 목록·검색에서 미노출 (12.15 확인 당시 목록에 있었음 · 판매 상태 미확인)",
-   "channel_type": "online",
-   "dday": {
-    "type": "always"
-   },
-   "price_table": [
-    {
-     "name": "9090 HELLO KITTY 콜라보 캔뱃지",
-     "released": "12.15 확인",
-     "price": "53,290원",
-     "channel": "크리에이터샵"
-    }
-   ],
-   "channels": [
-    {
-     "label": "크리에이터샵에서 보기",
-     "url": "https://cshop.naver.com/todaykitty"
-    }
-   ],
-   "stock_guide": {
-    "app": "네이버 크리에이터샵",
-    "steps": [
-     "오늘의키티 크리에이터샵에서 상품 카드를 눌러 판매처로 이동",
-     "이동한 판매처에서 옵션·배송비·재고를 확인",
-     "가격은 판매처 사정에 따라 달라질 수 있어 결제 직전 금액을 확인"
-    ],
-    "tip": "크리에이터샵을 거쳐 구매하면 같은 상품도 오늘의키티에 수수료가 적립됩니다. 가격은 원래 판매처와 같습니다."
-   },
-   "specs": [
-    [
-     "가격",
-     "53,290원"
-    ],
-    [
-     "판매가",
-     "53,290원 (2026.12.15 확인)"
-    ],
-    [
-     "판매처",
-     "네이버 크리에이터샵"
-    ],
-    [
-     "판매처",
-     "스마트스토어(mercari-sazo) 구매대행"
-    ],
-    [
-     "비고",
-     "네이버 쇼핑커넥트 제휴 링크로 연결"
-    ]
-   ],
-   "content_type": "sale",
-   "role": "differentiation",
-   "note": "2026-12-15 네이버 크리에이터샵(오늘의키티) 공개 페이지에서 확인한 가격·이미지입니다.",
-   "search_keyword": "9090 HELLO KITTY 콜라보 캔뱃지"
   },
   {
    "id": "cp-siple-kitty-seat-cushion",
