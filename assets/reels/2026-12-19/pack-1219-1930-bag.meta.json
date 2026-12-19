@@ -1,0 +1,49 @@
+{
+ "item_id": "pack-1219-1930-bag",
+ "title": "키티 가방 3종 (캔버스 토트백 · 9090 토트백 · BAGGU 런치백)",
+ "author": "피어갓 · 갓소이",
+ "recommended_slot": "21",
+ "growth_score": 70,
+ "growth_reason": "'헬로키티 가방·캔버스 토트백·BAGGU 런치백'처럼 이름 그대로 검색되는 가방 수요를 겨냥했다. 캔버스 토트백(쿠팡파트너스 제휴 직링크)과 9090girl 콜라보 토트 백, BAGGU 보냉 런치백(네이버 쇼핑커넥트 제휴 직링크) 모두 확보된 제휴 직링크와 실물 사진이 있고, 세 상품 모두 헬로키티 단일 캐릭터 사진이다. '키티가방'은 오늘 12편과 전날 키워드에 없는 새 키워드다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
+ "slides": 5,
+ "video": "pack-1219-1930-bag.mp4 · 1080x1920 · 30fps · 12.0초(2.4초 × 5컷) · H.264 + 무음 방지 앰비언트 오디오(--ambient 0.05) · 커버 pack-1219-1930-bag-cover.jpg",
+ "caption_file": "pack-1219-1930-bag.caption.txt",
+ "dm_keyword": "키티가방",
+ "theme": "패션·소품 (헬로키티 캔버스 토트백 · 9090girl 콜라보 토트 백 · BAGGU 보냉 런치백)",
+ "template": "classic",
+ "price_note": "2026-12-18 원칙에 따라 가격 미기재 — 판매처에서 확인",
+ "products": [
+  {
+   "name": "헬로키티 캔버스 토트백",
+   "note": "헬로키티 프린트 대용량 캔버스 토트백 · 숄더백 겸용",
+   "store": "쿠팡",
+   "link": "https://link.coupang.com/a/jqhi9x5ZBI",
+   "affiliate": "쿠팡파트너스"
+  },
+  {
+   "name": "9090 헬로키티 토트 백",
+   "note": "9090girl 콜라보 헬로키티 토트 백 · 해외 구매대행",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236513?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM3-WGQmgXRLr2iScc",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  },
+  {
+   "name": "BAGGU 바쿠 런치백 산리오 헬로키티",
+   "note": "BAGGU 바쿠 보냉 런치백 · 패딩 도시락 가방",
+   "store": "크리에이터샵",
+   "link": "https://brandconnect.naver.com/affiliates/1028073012114473?channelProductNo=12075211247&ac=crtshp&cid=1027120044737248&t=AWsgjFMAA6YpBWiC4AAAAAMOaK6sYwTq7f1QzY",
+   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
+  }
+ ],
+ "verified_facts": [
+  "세 상품 모두 확보해 둔 제휴 직링크(쿠팡파트너스·네이버 쇼핑커넥트)와 실물 사진을 그대로 사용",
+  "2026-12-18 원칙에 따라 실시간 가격 확인·가격 기입 없음",
+  "헬로키티 캔버스 토트백 — 헬로키티 프린트 대용량 캔버스 토트백 · 숄더백 겸용 · 쿠팡 판매",
+  "9090 헬로키티 토트 백 — 9090girl 콜라보(윙크하는 헬로키티 그림) 블랙 토트 백 · 해외 구매대행 상품",
+  "BAGGU 바쿠 런치백 산리오 헬로키티 — 패딩 소재 보냉 런치백 · 도시락 가방",
+  "사진 3장 모두 헬로키티 단일 캐릭터 확인(쿠로미 등 다른 산리오 캐릭터 혼입 없음)"
+ ],
+ "source": "쿠팡파트너스·네이버 크리에이터샵(오늘의키티) 상품 정보와 확보한 제휴 링크 · 2026-12-19 19:30 확인",
+ "revision_note": "2026-12-19 19:30 회차 신규 제작. 오늘 12편과 전날 키워드에 없는 새 키워드 키티가방으로 '가방·토트백' 축을 첫 정리. 캔버스 토트백·9090girl 콜라보 토트 백·BAGGU 보냉 런치백 3종.",
+ "production_note": "classic — 표지(0초) 프레임을 먼저 완성하고 사진 레이어만 천천히 당김. 자막·로고·todaykitty.kr 배지는 고정(--static-overlays·--hub-badge). 첫 화면 '가방·토트백' 칩과 '쿠팡·네이버 판매' 밴드, 마지막 2.4초는 채널 홍보 + 댓글 [키티가방] 유도."
+}
