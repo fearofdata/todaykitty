@@ -1,0 +1,132 @@
+{
+  "item": "pack-1220-04-care",
+  "title": "키티 겨울 보습 3종 (핸드크림 3개 · 립케어 2개 · 핸드타월 4장)",
+  "file": "assets/reels/2026-12-20/pack-1220-04-care.mp4",
+  "cover": "assets/reels/2026-12-20/pack-1220-04-care-cover.jpg",
+  "template": "dynamic_zoom",
+  "template_label": "다이내믹 줌인 쇼케이스",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_seconds": 2.4,
+  "keyword": "키티보습",
+  "hook": {
+    "main": "키티 손·입 보습\n3종",
+    "sub": "핸드크림 · 립케어 · 핸드타월",
+    "chips": [
+      "핸드·립 케어"
+    ],
+    "practical": "쿠팡 판매"
+  },
+  "products": [
+    "아텍스 헬로키티 핸드크림 3개",
+    "아텍스 산리오캐릭터즈 립케어 헬로키티",
+    "헬로키티 핸드타월 4장 세트"
+  ],
+  "recommended_slot": "21",
+  "growth_score": 68,
+  "growth_reason": "건조한 겨울에 '핸드크림·립케어·핸드타월'처럼 이름 그대로 검색되는 보습 아이템 수요가 크다. 아텍스 헬로키티 핸드크림 3개, 아텍스 립케어 헬로키티 2개, 헬로키티 핸드타월 4장 세트 모두 확보된 제휴 직링크와 헬로키티 단일 캐릭터 실물 사진이 있다. 이 세 상품을 '겨울 보습'으로 묶는 것은 처음이며 12/19 07:30 키티겨울 편(목도리·핸드크림·립케어)과는 상품 구성이 다르다. 같은 토픽 앞 편(키티외출)과 상품 겹침이 없다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
+  "growth_parts": null,
+  "bgm": null,
+  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-20/pack-1220-04-care.mp4",
+    "ok": true,
+    "problems": [],
+    "template": "dynamic_zoom",
+    "template_label": "다이내믹 줌인 쇼케이스",
+    "cut_rule": "2.2~2.5초 · 총 7~18초",
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3654749,
+    "stills": [
+      "assets/reels/2026-12-20/pack-1220-04-care-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-20/pack-1220-04-care-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-20/pack-1220-04-care-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-04-care-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 225.44,
+      "ink_ratio": 0.1282,
+      "practical": {
+        "practical": "쿠팡 판매",
+        "size": 54,
+        "lines": 1,
+        "box": [
+          64,
+          712,
+          1016,
+          824
+        ],
+        "accent_ratio": 0.0628,
+        "ok": true
+      }
+    },
+    "cover": "assets/reels/2026-12-20/pack-1220-04-care-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 225.44,
+      "ink_ratio": 0.1282
+    },
+    "motion_diff_0.4s": 4.34,
+    "cut_timing": {
+      "per_cut": 2.4,
+      "cuts": 5,
+      "fps": 30,
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "flash": 236.2,
+          "before": 216.6,
+          "up": 19.6,
+          "down": 11.2
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "flash": 229.6,
+          "before": 222.4,
+          "up": 7.2,
+          "down": 16.9
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "flash": 225.8,
+          "before": 209.5,
+          "up": 16.2,
+          "down": 19.4
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "flash": 242.4,
+          "before": 203.8,
+          "up": 38.6,
+          "down": 8.7
+        }
+      ],
+      "ok": true,
+      "frames": 360
+    },
+    "check_dir": "assets/reels/2026-12-20/pack-1220-04-care-check"
+  }
+}
