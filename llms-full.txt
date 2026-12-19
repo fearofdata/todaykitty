@@ -1,0 +1,334 @@
+# 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
+
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 300종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.19 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+
+## 인용할 때 지켜 주세요
+- 가격·재고·행사 기간은 「2026.12.19 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
+- 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.
+- 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.
+- 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
+- 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
+
+## 상품 목록 (카테고리별 · 총 300종)
+
+### 편의점·마트 · 6종
+- [헬로키티 스페셜 기프트 세트 (미용티슈 6종 + 무릎담요)](https://todaykitty.kr/items/emart-kitty-gift-set.html) | 매장 확인 | 이마트 | 전국 이마트 한정 1만 개 · 산타 키티 티슈 6종 + 130×80cm 담요 · 전국 이마트 매장 · 전점 합계 1만 개 한정 (이름이 비슷한 편의점 emart24와 다른 매장)
+- [헬로키티 리스인형세트](https://todaykitty.kr/items/seven-wreath-set.html) | 54,900원 | 세븐일레븐 | 초록 리스 + 자석으로 떼는 헬로키티 얼굴 인형 · 전국 매장, 점포별 입고 수량 한정
+- [헬로키티 트리쿠션세트](https://todaykitty.kr/items/seven-tree-cushion.html) | 75,900원 | 세븐일레븐 | 빨간 리본을 단 초록 트리 쿠션, 75,900원 · 전국 매장, 점포별 입고 수량 한정
+- [산리오캐릭터즈 헬로키티 다이어리](https://todaykitty.kr/items/seven-diary.html) | 9,900원 | 세븐일레븐 | A5 192페이지 만년형 + 투명 PET 스티커 1장 · 1차 6만 개 일주일 만에 완판 · 2차 12.23 재입고 공지
+- [서주 산리오별빛젤리](https://todaykitty.kr/items/cu-star-jelly.html) | 2,500원 | CU | 야광 띠부씰 20종 + 시크릿 5종, 2+1 행사 중 · 2+1 행사 12.01~12.31, 편의점 4사 동시
+- [산리오캐릭터즈 쉐이커키링 티머니 (헬로키티·한교동 2종)](https://todaykitty.kr/items/kr-tmoney-shaker-keyring.html) | 16,000원 | 세븐일레븐 (앱 단독 · 한정 수량) | 16,000원 · 세븐일레븐 앱 단독 사전예약 12.7~12.16 · 2026-12-16 확인 · 세븐일레븐 앱 사전예약 12/7~12/16, 예약 상품은 12/31부터 예약 매장에서 수령
+
+### 카페·푸드 · 3종
+- [헬로키티 하트 티라미수 2종](https://todaykitty.kr/items/seven-tiramisu.html) | 각 16,500원 | 세븐일레븐 | 오리지널·딸기우유, 하트 숟가락으로 깨 먹는 케이크 · 사전예약은 12.07 종료, 12.09부터 매장 판매
+- [스위트 헬로키티 단테 텀블러 591ml](https://todaykitty.kr/items/sb-dante-tumbler.html) | 53,000원 | 스타벅스 | 초록 리본 2차 MD, 눈 내리는 겨울 일러스트와 참 장식 · 온·오프라인 동시, 같은 품목 1인 1개
+- [파파존스 X 한교동 인형키링 장바구니 세트](https://todaykitty.kr/items/papajohns-hangyodon-set.html) | 29,900원 | 파파존스 | 레귤러 피자 + 장바구니 · 29,900원 · 11.16~12.31, 준비 수량 소진 시 종료
+
+### 뷰티·리빙 · 58종
+- [보퀴진 헬로키티 엄마와 딸 베리 한식기 세트](https://todaykitty.kr/items/ohou-bokujin-kitty-hansikgi.html) | 판매처 확인 | 오늘의집 | 오늘의집 단독 선런칭 · 핑크베리(엄마)·베리 플루티드(아이) 2종 구성 · 오늘의집 단독 선런칭 · 12/21(월) 이내 도착 예정 · 무료배송
+- [[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트](https://todaykitty.kr/items/ohou-kitty-bread-plate-mug.html) | 24,900원 | 오늘의집 | 정가 39,000원 → 24,900원 (36% 할인), 접시+머그 2피스 · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오캐릭터즈 헬로키티 차렵이불 뉴리본](https://todaykitty.kr/items/ohou-kitty-blanket-ribbon.html) | 39,800원 | 오늘의집 | 정가 50,000원 → 39,800원 (20% 할인), 150×200cm · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [코렐 헬로키티 애플가든 삼절접시 22cm](https://todaykitty.kr/items/ohou-kitty-coral-tri-plate.html) | 19,900원 | 오늘의집 | 22cm 삼절접시, 배송비 3,000원 · 2026-12-17 오늘의집 확인 기준 일시 판매정지 상태 · 재개 여부는 상품 페이지 확인 필요
+- [산리오 헬로키티 키캡 무드등 조명](https://todaykitty.kr/items/ohou-kitty-keycap-lamp.html) | 24,900원 | 오늘의집 | 24,900원, 키캡 모양 무드등 · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 페달 휴지통](https://todaykitty.kr/items/ohou-kitty-pedal-bin.html) | 15,600원 | 오늘의집 | 정가 22,000원 → 15,600원 (29% 할인) · 배송비 3,000원 · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 캐릭터 네잎클로버 쿠션 담요 161564](https://todaykitty.kr/items/gmarket-kitty-clover-cushion-blanket.html) | 34,000원 | G마켓 | 34,000원, 쿠션 겸 담요, 배송비 3,000원 · 2026-12-13 G마켓 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 양면 누비 미니 퀼트이불 (여름담요·낮잠이불)](https://todaykitty.kr/items/gmarket-kitty-quilt-mini-blanket.html) | 27,000원 | G마켓 | 정가 30,000원 → 27,000원 (10% 할인), 배송비 3,000원 · 2026-12-13 G마켓 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 빼꼼 탁상 무드등](https://todaykitty.kr/items/cp-kitty-peekaboo-lamp.html) | 24,600원 | 쿠팡 | 정가 40,000원 → 24,600원 (38% 할인), 실리콘 터치·리모컨 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 디지털 탁상시계 (헬로키티)](https://todaykitty.kr/items/cp-kitty-digital-clock.html) | 13,510원 | 쿠팡 | 13,510원, 무소음 디지털 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [플르부아 헬로키티 히노끼 레더 디퓨저 200ml](https://todaykitty.kr/items/cp-kitty-hinoki-diffuser.html) | 29,700원 | 쿠팡 | 정가 33,000원 → 29,700원 (10% 할인), 공식 판매처 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 여행용 양치컵](https://todaykitty.kr/items/cp-kitty-travel-cup.html) | 11,000원 | 쿠팡 | 11,000원, 휴대용 컵 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 헬로키티 입체 헤어브러쉬](https://todaykitty.kr/items/cp-sanrio-hair-brush.html) | 10,780원 | 쿠팡 | 10,780원, 혼합색상 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 헬로키티 무릎담요](https://todaykitty.kr/items/cp-sanrio-knee-blanket.html) | 13,010원 | 쿠팡 | 15,010원 → 13,010원, 극세사 블랭킷 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 꽂이함 펜홀더](https://todaykitty.kr/items/cp-kitty-pen-holder.html) | 8,470원 | 쿠팡 | 8,470원, 화이트 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [아텍스 헬로키티 핸드크림 3개](https://todaykitty.kr/items/cp-atess-hand-cream-3.html) | 9,900원 | 쿠팡 | 12,900원 → 9,900원, 체리블러쉬향 50ml · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 핸드타월 4장 세트](https://todaykitty.kr/items/cp-kitty-hand-towel-4.html) | 10,900원 | 쿠팡 | 정가 50,000원 → 10,900원 (78% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 TV 오브제 무드등](https://todaykitty.kr/items/cp-kitty-moodlight-tv.html) | 9,630원 | 쿠팡 | 19,100원 → 9,630원 (49% 할인), 핑크 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 머리끈 수납함 2개 세트](https://todaykitty.kr/items/cp-kitty-hairtie-organizer.html) | 14,900원 | 쿠팡 | 14,900원, 귀걸이·액세서리 정리대 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [Rokiki 키티 침대 카펫](https://todaykitty.kr/items/cp-rokiki-kitty-rug.html) | 13,600원 | 쿠팡 | 23,600원 → 13,600원, 플러시 매트 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 KT 수납정리함](https://todaykitty.kr/items/cp-kitty-storage-box.html) | 15,800원 | 쿠팡 | 정가 50,000원 → 15,800원 (68% 할인), 핑크 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [에스네이처 아쿠아 오아시스 토너 300ml 기획](https://todaykitty.kr/items/oy-esnature-toner.html) | 18,900원 | 올리브영 | 산리오/헬로키티 기획, 크림 30ml + 말랑스티커 증정 · 기획전 12.31까지, 매장·온라인 재고 상이
+- [아누아 어성초 77 토너 500ml 포차코 기획](https://todaykitty.kr/items/oy-anua-toner-pochacco.html) | 45,000원 | 올리브영 | 포차코 스티커 증정 · 45,000원 · 산리오캐릭터즈 콜라보 기획, 매장·온라인 재고 상이
+- [달리프 글램 스타일링 픽서 헬로키티 기획](https://todaykitty.kr/items/oy-daleaf-fixer-hello-kitty.html) | 16,000원 | 올리브영 | 올리브영 한정판 · 16,000원 · 올리브영 한정판, 매장·온라인 재고 상이
+- [플르부아 X 헬로키티 손소독제](https://todaykitty.kr/items/oy-pleuvoir-sanitizer.html) | 7,900원 | 올리브영 | 7,900원 · 올리브영 · 소용량 리빙 아이템, 매장 재고 상이
+- [카이 헬로키티 손톱깎이 소](https://todaykitty.kr/items/oy-kai-nail-clipper.html) | 9,500원 | 올리브영 | 9,500원 · 일본 카이 제품 · 상시 판매, 매장 재고 상이
+- [로레알파리 글라이콜릭 글로스 샴푸 헬로키티 기획](https://todaykitty.kr/items/oy-loreal-shampoo-hello-kitty.html) | 36,000원 | 올리브영 | 440ml + 카드키링 파우치 · 36,000원 · 11.01 출시, 올리브영 단독 유통
+- [로레알파리 글라이콜릭 글로스 헤어팩 헬로키티 기획](https://todaykitty.kr/items/oy-loreal-hairpack-hello-kitty.html) | 31,600원 | 올리브영 | 200ml + 퀼팅 파우치 · 31,600원 · 11.01 출시, 올리브영 단독 유통
+- [켄트로얄 X 헬로키티 구강케어 모음](https://todaykitty.kr/items/cm29-kentroyal-oral-care.html) | 11,900원~ | 29CM | 칫솔·치약·미스트 · 11,900원부터 · 29CM 리미티드 오더 단독, 옵션별 가격 상이
+- [켄트로얄 X 헬로키티 치약 110g](https://todaykitty.kr/items/cm29-kentroyal-toothpaste.html) | 13,600원 | 29CM | 13,600원 · 29CM 단독 · 29CM 리미티드 오더 단독
+- [헬로키티 일체형 의자쿠션 등받이 방석](https://todaykitty.kr/items/cp-kitty-chair-cushion.html) | 21,000원 | 쿠팡 | 정가 50,000원 → 21,000원 (58% 할인) · 2026-12-15 쿠팡 확인 기준 · 등받이 일체형
+- [아텍스 산리오캐릭터즈 립케어 헬로키티](https://todaykitty.kr/items/cp-atess-sanrio-lipcare.html) | 10,160원 | 쿠팡 | 정가 12,900원 → 10,160원 (21% 할인) · 4.5g 2개 · 2026-12-15 쿠팡 확인 기준 · 2개입
+- [데이니즈 산리오캐릭터즈 시리얼볼](https://todaykitty.kr/items/cp-dainiz-cereal-bowl.html) | 8,960원 | 쿠팡 | 정가 14,000원 → 8,960원 (36% 할인) · 헬로키티 · 2026-12-15 쿠팡 확인 기준 · 캐릭터 옵션
+- [에이씨엠 헬로키티 푹신한 러그 매트](https://todaykitty.kr/items/cp-acm-kitty-rug.html) | 13,300원 | 쿠팡 | 정가 19,900원 → 13,300원 (33% 할인) · 미끄럼방지 · 2026-12-15 쿠팡 확인 기준 · 오리지널
+- [산리오 미니 2단 서랍 수납함](https://todaykitty.kr/items/cp-sanrio-mini-2drawer.html) | 8,500원 | 쿠팡 | 정가 13,200원 → 8,500원 (35% 할인) · 데스크 정리 · 2026-12-15 쿠팡 확인 기준 · 캐릭터 옵션
+- [보퀴진 산리오 헬로키티 수저세트+수저받침](https://todaykitty.kr/items/ohou-kitty-cutlery-set.html) | 22,900원 | 오늘의집 | 정가 30,000원 → 22,900원 (23% 할인) · 쿠폰가 19,465원 · 12/22 이내 도착 · 2026-12-17 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [보퀴진 헬로키티 빈티지 브런치 1인세트](https://todaykitty.kr/items/ohou-kitty-vintage-brunch-set.html) | 24,900원 | 오늘의집 | 정가 35,000원 → 24,900원 (28% 할인) · 쿠폰가 21,165원 · 2026-12-17 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [하트앤솔 헬로키티 블루 면100 이불커버 세트](https://todaykitty.kr/items/ohou-kitty-blue-duvet-cover.html) | 195,000원 | 오늘의집 | 22% 할인 · 195,000원 (쿠폰 적용 시 159,900원) · 2026-12-17 오늘의집 확인 기준 · 쿠폰가 159,900원 별도 표시
+- [나라홈데코 산리오캐릭터즈 헬로키티 티슈커버](https://todaykitty.kr/items/ohou-kitty-tissue-cover-red.html) | 19,000원 | 오늘의집 | 19,000원 · 무료배송 · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [설렘하우스 귀여운 헬로키티 스펀지 수세미](https://todaykitty.kr/items/ohou-kitty-sponge-scrubber.html) | 5,300원 | 오늘의집 | 41% 할인 · 5,300원 · 주방 수세미 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [헬로키티 칫솔 세트 10P](https://todaykitty.kr/items/ohou-kitty-toothbrush-set10.html) | 29,900원 | 오늘의집 | 29,900원 · 피규어 칫솔 3 + 거치대 3 + 리필 7 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [LEC 헬로키티 커튼 클립 4P](https://todaykitty.kr/items/ohou-kitty-curtain-clip4.html) | 1,800원 | 오늘의집 | 1,800원 · 커튼·린넨 집게 4개 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [보퀴진 헬로키티 클린업 압축 수세미](https://todaykitty.kr/items/ohou-kitty-compact-scrubber.html) | 6,900원 | 오늘의집 | 13% 할인 · 6,900원 · 주방·욕실 겸용 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [아이깨끗해 헬로키티 핸드워시 세트](https://todaykitty.kr/items/ohou-kitty-handwash-set.html) | 16,900원 | 오늘의집 | 35% 할인 · 16,900원 · 용기 490ml + 리필 450ml 3개 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [짐니마켓 헬로키티 수납 폴딩 박스](https://todaykitty.kr/items/ohou-kitty-folding-box.html) | 28,900원 | 오늘의집 | 13% 할인 · 28,900원 · 차량 트렁크·피크닉 겸용 · 2026-12-15 오늘의집 확인 기준 · 공식 상품 링크
+- [뮤이즈 블랙핑크 헬로키티 퀼팅템 모음전 (14종)](https://todaykitty.kr/items/oy-muse-blackpink-kitty-quilting.html) | 31,050원 | 올리브영 | 올영단독 · 10% 할인 31,050원 (정가 34,500원) · 2026-12-15 올리브영 확인 기준 · 14종 중 선택
+- [메디큐브 부스터 글로우 헬로키티 에디션](https://todaykitty.kr/items/oy-medicube-booster-kitty.html) | 259,000원 | 올리브영 | 33% 할인 259,000원 (정가 388,500원) · 물방울 초음파 · 2026-12-15 올리브영 확인 기준 · 색상 택1
+- [포맨트 솔리드 퍼퓸 헬로키티 에디션 3종](https://todaykitty.kr/items/oy-forment-solid-perfume-kitty.html) | 31,900원 | 올리브영 | 6% 할인 31,900원 (정가 34,000원) · 산리오 콜라보 · 2026-12-15 올리브영 확인 기준 · 3종 중 택1
+- [필리밀리 멀티 트래블 파우치 헬로키티](https://todaykitty.kr/items/oy-fillimilli-travel-pouch-kitty.html) | 19,900원 | 올리브영 | 33% 할인 19,900원 (정가 29,500원) · 산리오캐릭터즈 · 2026-12-15 올리브영 확인 기준
+- [달리프 글램 듀얼 픽스 헤어 마스카라 + 틴케이스 키링](https://todaykitty.kr/items/oy-daleaf-dual-fix-hair-mascara.html) | 21,000원 | 올리브영 | 21,000원 · 헬로키티 한정기획 · 2026-12-15 올리브영 확인 기준 · 한정기획
+- [플르부아 더 화이트 컬렉션 디퓨저 200mL](https://todaykitty.kr/items/oy-pleuvoir-white-collection-diffuser.html) | 33,500원 | 올리브영 | 15% 할인 33,500원 (정가 39,500원) · 헬로키티 3종 · 2026-12-15 올리브영 확인 기준 · 3종 중 택1
+- [웨이크메이크 쉬어 브리즈 블러셔 (레오파드 키티)](https://todaykitty.kr/items/oy-wakemake-sheer-breeze-blusher.html) | 14,000원 | 올리브영 | 14,000원 · 레오파드 헬로키티 에디션 · 2026-12-15 올리브영 확인 기준
+- [플르부아 퍼퓸 핸드크림·핸드선스크린 6종](https://todaykitty.kr/items/oy-pleuvoir-perfume-handcream.html) | 11,500원 | 올리브영 | 10% 할인 11,500원 (정가 12,800원) · 헬로키티 · 2026-12-15 올리브영 확인 기준 · 6종 중 택1
+- [멕리듬 온열 스팀 아이마스크 12매 (산리오)](https://todaykitty.kr/items/oy-megrhythm-steam-eyemask-sanrio.html) | 12,900원 | 올리브영 | 13% 할인 12,900원 (정가 14,900원) · 올영단독 · 2026-12-15 올리브영 확인 기준 · 한정수량
+- [필리밀리 산리오 메이크업툴 & 잡화 11종](https://todaykitty.kr/items/oy-fillimilli-sanrio-tools.html) | 6,900원 | 올리브영 | 27% 할인 6,900원 (정가 9,500원) · 2026-12-15 올리브영 확인 기준 · 11종 중 선택
+- [푸드올로지 콜레올로지 컷팅 젤리 10포 (+ 키티 2027 탁상 캘린더)](https://todaykitty.kr/items/oy-foodology-cutting-jelly-kitty.html) | 18,800원 | 올리브영 | 21% 할인 18,800원 (정가 23,900원) · 2포 추가 증정 · 2026-12-15 올리브영 확인 기준 · 증정품 소진 시 종료
+- [씨플 헬로키티 사무실 방석 (허리 쿠션 일체형)](https://todaykitty.kr/items/cp-siple-kitty-seat-cushion.html) | 2만 원대 | 쿠팡 | 2만 원대 · 무료배송 · 상품평 52개 · 2026-12-15 쿠팡 확인 기준 · 판매자·가격 변동 잦음 (07:19 스텔로라 26,900원 → 09:07 회리슈 28,900원)
+- [다이소 헬로키티 코듀로이 파우치 (대형)](https://todaykitty.kr/items/daiso-kitty-corduroy-pouch-large.html) | 3,000원 | 다이소 | 3,000원 · 다이소몰 · 매장 재고는 지점별로 다름 · 2026-12-15 다이소몰 확인 기준 · 매장 입고는 지점마다 다름
+
+### 굿즈 · 58종
+- [산리오 헬로키티 볼빨간 캠핑 라이트 키링](https://todaykitty.kr/items/musinsa-auroraworld-camping-light-keyring.html) | 판매처 확인 | 무신사 | 오로라월드 12.17 신상 · 헬로키티 인형 라이트 키링 · 품번 5017728423 · 무신사 스토어 · 회원 전 품목 무료배송 · 12.24(목) 이내 발송 예정
+- [모닝버드 산리오 헬로키티 미니어처 패키지 참 키링](https://todaykitty.kr/items/ohou-morningbird-miniature-package-charm.html) | 판매처 확인 | 오늘의집 | 하드 케이스 안 미니어처 피규어 참 · 헬로키티·마이멜로디 2종 · 오늘의집 · 배송비 3,500원 (10만 원 이상 무료배송) · 12/23(수) 이내 도착 예정
+- [모닝버드 2027 헬로키티 포켓 월간 스케줄러 수첩](https://todaykitty.kr/items/ohou-morningbird-2027-pocket-planner.html) | 판매처 확인 | 오늘의집 | 2027년 미니 월간 플래너 · 2026.12~2028.1 14개월 구성 · 투명 PVC 커버 · 오늘의집 · 배송비 3,500원 (10만 원 이상 무료배송) · 12/23(수) 이내 도착 예정
+- [모닝버드 산리오 헬로키티·시나모롤 뽀글이 미니 파우치 키링](https://todaykitty.kr/items/ohou-morningbird-fluffy-mini-pouch.html) | 판매처 확인 | 오늘의집 | 복슬복슬 화이트 원단 · 헬로키티(레드)/시나모롤(화이트) · 입구 8.5×6.5cm · 오늘의집 · 배송비 3,500원 (10만 원 이상 무료배송) · 12/22(화) 이내 도착 예정
+- [헬로키티 프렌드 스티커미니북](https://todaykitty.kr/items/kyobo-kitty-friend-sticker-minibook.html) | 4,000원 | 교보문고 | 정가 5,000원 → 4,000원 (20% 할인) · 2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 룸투어 데스크 장패드](https://todaykitty.kr/items/cp-kitty-roomtour-deskmat.html) | 14,000원 | 쿠팡 | 정가 15,000원 → 14,000원 (6% 할인), 핑크 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 픽셀 데스크 장패드 (헬로키티)](https://todaykitty.kr/items/cp-kitty-pixel-deskmat.html) | 13,000원 | 쿠팡 | 정가 19,000원 → 13,000원 (31% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 헬로키티 저소음 키보드](https://todaykitty.kr/items/cp-kitty-keyboard.html) | 37,800원 | 쿠팡 | 정가 78,800원 → 37,800원 (52% 할인), 유선 USB·핑크 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 듀얼 고속무선충전 데스크 장패드](https://todaykitty.kr/items/cp-sanrio-wireless-charge-pad.html) | 26,100원 | 쿠팡 | 정가 36,000원 → 26,100원 (27% 할인), 마이멜로디 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [티류으스 키티 화병 피규어 오브제](https://todaykitty.kr/items/cp-kitty-flower-vase-figure.html) | 11,740원 | 쿠팡 | 정가 19,500원 → 11,740원 (39% 할인), 고양이 꽃병 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 메모꽂이 데스크 소품](https://todaykitty.kr/items/cp-kitty-memo-holder.html) | 22,900원 | 쿠팡 | 정가 33,000원 → 22,900원 (30% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 페이스 무소음 무선 마우스](https://todaykitty.kr/items/cp-kitty-wireless-mouse.html) | 24,050원 | 쿠팡 | 24,050원, 화이트·블루투스 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 20W 맥세이프 무선 보조배터리 5000mAh](https://todaykitty.kr/items/cp-sanrio-magsafe-powerbank.html) | 35,250원 | 쿠팡 | 정가 40,000원 → 35,250원 (11% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 빨대 보온보냉 텀블러 500ml (헬로키티)](https://todaykitty.kr/items/cp-kitty-straw-tumbler-500.html) | 16,750원 | 쿠팡 | 16,750원 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 하트 인형 선물세트 (헬로키티)](https://todaykitty.kr/items/cp-kitty-heart-doll-gift-set.html) | 26,900원 | 쿠팡 | 26,900원, 25cm·선물봉투+보관함 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 하트 손잡이 뚜껑 머그컵](https://todaykitty.kr/items/cp-kitty-lid-mug.html) | 12,900원 | 쿠팡 | 정가 18,500원 → 12,900원 (30% 할인), 레드 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 풍선 링커벌룬 파티세트](https://todaykitty.kr/items/cp-kitty-balloon-party.html) | 18,900원 | 쿠팡 | 22,900원 → 18,900원, 생일파티용 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 엔젤 키티 다이컷 머그컵 280ml](https://todaykitty.kr/items/cp-angel-kitty-mug-280.html) | 38,380원 | 쿠팡 | 54,100원 → 38,380원, 핑크 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [루카탄 헬로키티 피규어 키링](https://todaykitty.kr/items/cp-lucatan-figure-keyring.html) | 6,840원 | 쿠팡 | 13,900원 → 6,840원 (50% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 헬로키티 플랫 파우치](https://todaykitty.kr/items/cp-sanrio-flat-pouch.html) | 7,310원 | 쿠팡 | 10,000원 → 7,310원 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 키티 케이블 프로텍터](https://todaykitty.kr/items/cp-sanrio-cable-protector.html) | 2,360원 | 쿠팡 | 9,800원 → 2,360원 (75% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [TYREUS 키티 잠금화면 강화유리 필름](https://todaykitty.kr/items/cp-tyreus-kitty-glass-film.html) | 9,900원 | 쿠팡 | 27,800원 → 9,900원 (64% 할인), 아이폰17 프로맥스 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [더루마 LED 키캡키링 (키티 2구)](https://todaykitty.kr/items/cp-duroma-keycap-keyring.html) | 8,690원 | 쿠팡 | 정가 21,000원 → 8,690원 (58% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [바니랜드 헬로키티 물티슈 케이스](https://todaykitty.kr/items/cp-bunnyland-wipes-case.html) | 9,600원 | 쿠팡 | 9,600원, 복합 색상 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [핑크 키티 말랑이 스퀴시](https://todaykitty.kr/items/cp-kitty-squishy.html) | 5,850원 | 쿠팡 | 5,850원, 빅사이즈 스트레스볼 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 미끄럼틀 휴대폰 거치대](https://todaykitty.kr/items/cp-kitty-phone-stand.html) | 8,910원 | 쿠팡 | 8,910원, 책상용 폰 거치대 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 맥세이프 마그네틱 케이스](https://todaykitty.kr/items/cp-sanrio-magsafe-case.html) | 17,890원 | 쿠팡 | 정가 61,100원 → 17,890원 (70% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 헬로키티 텀블러 700ml](https://todaykitty.kr/items/cp-sanrio-tumbler-700.html) | 24,900원 | 쿠팡 | 24,900원, 대용량 텀블러 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 애플워치 충전 거치대](https://todaykitty.kr/items/cp-kitty-watch-dock.html) | 16,800원 | 쿠팡 | 16,800원, 책상 위 충전 스탠드 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [키티 만두 쿠션 베개](https://todaykitty.kr/items/cp-kitty-mandu-cushion.html) | 10,070원 | 쿠팡 | 정가 32,500원 → 10,070원 (69% 할인), 침대·소파 등쿠션 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 산타·눈사람 봉제인형 키링](https://todaykitty.kr/items/seven-keyring-set.html) | 각 19,900원 | 세븐일레븐 | 산타 복장과 눈사람 헬로키티, 2종 각 19,900원 · 전국 매장, 스낵 포함 기획
+- [산리오 헬로키티 포켓 키홀더 3종](https://todaykitty.kr/items/daiso-pocket-keyholder.html) | 1,500원 | 다이소 | 카드 한 장 들어가는 뒤 포켓 + 볼체인, 1,500원 · 출시일 공지 없음, 매장 상시 진열
+- [크록스 X 산리오 헬로키티 앤 프렌즈 지비츠 5종 세트](https://todaykitty.kr/items/musinsa-crocs-kitty-jibbitz.html) | 25,900원 | 무신사 | 25,900원 · 무신사 · 무신사 판매, 옵션별 재고 상이
+- [산리오 헬로키티 50 3단 암막 우양산](https://todaykitty.kr/items/musinsa-kitty-umbrella.html) | 17,000원 | 무신사 | 17,000원 · 무신사 · 무신사 판매, 색상별 재고 상이
+- [컨버스 X 산리오 척테일러 키링 레드](https://todaykitty.kr/items/musinsa-converse-keyring.html) | 19,500원 | 무신사 | 19,500원 · 무신사 · 무신사 판매, 재고 상이
+- [크록스 X 산리오 쿠로미 지비츠 5종 세트](https://todaykitty.kr/items/musinsa-crocs-kuromi-jibbitz.html) | 19,900원 | 무신사 | 19,900원 · 무신사 · 무신사 판매, 옵션별 재고 상이
+- [FC안양 X 산리오 메탈키링](https://todaykitty.kr/items/musinsa-fcanyang-keyring.html) | 9,000원 | 무신사 | 9,000원 · 무신사 · 무신사 판매, 재고 상이
+- [산리오 헬로키티 60 하트 장우산](https://todaykitty.kr/items/kurly-kitty-heart-umbrella.html) | 22,000원 | 컬리 | 22,000원 · 컬리 · 컬리 판매, 색상별 재고 상이
+- [산리오 헬로키티 55 베프 완전자동우산](https://todaykitty.kr/items/kurly-kitty-bff-umbrella.html) | 21,000원 | 컬리 | 21,000원 · 코랄 · 컬리 판매, 색상별 재고 상이
+- [산리오 시나모롤 60 시크릿듀오 우산](https://todaykitty.kr/items/kurly-cinnamoroll-umbrella.html) | 23,000원 | 컬리 | 23,000원 · 컬리 · 컬리 판매, 색상별 재고 상이
+- [꼬메 헬로키티 타이니참 XL 대형 인형](https://todaykitty.kr/items/cm29-comme-tinycharm-xl.html) | 300,000원 | 29CM | 300,000원 · 29CM · 29CM 판매, 한정 수량
+- [매니어리틀 헬로키티 마그넷워크](https://todaykitty.kr/items/cm29-maniere-magnetwork.html) | 70,000원 | 29CM | 70,000원 · 29CM · 29CM 판매, 한정 수량
+- [다이소 헬로키티 얼굴 봉제 파우치](https://todaykitty.kr/items/daiso-kitty-face-pouch.html) | 3,000원 | 다이소 | 3,000원 · 상시 판매 · 품번 1035681, 매장별 입고 상이
+- [다이소 헬로키티 투명 납작 파우치 소형](https://todaykitty.kr/items/daiso-kitty-clear-pouch.html) | 1,000원 | 다이소 | 1,000원 · 상시 판매 · 품번 1076524, 매장별 입고 상이
+- [다이소 헬로키티 하트 퀼팅 원통 파우치](https://todaykitty.kr/items/daiso-kitty-heart-round-pouch.html) | 3,000원 | 다이소 | 3,000원 · 상시 판매 · 품번 1069782, 매장별 입고 상이
+- [티머니 X 산리오 스테인드글라스 교통카드 5종](https://todaykitty.kr/items/gs25-tmoney-sanrio-card.html) | 5,000원 | GS25 | 5,000원 · GS25 판매 · 전국 GS25 판매, 점포별 입고 상이
+- [헬로키티 로프블루 레드리본 키링](https://todaykitty.kr/items/ably-thinkaboutchu-keyring.html) | 12,900원 | 에이블리 | 띵크어바웃츄 · 에이블리 · 에이블리 셀러 상품, 가격·배송 조건 셀러별 상이
+- [아모스 산리오 글라스데코 헬로키티](https://todaykitty.kr/items/cp-kitty-glassdeco-winter.html) | 6,370원 | 쿠팡 | 6,370원 · 유리·거울에 붙이는 겨울 글라스데코 · 2026-12-15 쿠팡 확인 기준 · 로켓배송
+- [밴드톡 애플워치 키티 스트랩 세트](https://todaykitty.kr/items/cp-kitty-watch-strap.html) | 12,380원 | 쿠팡 | 정가 16,900원 → 12,380원 (26% 할인) · 밴드+TPU 케이스 · 2026-12-15 쿠팡 확인 기준 · 색상 옵션별 가격 상이
+- [디지털벤투스 산리오 팜레스트 무선 콤보](https://todaykitty.kr/items/cp-sanrio-palmrest-keyboard-mouse.html) | 44,000원 | 쿠팡 | 정가 49,000원 → 44,000원 (10% 할인) · 키보드+마우스 세트 · 2026-12-15 쿠팡 확인 기준 · 로켓배송
+- [오타마톤 멜로디 산리오 키링 장난감](https://todaykitty.kr/items/cp-otamatone-kitty.html) | 24,990원 | 쿠팡 | 정가 27,800원 → 24,990원 (10% 할인) · 헬로키티 1691 · 2026-12-15 쿠팡 확인 기준 · 캐릭터별 옵션
+- [산리오캐릭터즈 2027 스케줄러 탁상달력](https://todaykitty.kr/items/cp-sanrio-2027-desktop-calendar.html) | 6,930원 | 쿠팡 | 정가 10,000원 → 6,930원 (30% 할인) · 로켓배송 · 2026-12-15 쿠팡 확인 기준 · 2027년 스케줄러
+- [여성 헬로키티 바디필로우 (블루)](https://todaykitty.kr/items/cp-kitty-body-pillow-blue.html) | 17,300원 | 쿠팡 | 정가 50,000원 → 17,300원 (65% 할인) · 2026-12-15 쿠팡 확인 기준 · 색상 옵션
+- [산리오 레트로 무선 키보드 마우스 세트](https://todaykitty.kr/items/cp-sanrio-retro-keyboard-mouse.html) | 39,900원 | 쿠팡 | 정가 49,900원 → 39,900원 (20% 할인) · 블루 · 2026-12-15 쿠팡 확인 기준 · 색상 옵션
+- [모트모트 산리오캐릭터즈 노트 페이퍼 B5](https://todaykitty.kr/items/cp-motemote-sanrio-note-b5.html) | 3,060원 | 쿠팡 | 3,060원 · 룰드 헬로키티 40매 · 2026-12-15 쿠팡 확인 기준 · 로켓배송
+- [모리앤 산리오 인형 꽃다발 (헬로키티)](https://todaykitty.kr/items/cp-morian-sanrio-doll-bouquet.html) | 19,530원 | 쿠팡 | 정가 28,500원 → 19,530원 (31% 할인) · 졸업·입학 선물 · 2026-12-15 쿠팡 확인 기준 · 캐릭터 옵션
+- [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
+- [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
+
+### 패션·언더웨어 · 21종
+- [[스노우피크 X 헬로키티] 플리스 여성 스탠드넥 자켓](https://todaykitty.kr/items/musinsa-snowpeak-kitty-fleece.html) | 판매처 확인 | 무신사 | 두 번째 협업 · 아스타리스크·리본 그래픽 플리스 · 라이트핑크 / 라이트블루 · 무신사 스토어 · 회원 전 품목 무료배송
+- [헬로키티 울 양모 목도리](https://todaykitty.kr/items/cp-kitty-wool-muffler.html) | 19,900원 | 쿠팡 | 정가 22,000원 → 19,900원 (9% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [씨플 헬로키티 욕실화 슬리퍼](https://todaykitty.kr/items/cp-cpple-bath-slipper.html) | 18,880원 | 쿠팡 | 18,880원, 미끄럼방지 실내화 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 털 슬리퍼 (발핫팩 포함)](https://todaykitty.kr/items/cp-sanrio-fur-slipper.html) | 19,720원 | 쿠팡 | 39,500원 → 19,720원 (50% 할인), 겨울 룸슈즈 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 캔버스 토트백](https://todaykitty.kr/items/cp-kitty-canvas-tote.html) | 12,900원 | 쿠팡 | 정가 50,000원 → 12,900원 (74% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 리본 머리핀](https://todaykitty.kr/items/cp-kitty-ribbon-hairpin.html) | 9,900원 | 쿠팡 | 9,900원, 사이드 헤어클립 · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [베리시 X 헬로키티 트라이앵글 브라렛](https://todaykitty.kr/items/verish-hk-bralette.html) | 42,900원 | KREAM / 베리시 | 레이스 트리밍 + 헬로키티 패턴, 핑크·그레이 2색 42,900원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 로고 푸시업 브라 차콜](https://todaykitty.kr/items/verish-hk-pushup-bra.html) | 42,900원 | KREAM / 베리시 | 프론트에 키티 로고, 볼륨 잡아 주는 푸시업 브라 42,900원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 참 브라렛 SET 차콜](https://todaykitty.kr/items/verish-hk-charm-bralette-set.html) | 108,000원 | KREAM / 베리시 | 브라렛 + 팬티 + 참 장식까지 한 세트 108,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 보이쇼츠](https://todaykitty.kr/items/verish-hk-boyshort.html) | 각 19,900원 | KREAM / 베리시 | 하트·키티 패턴 보이쇼츠, 핑크·그레이 각 19,900원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 로고 브리프팬티 차콜](https://todaykitty.kr/items/verish-hk-brief.html) | 19,900원 | KREAM / 베리시 | 허리 밴드에 VERISH 로고, 차콜 브리프 19,900원 · 12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매
+- [베리시 X 헬로키티 슬립 그레이](https://todaykitty.kr/items/verish-hk-slip.html) | 64,000원 | KREAM / 베리시 | 촉감 좋은 민소매 슬립, 그레이 64,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 포인텔 릴렉스드 라운지웨어 세트 차콜](https://todaykitty.kr/items/verish-hk-loungewear-set.html) | 118,000원 | KREAM / 베리시 | 키티 전판 패턴 팬츠 + 프린트 상의, 118,000원 · 12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매
+- [베리시 X 헬로키티 포인텔 파자마 가디건 세트 아이보리](https://todaykitty.kr/items/verish-hk-cardigan-set.html) | 118,000원 | KREAM / 베리시 | 가디건 + 팬츠 + 스크런치 3종, 118,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 코튼 파자마 세트](https://todaykitty.kr/items/verish-hk-pajama-set.html) | 각 128,000원 | KREAM / 베리시 | 핑크 파이핑 + 키티 자수, 차콜·핑크 각 128,000원 · 12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매
+- [베리시 X 헬로키티 포인텔 버튼 파자마 브라탑 세트](https://todaykitty.kr/items/verish-hk-bratop-set.html) | 각 88,000원 | KREAM / 베리시 | 버튼 브라탑 + 쇼츠, 아이보리·차콜 각 88,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 포인텔 버튼 브라탑](https://todaykitty.kr/items/verish-hk-bratop.html) | 각 48,000원 | KREAM / 베리시 | 키티 자수 포인텔 브라탑, 차콜·아이보리 각 48,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 코튼 파자마 쇼츠 세트](https://todaykitty.kr/items/verish-hk-shorts-set.html) | 각 48,000원 | KREAM / 베리시 | 키티 패턴 반바지 파자마, 핑크·차콜 각 48,000원 · 11.27 KREAM 단독 선발매, 12.01부터 베리시 자사몰·성수 팝업에서도 판매
+- [베리시 X 헬로키티 타월 로브 아이보리](https://todaykitty.kr/items/verish-hk-towel-robe.html) | 88,000원 | KREAM / 베리시 | 샤워 후 걸치는 타월 원단 로브, 88,000원 · 12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매
+- [베리시 X 헬로키티 언더웨어 파우치 아이보리](https://todaykitty.kr/items/verish-hk-pouch.html) | 45,000원 | KREAM / 베리시 | 키티 얼굴 + 리본 손잡이 여행 파우치, 45,000원 · 12.12 KREAM 기준 일시품절, 12.01부터 자사몰·성수 팝업 판매
+- [베리시 X 헬로키티 6만 원 이상 구매 사은품](https://todaykitty.kr/items/verish-hk-gift.html) | 6만 원 이상 | KREAM / 베리시 | 로브 인형 또는 이어폰 세트 랜덤, 6만 원 이상 결제 시 · KREAM 선발매 사은품 이벤트 종료(11.27~12.04), 대체 증정 없음
+
+### 팝업·전시 · 7종
+- [TOP TOY 롯데월드몰 팝업 (헬로키티 센추리 웨딩)](https://todaykitty.kr/items/popup-toptoy-lotteworld.html) | 가격 확인 | 롯데월드몰 | 롯데월드몰 1층 아트리움 · 12.18 오픈 · 입장 무료 · 현장 대기 등록 후 순차 입장 · 회차별 한정 수량 추첨 판매
+- [베리시 X 헬로키티 팝업](https://todaykitty.kr/items/popup-verish-hello-kitty.html) | 가격 확인 | 베리시 성수 플래그십 | 성수 서연무장 1·2층 · 11:00~22:00 · 콜라보 상품 20종 · 예약 없이 현장 방문, 성수 서연무장점 단독
+- [산리오캐릭터즈 물음표 상점](https://todaykitty.kr/items/popup-sanrio-question-shop.html) | 가격 확인 | 용산 아이파크몰 | 용산 아이파크몰 6층 · 크리스마스 기프트숍 · 금·토·일·공휴일 네이버 사전예약, 평일은 현장 웨이팅
+- [바잇미 X 산리오캐릭터즈 부산 팝업](https://todaykitty.kr/items/popup-bitme-sanrio-busan.html) | 29,900~79,900원 | 롯데백화점 광복점 | 롯데백화점 광복점 B1 · 크리스마스 반려용품 · 예약 없이 현장 방문 · 금·토·일 뽑기 선착순 220명
+- [헬로키티 스위츠 마켓 나고야](https://todaykitty.kr/items/popup-hk-sweets-market-nagoya.html) | 550~3,850엔 | 마츠자쿠야 나고야점 | 마츠자쿠야 나고야점 본관 7층 · 초콜릿 테마 한정 · 입장 무료 · 회기 중 무휴 · 예약 없음
+- [팝인샌드 X 헬로키티 요코하마](https://todaykitty.kr/items/popup-pop-in-sand-yokohama.html) | 2,787엔 | 아카렌가 창고 | 아카렌가 창고 2호관 1층 · 키티 패키지 샌드 · 예약 없이 프리 판매 · 혼잡 시 정리권 배포
+- [하루히 X 산리오 캐릭터즈 팝업](https://todaykitty.kr/items/popup-haruhi-sanrio-marui.html) | 550~3,080엔 | 유라쿠초 마루이 | 유라쿠초 마루이 8층 · 하루히×헬로키티 굿즈 · 유라쿠초 12.25~1.10 · 난바 2027.1.16~24 · 11:00~19:00
+
+### 팬덤 · 2종
+- [스타벅스 X 헬로키티 리유저블컵 오픈런](https://todaykitty.kr/items/fandom-starbucks-openrun-guide.html) | 리셀 1만2천~2만6천원 | 스타벅스 | 그란데로 시키면 주던 컵, 시작 10분 만에 완판 · 1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준
+- [세븐일레븐 키티 다이어리 재입고](https://todaykitty.kr/items/fandom-seven-diary-restock.html) | 가격 확인 | 세븐일레븐 | 12월 23일 재입고 · 1차 6만 개 완판 · 세븐일레븐 공식 인스타그램 12.11 공지로 확인
+
+### 글로벌 · 47종
+- [산리오캐릭터즈 お守り風チャーム (일본 편의점 한정 8종)](https://todaykitty.kr/items/jp-cvs-kitty-omamori-charm-2026.html) | 792엔 | 일본 편의점 4사 (패밀리마트·로손·미니스톱·데일리야마자키) | 12.19 발매 · 792엔 · 헬로키티 등 전 8종 · 부적 모양 참 + 소원 미니 플레이트 · 전국 패밀리마트·로손·미니스톱·데일리야마자키 순차 발매 (점포별 시차 있음)
+- [ゆめきゅんリングBOX 쇼트케이크 디자인 (돈키호테·아피타·피아고 한정)](https://todaykitty.kr/items/jp-donki-kitty-ringbox-cake.html) | 1,320엔 | 돈키호테 계열점 · 아피타 · 피아고 | 케이크 박스 케이스에 마스코트링 · 1,320엔 · 전 6종 랜덤 (헬로키티 포함) · 전국 돈키호테 계열점·아피타·피아고 한정 · 블라인드 패키지(랜덤) · 점포별 재고 상이
+- [산리오캐릭터즈 트래블 아이템 3종 (돈키호테 한정)](https://todaykitty.kr/items/jp-donki-kitty-travel-items.html) | 1,099~3,959엔 | 돈키호테 (전국 취급 점포) | 12.20 발매 · 헬로키티 등 5캐릭터 · 수하물 커버·네임태그·3WAY 담요 · 전국 돈키호테 취급 점포 · 12/20(일)부터 순차 발매 (지역·점포별 입고 시기 상이)
+- [Ball&Chain 70s HELLO KITTY 컬렉션 (백·포치·라운드 포치)](https://todaykitty.kr/items/jp-ballchain-70s-kitty.html) | 4,950~7,150엔 | Ball&Chain KOBE 공식 온라인 · 고베점 | 12.19 발매 · 클래식 키티 자수 · 골드·실버 메탈릭 / 레드·아이보리 · Ball&Chain KOBE 공식 온라인스토어 · 고베점 · 12/19(토) 발매
+- [아베일 헬로키티 복주머니 2027 (산리오캐릭터즈 후쿠부쿠로)](https://todaykitty.kr/items/jp-avail-fukubukuro-2027.html) | 1,100~7,700엔 | 아베일 매장 · 시마무라 파크 | 12월 19일 매장 판매 시작 · 30종 1,100~7,700엔 · 1인 1점 · 전국 아베일 매장 · 온라인 '시마무라 파크' 선행 판매는 12/1 11:00 시작(일부 조기 완판)
+- [p+g design 3D 참 포치 헬로키티](https://todaykitty.kr/items/jp-pgdesign-3d-charm-pouch.html) | 1,870엔 | p+g design 공식 온라인스토어 | 실리콘 지퍼 포치 + 카라비너 · 화이트·브라운·모노톤 3색 · 공식 온라인스토어 · 일본 전국 잡화점·전문점 병행 판매
+- [AWAJI HELLO KITTY APPLE LAND 크리스마스 캠페인](https://todaykitty.kr/items/jp-awaji-kitty-xmas-2026.html) | 판매처 확인 | AWAJI HELLO KITTY APPLE LAND (아와지섬) | 5,500엔 이상 무료배송 · 시설 한정 굿즈 (오토히메 인형 등) · 공식 온라인숍 · 기간 중 5,500엔 이상 구매 시 무료배송
+- [헬로키티 × 헤랄보니 티셔츠·파커 (퓨어로랜드)](https://todaykitty.kr/items/jp-heralbony-puroland-wear.html) | 4,180엔 ~ 9,900엔 | 산리오 퓨어로랜드 | 4,180엔·9,900엔 · 퓨어로랜드 3층 엔트런스 왜건 · 퓨어로랜드 3층 엔트런스 왜건 · 재고 소진 시 종료
+- [오토나노오샤레테초우 大人のおしゃれ手帖 增刊 2026.11 (헬로키티 토트백&파우치)](https://todaykitty.kr/items/kyobo-osyare-techo-kitty-tote-bag.html) | 17,500원 | 교보문고 | 17,500원, 부록 토트백+파우치, 무료배송 · 2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [인레드 IN RED 2026.12 (헬로키티 똑딱이 파우치)](https://todaykitty.kr/items/kyobo-inred-kitty-pouch.html) | 17,600원 | 교보문고 | 17,600원, 부록 똑딱이 파우치 · 2026-12-13 교보문고 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [9090girl X 헬로키티 2차 컬렉션](https://todaykitty.kr/items/global-9090girl-kitty-2nd.html) | 2,300~15,900엔 | YZ STORE · 9090 매장 | 12.18 21:00 온라인 · 12.19 매장 18곳 · 13종 · 일본 현지 판매. 국내 발매·해외 배송은 아직 공지 없음
+- [mezzo piano X 산리오캐릭터즈 2차](https://todaykitty.kr/items/global-mezzo-piano-sanrio.html) | 3,696엔~ | 산리오 재팬 | 12.10 발매 · 마스코트홀더 3,696엔 · 산리오 직영점·백화점·온라인, 수량 제한
+- [OJAGA DESIGN X 헬로키티 레더 24종](https://todaykitty.kr/items/global-ojaga-leather.html) | 4,950엔~ | 히키다시 스토어 | 12.10 예약 · 카드케이스 13,200엔 · 히키다시 스토어 예약, 2027년 2월 순차 발송
+- [아베일 X 산리오 신작 굿즈](https://todaykitty.kr/items/global-avail-sanrio.html) | 가격 확인 | 산리오 재팬 | 12.12 발매 · 키티 체크백·침구 · 아베일 점포 판매, 가격 미확인
+- [CASETiFY X 헬로키티 Y2K 컬렉션](https://todaykitty.kr/items/casetify-hello-kitty-y2k.html) | 6,380~16,060엔 | CASETiFY | 라인스톤 케이스 · 3D 리본 맥세이프 그립, 세계 동시 발매 · 12.08 11:00(JST) 온라인 동시 오픈, 일본 10개 매장·국내 15개 매장
+- [Urban Sophistication X 헬로키티 케이스 4종](https://todaykitty.kr/items/urban-sophistication-hello-kitty.html) | 20,200~28,100엔 | Urban Sophistication Tokyo | 파퍼·소프·도 케이스, 라포레 하라주쿠 2F 발매 · 라포레 하라주쿠 2F·공식 온라인스토어·UNiCASE 공식몰
+- [유니클로 UT X 헬로키티 리본 컬렉션](https://todaykitty.kr/items/uniqlo-ut-hello-kitty.html) | 각 1,990엔 | 유니클로 | 박시핏 그래픽 티셔츠 4종, 각 1,990엔 · 일본 UT 풀라인업 매장·온라인스토어. 국내 출시 일정은 미확인
+- [시마무라 헬로키티 레이디스 6점 세트 해피백](https://todaykitty.kr/items/jp-shimamura-happybag-kitty-6set.html) | 3,300엔 | 시마무라 (전국 매장 · 시마무라 파크) | 3,300엔 · 매장 12.16~ / 온라인 15:00~ · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 점수 제한 있음
+- [시마무라 쿠로미 레이디스 6점 세트 해피백](https://todaykitty.kr/items/jp-shimamura-happybag-kuromi-6set.html) | 3,300엔 | 시마무라 (전국 매장 · 시마무라 파크) | 3,300엔 · 키티 세트와 별개 캐릭터 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 점수 제한 있음
+- [시마무라 산리오 캐릭터즈 양말 6족 세트 (긴차쿠 파우치 포함)](https://todaykitty.kr/items/jp-shimamura-socks6-sanrio.html) | 1,100엔 | 시마무라 매장 | 1,100엔 · 매장만 · 레이디스 23~25cm · 2026-12-16 확인 · 전국 시마무라 매장만 (공식 안내에 온라인 판매 없음)
+- [헬로키티 × 에투알 에 그리오트 봉제인형 S (체리)](https://todaykitty.kr/items/jp-kiddyland-etoile-plush-s.html) | 3,960엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,960엔 · 파티 데코레이팅 16종 중 최고가 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 봉제인형 페어 마스코트 (체리)](https://todaykitty.kr/items/jp-kiddyland-etoile-pair-mascot.html) | 3,630엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,630엔 · 2개 1조 마스코트 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~ · 온라인은 12/16 08:20 기준 품절
+- [헬로키티 × 에투알 에 그리오트 트레이딩 하트 캔배지 (5종 랜덤)](https://todaykitty.kr/items/jp-kiddyland-etoile-heart-canbadge.html) | 660엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 660엔 · 블라인드 5종 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 트레이딩 아크릴 마커 참 (4종 랜덤)](https://todaykitty.kr/items/jp-kiddyland-etoile-marker-charm.html) | 990엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 990엔 · 블라인드 4종 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 트레이딩 아크릴 카라비너 (4종 랜덤)](https://todaykitty.kr/items/jp-kiddyland-etoile-carabiner.html) | 1,320엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 1,320엔 · 블라인드 4종 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 클리어 멀티 스티커](https://todaykitty.kr/items/jp-kiddyland-etoile-clear-multi-sticker.html) | 770엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 770엔 · 파티 데코레이팅 최저가 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~ · 온라인은 12/16 08:20 기준 품절
+- [헬로키티 × 에투알 에 그리오트 페어 아크릴 키홀더 (2개 세트)](https://todaykitty.kr/items/jp-kiddyland-etoile-pair-keyholder.html) | 1,650엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 1,650엔 · 2개 1세트 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 비즈 참](https://todaykitty.kr/items/jp-kiddyland-etoile-beads-charm.html) | 2,750엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 2,750엔 · 체인 참 장식 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 클리어 파우치](https://todaykitty.kr/items/jp-kiddyland-etoile-clear-pouch.html) | 3,080엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,080엔 · 투명 파우치 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 스냅 버튼 미니 파우치](https://todaykitty.kr/items/jp-kiddyland-etoile-mini-pouch.html) | 2,420엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 2,420엔 · 스냅 버튼 여밈 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 긴차쿠 토트](https://todaykitty.kr/items/jp-kiddyland-etoile-kinchaku-tote.html) | 3,850엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,850엔 · 조임주머니형 토트 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 커트러리 세트 (포크·스푼)](https://todaykitty.kr/items/jp-kiddyland-etoile-cutlery.html) | 1,870엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 1,870엔 · 포크와 스푼 2개 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 플레이트](https://todaykitty.kr/items/jp-kiddyland-etoile-plate.html) | 3,630엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,630엔 · 지름 165mm · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 포스트카드 세트 (4장)](https://todaykitty.kr/items/jp-kiddyland-etoile-postcard.html) | 660엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 660엔 · 4장 1세트 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 에코백](https://todaykitty.kr/items/jp-kiddyland-etoile-eco-bag.html) | 2,750엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 2,750엔 · W390×H300×D130mm · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [헬로키티 × 에투알 에 그리오트 서모 보틀](https://todaykitty.kr/items/jp-kiddyland-etoile-thermo-bottle.html) | 3,520엔 | 키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인 | 3,520엔 · 보온 병 · 2026-12-16 확인 · 온라인 12/14 12:00 선행예약(발송 12/18 이후 순차) · 매장 12/18~
+- [시마무라 milky × 산리오캐릭터즈 캔디형 포치 (키티·쿠로미)](https://todaykitty.kr/items/jp-shimamura-milky-candy-pouch.html) | 1,639엔 | 시마무라 (전국 매장 · 시마무라 파크) | 1,639엔 · 사탕 모양 멀티 포치 · 12.16 매장·15시 온라인 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 키라키라 클리어 포치](https://todaykitty.kr/items/jp-shimamura-milky-clear-pouch.html) | 1,419엔 | 시마무라 (전국 매장 · 시마무라 파크) | 1,419엔 · 반짝이는 투명 포치 · 12.16 매장·15시 온라인 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 아크릴 키홀더](https://todaykitty.kr/items/jp-shimamura-milky-keyholder.html) | 759엔 | 시마무라 (전국 매장 · 시마무라 파크) | 759엔 · 캐릭터 윤곽 그대로 자른 아크릴 · 12.16 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 스티커](https://todaykitty.kr/items/jp-shimamura-milky-sticker.html) | 429엔 | 시마무라 (전국 매장 · 시마무라 파크) | 429엔 · milky 라인 최저가 · 12.16 매장·15시 온라인 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 레이디스 풀오버](https://todaykitty.kr/items/jp-shimamura-milky-pullover.html) | 1,639엔 | 시마무라 (전국 매장 · 시마무라 파크) | 1,639엔 · 가슴 한 점 자수 · 12.16 매장·15시 온라인 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 사가라 자수 풀오버](https://todaykitty.kr/items/jp-shimamura-milky-sagara-pullover.html) | 2,189엔 | 시마무라 (전국 매장 · 시마무라 파크) | 2,189엔 · 등판까지 자수 디자인 · 12.16 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [시마무라 milky × 산리오캐릭터즈 레이디스 릴랙싱 팬츠](https://todaykitty.kr/items/jp-shimamura-milky-relaxing-pants.html) | 1,639엔 | 시마무라 (전국 매장 · 시마무라 파크) | 1,639엔 · 전면 총무늬 · 12.16 매장·15시 온라인 · 2026-12-16 확인 · 매장 12/16~, 시마무라 파크 온라인 12/16 15:00~ · 후쿠오카 텐진점은 일부 미입고
+- [산리오하우스 My Stars 액세서리 포치 (전 12색)](https://todaykitty.kr/items/jp-sanrio-house-mystars-accessory-pouch.html) | 5,390엔 | 산리오하우스 (매장 4곳 · 공식 온라인숍) | 5,390엔 · 12별자리 캐릭터 자수 · 12.17 매장·12시 온라인 · 2026-12-16 확인 · 매장 12/17 오픈 시각~ (정리권 배포) · 공식 온라인숍 12/17 12:00~
+- [산리오하우스 My Stars 핸드타월 (전 12색)](https://todaykitty.kr/items/jp-sanrio-house-mystars-hand-towel.html) | 1,540엔 | 산리오하우스 (매장 4곳 · 공식 온라인숍) | 1,540엔 · 네이비 바탕 별무늬 자수 · 12.17 매장·12시 온라인 · 2026-12-16 확인 · 매장 12/17 오픈 시각~ (정리권 배포) · 공식 온라인숍 12/17 12:00~
+- [VIS × 헬로키티 트위드 페이스 포치 참](https://todaykitty.kr/items/jp-vis-kitty-tweed-face-pouch.html) | 3,949엔 | VIS (각 점포 · 자도르 쥰 온라인) | 3,949엔 · 트위드 리본·체인 스트랩, 12.24 발매 · 2026-12-16 확인 · 12/24(목) VIS 각 점포와 자도르 쥰 온라인 발매
+- [산리오 윈터엔젤 디자인 시리즈 8종 (마스코트홀더·키홀더·미니미러)](https://todaykitty.kr/items/jp-sanrio-winter-angel.html) | 693~3,300엔 | 산리오 직영점·백화점 산리오 코너 · 산리오 온라인숍 (일본) | 693~3,300엔 · 12월 17일 일본 발매 · 1인 2개까지 · 2026-12-17 확인 · 일본 산리오 직영점·백화점 코너 12/17~20, 온라인숍 12/17~23 판매 · 국내 판매처 없음
+
+### 크리에이터샵 · 93종
+- [헬로 키티 문구 학용품 선물 세트 (필통·볼펜·칫솔)](https://todaykitty.kr/items/cshop-stationery-supply-set-kitty.html) | 51,900원 | 크리에이터샵 | 51,900원 · 무료배송 · 졸업·입학 선물 세트 · 2026-12-17 22:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 맥세이프 그립톡 (헬로키티)](https://todaykitty.kr/items/cshop-griptok-magsafe-kitty.html) | 18,400원 | 크리에이터샵 | 정가 21,400원 → 18,400원 (14% 할인) · 리뷰 115개 · 평점 4.81 · 2026-12-16 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 키티 블랙 메쉬 파우치](https://todaykitty.kr/items/cshop-pouch-black-mesh-kitty.html) | 7,900원 | 크리에이터샵 | 정가 9,900원에서 20% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 벌꿀 코스튬 키링](https://todaykitty.kr/items/cshop-keyring-bee-costume-kitty.html) | 5,900원 | 크리에이터샵 | 5,900원 · 배송비 3,000원 · 국내 라이선스 8cm · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [빼꼼 키티 맥세이프 카드지갑 케이스](https://todaykitty.kr/items/cshop-case-card-magsafe-kitty.html) | 22,000원 | 크리에이터샵 | 22,000원 · 배송비 3,000원 (5만 원 이상 무료) · 아이폰 17·16·15 기종 선택 · 2026-12-16 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [아이폰16 프로 케이스 (헬로키티)](https://todaykitty.kr/items/cshop-case-iphone16-pro-kitty.html) | 18,900원 | 크리에이터샵 | 정가 23,000원에서 17% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 윈도우 사각 파우치](https://todaykitty.kr/items/cshop-pouch-window-square-kitty.html) | 20,500원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 골드참 파우치](https://todaykitty.kr/items/cshop-pouch-gold-charm-kitty.html) | 12,900원 | 크리에이터샵 | 정가 15,900원에서 19% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 50주년 파우치 (80s 블랙)](https://todaykitty.kr/items/cshop-pouch-50th-80s-black.html) | 4,040원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [리틀미미 헬로키티 구체관절 인형](https://todaykitty.kr/items/cshop-doll-littlemimi-kitty.html) | 13,900원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 손가락 인형 세트](https://todaykitty.kr/items/cshop-doll-finger-puppet-set.html) | 12,900원 | 크리에이터샵 | 정가 16,000원 → 12,900원 (19% 할인) · 배송비 3,000원 · 2026-12-17 크리에이터샵 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 볼빨간 헬로키티 사운드 인형](https://todaykitty.kr/items/cshop-doll-sound-blush-kitty.html) | 26,900원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 컵앤스트로 250ml](https://todaykitty.kr/items/cshop-cup-straw-kitty-250.html) | 6,800원 | 크리에이터샵 | 정가 8,500원 → 6,800원 (20% 할인) · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 원터치 어깨끈 물통 480ml](https://todaykitty.kr/items/cshop-bottle-one-touch-480.html) | 13,700원 | 크리에이터샵 | 정가 19,320원 → 13,700원 (29% 할인) · 어깨끈 원터치 물통 480ml · 2026-12-17 크리에이터샵 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 퍼피벌룬 스텐 머그보틀](https://todaykitty.kr/items/cshop-mugbottle-puppyballoon.html) | 29,000원 | 크리에이터샵 | 정가 35,000원 → 29,000원 (17% 할인) · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 겨울 수면양말](https://todaykitty.kr/items/cshop-socks-winter-bed-sanrio.html) | 3,000원 | 크리에이터샵 | 배송비 3,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 주니어 양말 5켤레 세트](https://todaykitty.kr/items/cshop-socks-junior-5set-sanrio.html) | 9,900원 | 크리에이터샵 | 정가 21,900원에서 54% 할인 · 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 빅리본 젓가락세트](https://todaykitty.kr/items/cshop-chopsticks-big-ribbon.html) | 6,250원 | 크리에이터샵 | 정가 6,320원에서 1% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 이중 스텐 텀블러 350ml](https://todaykitty.kr/items/cshop-tumbler-steel-350-kitty.html) | 21,600원 | 크리에이터샵 | 정가 30,000원 → 21,600원 (28% 할인) · 무료배송 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 도시락통](https://todaykitty.kr/items/cshop-lunchbox-kitty.html) | 11,900원 | 크리에이터샵 | 11,900원 · 360ml 1단 도시락 · 배송비 3,000원 (10만 원 이상 무료) · 2026-12-17 크리에이터샵 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [헬로키티 서머 데이즈 바스타올](https://todaykitty.kr/items/cshop-towel-bath-summer-days.html) | 16,500원 | 크리에이터샵 | 정가 18,000원에서 8% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 소프트 핸드타올 5P (헬로키티)](https://todaykitty.kr/items/cshop-towel-hand-5p-kitty.html) | 30,400원 | 크리에이터샵 | 정가 38,000원에서 20% 할인 · 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [키티 핑크 봉봉 드롭 스티커](https://todaykitty.kr/items/cshop-sticker-bongbong-drop.html) | 3,900원 | 크리에이터샵 | 정가 8,900원에서 56% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 클립 북클립](https://todaykitty.kr/items/cshop-clip-book-kitty.html) | 6,800원 | 크리에이터샵 | 정가 7,900원에서 13% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 문구세트 2종](https://todaykitty.kr/items/cshop-stationery-set-2-kitty.html) | 39,800원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 얼굴쿠션 (레드클래식)](https://todaykitty.kr/items/cshop-cushion-face-red-classic.html) | 19,800원 | 크리에이터샵 | 정가 25,000원 → 19,800원 (20% 할인) · 배송비 3,000원 · 2026-12-17 크리에이터샵 확인 (19,800원 (정가 25,000원, 20% 할인))
+- [헬로키티 도자기 머그잔](https://todaykitty.kr/items/cshop-mug-ceramic-kitty.html) | 25,600원 | 크리에이터샵 | 정가 28,200원 → 25,600원 (9% 할인) · 배송비 2,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 키링 워터볼](https://todaykitty.kr/items/cshop-keyring-waterball-kitty.html) | 8,900원 | 크리에이터샵 | 정가 9,900원에서 10% 할인 · 배송비 3,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 프린세스 인형 키링](https://todaykitty.kr/items/cshop-doll-princess-keyring.html) | 14,900원 | 크리에이터샵 | 정가 20,000원 → 14,900원 (25% 할인) · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 실리콘 동전 지갑 (헬로키티)](https://todaykitty.kr/items/cshop-wallet-coin-silicone-kitty.html) | 12,800원 | 크리에이터샵 | 정가 17,100원에서 25% 할인 · 배송비 3,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 미니 스트랩 레디백](https://todaykitty.kr/items/cshop-bag-mini-strap-ready.html) | 19,200원 | 크리에이터샵 | 정가 24,000원 → 19,200원 (20% 할인) · 기내용 미니 레디백 · 2026-12-17 크리에이터샵 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 모니터 플로키 미니 피규어](https://todaykitty.kr/items/cshop-figure-monitor-flokey.html) | 12,900원 | 크리에이터샵 | 정가 19,900원에서 35% 할인 · 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 코디팝 2종세트 (헬로키티·마이멜로디)](https://todaykitty.kr/items/cshop-figure-codipop-2set.html) | 13,900원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 접이식 거울빗 (헬로키티)](https://todaykitty.kr/items/cshop-comb-folding-mirror-kitty.html) | 12,400원 | 크리에이터샵 | 정가 16,600원에서 25% 할인 · 배송비 3,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 윙크 키티 맥세이프 그립톡](https://todaykitty.kr/items/cshop-griptok-wink-kitty-magsafe.html) | 19,900원 | 크리에이터샵 | 19,900원 · 배송비 3,000원 (5만 원 이상 무료) · 리뷰 1개 · 2026-12-16 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [스위머 큐티섹시 키티 그립톡](https://todaykitty.kr/items/cshop-griptok-swimmer-cutesexy-kitty.html) | 14,800원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 룸투어 키티 카드지갑](https://todaykitty.kr/items/cshop-wallet-roomtour-kitty-magsafe.html) | 15,900원 | 크리에이터샵 | 정가 25,000원에서 36% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 큐티 키티 마이멜로디·쿠로미 맥세이프 카드지갑 5종](https://todaykitty.kr/items/cshop-wallet-cutie-kitty-magsafe.html) | 21,900원 | 크리에이터샵 | 큐티키티·시나모롤·마이멜로디·포차코·쿠로미 5색 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 키티 다이어리 스티커](https://todaykitty.kr/items/cshop-sticker-diary-kitty.html) | 5,400원 | 크리에이터샵 | 정가 8,900원에서 39% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 다꾸 스티커 세트](https://todaykitty.kr/items/cshop-sticker-deco-set-sanrio.html) | 5,900원 | 크리에이터샵 | 정가 8,900원에서 33% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 캐릭터 양말 기획전](https://todaykitty.kr/items/cshop-socks-fashion-sanrio.html) | 2,500원 | 크리에이터샵 | 정가 4,900원에서 48% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 통통바디필로우 (레드)](https://todaykitty.kr/items/cshop-pillow-body-redclassic-kitty.html) | 27,800원 | 크리에이터샵 | 정가 32,000원 → 27,800원 (13% 할인) · 무료배송 · 2026-12-17 크리에이터샵 확인 (27,800원 (정가 32,000원, 13% 할인))
+- [산리오 사각바디필로우 (버블드림)](https://todaykitty.kr/items/cshop-pillow-square-bubbledream-sanrio.html) | 19,900원 | 크리에이터샵 | 정가 24,900원에서 20% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 원형바디필로우](https://todaykitty.kr/items/cshop-pillow-round-sanrio.html) | 19,800원 | 크리에이터샵 | 정가 23,000원에서 13% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 팝 스티커 20P세트](https://todaykitty.kr/items/cshop-sticker-pop-20p-sanrio.html) | 13,900원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 아원츄 탑꾸 스티커 6P](https://todaykitty.kr/items/cshop-sticker-oneuchu-6p-sanrio.html) | 14,900원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 어린이 투명 우산](https://todaykitty.kr/items/cshop-umbrella-clear-kids-kitty.html) | 15,900원 | 크리에이터샵 | 15,900원 · 배송비 3,000원 · 2026-12-17 크리에이터샵 확인 (15,900원)
+- [헬로키티 화장품 파우치 S·M](https://todaykitty.kr/items/cshop-pouch-cosmetic-kitty.html) | 14,500원 | 크리에이터샵 | 정가 14,900원에서 2% 할인 · 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 바스타월 60x120cm](https://todaykitty.kr/items/cshop-towel-bath-60x120-kitty.html) | 18,190원 | 크리에이터샵 | 정가 18,380원에서 1% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 마슈구미 젓가락 3P](https://todaykitty.kr/items/cshop-chopsticks-bamboo-mashugumi-kitty.html) | 6,510원 | 크리에이터샵 | 정가 6,580원에서 1% 할인 · 16cm 대나무젓가락 3P · 배송비 3,000원 · 2026-12-16 크리에이터샵·오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [우드 태닝키티 인형 키링](https://todaykitty.kr/items/cshop-keyring-wood-tanning-kitty.html) | 9,900원 | 크리에이터샵 | 정가 15,900원 → 9,900원 (37% 할인) · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 포켓지갑](https://todaykitty.kr/items/cshop-wallet-pocket-sanrio.html) | 10,900원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 북클립 마이스케쥴 다이어리](https://todaykitty.kr/items/cshop-diary-bookclip-myschedule.html) | 9,500원 | 크리에이터샵 | 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [PWX 헬로키티 제니 슬리퍼](https://todaykitty.kr/items/cshop-slipper-pwx-jenny-kitty.html) | 12,000원 | 크리에이터샵 | 정가 15,000원에서 20% 할인 · 배송비 무료 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 하트투게더 키티 카드지갑](https://todaykitty.kr/items/cshop-wallet-card-hearttogether-kitty.html) | 22,000원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 히팝 키티 카드지갑](https://todaykitty.kr/items/cshop-wallet-card-hipop-kitty.html) | 22,000원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 큐티 키티 범퍼 카드지갑 케이스](https://todaykitty.kr/items/cshop-wallet-card-cutie-kitty.html) | 22,000원 | 크리에이터샵 | 큐티 키티 패턴 범퍼형 카드지갑 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 에어로 스파크티 3개](https://todaykitty.kr/items/cshop-golf-tee-hello-kitty.html) | 12,500원 | 크리에이터샵 | 배송비 3,100원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 베어 키티 맥세이프 그립톡](https://todaykitty.kr/items/cshop-griptok-bear-kitty-magsafe.html) | 19,900원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 목욕 키티 맥세이프 그립톡](https://todaykitty.kr/items/cshop-griptok-bath-kitty-magsafe.html) | 15,400원 | 크리에이터샵 | 정가 24,000원에서 36% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [스위머 앞머리 키티 그립톡](https://todaykitty.kr/items/cshop-griptok-swimmer-front-kitty.html) | 14,800원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 하트팝 키티 카드지갑](https://todaykitty.kr/items/cshop-wallet-card-heartpop-kitty.html) | 15,900원 | 크리에이터샵 | 정가 25,000원에서 36% 할인 · 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 어텐션 키티 그립톡 카드지갑](https://todaykitty.kr/items/cshop-wallet-card-attention-kitty.html) | 23,900원 | 크리에이터샵 | 배송비 3,000원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 키티 보틀 워터볼 키링](https://todaykitty.kr/items/cshop-keyring-bottle-waterball-kitty.html) | 8,900원 | 크리에이터샵 | 정가 9,900원 → 8,900원 (10% 할인) · 배송비 3,500원 · 2026-12-12 크리에이터샵 등록 · 쇼핑 커넥트 제휴 링크
+- [2027년 한교동 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-hangyodong.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [2027년 포차코 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-pochacco.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [2027년 키티 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-kitty.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [2027년 마이멜로디 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-mymelody.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [2027년 쿠로미 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-kuromi.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [2027년 시나모롤 다이어리 (먼슬리)](https://todaykitty.kr/items/cshop-2027-diary-cinnamoroll.html) | 3,000원 | 크리에이터샵 | 3,000원 (정가 3,500원) · 산리오프렌즈 신년 다이어리 · 2026-12-15 크리에이터샵 등록 확인 · 배송비 3,000원
+- [9090girl × HELLO KITTY Gal Kitty 키링](https://todaykitty.kr/items/cshop-9090gal-kitty-keychain.html) | 75,290원 | 크리에이터샵 | 75,290원 · 무료배송 · 9090girl 콜라보 · 2026-12-17 19:30 크리에이터샵 재확인 · 무료배송 (같은 날 13:00 74,510원 → 75,290원)
+- [9090 헬로키티 토트 백](https://todaykitty.kr/items/cshop-9090-kitty-tote-bag.html) | 79,630원 | 크리에이터샵 | 79,630원 · 무료배송 · 9090girl 콜라보 · 2026-12-17 22:00 크리에이터샵 재확인 · 무료배송 (같은 날 19:30 85,330원 → 79,630원)
+- [9090 HELLO KITTY 콜라보 캔뱃지](https://todaykitty.kr/items/cshop-9090-kitty-can-badge.html) | 53,290원 | 크리에이터샵 | 53,290원 · 무료배송 · 9090girl 콜라보 · 2026-12-17 크리에이터샵 상품 목록·검색에서 미노출 (12.15 확인 당시 목록에 있었음 · 판매 상태 미확인)
+- [BAGGU 바쿠 런치백 산리오 헬로키티](https://todaykitty.kr/items/cshop-pouch-baggu-lunchbag-kitty.html) | 53,200원 | 크리에이터샵 | 53,200원 · 배송비 3,000원 · 보냉 런치백 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 N펀키보이
+- [헬로키티 대용량 화장품파우치 (퍼플)](https://todaykitty.kr/items/cshop-pouch-cosmetic-large-purple.html) | 17,000원 | 크리에이터샵 | 17,000원 · 배송비 3,000원 · 대용량 메이크업박스 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [다잇하우스 헬로키티 멀티 파우치](https://todaykitty.kr/items/cshop-pouch-multi-daithouse-kitty.html) | 18,500원 | 크리에이터샵 | 18,500원 · 배송비 3,000원 (3만 원 이상 무료) · 여행용 멀티 수납 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [헬로키티 심플 사각 파우치 2컬러](https://todaykitty.kr/items/cshop-pouch-square-simple-2color.html) | 15,000원 | 크리에이터샵 | 정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원 (3만 원 이상 무료) · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [헬로키티 메쉬 미니 파우치](https://todaykitty.kr/items/cshop-pouch-mesh-mini-kitty.html) | 8,900원 | 크리에이터샵 | 정가 10,000원 → 8,900원 (11% 할인) · 배송비 3,000원 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 패턴 사각 파우치](https://todaykitty.kr/items/cshop-pouch-square-pattern-kitty.html) | 15,000원 | 크리에이터샵 | 정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [헬로키티 PVC 대용량 파우치](https://todaykitty.kr/items/cshop-pouch-pvc-large-kitty.html) | 10,000원 | 크리에이터샵 | 정가 12,000원 → 10,000원 (16% 할인) · 배송비 3,000원 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [헬로키티 별패턴 파우치](https://todaykitty.kr/items/cshop-pouch-star-pattern-kitty.html) | 15,000원 | 크리에이터샵 | 정가 17,000원 → 15,000원 (11% 할인) · 배송비 3,000원 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [헬로키티 폼 핸들 파우치](https://todaykitty.kr/items/cshop-pouch-foam-handle-kitty.html) | 22,500원 | 크리에이터샵 | 정가 24,500원 → 22,500원 (8% 할인) · 배송비 3,000원 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크 · 판매 스마트스토어 다잇하우스
+- [일본식 레오파드핑크 파우치](https://todaykitty.kr/items/cshop-pouch-leopard-pink-jp.html) | 12,610원 | 크리에이터샵 | 정가 16,820원 → 12,610원 (25% 할인) · 무료배송 · 2026-12-15 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 북유럽 멜라민 머그컵 270ml](https://todaykitty.kr/items/cshop-mug-melamine-nordic-270.html) | 4,710원 | 크리에이터샵 | 정가 4,760원 → 4,710원 (1% 할인) · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 얼굴머그컵 240ml (레드)](https://todaykitty.kr/items/cshop-mug-face-240-red.html) | 6,900원 | 크리에이터샵 | 정가 6,970원 → 6,900원 (1% 할인) · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [키티 에어팟 케이스 (프로3·전기종 키링 세트)](https://todaykitty.kr/items/cshop-case-airpods-kitty-keyring.html) | 7,900원 | 크리에이터샵 | 정가 13,900원 → 7,900원 (43% 할인) · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 헬로키티 편지지 세트 G](https://todaykitty.kr/items/cshop-stationery-letter-set-kitty.html) | 2,780원 | 크리에이터샵 | 2,780원 · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 얼굴 동전지갑 (지퍼 미니 파우치)](https://todaykitty.kr/items/cshop-money-pouch-face-kitty.html) | 3,150원 | 크리에이터샵 | 정가 3,500원 → 3,150원 (10% 할인) · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [산리오 글리터 PVC 클리어 파우치](https://todaykitty.kr/items/cshop-wallet-card-glitter-pvc.html) | 2,960원 | 크리에이터샵 | 2,960원 · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [BAGGU 바쿠 헬로키티 참 키링 미니 파우치](https://todaykitty.kr/items/cshop-keyring-baggu-charm-mini-pouch.html) | 39,500원 | 크리에이터샵 | 39,500원 · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [헬로키티 원터치 텀블러 360ml](https://todaykitty.kr/items/cshop-tumbler-one-touch-360.html) | 32,000원 | 크리에이터샵 | 32,000원 · 무료배송 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [키티 인형 키링 (하운드투스 패턴)](https://todaykitty.kr/items/cshop-keyring-doll-houndstooth.html) | 6,900원 | 크리에이터샵 | 정가 9,000원 → 6,900원 (23% 할인) · 배송비 3,000원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+- [라이즈올5 헬로키티 데코 스티커](https://todaykitty.kr/items/cshop-sticker-deco-riseall.html) | 3,200원 | 크리에이터샵 | 정가 4,000원 → 3,200원 (20% 할인) · 배송비 3,500원 · 2026-12-17 13:00 크리에이터샵 신규 등록 · 쇼핑 커넥트 제휴 링크
+
+### 여행·티켓 · 2종
+- [도쿄 산리오 퓨로랜드 티켓](https://todaykitty.kr/items/klook-puroland-ticket.html) | 28,300원 | 클룩(Klook) | 1일 티켓 28,300원, 4인 그룹 27,900원 · 2026-12-13 클룩(Klook) 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+- [산리오 하모니랜드 입장권 (오이타)](https://todaykitty.kr/items/klook-harmonyland-ticket.html) | 25,200원 | 클룩(Klook) | 정가 26,300원 → 25,200원 (4% 할인) · 2026-12-13 클룩(Klook) 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
+
+### 굿즈·신상 · 3종
+- [초코볼 X 산리오캐릭터즈](https://todaykitty.kr/items/jp-chocoball-sanrio.html) | 990~2,596엔 | 산리오숍 | 키티가 교로짱 모자를 쓴 5종 세트 · 산리오숍 · 산리오 직영점·백화점 산리오 코너·산리오 온라인숍
+- [산리오 갸르베비 프라이즈](https://todaykitty.kr/items/jp-gal-baby-prize.html) | 경품 | 게임센터 | 판다 모자 쓴 키티 BIG 봉제 · 게임센터 경품 · 전국 어뮤즈먼트 시설 · 12월부터 순차
+- [산리오하우스 12별자리 아이섀도우](https://todaykitty.kr/items/jp-sanrio-house-mystars.html) | 2,200엔 | 산리오하우스 | 양자리 헬로키티 포함 12색 · 1색 2,200엔 · 산리오하우스 5개 매장 12.17 오픈 시 · 온라인 같은 날 12:00

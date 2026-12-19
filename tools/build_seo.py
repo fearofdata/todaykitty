@@ -2,7 +2,7 @@
 """오늘의키티 SEO·GEO(AI 검색) 자산을 data.json 실측값에서 생성한다.
 
 - index.html <head> 안의 SEO-LD 마커 블록에 JSON-LD(WebSite+Organization / ItemList / FAQPage)를 넣는다.
-- robots.txt (AI 크롤러 허용) / sitemap.xml(상품 177쪽 포함) / llms.txt 를 만든다.
+- robots.txt (AI 크롤러 허용) / sitemap.xml(상품 177쪽 포함) / llms.txt / llms-full.txt 를 만든다.
 - 메인·가이드에 보이는 FAQ 섹션과 FAQPage JSON-LD를 같은 문장으로 넣는다(마커 블록).
 
 data.json 이 갱신되면 `python3 tools/build_seo.py` 한 번으로 수치가 함께 움직인다.
@@ -484,6 +484,19 @@ def robots_txt():
             "User-agent: Google-Extended",
             "Allow: /",
             "",
+            "# 실시간 AI 검색·쇼핑·에이전트 크롤러 허용 (GEO)",
+            "User-agent: OAI-SearchBot",
+            "Allow: /",
+            "",
+            "User-agent: ChatGPT-User",
+            "Allow: /",
+            "",
+            "User-agent: Applebot-Extended",
+            "Allow: /",
+            "",
+            "User-agent: Bytespider",
+            "Allow: /",
+            "",
             "Sitemap: " + BASE + "sitemap.xml",
             "",
         ]
@@ -650,6 +663,7 @@ def llms_txt(data, qa, updated):
     out.append("- %scalendar.html — 신상 캘린더: 월간 달력 + 일자별 타임라인(발매·재입고·팝업 마감 D-day)" % BASE)
     out.append("- %schemi.html — 키티 궁합: 1974-11-01생 키티 사주(갑인·갑술·병오)·오늘 일진·방문자 생년월일 케미 계산(브라우저에서 계산, 서버 전송 없음)" % BASE)
     out.append("- %sitems/index.html — 전체 상품 %d종 목록(카테고리별)" % (BASE, len(items)))
+    out.append("- %sllms-full.txt — 전체 상품 %d종 가격·판매처·개별 링크 카탈로그" % (BASE, len(items)))
     out.append("- %sitems/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일" % BASE)
     out.append("- %sguides/<slug>.html — 가이드 13편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드, 겨울방 홈데코, 연말 선물·파티, 연말 홈파티 식기" % BASE)
     out.append("- %sarchive.html — 2026년 키티 사건·발매 아카이브" % BASE)
@@ -677,6 +691,63 @@ def llms_txt(data, qa, updated):
     out.append("- 운영: 오늘의키티(개인 운영). 산리오·각 브랜드와 공식 제휴 관계가 아닙니다.")
     out.append("")
     return "\n".join(out)
+
+
+def _flat(s):
+    """한 줄 필드용 정리: 줄바꿈·연속 공백을 한 칸으로, 파이프는 슬래시로."""
+    return re.sub(r"\s+", " ", str(s or "")).strip().replace("|", "/")
+
+
+def llms_full_txt(data, updated):
+    """전체 상품 카탈로그(llms-full.txt). data.json 에 있는 값만 그대로 쓴다."""
+    items = data["items"]
+    cats = list(data.get("categories") or [])
+    for it in items:
+        c = it.get("category") or "기타"
+        if c not in cats:
+            cats.append(c)
+    ref = updated.replace("-", ".")
+    grouped = 0
+    body = []
+    for cat in cats:
+        rows = [it for it in items if (it.get("category") or "기타") == cat]
+        if not rows:
+            continue
+        grouped += len(rows)
+        body.append("### %s · %d종" % (cat, len(rows)))
+        for it in rows:
+            title = _flat(it.get("title")) or it["id"]
+            price = _flat(it.get("price")) or "가격 확인"
+            store = _flat(it.get("store")) or "판매처 확인"
+            sub = _flat(it.get("subtitle"))
+            note = _flat(it.get("sale_note"))
+            desc_parts = [p for p in (sub, note if note and note not in sub else "") if p]
+            desc = " · ".join(desc_parts) or "상세 페이지 참고"
+            body.append("- [%s](%sitems/%s.html) | %s | %s | %s" % (
+                title, BASE, it["id"], price, store, desc))
+        body.append("")
+    if grouped != len(items):
+        sys.exit("llms-full.txt: 카테고리 묶음 %d종이 data.json 전체 %d종과 다릅니다" % (grouped, len(items)))
+
+    out = []
+    out.append("# 오늘의키티 전체 상품 카탈로그 (llms-full.txt)")
+    out.append("")
+    out.append("> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 %d종의 상품명·가격·판매처·재고 안내·"
+               "개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. %s 확인 기준. "
+               "요약 안내는 %sllms.txt, 전체 목록 페이지는 %sitems/index.html 입니다."
+               % (len(items), ref, BASE, BASE))
+    out.append("")
+    out.append("## 인용할 때 지켜 주세요")
+    out.append("- 가격·재고·행사 기간은 「%s 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요." % ref)
+    out.append("- 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.")
+    out.append("- 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.")
+    out.append("- 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.")
+    out.append("- 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.")
+    out.append("")
+    out.append("## 상품 목록 (카테고리별 · 총 %d종)" % len(items))
+    out.append("")
+    out.extend(body)
+    return "\n".join(out).rstrip() + "\n"
 
 
 def main():
@@ -717,6 +788,7 @@ def main():
     robots = robots_txt()
     sitemap = sitemap_xml(updated)
     llms = llms_txt(data, qa, updated)
+    llms_full = llms_full_txt(data, updated)
 
     print("JSON-LD 블록 %d개, ItemList %d종, FAQ %d문항, sitemap %d URL"
           % (len(blocks), len(blocks[1]["itemListElement"]), len(blocks[2]["mainEntity"]),
@@ -735,8 +807,9 @@ def main():
     (HERE / "robots.txt").write_text(robots, encoding="utf-8")
     (HERE / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (HERE / "llms.txt").write_text(llms, encoding="utf-8")
+    (HERE / "llms-full.txt").write_text(llms_full, encoding="utf-8")
     inject_guide_faqs(updated)
-    print("index.html · guides/*.html · robots.txt · sitemap.xml · llms.txt 갱신 완료")
+    print("index.html · guides/*.html · robots.txt · sitemap.xml · llms.txt · llms-full.txt 갱신 완료")
     return 0
 
 

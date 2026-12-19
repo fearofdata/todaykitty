@@ -14,6 +14,7 @@
 - https://todaykitty.kr/calendar.html — 신상 캘린더: 월간 달력 + 일자별 타임라인(발매·재입고·팝업 마감 D-day)
 - https://todaykitty.kr/chemi.html — 키티 궁합: 1974-11-01생 키티 사주(갑인·갑술·병오)·오늘 일진·방문자 생년월일 케미 계산(브라우저에서 계산, 서버 전송 없음)
 - https://todaykitty.kr/items/index.html — 전체 상품 300종 목록(카테고리별)
+- https://todaykitty.kr/llms-full.txt — 전체 상품 300종 가격·판매처·개별 링크 카탈로그
 - https://todaykitty.kr/items/<id>.html — 상품 상세: 가격·판매처·제휴 여부·재고 확인 방법·확인 기준일
 - https://todaykitty.kr/guides/<slug>.html — 가이드 13편: 품목 비교, 품절 공략, 팝업, 선물, 맥세이프, 일본, 뷰티, 데스크, 홈리빙, 퓨로랜드, 겨울방 홈데코, 연말 선물·파티, 연말 홈파티 식기
 - https://todaykitty.kr/archive.html — 2026년 키티 사건·발매 아카이브

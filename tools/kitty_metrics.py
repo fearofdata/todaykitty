@@ -122,7 +122,7 @@ query($zone:String!,$since:Time!,$until:Time!){
 
 SYSTEM_PATH_PREFIXES = ("/cdn-cgi/", "/favicon.ico", "/kitty-track.js", "/affiliate-config.js",
                         "/robots.txt", "/data.json", "/archive.json", "/assets/logo/",
-                        "/sitemap.xml", "/llms.txt")
+                        "/sitemap.xml", "/llms.txt", "/llms-full.txt")
 
 def _cf_zones(query, variables):
     payload = http_json(CF_GRAPHQL, {"query": query, "variables": variables},

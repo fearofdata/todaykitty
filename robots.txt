@@ -14,4 +14,17 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+# 실시간 AI 검색·쇼핑·에이전트 크롤러 허용 (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
 Sitemap: https://todaykitty.kr/sitemap.xml

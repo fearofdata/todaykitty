@@ -129,7 +129,7 @@ python3 tools/test_affiliate_links.py                         # 우선순위 고
 ```bash
 python3 tools/build_guides.py     # guides/*.html 본문
 python3 tools/build_items.py      # items/<id>.html 177쪽 · items/index.html · index.html <noscript> 전체 목록
-python3 tools/build_seo.py        # index·가이드 FAQ + JSON-LD + robots.txt + sitemap.xml + llms.txt
+python3 tools/build_seo.py        # index·가이드 FAQ + JSON-LD + robots.txt + sitemap.xml + llms.txt + llms-full.txt
 python3 tools/build_items.py --check && python3 tools/build_seo.py --check   # 최신 여부 검사
 ```
 
@@ -138,6 +138,8 @@ python3 tools/build_items.py --check && python3 tools/build_seo.py --check   # �
 - 상품 상세는 `/items/<id>.html` — 고유 title·description·canonical·OG·`Product` JSON-LD, 판매처(제휴 직링크 우선)·가격표·재고 확인 방법·확인 기준일.
 - 가이드 FAQ 문장은 `tools/build_seo.py`의 `GUIDE_FAQS`. 본문에서 확인한 값만 쓰고 새 수치를 만들지 않는다.
 - `llms.txt`는 data.json 수치로 생성한다(상품 수·확인일·대표 상품·가이드·FAQ·인용 규칙).
+- `llms-full.txt`는 data.json 전체 상품을 카테고리별로 한 줄씩 정리한 카탈로그다(`- [상품명](https://todaykitty.kr/items/<id>.html) | 가격 | 판매처 | 핵심 설명·재고 안내`). 값은 data.json의 title·price·store·subtitle·sale_note에서 그대로 가져온다.
+- `robots.txt`는 GPTBot·PerplexityBot·ClaudeBot·Google-Extended와 실시간 AI 검색·쇼핑·에이전트 크롤러(OAI-SearchBot·ChatGPT-User·Applebot-Extended·Bytespider)를 모두 `Allow: /`로 연다.
 
 ---
 
