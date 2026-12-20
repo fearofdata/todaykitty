@@ -281,6 +281,19 @@
   .btn-soft[hidden]{display:none}
   .res-note{margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.7}
 
+  /* 케미토크 배너 (2026-12-20) */
+  .ct-card{display:flex;align-items:center;justify-content:space-between;gap:22px;
+    border:1px solid var(--line);border-radius:16px;background:#fff;padding:22px 24px}
+  .ct-copy{min-width:0}
+  .ct-card h2{margin:10px 0 6px;font-size:20px;font-weight:900;letter-spacing:-.04em;line-height:1.3}
+  .ct-card p{font-size:13.5px;color:var(--ink-2);line-height:1.8;max-width:640px}
+  .ct-cta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    background:var(--rose);border:1px solid var(--rose);color:#fff;font-weight:900;font-size:13.5px;
+    letter-spacing:-.03em;border-radius:11px;padding:12px 18px;white-space:nowrap;
+    transition:background .15s,transform .15s;box-shadow:0 3px 12px rgba(230,0,76,.18)}
+  .ct-cta:hover{background:#C90043;border-color:#C90043;transform:translateY(-1px)}
+  .ct-cta:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+
   /* FAQ · 노트 */
   .faq{margin-top:14px;border-top:1px solid var(--line)}
   .faq .qa{padding:15px 0;border-bottom:1px solid var(--line)}
@@ -342,6 +355,9 @@
     .share .lbl{width:100%;margin:0}
     .btn-soft{flex:1;justify-content:center}
     #shareNative{flex:1 1 100%}
+    .ct-card{flex-direction:column;align-items:stretch;gap:14px;padding:18px 16px}
+    .ct-card h2{font-size:18.5px}
+    .ct-cta{width:100%;padding:12px 14px}
   }
 </style>
 <!-- site-nav:START (tools/site_nav.py 생성 · 직접 수정하지 말 것) -->
@@ -641,6 +657,18 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         <p class="res-note">점수는 일간 오행 관계, 일지·연지 관계, 키티에게 없던 수·금 기운을 채워 주는지를 합쳐 계산한 값이에요.
           재미로 보고, 중요한 결정의 근거로 쓰지는 마세요.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ 케미토크 배너 ============ -->
+  <section class="sec" id="chemitalk" aria-labelledby="chemitalkTitle">
+    <div class="ct-card">
+      <div class="ct-copy">
+        <span class="kicker">케미토크 · SAJU-CHEMI</span>
+        <h2 id="chemitalkTitle">둘의 생일로 보는 우리 사이 케미</h2>
+        <p>키티와의 궁합을 봤다면, 이번엔 연인·친구·상사·가족까지 13가지 관계의 결을 바로 확인해 보세요.</p>
+      </div>
+      <a class="ct-cta" id="chemitalkCta" href="https://chemitalk.kr/" target="_blank" rel="noopener noreferrer">케미토크 바로가기 →</a>
     </div>
   </section>
 
@@ -1375,6 +1403,16 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
       ]).then(go, go);
     } else { go(); }
   });
+
+  /* GA4 — 케미토크 배너 클릭 (kitty_chemitalk_click) */
+  var chemitalkCta = $("#chemitalkCta");
+  if (chemitalkCta) {
+    chemitalkCta.addEventListener("click", function () {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "kitty_chemitalk_click", { link_url: "https://chemitalk.kr/" });
+      }
+    });
+  }
 
   /* ---------- 제출 · 주소 복원 ---------- */
   $("#chemiForm").addEventListener("submit", function (e) {
