@@ -46,6 +46,7 @@ GA4_EVENTS = [
     ("kitty_guide_view", "가이드 조회"),
     ("kitty_filter_change", "필터 변경"),
     ("kitty_chemi_submit", "케미 제출"),
+    ("kitty_chemitalk_click", "케미토크 클릭"),
     ("kitty_guide_item_click", "가이드 상품 클릭"),
     ("kitty_guide_check", "가이드 체크"),
 ]
