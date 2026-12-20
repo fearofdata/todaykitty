@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-0730-diary",
+  "title": "키티 2027 다이어리·달력 3종 (먼슬리 다이어리 · 2027 탁상 달력 · 세븐일레븐 다이어리)",
+  "file": "assets/reels/2026-12-21/pack-1221-0730-diary.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-0730-diary-cover.jpg",
+  "template": "bold_red_poster",
+  "theme": "bold_red_poster",
+  "theme_index": 5,
+  "template_label": "볼드 레드 포스터",
+  "theme_en": "BOLD RED POSTER",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티달력",
+  "hook": {
+    "main": "2027 키티 / 다이어리·달력 3종",
+    "sub": "새해를 키티와 함께, 2027 다이어리·달력 3종",
+    "practical": ""
+  },
+  "products": [
+    "2027년 키티 다이어리 (먼슬리)",
+    "헬로키티 2027년 탁상 달력",
+    "산리오캐릭터즈 헬로키티 다이어리"
+  ],
+  "recommended_slot": "07",
+  "growth_score": 71,
+  "growth_reason": "12월 하순 새해 준비 검색이 시작되는 시점에 맞춰 '키티달력'이라는 새 축으로 2027 다이어리·달력 3종을 묶었다. 2027년 키티 다이어리(먼슬리)와 헬로키티 2027년 탁상 달력(이상 크리에이터샵), 산리오캐릭터즈 헬로키티 다이어리(세븐일레븐 판매·쿠팡 대체 링크)까지 세 상품 모두 헬로키티 실물 사진과 확보된 제휴 직링크가 있다. 빨간 체크 커버와 빨간 다이어리 표지가 큰 실사로 잘 보이는 볼드 레드 포스터 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-0730-diary.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3234237,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-0730-diary-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0730-diary-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0730-diary-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0730-diary-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 122.04,
+      "ink_ratio": 0.7994
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-0730-diary-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 122.04,
+      "ink_ratio": 0.7994
+    },
+    "motion_diff_0.4s": 7.4,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 40.9,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 43.9,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 52.8,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 55.7,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-0730-diary-check"
+  }
+}
