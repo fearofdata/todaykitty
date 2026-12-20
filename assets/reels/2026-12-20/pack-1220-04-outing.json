@@ -3,8 +3,11 @@
   "title": "키티 겨울 외출 3종 (울 양모 목도리 · 빨대 텀블러 700ml · 미니 스트랩 레디백)",
   "file": "assets/reels/2026-12-20/pack-1220-04-outing.mp4",
   "cover": "assets/reels/2026-12-20/pack-1220-04-outing-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "fullbleed_lookbook",
+  "theme": "fullbleed_lookbook",
+  "theme_index": 2,
+  "template_label": "풀블리드 룩북",
+  "theme_en": "FULL-BLEED LOOKBOOK",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티외출",
   "hook": {
-    "main": "키티 겨울 외출\n3종",
+    "main": "키티 겨울 외출 / 3종",
     "sub": "목도리 · 빨대 텀블러 700 · 레디백",
-    "chips": [
-      "겨울 외출"
-    ],
-    "practical": "쿠팡·네이버 판매"
+    "practical": ""
   },
   "products": [
     "헬로키티 울 양모 목도리",
@@ -31,17 +50,13 @@
   "recommended_slot": "19",
   "growth_score": 72,
   "growth_reason": "찬 바람이 부는 주말에 '목도리·빨대 텀블러·레디백'처럼 이름 그대로 검색되는 겨울 외출 준비물 수요를 겨냥했다. 헬로키티 울 양모 목도리(쿠팡), 헬로키티 빨대 텀블러 700ml(크리에이터샵 12.19 신규 등록), 헬로키티 미니 스트랩 레디백(크리에이터샵) 모두 확보된 제휴 직링크와 헬로키티 단일 캐릭터 실물 사진이 있다. 빨대 텀블러 700ml는 12.19 등록 이후 처음 쓰는 상품이고, 세 상품을 한 묶음으로 소개하는 것도 처음이다. 같은 토픽 다음 편(키티보습)과는 몸에 두르고 드는 외출 준비물과 손·입 보습으로 축을 나눠 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-20/pack-1220-04-outing.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2697964,
+    "bytes": 3848358,
     "stills": [
       "assets/reels/2026-12-20/pack-1220-04-outing-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-20/pack-1220-04-outing-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 227.92,
-      "ink_ratio": 0.1049,
-      "practical": {
-        "practical": "쿠팡·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1036,
-        "ok": true
-      }
+      "mean": 125.4,
+      "ink_ratio": 0.7489
     },
     "cover": "assets/reels/2026-12-20/pack-1220-04-outing-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 227.92,
-      "ink_ratio": 0.1049
+      "mean": 125.4,
+      "ink_ratio": 0.7489
     },
-    "motion_diff_0.4s": 2.56,
+    "motion_diff_0.4s": 7.69,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 233.5,
-          "before": 218.7,
-          "up": 14.7,
-          "down": 13.0
+          "diff": 42.7,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 240.7,
-          "before": 218.2,
-          "up": 22.5,
-          "down": 7.9
+          "diff": 58.8,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 227.6,
-          "before": 231.4,
-          "up": -3.8,
-          "down": 17.9
+          "diff": 31.6,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 207.2,
-          "up": 35.2,
-          "down": 8.7
+          "diff": 58.7,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-20/pack-1220-04-outing-check"
   }
