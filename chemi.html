@@ -452,7 +452,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
         <h2 id="chemitalkTitle">둘의 생일로 보는 우리 사이 케미</h2>
         <p>키티와의 궁합을 봤다면, 이번엔 연인·친구·상사·가족까지 13가지 관계의 결을 바로 확인해 보세요.</p>
       </div>
-      <a class="ct-cta" id="chemitalkCta" href="https://chemitalk.kr/" target="_blank" rel="noopener noreferrer">케미토크 바로가기 →</a>
+      <a class="ct-cta" id="chemitalkCta" href="https://chemitalk.kr/?utm_source=todaykitty&utm_medium=banner&utm_campaign=chemi_top" target="_blank" rel="noopener noreferrer">케미토크 바로가기 →</a>
     </div>
   </section>
 
@@ -1411,7 +1411,7 @@ header.site .nav-cur:focus-visible{outline:2px solid #E6004C;outline-offset:2px}
   if (chemitalkCta) {
     chemitalkCta.addEventListener("click", function () {
       if (typeof window.gtag === "function") {
-        window.gtag("event", "kitty_chemitalk_click", { link_url: "https://chemitalk.kr/" });
+        window.gtag("event", "kitty_chemitalk_click", { link_url: "https://chemitalk.kr/?utm_source=todaykitty&utm_medium=banner&utm_campaign=chemi_top" });
       }
     });
   }
