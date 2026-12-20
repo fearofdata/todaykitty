@@ -1,0 +1,121 @@
+{
+  "item": "pack-1220-1300-brunch",
+  "title": "키티 브런치 테이블 3종 (빈티지 브런치 1인세트 · 시리얼볼 · 화병 오브제)",
+  "file": "assets/reels/2026-12-20/pack-1220-1300-brunch.mp4",
+  "cover": "assets/reels/2026-12-20/pack-1220-1300-brunch-cover.jpg",
+  "template": "white_editorial",
+  "theme": "white_editorial",
+  "template_label": "화이트 매거진·에디토리얼형",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "we_cover",
+    "we_item",
+    "we_item",
+    "we_item",
+    "we_close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티브런치",
+  "hook": {
+    "main": "키티 브런치 / 테이블",
+    "sub": "겨울 아침 식탁 위에 두고 싶은 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "보퀴진 헬로키티 빈티지 브런치 1인세트",
+    "데이니즈 산리오캐릭터즈 시리얼볼 (헬로키티)",
+    "티류으스 키티 화병 피규어 오브제"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 72,
+  "growth_reason": "'브런치 테이블'이라는 명사형 식탁 테마로 아침·홈카페 검색 수요를 겨냥했다. 보퀴진 헬로키티 빈티지 브런치 1인세트(오늘의집 큐레이터 제휴 직링크)는 12/16 이후, 티류으스 키티 화병 피규어 오브제(쿠팡파트너스)는 12/17 이후 재사용이고, 데이니즈 산리오캐릭터즈 시리얼볼(쿠팡파트너스·헬로키티 옵션)은 12/16 이후 재사용이다. 세 상품 모두 헬로키티 캐릭터 실물 사진과 제휴 직링크가 있으며, 화이트 매거진·에디토리얼형 테마로 저장용 총정리 톤을 살렸다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-20/pack-1220-1300-brunch.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2032384,
+    "stills": [
+      "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 233.09,
+      "ink_ratio": 0.1085
+    },
+    "cover": "assets/reels/2026-12-20/pack-1220-1300-brunch-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 233.09,
+      "ink_ratio": 0.1085
+    },
+    "motion_diff_0.4s": 2.46,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 19.5,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 11.9,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 22.2,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 31.8,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-20/pack-1220-1300-brunch-check"
+  }
+}
