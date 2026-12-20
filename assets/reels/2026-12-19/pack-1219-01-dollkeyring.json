@@ -3,8 +3,11 @@
   "title": "키티 인형·키링 4종 (볼빨간 사운드 인형부터 LED 키캡키링까지)",
   "file": "assets/reels/2026-12-19/pack-1219-01-dollkeyring.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "fullbleed_lookbook",
+  "theme": "fullbleed_lookbook",
+  "theme_index": 2,
+  "template_label": "풀블리드 룩북",
+  "theme_en": "FULL-BLEED LOOKBOOK",
   "duration": 14.4,
   "frames": 432,
   "fps": 30,
@@ -13,15 +16,34 @@
     1920
   ],
   "cuts": 6,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6,
+    12.0
+  ],
   "keyword": "키티인형키링",
   "hook": {
-    "main": "키티 인형\n키링 4종",
+    "main": "키티 인형 / 키링 4종",
     "sub": "사운드 인형·하운드투스 키링·LED 키캡 · 4종",
-    "chips": [
-      "인형·키링"
-    ],
-    "practical": "쿠팡·네이버 판매"
+    "practical": ""
   },
   "products": [
     "산리오 볼빨간 헬로키티 사운드 인형",
@@ -32,17 +54,13 @@
   "recommended_slot": "01",
   "growth_score": 69,
   "growth_reason": "연말 선물 수요가 마지막 주까지 이어지면서 1만 원 안팎의 키링·미니 인형이 '가성비 선물'로 잘 검색된다. 사운드 인형·하운드투스 인형 키링·피규어 키링·LED 키캡키링 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 2주 릴스에 쓰지 않은 상품만 골랐다. 같은 날 22:00의 카드지갑·미니 파우치 편과도 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영했으므로 캡션에도 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-01-dollkeyring.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -52,7 +70,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 14.4,
-    "bytes": 3638489,
+    "bytes": 4986313,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check/frame-2-0.5s.jpg",
@@ -61,21 +79,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 220.37,
-      "ink_ratio": 0.1501,
-      "practical": {
-        "practical": "쿠팡·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.104,
-        "ok": true
-      }
+      "mean": 130.91,
+      "ink_ratio": 0.7411
     },
     "cover": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-cover.jpg",
     "cover_size": [
@@ -83,58 +88,45 @@
       1920
     ],
     "cover_stats": {
-      "mean": 220.37,
-      "ink_ratio": 0.1501
+      "mean": 130.91,
+      "ink_ratio": 0.7411
     },
-    "motion_diff_0.4s": 3.52,
+    "motion_diff_0.4s": 12.61,
+    "frames": 432,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 6,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 235.5,
-          "before": 211.3,
-          "up": 24.2,
-          "down": 11.9
+          "diff": 41.3,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 237.6,
-          "before": 221.8,
-          "up": 15.9,
-          "down": 10.1
+          "diff": 51.9,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 232.2,
-          "before": 225.6,
-          "up": 6.6,
-          "down": 14.6
+          "diff": 48.8,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 216.2,
-          "before": 215.2,
-          "up": 1.1,
-          "down": 27.3
+          "diff": 54.6,
+          "peak_frame": 288
         },
         {
           "at": 12.0,
           "frame": 360,
-          "flash": 242.4,
-          "before": 185.3,
-          "up": 57.1,
-          "down": 9.2
+          "diff": 53.4,
+          "peak_frame": 360
         }
       ],
-      "ok": true,
-      "frames": 432
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-01-dollkeyring-check"
   }

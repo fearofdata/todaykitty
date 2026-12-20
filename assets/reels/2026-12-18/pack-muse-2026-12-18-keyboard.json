@@ -3,8 +3,11 @@
   "title": "키티 키보드·마우스 3종 (책상 위 타건)",
   "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard.mp4",
   "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "editorial_white",
+  "theme": "editorial_white",
+  "theme_index": 1,
+  "template_label": "매거진 에디토리얼",
+  "theme_en": "EDITORIAL WHITE",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티키보드",
   "hook": {
-    "main": "키티 키보드\n마우스 3종",
+    "main": "키티 키보드 / 마우스 3종",
     "sub": "저소음·무소음·레트로 세트 · 3종",
-    "chips": [
-      "책상·테크"
-    ],
-    "practical": "쿠팡 판매"
+    "practical": ""
   },
   "products": [
     "산리오 헬로키티 저소음 키보드",
@@ -31,17 +50,13 @@
   "recommended_slot": "07",
   "growth_score": 72,
   "growth_reason": "연말에는 재택·과제·업무로 책상 앞 시간이 길어지고, 키보드·마우스는 '매일 손이 닿는 물건'이라 이름 그대로 검색되는 단품 수요가 꾸준하다. 세 상품 모두 이전 회차에 확보해 둔 쿠팡 제휴 직링크와 실물 사진이 있고, 최근 회차의 책상 수납(펜홀더·서랍·메모꽂이)과 01:00 회차의 충전(거치대·케이블)과도 상품이 겹치지 않는다. 이번 편은 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2305006,
+    "bytes": 2389353,
     "stills": [
       "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 231.52,
-      "ink_ratio": 0.0845,
-      "practical": {
-        "practical": "쿠팡 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.0629,
-        "ok": true
-      }
+      "mean": 247.18,
+      "ink_ratio": 0.0344
     },
     "cover": "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 231.52,
-      "ink_ratio": 0.0845
+      "mean": 247.18,
+      "ink_ratio": 0.0344
     },
-    "motion_diff_0.4s": 3.22,
+    "motion_diff_0.4s": 4.2,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 240.9,
-          "before": 222.3,
-          "up": 18.7,
-          "down": 7.5
+          "diff": 10.2,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 240.9,
-          "before": 232.1,
-          "up": 8.8,
-          "down": 7.5
+          "diff": 8.8,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 231.6,
-          "before": 232.1,
-          "up": -0.5,
-          "down": 14.8
+          "diff": 13.6,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 216.2,
-          "up": 26.2,
-          "down": 8.9
+          "diff": 18.3,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-18/pack-muse-2026-12-18-keyboard-check"
   }

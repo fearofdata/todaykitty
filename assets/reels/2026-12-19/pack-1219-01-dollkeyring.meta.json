@@ -10,7 +10,7 @@
  "caption_file": "pack-1219-01-dollkeyring.caption.txt",
  "dm_keyword": "키티인형키링",
  "theme": "굿즈 (사운드 인형 · 하운드투스 인형 키링 · 피규어 키링 · LED 키캡키링)",
- "template": "classic",
+ "template": "fullbleed_lookbook",
  "price_note": "2026-12-18 원칙에 따라 가격 미기재 — 판매처에서 확인",
  "products": [
   {
@@ -51,5 +51,9 @@
   "더루마 LED 키캡키링 (키티 2구) — 쿠팡 제휴 링크 · 키캡 모양 몸체 위에 키티 피규어, LED 점등"
  ],
  "source": "크리에이터샵(오늘의키티)·쿠팡 상품 페이지에서 확보한 제휴 링크와 실물 사진 · 2026-12-19 01:00 확인",
- "revision_note": "2026-12-19 01:00 회차 신규 제작. 최근 2주 릴스에 쓰지 않은 상품만 배치한 '인형·키링' 축. 같은 날 22:00의 카드지갑·미니 파우치 편과 상품이 겹치지 않는다."
+ "revision_note": "2026-12-19 01:00 회차 신규 제작. 최근 2주 릴스에 쓰지 않은 상품만 배치한 '인형·키링' 축. 같은 날 22:00의 카드지갑·미니 파우치 편과 상품이 겹치지 않는다. · 2026-12-20 10테마 일괄 재생성: ② 풀블리드 룩북 (fullbleed_lookbook)",
+ "reel_theme": "fullbleed_lookbook",
+ "design_theme": "fullbleed_lookbook",
+ "design_theme_label": "② 풀블리드 룩북 (fullbleed_lookbook)",
+ "production_note": "풀블리드 룩북 — 100% 화면 꽉 채운 실사 + 얇은 상하 가독성 스크림 + 화이트 산세리프 타이포. 표지·상품 컷 모두 실사 풀블리드, 마무리는 흐린 실사 위 '저장해 두고 천천히 골라 봐' + 댓글 [키티인형키링] → 판매처 DM 안내."
 }
