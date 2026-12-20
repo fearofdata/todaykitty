@@ -3,9 +3,11 @@
   "title": "키티 브런치 테이블 3종 (빈티지 브런치 1인세트 · 시리얼볼 · 화병 오브제)",
   "file": "assets/reels/2026-12-20/pack-1220-1300-brunch.mp4",
   "cover": "assets/reels/2026-12-20/pack-1220-1300-brunch-cover.jpg",
-  "template": "white_editorial",
-  "theme": "white_editorial",
-  "template_label": "화이트 매거진·에디토리얼형",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -15,11 +17,11 @@
   ],
   "cuts": 5,
   "cut_kinds": [
-    "we_cover",
-    "we_item",
-    "we_item",
-    "we_item",
-    "we_close"
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
   ],
   "cut_seconds": [
     2.4,
@@ -64,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2032384,
+    "bytes": 3870302,
     "stills": [
       "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-20/pack-1220-1300-brunch-check/frame-2-0.5s.jpg",
@@ -73,8 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 233.09,
-      "ink_ratio": 0.1085
+      "mean": 201.98,
+      "ink_ratio": 0.4684
     },
     "cover": "assets/reels/2026-12-20/pack-1220-1300-brunch-cover.jpg",
     "cover_size": [
@@ -82,35 +84,35 @@
       1920
     ],
     "cover_stats": {
-      "mean": 233.09,
-      "ink_ratio": 0.1085
+      "mean": 201.98,
+      "ink_ratio": 0.4684
     },
-    "motion_diff_0.4s": 2.46,
+    "motion_diff_0.4s": 10.52,
     "frames": 360,
     "cut_timing": {
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "diff": 19.5,
+          "diff": 11.8,
           "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "diff": 11.9,
+          "diff": 23.3,
           "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "diff": 22.2,
+          "diff": 43.6,
           "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "diff": 31.8,
+          "diff": 63.1,
           "peak_frame": 288
         }
       ],

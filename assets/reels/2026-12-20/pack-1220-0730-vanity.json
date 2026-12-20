@@ -3,8 +3,11 @@
   "title": "키티 화장대 꾸밈 3종 (거울 빗 세트 · 헤어브러쉬 · 리본 머리핀)",
   "file": "assets/reels/2026-12-20/pack-1220-0730-vanity.mp4",
   "cover": "assets/reels/2026-12-20/pack-1220-0730-vanity-cover.jpg",
-  "template": "dynamic_zoom",
-  "template_label": "다이내믹 줌인 쇼케이스",
+  "template": "bold_red_poster",
+  "theme": "bold_red_poster",
+  "theme_index": 5,
+  "template_label": "볼드 레드 포스터",
+  "theme_en": "BOLD RED POSTER",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티화장대",
   "hook": {
-    "main": "키티 화장대\n꾸밈 3종",
+    "main": "키티 화장대 / 꾸밈 3종",
     "sub": "거울 빗 세트 · 헤어브러쉬 · 리본 머리핀",
-    "chips": [
-      "화장대 소품"
-    ],
-    "practical": "쿠팡 판매"
+    "practical": ""
   },
   "products": [
     "산리오 다이어리 거울 빗 세트",
@@ -31,17 +50,13 @@
   "recommended_slot": "11",
   "growth_score": 69,
   "growth_reason": "겨울 건조한 날 머리 정리와 화장대 꾸미기 수요가 함께 오르는 시기에 '거울·빗·헤어브러쉬·머리핀'처럼 이름 그대로 검색되는 화장대 소품을 묶었다. 산리오 다이어리 거울 빗 세트(쿠팡파트너스), 헬로키티 입체 헤어브러쉬(쿠팡파트너스), 헬로키티 리본 머리핀(쿠팡파트너스) 모두 확보된 제휴 직링크와 헬로키티 단일 캐릭터 실물 사진이 있다. 세 상품을 '키티 화장대'로 묶은 것은 이번이 처음이며, 12/18~12/19 릴스 팩과 12/20 01:00·04:00 회차의 키워드·훅과 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-20/pack-1220-0730-vanity.mp4",
     "ok": true,
     "problems": [],
-    "template": "dynamic_zoom",
-    "template_label": "다이내믹 줌인 쇼케이스",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 3160186,
+    "bytes": 3880668,
     "stills": [
       "assets/reels/2026-12-20/pack-1220-0730-vanity-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-20/pack-1220-0730-vanity-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 227.0,
-      "ink_ratio": 0.126,
-      "practical": {
-        "practical": "쿠팡 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.0629,
-        "ok": true
-      }
+      "mean": 112.26,
+      "ink_ratio": 0.9045
     },
     "cover": "assets/reels/2026-12-20/pack-1220-0730-vanity-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 227.0,
-      "ink_ratio": 0.126
+      "mean": 112.26,
+      "ink_ratio": 0.9045
     },
-    "motion_diff_0.4s": 3.19,
+    "motion_diff_0.4s": 10.82,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 228.5,
-          "before": 218.3,
-          "up": 10.3,
-          "down": 17.2
+          "diff": 39.5,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 238.2,
-          "before": 208.7,
-          "up": 29.5,
-          "down": 9.5
+          "diff": 55.0,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 234.0,
-          "before": 226.1,
-          "up": 7.9,
-          "down": 12.8
+          "diff": 48.0,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 218.0,
-          "up": 24.4,
-          "down": 9.0
+          "diff": 57.0,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-20/pack-1220-0730-vanity-check"
   }
