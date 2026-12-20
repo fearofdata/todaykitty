@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-0100-useitem",
+  "title": "키티 겨울 실용템 3종 (퍼피벌룬 스텐 머그보틀 · 하트투게더 카드지갑 · 별패턴 파우치)",
+  "file": "assets/reels/2026-12-21/pack-1221-0100-useitem.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-0100-useitem-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티실용템",
+  "hook": {
+    "main": "키티 겨울 / 실용템 3종",
+    "sub": "겨울 가방에 넣고 다니는 작은 키티 실용템 3종",
+    "practical": ""
+  },
+  "products": [
+    "산리오 퍼피벌룬 스텐 머그보틀",
+    "산리오 하트투게더 키티 카드지갑",
+    "헬로키티 별패턴 파우치"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 70,
+  "growth_reason": "새벽 시간대 출근·등교 전 챙기는 물통과 카드지갑 검색 수요를 겨냥해 '키티 겨울 실용템'이라는 새 축으로 묶었다. 산리오 퍼피벌룬 스텐 머그보틀, 산리오 하트투게더 키티 카드지갑, 헬로키티 별패턴 파우치까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 크리에이터샵 제휴 직링크가 있다. 사진이 또렷한 실물 컷을 인화 사진처럼 담는 아카이브 필름 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-0100-useitem.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3278329,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-0100-useitem-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0100-useitem-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0100-useitem-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0100-useitem-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 206.5,
+      "ink_ratio": 0.2788
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-0100-useitem-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 206.5,
+      "ink_ratio": 0.2788
+    },
+    "motion_diff_0.4s": 6.66,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 14.9,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 25.7,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 31.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 30.0,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-0100-useitem-check"
+  }
+}
