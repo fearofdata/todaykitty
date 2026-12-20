@@ -1,6 +1,6 @@
 # 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 325종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.20 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 326종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.20 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
 
 ## 인용할 때 지켜 주세요
 - 가격·재고·행사 기간은 「2026.12.20 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
@@ -9,7 +9,7 @@
 - 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
 - 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
 
-## 상품 목록 (카테고리별 · 총 325종)
+## 상품 목록 (카테고리별 · 총 326종)
 
 ### 편의점·마트 · 6종
 - [헬로키티 스페셜 기프트 세트 (미용티슈 6종 + 무릎담요)](https://todaykitty.kr/items/emart-kitty-gift-set.html) | 매장 확인 | 이마트 | 전국 이마트 한정 1만 개 · 산타 키티 티슈 6종 + 130×80cm 담요 · 전국 이마트 매장 · 전점 합계 1만 개 한정 (이름이 비슷한 편의점 emart24와 다른 매장)
@@ -145,7 +145,8 @@
 - [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
 - [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
 
-### 패션·언더웨어 · 22종
+### 패션·언더웨어 · 23종
+- [TOUTOU 헬로키티 천생연분 소가죽 버킷백 세트 (체리 레드)](https://todaykitty.kr/items/cp-toutou-kitty-bucket-bag-red.html) | 174,600원 | 쿠팡 | 174,600원 · 쿠팡 해외직구 무료배송 · 1월 8일 도착 예정 안내 · 2026-12-20 쿠팡 확인 기준 · 해외직구 무료배송 · 1월 8일 도착 예정 안내
 - [HELLO KITTY × Mon cher pigeon* 노와이어 브라·쇼츠 세트](https://todaykitty.kr/items/jp-shirohato-kitty-bra-shorts.html) | 각 2,970엔 | SHIROHATO 공식 통판 · ZOZOTOWN·라쿠텐·Yahoo!쇼핑·Qoo10 등 | 발매 중 · 블랙·아이보리 2색 · M/L/LL · 레이스 속 키티 · 각 2,970엔 · SHIROHATO 공식 통판 · 라쿠텐·Yahoo!쇼핑·ZOZOTOWN·Qoo10 등 EC · 발매 중
 - [[스노우피크 X 헬로키티] 플리스 여성 스탠드넥 자켓](https://todaykitty.kr/items/musinsa-snowpeak-kitty-fleece.html) | 판매처 확인 | 무신사 | 두 번째 협업 · 아스타리스크·리본 그래픽 플리스 · 라이트핑크 / 라이트블루 · 무신사 스토어 · 회원 전 품목 무료배송
 - [헬로키티 울 양모 목도리](https://todaykitty.kr/items/cp-kitty-wool-muffler.html) | 19,900원 | 쿠팡 | 정가 22,000원 → 19,900원 (9% 할인) · 쿠팡 판매가 기준, 옵션·재고·배송 조건은 수시로 바뀜
