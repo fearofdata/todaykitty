@@ -943,20 +943,27 @@ def page_japan_dec():
         rest.append([td(it["title"], "nm"), td(price(it), "pr"), td(it.get("date_label") or "", "mu"), td(it.get("subtitle") or "", "mu")])
     body += table(["상품", "가격", "일정", "특징"], rest)
 
-    body += "<h2>12월 중순 추가 발매 (12.16~12.24)</h2>"
+    body += "<h2>12월 중순~하순 추가 발매 (12.16~12.26)</h2>"
     late_items = ["global-9090girl-kitty-2nd", "jp-shimamura-happybag-kitty-6set", "jp-shimamura-milky-candy-pouch",
                   "jp-sanrio-house-mystars", "jp-sanrio-winter-angel", "jp-chocoball-sanrio",
                   "jp-heralbony-puroland-wear", "jp-avail-fukubukuro-2027", "jp-cvs-kitty-omamori-charm-2026",
                   "jp-ballchain-70s-kitty", "jp-donki-kitty-travel-items", "jp-vis-kitty-tweed-face-pouch",
-                  "jp-manekineko-design-2026", "jp-cherry-rouge-design-2026"]
+                  "jp-manekineko-design-2026", "jp-cherry-rouge-design-2026",
+                  "jp-shirohato-kitty-bra-shorts", "jp-econeco-kitty-collab", "jp-shobido-card-case-2026",
+                  "jp-sega-yumyum-mart-snack", "jp-ftoys-idol-omamori-keychain", "jp-bandai-ouen-potato-stick",
+                  "jp-asknowas-pet-walking-bag", "jp-morimoto-lame-gamaguchi", "jp-bleague-sanrio-collab-2026"]
     late_rows = []
     def _mmdd(it):
-        m = re.match(r"(\d{1,2}\.\d{1,2})", it.get("date_label") or "")
-        return m.group(1) if m else (it.get("date") or "").replace("-", ".")[5:]
+        label = it.get("date_label") or ""
+        if "하순" in label:
+            return "12.25", "12월 하순"
+        m = re.search(r"(\d{1,2}\.\d{1,2})", label)
+        mm = m.group(1) if m else (it.get("date") or "").replace("-", ".")[5:]
+        return mm, mm
     for i in late_items:
         it = BY[i]
-        mm = _mmdd(it)
-        late_rows.append((mm, [td(mm, "pr"), td(it["title"], "nm"),
+        mm, mm_label = _mmdd(it)
+        late_rows.append((mm, [td(mm_label, "pr"), td(it["title"], "nm"),
                                td(price(it), "pr"), td(spec(it, "판매처") or it.get("store") or "-", "mu")]))
     kd = [i for i in BY if i.startswith("jp-kiddyland-etoile-")]
     if kd:
@@ -964,11 +971,16 @@ def page_japan_dec():
                                      td("660~3,960엔", "pr"), td("키디랜드 24개 매장 · 하라주쿠 키디랜드 온라인", "mu")]))
     late_rows.sort(key=lambda r: (int(r[0].split(".")[0]), int(r[0].split(".")[1])))
     body += table(["발매", "상품", "가격", "판매처"], [r[1] for r in late_rows])
-    body += ("<p>12월 16일부터 24일 사이에 추가로 확인된 일본 발매분입니다. 12월 18일부터 퓨어로랜드 3층 엔트런스 왜건에서 "
+    body += ("<p>12월 16일부터 26일 사이에 추가로 확인된 일본 발매분입니다. 12월 18일부터 퓨어로랜드 3층 엔트런스 왜건에서 "
              "헤랄보니 의상(헬로키티 × 헤랄보니 티셔츠·파커)이, 키디랜드 24개 매장과 하라주쿠 키디랜드 온라인에서 "
              "에투알 에 그리오트 컬렉션이 판매 중이고, 12월 19일부터는 전국 아베일 매장에서 산리오캐릭터즈 복주머니가, "
              "일본 편의점 4사에서 お守り風チャーム이, Ball&Chain KOBE에서 70s HELLO KITTY 컬렉션이 판매를 시작했습니다. "
              "돈키호테 트래블 아이템 3종은 12월 20일(오늘)부터 순차 발매됩니다. "
+             "12월 16일 공개된 SHIROHATO 노와이어 브라·쇼츠 세트(각 2,970엔), ECONECO 봉제인형·마스코트 참(1,980~3,960엔), "
+             "쇼비도 SA 카드케이스(각 2,200엔)와 12월 17~18일 공개된 세가 페이브 Kawaii YumYum MART 스낵(각 1,980엔), "
+             "에프토이즈 키미니무츄☆아이돌 오마모리풍 키홀더(각 385엔)도 발매 중입니다. "
+             "12월 21일에는 반다이 키미오오엔! 포테토스틱(181엔)이, 12월 24일에는 AS KNOW AS plus 산책 가방(각 4,950엔)·시크릿 치비토모(각 946엔)가, "
+             "12월 하순에는 모리모토산교 라메가마구치(각 770엔)가 나오고, 12월 26일에는 B.LEAGUE 콜라보 굿즈가 팝업에서 먼저 판매됩니다. "
              "산리오 12월 4주차 신상(마네키네코·사쿠란보 루주·시크릿 치비토모)과 2027년 복주머니는 아래에 따로 정리했습니다. 가격은 세금 포함 엔화입니다.</p>")
     body += callout("<b>12.20 오늘 시작</b> — 돈키호테 한정 산리오캐릭터즈 트래블 아이템 3종(수하물 커버 3,959엔·네임태그 1,099엔·3WAY 담요 2,199엔)이 "
                     "12월 20일(일)부터 전국 돈키호테 취급 점포에서 순차 발매됩니다. 지역·점포별 입고 시기가 다릅니다. "
@@ -979,11 +991,13 @@ def page_japan_dec():
     body += "<h2>12월 넷째 주 신상 (12.24 발매)</h2>"
     body += ("<p>산리오가 12월 4주차 신상으로 공개한 직영점·온라인숍 정품 3개 시리즈입니다. 모두 12월 24일(목) 발매이고, 온라인숍은 같은 날 9:30에 상품이 열리고 10:00에 판매를 시작합니다. "
              "일부 점포·아울렛·산리오카페는 취급하지 않습니다.</p>")
-    week4 = ["jp-manekineko-design-2026", "jp-cherry-rouge-design-2026"]
+    week4 = ["jp-manekineko-design-2026", "jp-cherry-rouge-design-2026", "jp-chibitomo-secret-keychain-2026"]
     rows4 = []
     for i in week4:
         it = BY[i]
-        rows4.append([td(it["title"], "nm"), td(price(it), "pr"), td(it.get("date_label") or "", "mu"), td(it.get("subtitle") or "", "mu")])
+        rows4.append([td(it["title"], "nm"), td(price(it), "pr"),
+                      td(re.sub(r"\s*·\s*D-\d+", "", it.get("date_label") or ""), "mu"),
+                      td(it.get("subtitle") or "", "mu")])
     body += table(["상품", "가격", "일정", "특징"], rows4)
     body += ("<p><b>마네키네코 디자인 시리즈</b>는 행운의 마네키네코를 파스텔과 프릴로 풀어낸 라인입니다. 헬로키티 봉제인형이 3,696엔, 마스코트홀더(전 6종) 2,497엔, 백 참(전 6종) 990엔, 씰 440엔, 캐릭터형 킨차쿠(전 3종) 1,650엔입니다. "
              "<b>사쿠란보 루주 디자인 시리즈</b>는 다크 체리 컬러 원피스로 꾸민 라인으로, 마스코트홀더(전 6종) 2,497엔부터 스티커 세트 693엔까지 7종입니다. "
@@ -995,7 +1009,7 @@ def page_japan_dec():
     body += ("<p>그 밖에 12월 18일 <b>BRILMY × 헬로키티 6차 콜라보</b>(체크무늬 코스메 포치 3종·팝업 한정 2종)가 발매돼 "
              "루미네에스트 신주쿠 1층에서 12월 25일(금)까지 팝업을 열고, <b>HELLO KITTY 50 ARTS BOOK</b>(4,950엔)은 "
              "이케부쿠로 PARCO 팝업(1월 11일까지)을 거쳐 12월 24일 서점에 나옵니다. "
-             "<b>B.LEAGUE × 산리오캐릭터즈</b> 굿즈는 12월 26일(토)부터 and ST TOKYO 팝업(1월 11일까지)에서 먼저 팝니다.</p>")
+             "<b>B.LEAGUE × 산리오캐릭터즈</b> 굿즈(전 6아이템, 550~2,980엔)는 12월 26일(토)부터 and ST TOKYO 팝업(1월 11일까지)에서 먼저 팝니다.</p>")
 
     body += "<h2>에디터 3픽</h2>"
     body += picks([
@@ -1025,11 +1039,11 @@ def page_japan_dec():
                     "환율에 따라 원화 결제액이 달라집니다.")
     body += note_box("산리오 재팬·CASETiFY·유니클로 UT 공지와 PR TIMES 보도자료(2026.12.07~12.12), 12월 중순 추가 발매분(2026.12.14~12.20 확인), 산리오 12월 4주차 신상 안내(2026.12.18 게시)를 2026.12.20에 정리했습니다. 발매일·가격은 각 판매처 공지가 우선.")
     return dict(
-        slug="japan-dec", num="06", kick="일본 12월 발매", upd="2026-12-20", extra=" · 12.24 마네키네코·사쿠란보 루주 · 2027 복주머니",
+        slug="japan-dec", num="06", kick="일본 12월 발매", upd="2026-12-20", extra=" · 12.21 포테토스틱 · 12.24 마네키네코·치비토모·산책 가방 · 12.26 B.LEAGUE",
         h1="일본 12월 키티 신상·메조피아노 정리 — 발매일과 엔화 가격",
         seo_title="일본 12월 키티 신상 정리 (메조피아노·오자가·CASETiFY·유니클로)",
-        desc="12월 일본에서 발매된 키티 신상. 메조피아노 2차 3,696엔, 오자가 레더 24종 예약, CASETiFY Y2K, 유니클로 UT 1,990엔과 12월 중순 헤랄보니·키디랜드 에투알 에 그리오트·아베일 복주머니·윈터엔젤·편의점 부적 참·Ball&Chain·돈키호테 트래블, 12월 24일 마네키네코·사쿠란보 루주·2027 복주머니까지 발매일과 엔화 가격을 정리했습니다.",
-        lead=("12월 초 일본에서 열린 키티 신상 6건을 발매일 순으로 정리하고 12월 중순 추가 발매분과 12월 24일 신상(마네키네코·사쿠란보 루주·시크릿 치비토모), 산리오 2027 복주머니를 뒤에 붙였습니다. 국내 정식 출시가 확인된 상품은 없으니 일본 판매처와 "
+        desc="12월 일본에서 발매된 키티 신상. 메조피아노 2차 3,696엔, 오자가 레더 24종 예약, CASETiFY Y2K, 유니클로 UT 1,990엔과 12월 중순 헤랄보니·키디랜드 에투알 에 그리오트·아베일 복주머니·윈터엔젤·편의점 부적 참·Ball&Chain·돈키호테 트래블, 12월 21일 반다이 포테토스틱, 12월 24일 마네키네코·사쿠란보 루주·치비토모·산책 가방, 12월 26일 B.LEAGUE 콜라보, 2027 복주머니까지 발매일과 엔화 가격을 정리했습니다.",
+        lead=("12월 초 일본에서 열린 키티 신상 6건을 발매일 순으로 정리하고 12월 중순~하순 추가 발매분과 12월 24일 신상(마네키네코·사쿠란보 루주·시크릿 치비토모·AS KNOW AS 산책 가방), 산리오 2027 복주머니를 뒤에 붙였습니다. 국내 정식 출시가 확인된 상품은 없으니 일본 판매처와 "
               "엔화 가격을 그대로 봐 주세요. 구매대행·직구는 배송비와 관세가 따로 붙습니다."),
         hero=img(BY["global-mezzo-piano-sanrio"]), hero_credit=credit(BY["global-mezzo-piano-sanrio"]), body=body)
 
