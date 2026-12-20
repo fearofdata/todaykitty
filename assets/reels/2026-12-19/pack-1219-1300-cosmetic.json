@@ -3,8 +3,11 @@
   "title": "키티 화장품 파우치 3종 (실버 리본 퀼팅 · 얼굴패치 · 화장품 파우치 S·M)",
   "file": "assets/reels/2026-12-19/pack-1219-1300-cosmetic.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-1300-cosmetic-cover.jpg",
-  "template": "dynamic_zoom",
-  "template_label": "다이내믹 줌인 쇼케이스",
+  "template": "split_collage",
+  "theme": "split_collage",
+  "theme_index": 3,
+  "template_label": "스플릿 3분할 콜라주",
+  "theme_en": "SPLIT COLLAGE",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티화장품",
   "hook": {
-    "main": "키티 화장품\n파우치 3종",
+    "main": "키티 화장품 / 파우치 3종",
     "sub": "퀼팅 파우치·얼굴패치 파우치·S·M",
-    "chips": [
-      "화장품 파우치"
-    ],
-    "practical": "네이버 크리에이터샵 판매"
+    "practical": ""
   },
   "products": [
     "헬로키티 실버 리본 퀼팅 파우치",
@@ -31,17 +50,13 @@
   "recommended_slot": "17",
   "growth_score": 71,
   "growth_reason": "연말 모임과 여행 준비로 '헬로키티 화장품 파우치·퀼팅 파우치·얼굴패치 파우치'처럼 이름 그대로 검색되는 화장품 파우치 수요가 꾸준하다. 오늘(12/19) 크리에이터샵 신규 등록 2종(실버 리본 퀼팅·얼굴패치)과 이전 회차에 쓰지 않은 화장품 파우치 S·M, 세 상품 모두 네이버 쇼핑커넥트 제휴 직링크와 실물 사진이 있다. 오늘 04:00 키티사각파우치·키티동전지갑, 01:00 키티정리함 편과는 '화장품 파우치' 축으로 상품·키워드를 나눠 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-1300-cosmetic.mp4",
     "ok": true,
     "problems": [],
-    "template": "dynamic_zoom",
-    "template_label": "다이내믹 줌인 쇼케이스",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 3422859,
+    "bytes": 4467093,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-1300-cosmetic-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-1300-cosmetic-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 224.1,
-      "ink_ratio": 0.1372,
-      "practical": {
-        "practical": "네이버 크리에이터샵 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1586,
-        "ok": true
-      }
+      "mean": 214.28,
+      "ink_ratio": 0.2711
     },
     "cover": "assets/reels/2026-12-19/pack-1219-1300-cosmetic-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 224.1,
-      "ink_ratio": 0.1372
+      "mean": 214.28,
+      "ink_ratio": 0.2711
     },
-    "motion_diff_0.4s": 3.11,
+    "motion_diff_0.4s": 10.42,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 236.8,
-          "before": 215.4,
-          "up": 21.3,
-          "down": 10.8
+          "diff": 27.0,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 226.5,
-          "before": 223.6,
-          "up": 2.9,
-          "down": 18.9
+          "diff": 31.1,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 230.6,
-          "before": 202.8,
-          "up": 27.9,
-          "down": 15.6
+          "diff": 33.0,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 212.7,
-          "up": 29.7,
-          "down": 9.0
+          "diff": 35.0,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-1300-cosmetic-check"
   }
