@@ -3,11 +3,13 @@
   "title": "빨간 키티 소품 3종 (빨간 욕실화 · PVC 대용량 파우치 · 맥세이프 카드지갑 케이스)",
   "file": "assets/reels/2026-12-20/pack-1220-1300-red.mp4",
   "cover": "assets/reels/2026-12-20/pack-1220-1300-red-cover.jpg",
-  "template": "question_hook",
-  "theme": "question_hook",
-  "template_label": "질문·공감 훅형",
-  "duration": 11.1,
-  "frames": 333,
+  "template": "soft_ivory",
+  "theme": "soft_ivory",
+  "theme_index": 8,
+  "template_label": "소프트 아이보리 에디트",
+  "theme_en": "SOFT IVORY EDIT",
+  "duration": 12.0,
+  "frames": 360,
   "fps": 30,
   "size": [
     1080,
@@ -15,28 +17,28 @@
   ],
   "cuts": 5,
   "cut_kinds": [
-    "qh_hook",
-    "qh_item",
-    "qh_item",
-    "qh_item",
-    "qh_cta"
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
   ],
   "cut_seconds": [
-    1.5,
+    2.4,
     2.4,
     2.4,
     2.4,
     2.4
   ],
   "boundaries": [
-    1.5,
-    3.9,
-    6.3,
-    8.7
+    2.4,
+    4.8,
+    7.2,
+    9.6
   ],
   "keyword": "키티레드",
   "hook": {
-    "main": "키티는 핑크만 / 있는 줄 알았지?",
+    "main": "빨간 키티 / 소품 3종",
     "sub": "빨간 키티도 은근 많다고",
     "practical": ""
   },
@@ -63,18 +65,18 @@
     "pix_fmt": "yuv420p",
     "fps": "30/1",
     "acodec": "aac",
-    "duration": 11.1,
-    "bytes": 2245929,
+    "duration": 12.0,
+    "bytes": 3097016,
     "stills": [
       "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-2-0.5s.jpg",
-      "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-3-5.0s.jpg",
-      "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-4-10.8s.jpg"
+      "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1300-red-check/frame-4-11.7s.jpg"
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 96.95,
-      "ink_ratio": 0.9627
+      "mean": 219.89,
+      "ink_ratio": 0.1822
     },
     "cover": "assets/reels/2026-12-20/pack-1220-1300-red-cover.jpg",
     "cover_size": [
@@ -82,36 +84,36 @@
       1920
     ],
     "cover_stats": {
-      "mean": 96.95,
-      "ink_ratio": 0.9627
+      "mean": 219.89,
+      "ink_ratio": 0.1822
     },
-    "motion_diff_0.4s": 3.18,
-    "frames": 333,
+    "motion_diff_0.4s": 5.92,
+    "frames": 360,
     "cut_timing": {
       "boundaries": [
         {
-          "at": 1.5,
-          "frame": 45,
-          "diff": 138.5,
-          "peak_frame": 45
+          "at": 2.4,
+          "frame": 72,
+          "diff": 46.3,
+          "peak_frame": 72
         },
         {
-          "at": 3.9,
-          "frame": 117,
-          "diff": 26.4,
-          "peak_frame": 117
+          "at": 4.8,
+          "frame": 144,
+          "diff": 28.2,
+          "peak_frame": 144
         },
         {
-          "at": 6.3,
-          "frame": 189,
-          "diff": 33.5,
-          "peak_frame": 189
+          "at": 7.2,
+          "frame": 216,
+          "diff": 40.3,
+          "peak_frame": 216
         },
         {
-          "at": 8.7,
-          "frame": 261,
-          "diff": 37.4,
-          "peak_frame": 261
+          "at": 9.6,
+          "frame": 288,
+          "diff": 44.8,
+          "peak_frame": 288
         }
       ],
       "ok": true
