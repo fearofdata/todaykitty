@@ -1,16 +1,16 @@
 {
  "item_id": "pack-1219-04-coin",
- "title": "키티 동전지갑·소품 3종 (실리콘 동전지갑 · 메쉬 파우치 · 캔뱃지)",
+ "title": "키티 동전지갑·파우치 2종 (실리콘 동전지갑 · 블랙 메쉬 파우치)",
  "author": "피어갓 · 갓소이",
  "recommended_slot": "17",
  "growth_score": 68,
  "growth_reason": "연말 거스름돈과 동전이 늘고 가방 속 소품을 새로 맞추는 수요가 겹치며 '동전지갑·메쉬 파우치·캔뱃지'처럼 작은 소품 검색이 꾸준하다. 세 상품 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 릴스에 쓰지 않은 상품만 골랐다. 같은 토픽 앞 편(키티사각파우치)과는 동전·메쉬·핀 소품으로 축을 나눠 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
- "slides": 5,
- "video": "pack-1219-04-coin.mp4 · 1080x1920 · 30fps · 12.0초(2.4초 × 5컷) · H.264 + 무음 방지 앰비언트 오디오(--ambient 0.05) · 커버 pack-1219-04-coin-cover.jpg",
+ "slides": 4,
+ "video": "pack-1219-04-coin.mp4 · 1080x1920 · 30fps · 9.6초(2.4초 × 4컷) · H.264 + 무음 방지 앰비언트 오디오(--ambient 0.05) · 커버 pack-1219-04-coin-cover.jpg",
  "caption_file": "pack-1219-04-coin.caption.txt",
  "dm_keyword": "키티동전지갑",
  "theme": "뷰티·리빙 (실리콘 동전지갑 · 블랙 메쉬 파우치 · 9090girl 콜라보 캔뱃지)",
- "template": "dynamic_zoom",
+ "template": "archive_film",
  "price_note": "2026-12-18 원칙에 따라 가격 미기재 — 판매처에서 확인",
  "products": [
   {
@@ -26,13 +26,6 @@
    "store": "크리에이터샵",
    "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027127096316352?storeUrl=https://smartstore.naver.com/soonymaket&t=AWsdCNIAA6YpBWiC4AAAAALmcZBTgovF-U1Audw",
    "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
-  },
-  {
-   "name": "9090 HELLO KITTY 콜라보 캔뱃지",
-   "note": "9090girl 콜라보 캔뱃지 세트 · 네이버(크리에이터샵)",
-   "store": "크리에이터샵",
-   "link": "https://brandconnect.naver.com/redirect/creator-shops/1027120044737248/products/1027380874236512?storeUrl=https://smartstore.naver.com/mercari-sazo&t=AWsgZLgAA6YpBWiC4AAAAAM1M0lrYAtG-ftn3Jc",
-   "affiliate": "네이버 쇼핑커넥트(크리에이터샵)"
   }
  ],
  "verified_facts": [
@@ -45,6 +38,9 @@
   "최근 2주 릴스에 쓰지 않은 상품만 배치"
  ],
  "source": "크리에이터샵(오늘의키티) 상품 페이지에서 확보한 제휴 링크와 실물 사진 · 2026-12-19 04:00 확인",
- "revision_note": "2026-12-19 04:00 회차 신규 제작. '가방 정리' 토픽 둘째 편 — 실리콘 동전지갑·블랙 메쉬 파우치·9090girl 캔뱃지. 같은 토픽 앞 편(키티사각파우치)과 상품 겹침 없음.",
- "production_note": "dynamic_zoom — 후킹 컷 사진 타일마다 줌인·줌아웃을 번갈아 주고 자막·로고·주소는 고정. 첫 화면 todaykitty.kr 배지 + '네이버 크리에이터샵 판매' 밴드, 마지막 컷 채널 홍보·댓글 [키티동전지갑] 유도."
+ "revision_note": "2026-12-19 04:00 회차 신규 제작. '가방 정리' 토픽 둘째 편 — 실리콘 동전지갑·블랙 메쉬 파우치·9090girl 캔뱃지. 같은 토픽 앞 편(키티사각파우치)과 상품 겹침 없음. · 2026-12-20 10테마 일괄 재생성: ④ 아카이브 필름 (archive_film)",
+ "production_note": "아카이브 필름 — 크림 종이(#F4F1EA) · 화이트 인화 사진 프레임 · 감성 세리프 + 모노 캡션. 마무리는 필름 스트립 썸네일 + 'END OF ROLL — SAVE IT' + 댓글 [키티동전지갑] → 구매처 링크 안내.",
+ "reel_theme": "archive_film",
+ "design_theme": "archive_film",
+ "design_theme_label": "④ 아카이브 필름 (archive_film)"
 }

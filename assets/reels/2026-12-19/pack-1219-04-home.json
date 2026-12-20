@@ -3,8 +3,11 @@
   "title": "키티 겨울 홈 3종 (제니 슬리퍼 · 블루 바디필로우 · 얼굴쿠션)",
   "file": "assets/reels/2026-12-19/pack-1219-04-home.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-04-home-cover.jpg",
-  "template": "dynamic_zoom",
-  "template_label": "다이내믹 줌인 쇼케이스",
+  "template": "mono_black",
+  "theme": "mono_black",
+  "theme_index": 6,
+  "template_label": "모노 블랙 럭셔리",
+  "theme_en": "MONO BLACK",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티슬리퍼",
   "hook": {
-    "main": "키티 겨울 홈\n3종",
+    "main": "키티 겨울 홈 / 3종",
     "sub": "슬리퍼·바디필로우·얼굴쿠션",
-    "chips": [
-      "겨울 홈"
-    ],
-    "practical": "쿠팡·네이버 판매"
+    "practical": ""
   },
   "products": [
     "PWX 헬로키티 제니 슬리퍼",
@@ -31,17 +50,13 @@
   "recommended_slot": "21",
   "growth_score": 71,
   "growth_reason": "방 안에서 보내는 시간이 길어지는 겨울 주말에 '실내화·바디필로우·얼굴쿠션'처럼 이름 그대로 검색되는 홈 아이템 수요가 오른다. 슬리퍼와 블루 바디필로우는 최근 릴스에 쓰지 않은 신규 후보이고, 얼굴쿠션은 12.17 이후 다시 쓰는 상품이지만 키워드와 함께 보여 주는 상품 구성은 이번이 처음이다. 같은 토픽 앞 편(키티텀블러)과 달리 눕고 앉는 자리용 홈 아이템으로 축을 나눠 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-04-home.mp4",
     "ok": true,
     "problems": [],
-    "template": "dynamic_zoom",
-    "template_label": "다이내믹 줌인 쇼케이스",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2759931,
+    "bytes": 2753959,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-04-home-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-04-home-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 226.08,
-      "ink_ratio": 0.128,
-      "practical": {
-        "practical": "쿠팡·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1039,
-        "ok": true
-      }
+      "mean": 104.07,
+      "ink_ratio": 0.6346
     },
     "cover": "assets/reels/2026-12-19/pack-1219-04-home-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 226.08,
-      "ink_ratio": 0.128
+      "mean": 104.07,
+      "ink_ratio": 0.6346
     },
-    "motion_diff_0.4s": 3.39,
+    "motion_diff_0.4s": 4.0,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 237.4,
-          "before": 217.5,
-          "up": 19.9,
-          "down": 10.1
+          "diff": 67.9,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 228.1,
-          "before": 224.2,
-          "up": 3.9,
-          "down": 17.4
+          "diff": 56.9,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 231.3,
-          "before": 208.4,
-          "up": 23.0,
-          "down": 14.9
+          "diff": 58.2,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 216.9,
-          "up": 25.5,
-          "down": 8.9
+          "diff": 79.1,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-04-home-check"
   }

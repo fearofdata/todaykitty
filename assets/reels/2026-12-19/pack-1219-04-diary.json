@@ -3,8 +3,11 @@
   "title": "키티 2027 다이어리·노트 3종 (2027 키티 다이어리 · 모트모트 노트 · 세븐일레븐 다이어리)",
   "file": "assets/reels/2026-12-19/pack-1219-04-diary.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-04-diary-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "bold_red_poster",
+  "theme": "bold_red_poster",
+  "theme_index": 5,
+  "template_label": "볼드 레드 포스터",
+  "theme_en": "BOLD RED POSTER",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,16 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티다이어리",
   "hook": {
-    "main": "키티 2027\n다이어리 3종",
+    "main": "키티 2027 / 다이어리 3종",
     "sub": "먼슬리·B5 노트·세븐일레븐 다이어리",
-    "chips": [
-      "2027 새해",
-      "2차 12.23"
-    ],
-    "practical": "쿠팡·네이버 판매 · 12.23 재입고"
+    "practical": ""
   },
   "products": [
     "2027년 키티 다이어리 (먼슬리)",
@@ -32,17 +50,13 @@
   "recommended_slot": "07",
   "growth_score": 73,
   "growth_reason": "해를 넘기기 전 2027 다이어리·노트를 미리 준비하는 검색이 가장 몰리는 때라 '2027 다이어리·노트·만년형'처럼 이름 그대로 검색되는 문구 수요가 크다. 크리에이터샵 2027 키티 다이어리는 12.16에 이어 다시 쓰는 상품이고, 모트모트 노트와 세븐일레븐 키티 다이어리는 최근 릴스에 쓰지 않은 상품이다. 세븐일레븐 다이어리는 12.23 2차 재입고 공지가 있어 오프라인 한정 상품에 쿠팡 대체 링크를 함께 붙였다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-04-diary.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -52,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2185789,
+    "bytes": 2845447,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-04-diary-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-04-diary-check/frame-2-0.5s.jpg",
@@ -61,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 225.17,
-      "ink_ratio": 0.131,
-      "practical": {
-        "practical": "쿠팡·네이버 판매 · 12.23 재입고",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          768,
-          1016,
-          880
-        ],
-        "accent_ratio": 0.1816,
-        "ok": true
-      }
+      "mean": 120.84,
+      "ink_ratio": 0.8058
     },
     "cover": "assets/reels/2026-12-19/pack-1219-04-diary-cover.jpg",
     "cover_size": [
@@ -83,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 225.17,
-      "ink_ratio": 0.131
+      "mean": 120.84,
+      "ink_ratio": 0.8058
     },
-    "motion_diff_0.4s": 2.16,
+    "motion_diff_0.4s": 7.4,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 231.0,
-          "before": 216.3,
-          "up": 14.7,
-          "down": 15.1
+          "diff": 40.7,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 243.2,
-          "before": 213.6,
-          "up": 29.6,
-          "down": 5.4
+          "diff": 60.7,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 219.5,
-          "before": 236.5,
-          "up": -17.1,
-          "down": 25.1
+          "diff": 56.8,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 190.8,
-          "up": 51.5,
-          "down": 9.1
+          "diff": 55.5,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-04-diary-check"
   }
