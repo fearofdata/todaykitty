@@ -1,0 +1,123 @@
+{
+  "item": "pack-1220-1930-newyear",
+  "title": "키티 신년 준비 3종 (문구세트 · 봉봉 드롭 스티커 · 다이어리 스티커)",
+  "file": "assets/reels/2026-12-20/pack-1220-1930-newyear.mp4",
+  "cover": "assets/reels/2026-12-20/pack-1220-1930-newyear-cover.jpg",
+  "template": "bold_red_poster",
+  "theme": "bold_red_poster",
+  "theme_index": 5,
+  "template_label": "볼드 레드 포스터",
+  "theme_en": "BOLD RED POSTER",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티신년",
+  "hook": {
+    "main": "키티 신년 / 준비 3종",
+    "sub": "새 다이어리 펼치기 전에 챙기는 키티 문구 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 문구세트 2종",
+    "키티 핑크 봉봉 드롭 스티커",
+    "산리오 키티 다이어리 스티커"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 72,
+  "growth_reason": "연말에서 신년으로 넘어가는 시점에 새 다이어리·문구를 찾는 검색 수요를 겨냥한 '키티 신년' 축이다. 헬로키티 문구세트 2종(네이버 쇼핑커넥트·12/17 이후 재사용), 키티 핑크 봉봉 드롭 스티커(네이버 쇼핑커넥트·12/17 이후 재사용), 산리오 키티 다이어리 스티커(네이버 쇼핑커넥트·12/16 이후 재사용)까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 빨간색·핑크색 문구 사진과 어울리는 볼드 레드 포스터 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-20/pack-1220-1930-newyear.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 5917863,
+    "stills": [
+      "assets/reels/2026-12-20/pack-1220-1930-newyear-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-newyear-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-newyear-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-newyear-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 121.8,
+      "ink_ratio": 0.7409
+    },
+    "cover": "assets/reels/2026-12-20/pack-1220-1930-newyear-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 121.8,
+      "ink_ratio": 0.7409
+    },
+    "motion_diff_0.4s": 15.33,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 46.5,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 49.7,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 41.3,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 54.1,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-20/pack-1220-1930-newyear-check"
+  }
+}

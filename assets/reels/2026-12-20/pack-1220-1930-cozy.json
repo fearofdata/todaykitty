@@ -1,0 +1,123 @@
+{
+  "item": "pack-1220-1930-cozy",
+  "title": "키티 겨울 집콕 3종 (글라스데코 · 데코 스티커 · 사각바디필로우)",
+  "file": "assets/reels/2026-12-20/pack-1220-1930-cozy.mp4",
+  "cover": "assets/reels/2026-12-20/pack-1220-1930-cozy-cover.jpg",
+  "template": "split_collage",
+  "theme": "split_collage",
+  "theme_index": 3,
+  "template_label": "스플릿 3분할 콜라주",
+  "theme_en": "SPLIT COLLAGE",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티집콕",
+  "hook": {
+    "main": "키티 겨울 / 집콕 3종",
+    "sub": "집에서 꾸미고 뒹굴거리는 겨울 집콕 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "아모스 산리오 글라스데코 헬로키티",
+    "라이즈올5 헬로키티 데코 스티커",
+    "산리오 사각바디필로우 (버블드림)"
+  ],
+  "recommended_slot": "21",
+  "growth_score": 70,
+  "growth_reason": "찬 날씨에 집에서 시간을 보내는 수요를 겨냥해 '키티 겨울 집콕'이라는 새 축으로 묶었다. 아모스 산리오 글라스데코 헬로키티(쿠팡파트너스·12/17 이후 재사용), 라이즈올5 헬로키티 데코 스티커(네이버 쇼핑커넥트·12/17 이후 재사용), 산리오 사각바디필로우 버블드림(네이버 쇼핑커넥트·12/17 이후 재사용)까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 세 컷을 한눈에 보여 주는 스플릿 3분할 콜라주 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-20/pack-1220-1930-cozy.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 4307674,
+    "stills": [
+      "assets/reels/2026-12-20/pack-1220-1930-cozy-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-cozy-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-cozy-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-1930-cozy-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 224.96,
+      "ink_ratio": 0.1577
+    },
+    "cover": "assets/reels/2026-12-20/pack-1220-1930-cozy-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 224.96,
+      "ink_ratio": 0.1577
+    },
+    "motion_diff_0.4s": 10.32,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 20.5,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 19.5,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 11.8,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 23.0,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-20/pack-1220-1930-cozy-check"
+  }
+}
