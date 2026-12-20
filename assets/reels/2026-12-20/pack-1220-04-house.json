@@ -3,8 +3,11 @@
   "title": "키티 집들이 선물 3종 (얼굴머그컵 · 바스타월 · 히노끼 디퓨저)",
   "file": "assets/reels/2026-12-20/pack-1220-04-house.mp4",
   "cover": "assets/reels/2026-12-20/pack-1220-04-house-cover.jpg",
-  "template": "dynamic_zoom",
-  "template_label": "다이내믹 줌인 쇼케이스",
+  "template": "editorial_white",
+  "theme": "editorial_white",
+  "theme_index": 1,
+  "template_label": "매거진 에디토리얼",
+  "theme_en": "EDITORIAL WHITE",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티집들이",
   "hook": {
-    "main": "키티 집들이\n선물 3종",
+    "main": "키티 집들이 / 선물 3종",
     "sub": "얼굴머그컵 · 바스타월 · 히노끼 디퓨저",
-    "chips": [
-      "집들이 선물"
-    ],
-    "practical": "네이버·쿠팡 판매"
+    "practical": ""
   },
   "products": [
     "헬로키티 얼굴머그컵 240ml (레드)",
@@ -31,17 +50,13 @@
   "recommended_slot": "11",
   "growth_score": 71,
   "growth_reason": "연말 집들이와 새 살림 꾸미기 수요가 겹치는 주말에 '집들이 선물·머그컵·바스타월·디퓨저'처럼 이름 그대로 검색되는 문구를 겨냥했다. 헬로키티 얼굴머그컵 240ml(크리에이터샵), 헬로키티 바스타월 60x120cm(크리에이터샵), 플르부아 헬로키티 히노끼 레더 디퓨저 200ml(쿠팡) 모두 확보된 제휴 직링크와 헬로키티 단일 캐릭터 실물 사진이 있고, 이 조합은 최근 릴스에 쓰지 않았다. 같은 토픽 앞 편(키티선물)과 달리 새 집에 놓는 살림으로 축을 나눠 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-20/pack-1220-04-house.mp4",
     "ok": true,
     "problems": [],
-    "template": "dynamic_zoom",
-    "template_label": "다이내믹 줌인 쇼케이스",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2353274,
+    "bytes": 2437695,
     "stills": [
       "assets/reels/2026-12-20/pack-1220-04-house-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-20/pack-1220-04-house-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 224.98,
-      "ink_ratio": 0.1029,
-      "practical": {
-        "practical": "네이버·쿠팡 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1038,
-        "ok": true
-      }
+      "mean": 238.56,
+      "ink_ratio": 0.058
     },
     "cover": "assets/reels/2026-12-20/pack-1220-04-house-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 224.98,
-      "ink_ratio": 0.1029
+      "mean": 238.56,
+      "ink_ratio": 0.058
     },
-    "motion_diff_0.4s": 3.25,
+    "motion_diff_0.4s": 2.89,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 238.9,
-          "before": 215.5,
-          "up": 23.4,
-          "down": 9.2
+          "diff": 19.2,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 236.5,
-          "before": 227.2,
-          "up": 9.3,
-          "down": 10.9
+          "diff": 23.4,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 215.1,
-          "before": 224.9,
-          "up": -9.8,
-          "down": 28.9
+          "diff": 64.1,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 180.5,
-          "up": 61.9,
-          "down": 9.0
+          "diff": 85.0,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-20/pack-1220-04-house-check"
   }
