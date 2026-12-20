@@ -3,8 +3,11 @@
   "title": "키티 키캡 3종 (3D 클리커 키캡 키링 · 키캡 무드등 · 픽셀 장패드)",
   "file": "assets/reels/2026-12-19/pack-1219-2200-keycap.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-2200-keycap-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티키캡",
   "hook": {
-    "main": "키티 키캡\n3종",
+    "main": "키티 키캡 / 3종",
     "sub": "3D 클리커 키링 · 키캡 무드등 · 픽셀 장패드",
-    "chips": [
-      "키캡·데스크"
-    ],
-    "practical": "쿠팡·오늘의집·네이버 판매"
+    "practical": ""
   },
   "products": [
     "산리오 헬로키티 피규어 키캡 키링 3D 클리커 2구",
@@ -31,17 +50,13 @@
   "recommended_slot": "22",
   "growth_score": 71,
   "growth_reason": "키보드 꾸미기 수요가 큰 '키캡'을 축으로 잡았다. 12/19 크리에이터샵 신규 등록된 산리오 헬로키티 피규어 키캡 키링 3D 클리커 2구(네이버 쇼핑커넥트 제휴 직링크), 산리오 헬로키티 키캡 무드등 조명(오늘의집 제휴 직링크), 산리오 픽셀 데스크 장패드(쿠팡파트너스 제휴 직링크) 모두 제휴 직링크와 헬로키티 단일 캐릭터 실물 사진이 있다. 오늘 14편과 전날 키워드 어느 것과도 겹치지 않는 새 키워드 '키티키캡'이다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-2200-keycap.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2518507,
+    "bytes": 3059300,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-2200-keycap-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-2200-keycap-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 227.35,
-      "ink_ratio": 0.111,
-      "practical": {
-        "practical": "쿠팡·오늘의집·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1674,
-        "ok": true
-      }
+      "mean": 223.86,
+      "ink_ratio": 0.1818
     },
     "cover": "assets/reels/2026-12-19/pack-1219-2200-keycap-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 227.35,
-      "ink_ratio": 0.111
+      "mean": 223.86,
+      "ink_ratio": 0.1818
     },
-    "motion_diff_0.4s": 2.37,
+    "motion_diff_0.4s": 7.4,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 237.6,
-          "before": 218.2,
-          "up": 19.5,
-          "down": 10.2
+          "diff": 11.2,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 225.7,
-          "before": 225.4,
-          "up": 0.3,
-          "down": 19.7
+          "diff": 33.3,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 233.6,
-          "before": 204.2,
-          "up": 29.5,
-          "down": 13.2
+          "diff": 43.1,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 218.0,
-          "up": 24.4,
-          "down": 8.7
+          "diff": 26.3,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-2200-keycap-check"
   }

@@ -3,8 +3,11 @@
   "title": "키티 가방 3종 (캔버스 토트백 · 9090 토트백 · BAGGU 런치백)",
   "file": "assets/reels/2026-12-19/pack-1219-1930-bag.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-1930-bag-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티가방",
   "hook": {
-    "main": "키티 가방\n3종",
+    "main": "키티 가방 / 3종",
     "sub": "캔버스 토트백 · 9090 토트백 · BAGGU 런치백",
-    "chips": [
-      "가방·토트백"
-    ],
-    "practical": "쿠팡·네이버 판매"
+    "practical": ""
   },
   "products": [
     "헬로키티 캔버스 토트백",
@@ -31,17 +50,13 @@
   "recommended_slot": "21",
   "growth_score": 70,
   "growth_reason": "'헬로키티 가방·캔버스 토트백·BAGGU 런치백'처럼 이름 그대로 검색되는 가방 수요를 겨냥했다. 캔버스 토트백(쿠팡파트너스 제휴 직링크)과 9090girl 콜라보 토트 백, BAGGU 보냉 런치백(네이버 쇼핑커넥트 제휴 직링크) 모두 확보된 제휴 직링크와 실물 사진이 있고, 세 상품 모두 헬로키티 단일 캐릭터 사진이다. '키티가방'은 오늘 12편과 전날 키워드에 없는 새 키워드다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-1930-bag.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2690046,
+    "bytes": 3230387,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-1930-bag-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-1930-bag-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 222.88,
-      "ink_ratio": 0.1471,
-      "practical": {
-        "practical": "쿠팡·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.104,
-        "ok": true
-      }
+      "mean": 198.81,
+      "ink_ratio": 0.3432
     },
     "cover": "assets/reels/2026-12-19/pack-1219-1930-bag-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 222.88,
-      "ink_ratio": 0.1471
+      "mean": 198.81,
+      "ink_ratio": 0.3432
     },
-    "motion_diff_0.4s": 3.18,
+    "motion_diff_0.4s": 8.77,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 221.5,
-          "before": 213.2,
-          "up": 8.3,
-          "down": 22.8
+          "diff": 11.7,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 228.1,
-          "before": 196.6,
-          "up": 31.5,
-          "down": 18.0
+          "diff": 32.8,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 234.3,
-          "before": 206.1,
-          "up": 28.2,
-          "down": 12.6
+          "diff": 34.9,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.3,
-          "before": 218.2,
-          "up": 24.1,
-          "down": 8.7
+          "diff": 25.2,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-1930-bag-check"
   }

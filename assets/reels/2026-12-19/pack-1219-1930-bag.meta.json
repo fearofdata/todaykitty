@@ -10,7 +10,7 @@
  "caption_file": "pack-1219-1930-bag.caption.txt",
  "dm_keyword": "키티가방",
  "theme": "패션·소품 (헬로키티 캔버스 토트백 · 9090girl 콜라보 토트 백 · BAGGU 보냉 런치백)",
- "template": "classic",
+ "template": "archive_film",
  "price_note": "2026-12-18 원칙에 따라 가격 미기재 — 판매처에서 확인",
  "products": [
   {
@@ -44,6 +44,9 @@
   "사진 3장 모두 헬로키티 단일 캐릭터 확인(쿠로미 등 다른 산리오 캐릭터 혼입 없음)"
  ],
  "source": "쿠팡파트너스·네이버 크리에이터샵(오늘의키티) 상품 정보와 확보한 제휴 링크 · 2026-12-19 19:30 확인",
- "revision_note": "2026-12-19 19:30 회차 신규 제작. 오늘 12편과 전날 키워드에 없는 새 키워드 키티가방으로 '가방·토트백' 축을 첫 정리. 캔버스 토트백·9090girl 콜라보 토트 백·BAGGU 보냉 런치백 3종.",
- "production_note": "classic — 표지(0초) 프레임을 먼저 완성하고 사진 레이어만 천천히 당김. 자막·로고·todaykitty.kr 배지는 고정(--static-overlays·--hub-badge). 첫 화면 '가방·토트백' 칩과 '쿠팡·네이버 판매' 밴드, 마지막 2.4초는 채널 홍보 + 댓글 [키티가방] 유도."
+ "revision_note": "2026-12-19 19:30 회차 신규 제작. 오늘 12편과 전날 키워드에 없는 새 키워드 키티가방으로 '가방·토트백' 축을 첫 정리. 캔버스 토트백·9090girl 콜라보 토트 백·BAGGU 보냉 런치백 3종. · 2026-12-20 10테마 일괄 재생성: ④ 아카이브 필름 (archive_film)",
+ "production_note": "아카이브 필름 — 크림 종이(#F4F1EA) · 화이트 인화 사진 프레임 · 감성 세리프 + 모노 캡션. 마무리는 필름 스트립 썸네일 + 'END OF ROLL — SAVE IT' + 댓글 [키티가방] → 구매처 링크 안내.",
+ "reel_theme": "archive_film",
+ "design_theme": "archive_film",
+ "design_theme_label": "④ 아카이브 필름 (archive_film)"
 }
