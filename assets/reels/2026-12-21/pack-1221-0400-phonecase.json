@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-0400-phonecase",
+  "title": "키티 폰케이스 3종 (아이폰16 프로 케이스 · 맥세이프 카드지갑 케이스 · 강화유리 필름)",
+  "file": "assets/reels/2026-12-21/pack-1221-0400-phonecase.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-0400-phonecase-cover.jpg",
+  "template": "catalog_index",
+  "theme": "catalog_index",
+  "theme_index": 9,
+  "template_label": "카탈로그 인덱스",
+  "theme_en": "CATALOG INDEX",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티폰케이스",
+  "hook": {
+    "main": "키티 폰케이스 / 3종",
+    "sub": "아이폰 케이스·카드지갑 케이스·강화유리 필름까지 한 번에",
+    "practical": ""
+  },
+  "products": [
+    "아이폰16 프로 케이스 (헬로키티)",
+    "빼꼼 키티 맥세이프 카드지갑 케이스",
+    "TYREUS 키티 잠금화면 강화유리 필름"
+  ],
+  "recommended_slot": "17",
+  "growth_score": 71,
+  "growth_reason": "하루에 몇 번씩 들여다보는 휴대폰을 키티로 꾸미는 '폰케이스' 검색 수요를 겨냥해 '키티폰케이스' 새 축으로 묶었다. 아이폰16 프로 케이스(헬로키티), 빼꼼 키티 맥세이프 카드지갑 케이스(이상 크리에이터샵), TYREUS 키티 잠금화면 강화유리 필름(쿠팡) 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 상단 스펙 인덱스 라인과 큰 제품 컷이 어울리는 카탈로그 인덱스 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-0400-phonecase.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3179815,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-0400-phonecase-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-phonecase-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-phonecase-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-phonecase-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 243.03,
+      "ink_ratio": 0.0477
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-0400-phonecase-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 243.03,
+      "ink_ratio": 0.0477
+    },
+    "motion_diff_0.4s": 6.18,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 11.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 38.4,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 39.3,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 78.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-0400-phonecase-check"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-0400-apple",
+  "title": "키티 애플 액세서리 3종 (애플워치 키티 스트랩 세트 · 충전 거치대 · 에어팟 케이스)",
+  "file": "assets/reels/2026-12-21/pack-1221-0400-apple.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-0400-apple-cover.jpg",
+  "template": "fullbleed_lookbook",
+  "theme": "fullbleed_lookbook",
+  "theme_index": 2,
+  "template_label": "풀블리드 룩북",
+  "theme_en": "FULL-BLEED LOOKBOOK",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티애플",
+  "hook": {
+    "main": "키티 애플 / 액세서리 3종",
+    "sub": "애플워치 스트랩·충전 거치대·에어팟 케이스로 책상 위 키티 맞추기",
+    "practical": ""
+  },
+  "products": [
+    "밴드톡 애플워치 키티 스트랩 세트",
+    "키티 애플워치 충전 거치대",
+    "키티 에어팟 케이스 (프로3·전기종 키링 세트)"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 68,
+  "growth_reason": "애플워치·에어팟 사용자를 겨냥해 '키티애플'이라는 새 축으로 묶었다. 밴드톡 애플워치 키티 스트랩 세트, 키티 애플워치 충전 거치대(이상 쿠팡), 키티 에어팟 케이스(크리에이터샵) 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 화면을 꽉 채운 실사와 화이트 타이포가 어울리는 풀블리드 룩북 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-0400-apple.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3598055,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-0400-apple-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-apple-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-apple-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-0400-apple-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 138.48,
+      "ink_ratio": 0.6376
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-0400-apple-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 138.48,
+      "ink_ratio": 0.6376
+    },
+    "motion_diff_0.4s": 8.19,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 35.3,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 33.3,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 50.6,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 52.0,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-0400-apple-check"
+  }
+}
