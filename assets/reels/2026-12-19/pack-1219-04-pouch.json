@@ -3,8 +3,11 @@
   "title": "키티 사각 파우치 3종 (심플·패턴·플랫)",
   "file": "assets/reels/2026-12-19/pack-1219-04-pouch.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-04-pouch-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,15 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티사각파우치",
   "hook": {
-    "main": "키티 사각\n파우치 3종",
+    "main": "키티 사각 / 파우치 3종",
     "sub": "심플·패턴·플랫 파우치",
-    "chips": [
-      "사각 파우치"
-    ],
-    "practical": "쿠팡·네이버 판매"
+    "practical": ""
   },
   "products": [
     "헬로키티 심플 사각 파우치 2컬러",
@@ -31,17 +50,13 @@
   "recommended_slot": "13",
   "growth_score": 72,
   "growth_reason": "연말 대청소와 가방 정리 수요가 몰리는 주말이라 '사각 파우치·플랫 파우치'처럼 이름 그대로 검색되는 파우치 수요가 꾸준하다. 세 상품 모두 이전 회차에서 확보한 제휴 직링크와 실물 사진이 있고, 최근 릴스에 쓰지 않은 상품만 골랐다. 같은 날 22:00의 미니 파우치·카드지갑 편과도 상품이 겹치지 않으며, 같은 토픽의 다음 편(키티동전지갑)과는 크기와 용도로 축을 나눴다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-04-pouch.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -51,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 3604533,
+    "bytes": 5434223,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-04-pouch-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-04-pouch-check/frame-2-0.5s.jpg",
@@ -60,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 224.71,
-      "ink_ratio": 0.1318,
-      "practical": {
-        "practical": "쿠팡·네이버 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          712,
-          1016,
-          824
-        ],
-        "accent_ratio": 0.1037,
-        "ok": true
-      }
+      "mean": 200.34,
+      "ink_ratio": 0.2887
     },
     "cover": "assets/reels/2026-12-19/pack-1219-04-pouch-cover.jpg",
     "cover_size": [
@@ -82,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 224.71,
-      "ink_ratio": 0.1318
+      "mean": 200.34,
+      "ink_ratio": 0.2887
     },
-    "motion_diff_0.4s": 3.6,
+    "motion_diff_0.4s": 8.14,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 232.3,
-          "before": 215.1,
-          "up": 17.2,
-          "down": 14.4
+          "diff": 23.2,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 235.1,
-          "before": 213.7,
-          "up": 21.4,
-          "down": 11.8
+          "diff": 32.7,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 225.5,
-          "before": 220.4,
-          "up": 5.1,
-          "down": 19.9
+          "diff": 37.3,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 202.4,
-          "up": 39.9,
-          "down": 9.3
+          "diff": 48.9,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-04-pouch-check"
   }

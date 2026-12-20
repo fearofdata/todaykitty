@@ -3,8 +3,11 @@
   "title": "키티 주방·아침 식탁 3종 (식빵 플레이트&머그 · 수저세트 · 시리얼볼)",
   "file": "assets/reels/2026-12-19/pack-1219-0730-kitchen.mp4",
   "cover": "assets/reels/2026-12-19/pack-1219-0730-kitchen-cover.jpg",
-  "template": "classic",
-  "template_label": "기본 연출",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
   "duration": 12.0,
   "frames": 360,
   "fps": 30,
@@ -13,16 +16,31 @@
     1920
   ],
   "cuts": 5,
-  "cut_seconds": 2.4,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
   "keyword": "키티주방",
   "hook": {
-    "main": "키티 주방\n아침 식탁 3종",
+    "main": "키티 주방 / 아침 식탁 3종",
     "sub": "식빵 플레이트·수저세트·시리얼볼",
-    "chips": [
-      "주방·아침 식탁",
-      "식빵 모양 플레이트 + 머그 2피스 · 접시 160×195mm·머그 270ml · 오늘의집 단독"
-    ],
-    "practical": "오늘의집·쿠팡 판매"
+    "practical": ""
   },
   "products": [
     "[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트",
@@ -32,17 +50,13 @@
   "recommended_slot": "07",
   "growth_score": 73,
   "growth_reason": "아침 식탁을 새로 꾸미는 수요가 연말·겨울 방학에 오르고, '헬로키티 식빵 플레이트·수저세트·시리얼볼'처럼 이름 그대로 검색되는 식기 단품이 잘 찾아진다. 세 상품 모두 이전 회차에서 확보한 제휴 직링크(오늘의집 큐레이터 2 · 쿠팡파트너스 1)와 실물 사진이 있고, 최근 12/18~12/19 회차의 머그·텀블러·파우치 편과 상품이 겹치지 않는다. 이번 회차는 실시간 가격 확인 없이 링크만 반영해 가격을 쓰지 않았다.",
-  "growth_parts": null,
   "bgm": null,
-  "audio": "ambient(무음 방지, 약 -48dBFS)",
+  "audio": "ambient(무음 방지)",
   "ok": true,
   "verify": {
     "file": "assets/reels/2026-12-19/pack-1219-0730-kitchen.mp4",
     "ok": true,
     "problems": [],
-    "template": "classic",
-    "template_label": "기본 연출",
-    "cut_rule": "2.2~2.5초 · 총 7~18초",
     "size": [
       1080,
       1920
@@ -52,7 +66,7 @@
     "fps": "30/1",
     "acodec": "aac",
     "duration": 12.0,
-    "bytes": 2449479,
+    "bytes": 3010332,
     "stills": [
       "assets/reels/2026-12-19/pack-1219-0730-kitchen-check/frame-1-0.0s.jpg",
       "assets/reels/2026-12-19/pack-1219-0730-kitchen-check/frame-2-0.5s.jpg",
@@ -61,21 +75,8 @@
     ],
     "first_frame": {
       "file": "frame-1-0.0s.jpg",
-      "mean": 227.8,
-      "ink_ratio": 0.087,
-      "practical": {
-        "practical": "오늘의집·쿠팡 판매",
-        "size": 54,
-        "lines": 1,
-        "box": [
-          64,
-          768,
-          1016,
-          880
-        ],
-        "accent_ratio": 0.1255,
-        "ok": true
-      }
+      "mean": 217.96,
+      "ink_ratio": 0.2129
     },
     "cover": "assets/reels/2026-12-19/pack-1219-0730-kitchen-cover.jpg",
     "cover_size": [
@@ -83,50 +84,39 @@
       1920
     ],
     "cover_stats": {
-      "mean": 227.8,
-      "ink_ratio": 0.087
+      "mean": 217.96,
+      "ink_ratio": 0.2129
     },
-    "motion_diff_0.4s": 1.96,
+    "motion_diff_0.4s": 8.61,
+    "frames": 360,
     "cut_timing": {
-      "per_cut": 2.4,
-      "cuts": 5,
-      "fps": 30,
       "boundaries": [
         {
           "at": 2.4,
           "frame": 72,
-          "flash": 233.2,
-          "before": 219.2,
-          "up": 14.0,
-          "down": 14.6
+          "diff": 15.4,
+          "peak_frame": 72
         },
         {
           "at": 4.8,
           "frame": 144,
-          "flash": 238.4,
-          "before": 215.9,
-          "up": 22.4,
-          "down": 9.5
+          "diff": 14.1,
+          "peak_frame": 144
         },
         {
           "at": 7.2,
           "frame": 216,
-          "flash": 236.1,
-          "before": 227.0,
-          "up": 9.1,
-          "down": 10.9
+          "diff": 11.5,
+          "peak_frame": 216
         },
         {
           "at": 9.6,
           "frame": 288,
-          "flash": 242.4,
-          "before": 223.7,
-          "up": 18.7,
-          "down": 8.7
+          "diff": 18.3,
+          "peak_frame": 288
         }
       ],
-      "ok": true,
-      "frames": 360
+      "ok": true
     },
     "check_dir": "assets/reels/2026-12-19/pack-1219-0730-kitchen-check"
   }

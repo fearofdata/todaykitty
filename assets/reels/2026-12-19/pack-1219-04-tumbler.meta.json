@@ -10,7 +10,7 @@
  "caption_file": "pack-1219-04-tumbler.caption.txt",
  "dm_keyword": "키티텀블러",
  "theme": "굿즈 (700ml 빨대 텀블러 · 원터치 스텐 텀블러 360ml · 빅리본 젓가락세트)",
- "template": "classic",
+ "template": "catalog_index",
  "price_note": "2026-12-18 원칙에 따라 가격 미기재 — 판매처에서 확인",
  "products": [
   {
@@ -44,6 +44,9 @@
   "최근 2주 릴스에 쓰지 않은 상품만 배치"
  ],
  "source": "크리에이터샵(오늘의키티)·쿠팡 상품 페이지에서 확보한 제휴 링크와 실물 사진 · 2026-12-19 04:00 확인",
- "revision_note": "2026-12-19 04:00 회차 신규 제작. '겨울 홈·온기' 토픽 첫 편 — 텀블러 2종과 젓가락세트. 같은 토픽 다음 편(키티슬리퍼)과 상품 겹침 없음.",
- "production_note": "classic — 표지(0초) 프레임을 먼저 완성하고 사진 레이어만 천천히 당김. 자막·로고·todaykitty.kr 배지는 고정. 첫 화면 '텀블러·주방' 칩과 '쿠팡·네이버 판매' 밴드, 마지막 2.4초는 채널 홍보 + 댓글 [키티텀블러] 유도."
+ "revision_note": "2026-12-19 04:00 회차 신규 제작. '겨울 홈·온기' 토픽 첫 편 — 텀블러 2종과 젓가락세트. 같은 토픽 다음 편(키티슬리퍼)과 상품 겹침 없음. · 2026-12-20 10테마 일괄 재생성: ⑨ 카탈로그 인덱스 (catalog_index)",
+ "production_note": "카탈로그 인덱스 — 상단 스펙 인덱스 라인(ITEM / STORE / KEYWORD) + 큰 제품 컷 + 하단 깔끔한 요약. 마무리는 저장용 목차 표(ITEM / PRODUCT / STORE) + 댓글 [키티텀블러] → DM 링크.",
+ "reel_theme": "catalog_index",
+ "design_theme": "catalog_index",
+ "design_theme_label": "⑨ 카탈로그 인덱스 (catalog_index)"
 }
