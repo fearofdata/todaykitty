@@ -1,0 +1,123 @@
+{
+  "item": "pack-1220-2200-salim",
+  "title": "키티 겨울 살림 3종 (페달 휴지통 · 여행용 양치컵 · 폼 핸들 파우치)",
+  "file": "assets/reels/2026-12-20/pack-1220-2200-salim.mp4",
+  "cover": "assets/reels/2026-12-20/pack-1220-2200-salim-cover.jpg",
+  "template": "catalog_index",
+  "theme": "catalog_index",
+  "theme_index": 9,
+  "template_label": "카탈로그 인덱스",
+  "theme_en": "CATALOG INDEX",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티살림",
+  "hook": {
+    "main": "키티 겨울 / 살림 3종",
+    "sub": "욕실과 세면대를 키티로 맞추는 작은 살림 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 페달 휴지통",
+    "헬로키티 여행용 양치컵",
+    "헬로키티 폼 핸들 파우치"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 70,
+  "growth_reason": "밤 시간대 욕실·세면대 정리 수요를 겨냥해 '키티 겨울 살림'이라는 새 축으로 묶었다. 헬로키티 페달 휴지통(오늘의집 제휴 직링크·12/16 이후 재사용), 헬로키티 여행용 양치컵(쿠팡파트너스·12/17 이후 재사용), 헬로키티 폼 핸들 파우치(네이버 쇼핑커넥트·12/17 이후 재사용)까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 상품 정보를 인덱스처럼 정리해 보여 주는 카탈로그 인덱스 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-20/pack-1220-2200-salim.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3257864,
+    "stills": [
+      "assets/reels/2026-12-20/pack-1220-2200-salim-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-20/pack-1220-2200-salim-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-20/pack-1220-2200-salim-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-20/pack-1220-2200-salim-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 220.44,
+      "ink_ratio": 0.252
+    },
+    "cover": "assets/reels/2026-12-20/pack-1220-2200-salim-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 220.44,
+      "ink_ratio": 0.252
+    },
+    "motion_diff_0.4s": 10.06,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 28.7,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 18.0,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 23.7,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 44.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-20/pack-1220-2200-salim-check"
+  }
+}
