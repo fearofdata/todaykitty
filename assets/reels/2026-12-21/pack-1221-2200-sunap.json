@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-2200-sunap",
+  "title": "키티 수납 3종 (퍼플 대용량 화장품파우치 · 메쉬 미니 파우치 · 얼굴 동전지갑)",
+  "file": "assets/reels/2026-12-21/pack-1221-2200-sunap.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-2200-sunap-cover.jpg",
+  "template": "bold_red_poster",
+  "theme": "bold_red_poster",
+  "theme_index": 5,
+  "template_label": "볼드 레드 포스터",
+  "theme_en": "BOLD RED POSTER",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티수납",
+  "hook": {
+    "main": "키티 수납 / 3종",
+    "sub": "퍼플 대용량 파우치·메쉬 파우치·얼굴 동전지갑, 키티 수납 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 대용량 화장품파우치 (퍼플)",
+    "헬로키티 메쉬 미니 파우치",
+    "헬로키티 얼굴 동전지갑"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 74,
+  "growth_reason": "12월 하순 저녁, 화장대와 가방 속 작은 소품을 정리하는 수요에 맞춰 '키티 수납' 새 축으로 파우치·동전지갑 3종을 묶었다. 12/21 크리에이터샵에서 확인한 헬로키티 대용량 화장품파우치(퍼플), 헬로키티 메쉬 미니 파우치, 헬로키티 얼굴 동전지갑까지 세 상품 모두 헬로키티 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 시그니처 레드 바탕에 화이트 보더 실사와 초대형 화이트 타이포를 얹는 볼드 레드 포스터 테마로 밝은 배경 상품 사진 3종을 또렷하게 보여 주고, 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-2200-sunap.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 6490706,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-2200-sunap-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-sunap-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-sunap-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-sunap-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 123.2,
+      "ink_ratio": 0.7051
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-2200-sunap-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 123.2,
+      "ink_ratio": 0.7051
+    },
+    "motion_diff_0.4s": 7.37,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 49.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 52.8,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 51.7,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 59.4,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-2200-sunap-check"
+  }
+}

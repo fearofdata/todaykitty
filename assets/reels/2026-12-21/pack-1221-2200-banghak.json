@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-2200-banghak",
+  "title": "키티 방학 준비 3종 (4등분 수학 연습장 · 각인 텀블러 350ml · 호피코트 태닝 키티 키링)",
+  "file": "assets/reels/2026-12-21/pack-1221-2200-banghak.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-2200-banghak-cover.jpg",
+  "template": "soft_ivory",
+  "theme": "soft_ivory",
+  "theme_index": 8,
+  "template_label": "소프트 아이보리 에디트",
+  "theme_en": "SOFT IVORY EDIT",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티방학",
+  "hook": {
+    "main": "키티 방학 / 준비 3종",
+    "sub": "수학 연습장부터 각인 텀블러·호피 키티 키링까지, 방학 준비 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 4등분 수학 연습장",
+    "헬로키티 각인 텀블러 350ml",
+    "리햅 호피코트 태닝 키티 키링"
+  ],
+  "recommended_slot": "23",
+  "growth_score": 71,
+  "growth_reason": "12월 하순 겨울방학을 앞두고 책상과 가방을 새로 챙기는 수요에 맞춰 '키티 방학' 새 축으로 연습장·텀블러·인형 키링 3종을 묶었다. 12/21 크리에이터샵에서 확인한 헬로키티 4등분 수학 연습장, 헬로키티 각인 텀블러 350ml, 리햅 호피코트 태닝 키티 인형 키링까지 세 상품 모두 헬로키티 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 연한 아이보리 바탕에 버건디·차콜 세리프 타이포를 얹는 소프트 아이보리 에디트 테마로 따뜻한 톤의 사진 3종을 차분하게 담았고, 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-2200-banghak.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 4947604,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-2200-banghak-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-banghak-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-banghak-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-2200-banghak-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 228.11,
+      "ink_ratio": 0.0765
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-2200-banghak-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 228.11,
+      "ink_ratio": 0.0765
+    },
+    "motion_diff_0.4s": 9.84,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 22.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 18.5,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 52.0,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 56.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-2200-banghak-check"
+  }
+}
