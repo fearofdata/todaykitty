@@ -1,15 +1,15 @@
 # 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 326종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.20 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 342종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.21 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
 
 ## 인용할 때 지켜 주세요
-- 가격·재고·행사 기간은 「2026.12.20 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
+- 가격·재고·행사 기간은 「2026.12.21 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
 - 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.
 - 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.
 - 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
 - 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
 
-## 상품 목록 (카테고리별 · 총 326종)
+## 상품 목록 (카테고리별 · 총 342종)
 
 ### 편의점·마트 · 6종
 - [헬로키티 스페셜 기프트 세트 (미용티슈 6종 + 무릎담요)](https://todaykitty.kr/items/emart-kitty-gift-set.html) | 매장 확인 | 이마트 | 전국 이마트 한정 1만 개 · 산타 키티 티슈 6종 + 130×80cm 담요 · 전국 이마트 매장 · 전점 합계 1만 개 한정 (이름이 비슷한 편의점 emart24와 다른 매장)
@@ -19,12 +19,15 @@
 - [서주 산리오별빛젤리](https://todaykitty.kr/items/cu-star-jelly.html) | 2,500원 | CU | 야광 띠부씰 20종 + 시크릿 5종, 2+1 행사 중 · 2+1 행사 12.01~12.31, 편의점 4사 동시
 - [산리오캐릭터즈 쉐이커키링 티머니 (헬로키티·한교동 2종)](https://todaykitty.kr/items/kr-tmoney-shaker-keyring.html) | 16,000원 | 세븐일레븐 (앱 단독 · 한정 수량) | 16,000원 · 세븐일레븐 앱 단독 사전예약 12.7~12.16 · 2026-12-16 확인 · 세븐일레븐 앱 사전예약 12/7~12/16, 예약 상품은 12/31부터 예약 매장에서 수령
 
-### 카페·푸드 · 3종
+### 카페·푸드 · 4종
+- [도지마롤 Canvas × 산리오캐릭터즈 헬로키티 스위츠 (하피 스위츠 BOX·나카요시 어소트)](https://todaykitty.kr/items/jp-dojimaroll-canvas-kitty.html) | 1,600엔 · 864엔 | 도지마롤 Canvas 점포(오사카) · 몬셰르 공식 통판 (일본) | 발매 중 · 도지마 프티롤·프린트 쿠키 세트 · 스위츠 BOX 각 1,600엔 / 어소트 각 864엔 · 도지마롤 Canvas 점포(오사카) · 몬셰르 공식 통판 사이트
 - [헬로키티 하트 티라미수 2종](https://todaykitty.kr/items/seven-tiramisu.html) | 각 16,500원 | 세븐일레븐 | 오리지널·딸기우유, 하트 숟가락으로 깨 먹는 케이크 · 사전예약은 12.07 종료, 12.09부터 매장 판매
 - [스위트 헬로키티 단테 텀블러 591ml](https://todaykitty.kr/items/sb-dante-tumbler.html) | 53,000원 | 스타벅스 | 초록 리본 2차 MD, 눈 내리는 겨울 일러스트와 참 장식 · 온·오프라인 동시, 같은 품목 1인 1개
 - [파파존스 X 한교동 인형키링 장바구니 세트](https://todaykitty.kr/items/papajohns-hangyodon-set.html) | 29,900원 | 파파존스 | 레귤러 피자 + 장바구니 · 29,900원 · 11.16~12.31, 준비 수량 소진 시 종료
 
-### 뷰티·리빙 · 58종
+### 뷰티·리빙 · 60종
+- [푸드올로지 콜레올로지 PRO 600mg×30정 (헬로키티 맥세이프 그립톡 12종 랜덤 증정)](https://todaykitty.kr/items/oy-foodology-colleology-pro-griptok.html) | 판매처 확인 | 올리브영 | 2026 올리브영 어워즈 기획 · 30정(30일분) · 헬로키티 맥세이프 그립톡 12종 중 1종 랜덤 증정 · 올리브영 · 일반배송 무료배송 · 평균 3일 이내 도착 · 그립톡 증정 소진 시 종료
+- [[아임박선생×릴팡] 접시부터 머그까지 헬로키티 연말 파티](https://todaykitty.kr/items/cm29-lilfant-kitty-party.html) | 판매처 확인 | 29CM | 29CM 협업 신상 · 헬로키티 접시·입체 머그·파스타볼·1인 그릇 세트 등 69개 옵션 · 3만 원 이상 무료배송 · 29CM · 30,000원 이상 무료배송 (미만 시 배송비 별도) · 3일 이내 배송 시작
 - [보퀴진 헬로키티 엄마와 딸 베리 한식기 세트](https://todaykitty.kr/items/ohou-bokujin-kitty-hansikgi.html) | 판매처 확인 | 오늘의집 | 오늘의집 단독 선런칭 · 핑크베리(엄마)·베리 플루티드(아이) 2종 구성 · 오늘의집 단독 선런칭 · 12/21(월) 이내 도착 예정 · 무료배송
 - [[오늘의집 단독] 보프렌즈 헬로키티 식기 식빵 플레이트 앤 머그세트](https://todaykitty.kr/items/ohou-kitty-bread-plate-mug.html) | 24,900원 | 오늘의집 | 정가 39,000원 → 24,900원 (36% 할인), 접시+머그 2피스 · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
 - [산리오캐릭터즈 헬로키티 차렵이불 뉴리본](https://todaykitty.kr/items/ohou-kitty-blanket-ribbon.html) | 39,800원 | 오늘의집 | 정가 50,000원 → 39,800원 (20% 할인), 150×200cm · 2026-12-17 오늘의집 확인 기준, 옵션·재고·배송 조건은 수시로 바뀜
@@ -145,7 +148,11 @@
 - [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
 - [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
 
-### 패션·언더웨어 · 23종
+### 패션·언더웨어 · 27종
+- [아떼 바네사브루노 × 헬로키티 레드 키티 자수 숄더백 (AABA6E015R2)](https://todaykitty.kr/items/cm29-athe-red-kitty-shoulder-bag.html) | 판매처 확인 | 29CM · 무신사 · W컨셉 · athe 공식몰 | 10만 원대 프리미엄 패딩 숄더백 · 퀼팅 자수 헬로키티 얼굴 · 32×38cm · 29CM·무신사·W컨셉·athe 공식몰 판매 · 29CM·무신사·W컨셉·athe 공식몰 · 판매처별 배송비·할인 상이 · 컬러 레드
+- [산리오 헬로키티 셔링 방한화](https://todaykitty.kr/items/cm29-kitty-shearing-shoes.html) | 판매처 확인 | 29CM | 산리오 12.17 신상 · 셔링 퀼팅 패딩 슬라이드 · 블랙 230~260mm · 무료배송 · 29CM · 무료배송 (제주·도서산간 3,000원 추가) · 3일 이내 배송 시작
+- [슬리핑타운 굿나잇 양털 수면부츠 풋워머 (Kitty Bomb)](https://todaykitty.kr/items/cm29-sleepingtown-kitty-bomb.html) | 판매처 확인 | 29CM | 신상품 · 보송보송 양털 수면부츠 · 250mm 미만 · 선물 포장 옵션 · 29CM · 100,000원 이상 무료배송 (미만 시 배송비 별도) · 1일 이내 배송 시작
+- [후와 산리오캐릭터즈 남녀 공용 긴팔 잠옷 세트 6종](https://todaykitty.kr/items/cm29-huwa-sanrio-pajama.html) | 판매처 확인 | 29CM | 신상품 · 헬로키티·시나모롤·포차코·폼폼푸린·턱시도샘·한교동 6종 · M/L/XL · 헬로키티는 XL 재고 · 29CM · 50,000원 이상 무료배송 (미만 시 배송비 별도) · 3일 이내 배송 시작
 - [TOUTOU 헬로키티 천생연분 소가죽 버킷백 세트 (체리 레드)](https://todaykitty.kr/items/cp-toutou-kitty-bucket-bag-red.html) | 174,600원 | 쿠팡 | 174,600원 · 쿠팡 해외직구 무료배송 · 1월 8일 도착 예정 안내 · 2026-12-20 쿠팡 확인 기준 · 해외직구 무료배송 · 1월 8일 도착 예정 안내
 - [HELLO KITTY × Mon cher pigeon* 노와이어 브라·쇼츠 세트](https://todaykitty.kr/items/jp-shirohato-kitty-bra-shorts.html) | 각 2,970엔 | SHIROHATO 공식 통판 · ZOZOTOWN·라쿠텐·Yahoo!쇼핑·Qoo10 등 | 발매 중 · 블랙·아이보리 2색 · M/L/LL · 레이스 속 키티 · 각 2,970엔 · SHIROHATO 공식 통판 · 라쿠텐·Yahoo!쇼핑·ZOZOTOWN·Qoo10 등 EC · 발매 중
 - [[스노우피크 X 헬로키티] 플리스 여성 스탠드넥 자켓](https://todaykitty.kr/items/musinsa-snowpeak-kitty-fleece.html) | 판매처 확인 | 무신사 | 두 번째 협업 · 아스타리스크·리본 그래픽 플리스 · 라이트핑크 / 라이트블루 · 무신사 스토어 · 회원 전 품목 무료배송
@@ -183,7 +190,16 @@
 - [스타벅스 X 헬로키티 리유저블컵 오픈런](https://todaykitty.kr/items/fandom-starbucks-openrun-guide.html) | 리셀 1만2천~2만6천원 | 스타벅스 | 그란데로 시키면 주던 컵, 시작 10분 만에 완판 · 1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준
 - [세븐일레븐 키티 다이어리 재입고](https://todaykitty.kr/items/fandom-seven-diary-restock.html) | 가격 확인 | 세븐일레븐 | 12월 23일 재입고 · 1차 6만 개 완판 · 세븐일레븐 공식 인스타그램 12.11 공지로 확인
 
-### 글로벌 · 59종
+### 글로벌 · 68종
+- [HELLO KITTY × YANUK 컬렉션 (빅 토트백·리본 케이스·애플 파우치 등)](https://todaykitty.kr/items/jp-yanuk-hello-kitty-2026.html) | 16,500엔~ | YANUK 직영점 · YANUK ONLINE STORE · 이세탄 신주쿠 본관 2F (일본) | 12.10 발매 · 데님 브랜드 YANUK와 헬로키티 첫 콜라보 · 빅 토트백 16,500엔~ · YANUK 직영점·온라인 · YANUK 직영점 전 점포 · YANUK ONLINE STORE · 이세탄 신주쿠 본관 2F 어반클로젯 · 2026.12.10(목) 발매
+- [야마카상점 미노야키 스시 유노미 헬로키티 (전 3종: 황세토·핑크시노·철사)](https://todaykitty.kr/items/jp-yamaka-minoyaki-sushi-yunomi.html) | 각 1,650엔 | 야마카상점 오피셜 숍 · 일부 산리오숍·백화점 산리오 코너 (일본) | 발매 중 · 미노야키 도자기 스시 유노미 · 290mL · 각 1,650엔 · 야마카상점 오피셜 숍 · 일부 산리오숍·백화점 산리오 코너 (발매일은 점포마다 상이)
+- [모리모토산교 산리오캐릭터즈 액세서리 키참 시리즈 (전 4종)](https://todaykitty.kr/items/jp-morimoto-accessory-key-charm.html) | 각 990엔 | 전국 양판점 · 모리모토산교 온라인숍 등 (일본) | 12월 하순 발매 · 반스클립·헤어콤·슬라이드미러·디자인 카라비너 · 각 990엔 · 온라인 선행 예약 중 · 전국 양판점 · 모리모토산교 온라인숍 등 · 12월 하순 일반 발매 (온라인 선행 예약 접수 중)
+- [구르망디즈 산리오캐릭터즈 USB Type-C 마스코트 코넥터 참 (전 5종)](https://todaykitty.kr/items/jp-gourmandise-connector-charm.html) | 각 1,628엔 | 구르망디즈 공식 온라인숍 등 (일본) | 발매 중 · USB-C 커넥터에 꽂는 방진 참 · 헬로키티 등 5종 · 각 1,628엔 · 구르망디즈 공식 온라인숍 등 (일본)
+- [다카라토미 마이크로펫 산리오캐릭터즈 헬로키티 (전 4종)](https://todaykitty.kr/items/jp-takaratomy-micropets-kitty.html) | 각 3,300엔 | 전국 장난감 전문점·가전 양판점 · 다카라토미 몰 · 일부 산리오숍 (일본) | 12.26 발매 · 손바닥 크기 디지털 KAWAII 펫 로봇 · 50종 이상 표정·소리·동작 · 각 3,300엔 · 전국 장난감 전문점·가전 양판점 · 다카라토미 공식 온라인숍 '타카라토미 몰' · 일부 산리오숍 · 12/26(토)부터 순차 발매
+- [반다이 Kawaii Closet HELLO KITTY vol.1 (전 10종 + 시크릿 1종)](https://todaykitty.kr/items/jp-bandai-kawaii-closet-kitty-vol1.html) | 각 1,760엔 | 전국 장난감 매장 등 (일본) | 12.26 발매 · 갈아입힐 수 있는 90mm 인형 피규어 · 전 10종 블라인드 · 각 1,760엔 · 전국 장난감 매장 등 · 2026-12-26 발매 (지역·점포에 따라 상이)
+- [반다이 스피리츠 포토프레임 피규어 ~헬로키티~ (전 1종)](https://todaykitty.kr/items/jp-bsp-photoframe-figure-kitty.html) | 경품 | 전국 게임센터 · 온라인 크레인 (일본) | 12.22 등장 · 레트로 TV형 포토프레임 + 부속 카드 · 약 12cm · 게임센터 경품 · 전국 게임센터 · 온라인 크레인 · 2026-12-22(화)부터 순차 등장
+- [otona MUSE 2027년 2월호 부록 키노쿠니야 × 헬로키티 쇼핑 토트백](https://todaykitty.kr/items/jp-otonamuse-2027-02-kinokuniya-tote.html) | 1,890엔 | 전국 서점 · 온라인 서점 (일본) | 12.25 발매 · 경량 대형 쇼핑 토트백 47×15×36cm · 양의 해 키티 · 1,890엔 · 전국 서점 · 온라인 서점 · 2026-12-25(금) 발매 (수입 잡지 부록)
+- [세가 mezzo piano × 헬로키티 봉제인형 (L 누이구루미 · 누이구루미 전 4종)](https://todaykitty.kr/items/jp-sega-mezzopiano-kitty-plush.html) | 경품 | 전국 게임센터 (일본) | 12.25 등장 · 핑크 표범무늬(ヒョウ柄) · L 약 25×16×30cm · 소형 전 4종 · 게임센터 경품 · 전국 게임센터 · 2026-12-25(금)부터 순차 등장
 - [산리오캐릭터즈 시크릿 ちびっとも 키홀더 3종 (기모노·에네기모노·마네키네코)](https://todaykitty.kr/items/jp-chibitomo-secret-keychain-2026.html) | 각 946엔 | 산리오 직영점·백화점 산리오 코너 · 산리오 온라인숍 (일본) | 12.24 발매 · 시크릿 키홀더 각 8종 랜덤 · 기모노·에네기모노·마네키네코 테마 · 각 946엔 · 산리오 직영점·백화점 산리오 코너 · 산리오 온라인숍 · 12/24(목) 10:00 발매 (온라인 확인 9:30~)
 - [산리오캐릭터즈 키미니무츄☆아이돌 오마모리풍 키홀더 (에프토이즈)](https://todaykitty.kr/items/jp-ftoys-idol-omamori-keychain.html) | 385엔 | 일본 편의점·슈퍼 과자 코너 · 가전 양판점 완구 코너 · 홈비 숍 (일본) | 발매 중 · 헬로키티 등 전 10종 랜덤 · 키홀더+대지+츄잉껌 · 각 385엔 · 편의점·슈퍼 과자 코너, 가전 양판점 완구 코너, 홈비 숍, 모형점, 전문점 등에서 발매 중
 - [세가 페이브 Kawaii YumYum MART 스낵 (헬로키티 칩스 등 전 6종)](https://todaykitty.kr/items/jp-sega-yumyum-mart-snack.html) | 각 1,980엔 | 전국 장난감 매장 · 세가 페이브 스토어 · Amazon 등 EC (일본) | 발매 중 · 스낵 포치 안 캐릭터 인형 · 헬로키티 칩스 등 6종 · 각 1,980엔 · 전국 장난감 매장 · 세가 페이브 스토어·Amazon 등 EC · 발매 중
