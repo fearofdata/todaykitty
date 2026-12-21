@@ -484,7 +484,7 @@ JP_MORIMOTO_CHARM = {
     "sale_method": "온·오프라인",
     "sale_note": "전국 양판점 · 모리모토산교 온라인숍 등 · 12월 하순 일반 발매 (온라인 선행 예약 접수 중)",
     "channel_type": "both",
-    "dday": {"type": "upcoming", "from": "2026-12-21", "label": "발매"},
+    "dday": {"type": "always"},
     "price_table": [
         {"name": "バンスクリップチャーム (반스클립 참)", "released": "12월 하순", "price": "각 990엔", "channel": "양판점·온라인숍"},
         {"name": "ヘアコームチャーム (헤어콤 참)", "released": "12월 하순", "price": "각 990엔", "channel": "양판점·온라인숍"},

@@ -847,9 +847,7 @@
    "sale_note": "전국 양판점 · 모리모토산교 온라인숍 등 · 12월 하순 일반 발매 (온라인 선행 예약 접수 중)",
    "channel_type": "both",
    "dday": {
-    "type": "upcoming",
-    "from": "2026-12-21",
-    "label": "발매"
+    "type": "always"
    },
    "price_table": [
     {
