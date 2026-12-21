@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-0400-wash",
+  "title": "키티 세면 3종 (여행용 양치컵 · 핸드타월 4장 세트 · 핸드크림 3개)",
+  "file": "assets/reels/2026-12-22/pack-1222-0400-wash.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-0400-wash-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티세안",
+  "hook": {
+    "main": "아침 세면대 / 키티 세면 3종",
+    "sub": "양치컵·핸드타월·핸드크림으로 채우는 세면대",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 여행용 양치컵",
+    "헬로키티 핸드타월 4장 세트",
+    "아텍스 헬로키티 핸드크림 3개"
+  ],
+  "recommended_slot": "10",
+  "growth_score": 68,
+  "growth_reason": "매일 아침 가장 먼저 들르는 세면대를 키티로 채우는 '세면대 소품' 수요를 겨냥해 '키티세안'이라는 새 축으로 묶었다. 헬로키티 여행용 양치컵, 헬로키티 핸드타월 4장 세트, 아텍스 헬로키티 핸드크림 3개(이상 쿠팡) 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 크림 종이 바탕에 화이트 인화 사진 프레임을 얹는 아카이브 필름 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-0400-wash.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3257231,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-0400-wash-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0400-wash-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0400-wash-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0400-wash-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 224.89,
+      "ink_ratio": 0.1858
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-0400-wash-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 224.89,
+      "ink_ratio": 0.1858
+    },
+    "motion_diff_0.4s": 2.62,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 6.8,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 22.4,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 24.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 18.4,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-0400-wash-check"
+  }
+}
