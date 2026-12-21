@@ -1523,7 +1523,7 @@ def scene_journal(cut, u, ctx, opts):
         d.line([(PAD, 206), (W - PAD, 206)], fill=J_INK, width=1)
         lines, size = fit_serif(d, cut["title"], W - PAD * 2, 86, 1, 48)
         sft(d, (PAD - 2, 226), lines[0], size, J_INK, weight=800)
-        y = 226 + int(round(size * 1.16)) + 4
+        y = 226 + int(round(size * 1.32)) + 4
         st(d, (PAD, y), _ellipsize_font(d, cut["name"], rc.get_fonts().get(28, 700), W - PAD * 2), 28, (60, 60, 60),
            weight=700)
         dlines, dsz = fit_sans(d, cut["desc"], W - PAD * 2, 26, 1, 21, 600)

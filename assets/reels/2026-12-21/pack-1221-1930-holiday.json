@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-1930-holiday",
+  "title": "키티 홀리데이 3종 (스타벅스 크리스마스 트리 세트 · 레드키티 파우치 · 야구모자)",
+  "file": "assets/reels/2026-12-21/pack-1221-1930-holiday.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-1930-holiday-cover.jpg",
+  "template": "fullbleed_lookbook",
+  "theme": "fullbleed_lookbook",
+  "theme_index": 2,
+  "template_label": "풀블리드 룩북",
+  "theme_en": "FULL-BLEED LOOKBOOK",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티홀리데이",
+  "hook": {
+    "main": "키티 홀리데이 / 3종",
+    "sub": "크리스마스 트리 세트부터 레드 파우치·야구모자까지, 연말 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "스타벅스 X 헬로키티 크리스마스 미니 트리&오너먼트 세트",
+    "헬로키티 대용량 화장품 파우치 가방 (레드키티·여행용 핸드백)",
+    "헬로키티 여성 야구모자 (넓은챙 캐주얼 캡)"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 76,
+  "growth_reason": "크리스마스 D-4(12/25) 연말 저녁에 '키티 홀리데이' 새 축으로 레드&화이트 키티 3종을 묶었다. 12/21 크리에이터샵에서 새로 확인한 스타벅스 X 헬로키티 크리스마스 미니 트리&오너먼트 세트(세로형 박스 사진)를 필두로 헬로키티 대용량 화장품 파우치 가방(레드키티), 헬로키티 여성 야구모자까지 세 상품 모두 헬로키티 단일 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 세로 사진이 그대로 살아나는 풀블리드 룩북 테마로 화면을 꽉 채워 트리 세트의 상단 로고 잘림 없이 보여 주고, 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-1930-holiday.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 6083163,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-1930-holiday-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-holiday-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-holiday-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-holiday-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 51.98,
+      "ink_ratio": 0.9719
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-1930-holiday-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 51.98,
+      "ink_ratio": 0.9719
+    },
+    "motion_diff_0.4s": 10.82,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 68.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 90.8,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 66.8,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 57.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-1930-holiday-check"
+  }
+}

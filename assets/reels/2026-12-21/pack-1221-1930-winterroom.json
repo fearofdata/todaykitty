@@ -1,0 +1,123 @@
+{
+  "item": "pack-1221-1930-winterroom",
+  "title": "키티 겨울방 3종 (플란넬 낮잠 담요 · 스텐 보온 물병 · 사각 머그잔)",
+  "file": "assets/reels/2026-12-21/pack-1221-1930-winterroom.mp4",
+  "cover": "assets/reels/2026-12-21/pack-1221-1930-winterroom-cover.jpg",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티겨울방",
+  "hook": {
+    "main": "키티 겨울방 / 3종",
+    "sub": "플란넬 담요부터 머그·보온 물병까지, 겨울방 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 플란넬 낮잠 담요 150×110cm (MTK402)",
+    "헬로키티 스텐 보온 물병 (핑크 플라워)",
+    "헬로키티 사각 머그잔 (핑크·퍼플 도트)"
+  ],
+  "recommended_slot": "21",
+  "growth_score": 71,
+  "growth_reason": "12월 하순 겨울 저녁 검색이 이어지는 시점에 맞춰 '키티겨울방' 새 축으로 담요와 머그, 보온 물병 3종을 묶었다. 12/21 크리에이터샵에서 새로 확인한 헬로키티 플란넬 낮잠 담요 150×110cm, 헬로키티 스텐 보온 물병 (핑크 플라워), 헬로키티 사각 머그잔 (핑크·퍼플 도트)까지 세 상품 모두 헬로키티 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 굵은 상하 더블 라인과 신문형 헤드라인 제목을 쓰는 저널 헤드라인 테마로 겨울방 특집 지면처럼 담았고, 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-21/pack-1221-1930-winterroom.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2821302,
+    "stills": [
+      "assets/reels/2026-12-21/pack-1221-1930-winterroom-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-winterroom-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-winterroom-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-21/pack-1221-1930-winterroom-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 214.02,
+      "ink_ratio": 0.2283
+    },
+    "cover": "assets/reels/2026-12-21/pack-1221-1930-winterroom-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 214.02,
+      "ink_ratio": 0.2283
+    },
+    "motion_diff_0.4s": 7.32,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 18.5,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 27.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 22.2,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 30.8,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-21/pack-1221-1930-winterroom-check"
+  }
+}
