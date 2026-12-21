@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-0100-dakku",
+  "title": "키티 2027 새해 다꾸 3종 (다꾸 스티커 세트 · 꼬망 만년 스탬프 · 2027 벽걸이 달력)",
+  "file": "assets/reels/2026-12-22/pack-1222-0100-dakku.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-0100-dakku-cover.jpg",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티새해",
+  "hook": {
+    "main": "키티 2027 / 새해 다꾸 3종",
+    "sub": "스티커·스탬프부터 2027 벽걸이 달력까지, 새해 다이어리 준비 3종",
+    "practical": ""
+  },
+  "products": [
+    "산리오 다꾸 스티커 세트",
+    "헬로키티 꼬망 만년 스탬프",
+    "산리오 헬로키티 2027년 벽걸이 달력"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 70,
+  "growth_reason": "연말연시 새 다이어리·다꾸 수요가 몰리는 시기에 맞춰 '키티새해'라는 새 축으로 묶었다. 산리오 다꾸 스티커 세트, 헬로키티 꼬망 만년 스탬프, 산리오 헬로키티 2027년 벽걸이 달력까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 상단 실사와 하단 화이트 텍스트 블록으로 상품을 차례로 보여 주는 2단 매거진 스프레드 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-0100-dakku.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 5643295,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-0100-dakku-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0100-dakku-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0100-dakku-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0100-dakku-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 195.39,
+      "ink_ratio": 0.3539
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-0100-dakku-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 195.39,
+      "ink_ratio": 0.3539
+    },
+    "motion_diff_0.4s": 30.96,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 28.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 31.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 28.9,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 38.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-0100-dakku-check"
+  }
+}
