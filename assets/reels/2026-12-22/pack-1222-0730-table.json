@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-0730-table",
+  "title": "키티 수저·젓가락 3종 (마슈구미 젓가락 3P · 빅리본 젓가락세트 · 수저세트+받침)",
+  "file": "assets/reels/2026-12-22/pack-1222-0730-table.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-0730-table-cover.jpg",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티수저",
+  "hook": {
+    "main": "키티 수저·젓가락 / 3종",
+    "sub": "마슈구미 젓가락·빅리본 젓가락·수저세트로 채우는 식탁",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 마슈구미 젓가락 3P",
+    "헬로키티 빅리본 젓가락세트",
+    "보퀴진 산리오 헬로키티 수저세트+수저받침"
+  ],
+  "recommended_slot": "07",
+  "growth_score": 72,
+  "growth_reason": "매일 쓰는 수저·젓가락을 키티로 맞추는 '식탁 수저' 수요를 겨냥해 '키티수저'라는 새 축으로 묶었다. 헬로키티 마슈구미 젓가락 3P와 헬로키티 빅리본 젓가락세트(이상 크리에이터샵), 보퀴진 산리오 헬로키티 수저세트+수저받침(오늘의집) 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있다. 마슈구미 젓가락 3P는 12/16 22:00 회차 이후 오랜만에 다시 소개하는 상품이다. 오프화이트 지면에 굵은 상하 더블 라인과 신문 헤드라인형 명사 제목을 얹는 저널 헤드라인 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-0730-table.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2219092,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-0730-table-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0730-table-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0730-table-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-0730-table-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 235.69,
+      "ink_ratio": 0.0895
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-0730-table-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 235.69,
+      "ink_ratio": 0.0895
+    },
+    "motion_diff_0.4s": 3.27,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 8.2,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 10.6,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 12.7,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 17.8,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-0730-table-check"
+  }
+}
