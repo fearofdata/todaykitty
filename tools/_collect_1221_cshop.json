@@ -1,0 +1,260 @@
+{
+ "collected": "2026-12-21 10:25",
+ "source": "https://cshop.naver.com/todaykitty/products (공개 샵 138개 · shopProductSeq 1~140 중 64·67 누락) · 공개 페이지에서 129~140번 링크 확인",
+ "api": "https://gw-brandconnect.naver.com/creator-shop/query/creator-shops/1027120044737248/products (공개 크리에이터샵 목록 API, 인증 없이 조회 · cursor 페이지네이션 7페이지 138개)",
+ "missing_seqs": [
+  64,
+  67
+ ],
+ "excluded": [
+  {
+   "seq": 132,
+   "shopProductId": 1030194792396835,
+   "channelProductNo": 13291778959,
+   "title": "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 스텐 보온보냉 머그 스테인리스 사무실 카페 선물 헬로키티",
+   "decision": "제외 — 기존 cshop-tumbler-straw-700-kitty(107번, 31,000원, channelProductNo 12114985432)와 상품 사진이 동일(판매자 워터마크만 다름, 지각 해시 거리 4.7%). 같은 헬로키티 빨대형 텀블러가 이미 등록되어 있어 중복 제외."
+  }
+ ],
+ "new": [
+  {
+   "shopProductId": 1030194792396832,
+   "seq": 129,
+   "channelProductNo": 12638243419,
+   "channelNo": 102600171,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016096?channelProductNo=12638243419&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 여성 야구모자 넓은챙 얼굴작아보이는 부드러운 캐주얼 캡",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9018275/90182754325.jpg",
+   "price": {
+    "salePrice": 25030,
+    "discountedPrice": 18770,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396833,
+   "seq": 130,
+   "channelProductNo": 12562539440,
+   "channelNo": 102600171,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016097?channelProductNo=12562539440&ac=crtshp&cid=1027120044737248",
+   "productName": "양말 헬로 키티 코튼 귀여운 여성 미드 튜브 캐릭터 고양이 흰색",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9010705/90107050293.jpg",
+   "price": {
+    "salePrice": 18280,
+    "discountedPrice": 13710,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396834,
+   "seq": 131,
+   "channelProductNo": 13393423046,
+   "channelNo": 1100061595,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016098?channelProductNo=13393423046&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 낮잠 담요 플란넬 사계절 무릎담요 사무실 숄 소파 커버 캐릭터 캠핑용 블랭킷 MTK402 (2) 150x110cm [낮잠 숄 담요]",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9093793/90937933382.jpg",
+   "price": {
+    "salePrice": 44400,
+    "discountedPrice": 33300,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396835,
+   "seq": 132,
+   "channelProductNo": 13291778959,
+   "channelNo": 1100061595,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016099?channelProductNo=13291778959&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 텀블러 보온컵 대용량 빨대형 물컵 스텐 보온보냉 머그 스테인리스 사무실 카페 선물 헬로키티",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9083628/90836289291.1.jpg",
+   "price": {
+    "salePrice": 48600,
+    "discountedPrice": 36400,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396836,
+   "seq": 133,
+   "channelProductNo": 12540097574,
+   "channelNo": 102559588,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016100?channelProductNo=12540097574&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 골드 인형 키링 키티 쿠로미 시나모롤 마이멜로 포차코 백꾸 골드 하트 키홀더",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9008460/90084608427.3.jpg",
+   "price": {
+    "salePrice": 8000,
+    "discountedPrice": 5800,
+    "discountRate": 27,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396837,
+   "seq": 134,
+   "channelProductNo": 13637483722,
+   "channelNo": 102559588,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016101?channelProductNo=13637483722&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 키링 인형 고양이 9cm 한교동 시나모롤 포차코 폼폼푸린 쿠로미 마멜 키티 열쇠고리",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9118199/91181994431.jpg",
+   "price": {
+    "salePrice": 8000,
+    "discountedPrice": 6300,
+    "discountRate": 21,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396838,
+   "seq": 135,
+   "channelProductNo": 10024301064,
+   "channelNo": 500036343,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016102?channelProductNo=10024301064&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 꼬망 만년 스탬프 다이어리 학원 선생님 칭찬 자동 만년도장",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_8756880/87568803500.jpg",
+   "price": {
+    "salePrice": 2640,
+    "discountedPrice": 2370,
+    "discountRate": 10,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396839,
+   "seq": 136,
+   "channelProductNo": 13750376890,
+   "channelNo": 102675136,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016103?channelProductNo=13750376890&ac=crtshp&cid=1027120044737248",
+   "productName": "SANRIO 헬로키티 벽걸이 달력 2027 산리오 캐릭터 탁상형 헬로키티 캐릭터형 달력",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9129488/91294888254.2.jpg",
+   "price": {
+    "salePrice": 27400,
+    "discountedPrice": 27400,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396840,
+   "seq": 137,
+   "channelProductNo": 13735961783,
+   "channelNo": 101203996,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016104?channelProductNo=13735961783&ac=crtshp&cid=1027120044737248",
+   "productName": "키티 산리오 핼로키티 삼각 파우치 포켓 카드 동전 수납",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9128047/91280473147.jpg",
+   "price": {
+    "salePrice": 3500,
+    "discountedPrice": 3500,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3500
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396841,
+   "seq": 138,
+   "channelProductNo": 12325484474,
+   "channelNo": 102600171,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016105?channelProductNo=12325484474&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 화장품 파우치 가방 여성 휴대용 여행 외출 대용량 소품 수납 세면도구 키티 쿠로미 헬로키티 화장품 파우치",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_8986999/89869995191.jpg",
+   "price": {
+    "salePrice": 29200,
+    "discountedPrice": 21900,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396842,
+   "seq": 139,
+   "channelProductNo": 13895359527,
+   "channelNo": 102600171,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030194792016106?channelProductNo=13895359527&ac=crtshp&cid=1027120044737248",
+   "productName": "크리스마스 트리 헬로키티 성탄절 인테리어 장식 인형 거실 책상 연말 선물 소품 크리스마스 선물 가방",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9143987/91439870905.jpg",
+   "price": {
+    "salePrice": 30940,
+    "discountedPrice": 23200,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  },
+  {
+   "shopProductId": 1030194792396843,
+   "seq": 140,
+   "channelProductNo": 13950259120,
+   "channelNo": 1100024630,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030193945024416?channelProductNo=13950259120&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 키링 상자 크리스마스 헬로키티 쿠로미 HOLLYBOX",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9149477/91494770656.jpg",
+   "price": {
+    "salePrice": 26900,
+    "discountedPrice": 24210,
+    "discountRate": 10,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "saleStatus": "ON_SALE"
+  }
+ ]
+}
