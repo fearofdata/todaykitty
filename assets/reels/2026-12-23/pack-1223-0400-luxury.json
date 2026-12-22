@@ -1,0 +1,123 @@
+{
+  "item": "pack-1223-0400-luxury",
+  "title": "키티 프리미엄 소지품 3종 (9090 Gal Kitty 키링 · 9090 토트 백 · BAGGU 런치백)",
+  "file": "assets/reels/2026-12-23/pack-1223-0400-luxury.mp4",
+  "cover": "assets/reels/2026-12-23/pack-1223-0400-luxury-cover.jpg",
+  "template": "catalog_index",
+  "theme": "catalog_index",
+  "theme_index": 9,
+  "template_label": "카탈로그 인덱스",
+  "theme_en": "CATALOG INDEX",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티럭셔리",
+  "hook": {
+    "main": "키티 프리미엄 / 소지품 3종",
+    "sub": "9090girl 콜라보 키링·토트백과 BAGGU 런치백",
+    "practical": ""
+  },
+  "products": [
+    "9090girl × HELLO KITTY Gal Kitty 키링",
+    "9090 헬로키티 토트 백",
+    "BAGGU 바쿠 런치백 산리오 헬로키티"
+  ],
+  "recommended_slot": "20",
+  "growth_score": 74,
+  "growth_reason": "저가 소품을 넘어 콜라보·프리미엄 키티 소지품 수요를 겨냥해 '키티럭셔리'라는 새 축으로 묶었다. 9090girl × HELLO KITTY Gal Kitty 키링, 9090 헬로키티 토트 백, BAGGU 바쿠 런치백 산리오 헬로키티(이상 크리에이터샵) 모두 헬로키티 단일 캐릭터 실물 사진과 확보된 제휴 직링크가 있으며 가격대가 높은 프리미엄 콜라보 상품이다. 상단 스펙 인덱스 라인과 큰 제품 컷을 쓰는 카탈로그 인덱스 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-23/pack-1223-0400-luxury.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2741835,
+    "stills": [
+      "assets/reels/2026-12-23/pack-1223-0400-luxury-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0400-luxury-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0400-luxury-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0400-luxury-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 237.84,
+      "ink_ratio": 0.09
+    },
+    "cover": "assets/reels/2026-12-23/pack-1223-0400-luxury-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 237.84,
+      "ink_ratio": 0.09
+    },
+    "motion_diff_0.4s": 4.68,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 25.9,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 48.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 46.1,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 47.5,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-23/pack-1223-0400-luxury-check"
+  }
+}
