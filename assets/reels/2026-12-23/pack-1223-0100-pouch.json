@@ -1,0 +1,123 @@
+{
+  "item": "pack-1223-0100-pouch",
+  "title": "키티 겨울 파우치 3종 (실버 리본 퀼팅 파우치 · 폼 핸들 파우치 · 다잇하우스 멀티 파우치)",
+  "file": "assets/reels/2026-12-23/pack-1223-0100-pouch.mp4",
+  "cover": "assets/reels/2026-12-23/pack-1223-0100-pouch-cover.jpg",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티겨울파우치",
+  "hook": {
+    "main": "키티 겨울 / 파우치 3종",
+    "sub": "실버 퀼팅·폼 핸들·멀티 파우치, 겨울 가방 속 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 실버 리본 퀼팅 파우치",
+    "헬로키티 폼 핸들 파우치",
+    "다잇하우스 헬로키티 멀티 파우치"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 70,
+  "growth_reason": "겨울 여행·화장품 정리 수요를 겨냥해 '키티겨울파우치'라는 새 축으로 묶었다. 헬로키티 실버 리본 퀼팅 파우치·헬로키티 폼 핸들 파우치·다잇하우스 헬로키티 멀티 파우치 모두 헬로키티 단일 캐릭터 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 오프화이트 지면에 굵은 상하 더블 라인과 신문 헤드라인형 명사 제목을 얹는 저널 헤드라인 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-23/pack-1223-0100-pouch.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 4561220,
+    "stills": [
+      "assets/reels/2026-12-23/pack-1223-0100-pouch-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0100-pouch-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0100-pouch-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-23/pack-1223-0100-pouch-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 224.96,
+      "ink_ratio": 0.1529
+    },
+    "cover": "assets/reels/2026-12-23/pack-1223-0100-pouch-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 224.96,
+      "ink_ratio": 0.1529
+    },
+    "motion_diff_0.4s": 8.65,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 14.6,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 21.7,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 24.0,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 31.8,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-23/pack-1223-0100-pouch-check"
+  }
+}
