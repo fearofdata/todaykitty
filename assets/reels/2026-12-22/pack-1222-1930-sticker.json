@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-1930-sticker",
+  "title": "키티 스티커·다꾸 3종 (다이어리 꾸미기 스티커 · 데코 스티커 · 다이어리 스티커)",
+  "file": "assets/reels/2026-12-22/pack-1222-1930-sticker.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-1930-sticker-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티스티커",
+  "hook": {
+    "main": "키티 스티커·다꾸 / 3종",
+    "sub": "다이어리 꾸미기 스티커부터 데코 스티커·방수 스티커까지, 겨울 다꾸 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 다이어리 꾸미기 스티커",
+    "라이즈올5 헬로키티 데코 스티커",
+    "산리오 키티 다이어리 스티커"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 70,
+  "growth_reason": "연말·새해를 앞두고 다이어리 꾸미기 수요를 겨냥해 '키티스티커'라는 새 축으로 묶었다. 12.22 크리에이터샵 신규 등록 헬로키티 다이어리 꾸미기 스티커와 라이즈올5 헬로키티 데코 스티커, 산리오 키티 다이어리 스티커까지 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 크림 종이와 화이트 인화 프레임이 어울리는 아카이브 필름 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-1930-sticker.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 5216393,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-1930-sticker-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1930-sticker-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1930-sticker-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1930-sticker-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 229.94,
+      "ink_ratio": 0.0975
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-1930-sticker-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 229.94,
+      "ink_ratio": 0.0975
+    },
+    "motion_diff_0.4s": 10.22,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 8.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 8.7,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 15.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 20.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-1930-sticker-check"
+  }
+}
