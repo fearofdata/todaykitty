@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-2200-plush",
+  "title": "키티 봉제인형 키링 3종 (프린세스 인형 키링 · 벌꿀 코스튬 키링 · 호피코트 인형 키링)",
+  "file": "assets/reels/2026-12-22/pack-1222-2200-plush.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-2200-plush-cover.jpg",
+  "template": "soft_ivory",
+  "theme": "soft_ivory",
+  "theme_index": 8,
+  "template_label": "소프트 아이보리 에디트",
+  "theme_en": "SOFT IVORY EDIT",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티봉제인형",
+  "hook": {
+    "main": "키티 봉제인형 / 키링 3종",
+    "sub": "프린세스 드레스·벌꿀 코스튬·호피 코트, 가방에 다는 키티 봉제인형 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 프린세스 인형 키링",
+    "헬로키티 벌꿀 코스튬 키링",
+    "리햅 호피코트 태닝 키티 인형 키링"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 72,
+  "growth_reason": "연말 선물·겨울 가방 장식 수요를 겨냥해 '키티봉제인형'이라는 새 축으로 묶었다. 헬로키티 프린세스 인형 키링·헬로키티 벌꿀 코스튬 키링·리햅 호피코트 태닝 키티 인형 키링 모두 헬로키티 단일 캐릭터 봉제 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 연한 아이보리·블러쉬 바탕에 봉제 인형을 크게 보여 주는 소프트 아이보리 에디트 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-2200-plush.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3777788,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-2200-plush-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-2200-plush-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-2200-plush-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-2200-plush-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 225.67,
+      "ink_ratio": 0.091
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-2200-plush-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 225.67,
+      "ink_ratio": 0.091
+    },
+    "motion_diff_0.4s": 6.18,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 24.9,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 20.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 44.0,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 56.1,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-2200-plush-check"
+  }
+}
