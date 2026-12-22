@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-22",
+ "source": "공개 크리에이터샵 목록 API (creator-shops/1027120044737248/products, total 150, 7페이지)",
+ "new": [
+  {
+   "seq": 152,
+   "channelProductNo": 13950232621,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030547532429472?channelProductNo=13950232621&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 피규어 회전 우산 크리스마스 헬로키티 쿠로미 시나모롤 HOLLYBOX",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9149474/91494744157.jpg",
+   "price": {
+    "salePrice": 33900,
+    "discountedPrice": 30510,
+    "discountRate": 10,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-umbrella-figure-rotating-hollybox"
+  },
+  {
+   "seq": 151,
+   "channelProductNo": 13950247085,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509578?channelProductNo=13950247085&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 키링 진저브레드 크리스마스 헬로키티 쿠로미 HOLLYBOX",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9149475/91494758621.jpg",
+   "price": {
+    "salePrice": 23900,
+    "discountedPrice": 21510,
+    "discountRate": 10,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-keyring-gingerbread-hollybox"
+  },
+  {
+   "seq": 150,
+   "channelProductNo": 13793495055,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509577?channelProductNo=13793495055&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 2027 탁상달력 시트 캘린더 스누피 헬로키티 벽걸이 달력",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9133800/91338006419.jpg",
+   "price": {
+    "salePrice": 30600,
+    "discountedPrice": 30600,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-2027-calendar-desk-sanrio"
+  },
+  {
+   "seq": 149,
+   "channelProductNo": 13650871153,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509576?channelProductNo=13650871153&ac=crtshp&cid=1027120044737248",
+   "productName": "공식굿즈학용품 헬로키티다이어리꾸미기캐릭터스티커 일본정품문구덕후다꾸스티커",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9119538/91195381932.jpg",
+   "price": {
+    "salePrice": 3600,
+    "discountedPrice": 3600,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-sticker-diary-deco-kitty"
+  },
+  {
+   "seq": 148,
+   "channelProductNo": 12581323416,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509575?channelProductNo=12581323416&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 꿀잠 인형키링 키티 한교동 시나모롤 포차코 마이멜로티 쿠로미 폼폼푸린 백꾸 키홀더",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9012583/90125834272.jpg",
+   "price": {
+    "salePrice": 8000,
+    "discountedPrice": 6400,
+    "discountRate": 20,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-keyring-doll-sleep-sanrio"
+  },
+  {
+   "seq": 147,
+   "channelProductNo": 12329261116,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509574?channelProductNo=12329261116&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 헬로키티 체크무늬 리본 곰인형 타이니참 인형 키링 가방고리 키체인 캐릭터 굿즈",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_8987377/89873771833.1.jpg",
+   "price": {
+    "salePrice": 21000,
+    "discountedPrice": 19000,
+    "discountRate": 9,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-keyring-doll-check-ribbon-kitty"
+  },
+  {
+   "seq": 146,
+   "channelProductNo": 12785511226,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509573?channelProductNo=12785511226&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 대용량 텀블러 세라믹 코팅 보온 보냉 빨대컵 머그컵 사무실 물병 선물 세라믹내부라이너 화이트 700ml",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9033002/90330022175.jpg",
+   "price": {
+    "salePrice": 28000,
+    "discountedPrice": 21000,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-tumbler-ceramic-700-kitty"
+  },
+  {
+   "seq": 145,
+   "channelProductNo": 13656517830,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509572?channelProductNo=13656517830&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 칫솔 치약 케이스 여행용 휴대용 양치컵 수납 통 세트 양치 세면 도구 캐릭터 위생 핑크",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9120102/91201028615.jpg",
+   "price": {
+    "salePrice": 18800,
+    "discountedPrice": 14100,
+    "discountRate": 25,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "FREE",
+    "deliveryFee": null
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-toothbrush-cup-set-kitty"
+  },
+  {
+   "seq": 144,
+   "channelProductNo": 13627418789,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509571?channelProductNo=13627418789&ac=crtshp&cid=1027120044737248",
+   "productName": "라이즈올5 푸차코양말 헬로키티양말",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9117192/91171929398.jpg",
+   "price": {
+    "salePrice": 4400,
+    "discountedPrice": 3520,
+    "discountRate": 20,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3500
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-socks-pochacco-riseall"
+  },
+  {
+   "seq": 142,
+   "channelProductNo": 10839016681,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509569?channelProductNo=10839016681&ac=crtshp&cid=1027120044737248",
+   "productName": "산리오 헬로키티 미니 파우치 키링 가방고리 에어팟키링 백참 악세사리 장식 동전지갑",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_8838352/88383522694.jpg",
+   "price": {
+    "salePrice": 11600,
+    "discountedPrice": 11600,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-pouch-mini-keyring-kitty"
+  },
+  {
+   "seq": 141,
+   "channelProductNo": 13779905255,
+   "productUrl": "https://brandconnect.naver.com/affiliates/1030548239509568?channelProductNo=13779905255&ac=crtshp&cid=1027120044737248",
+   "productName": "헬로키티 체크 이중 파우치",
+   "imageUrl": "https://shopping-phinf.pstatic.net/main_9132441/91324416618.jpg",
+   "price": {
+    "salePrice": 14000,
+    "discountedPrice": 14000,
+    "discountRate": 0,
+    "maxDiscountedPrice": null,
+    "discountPriceType": null,
+    "hasCoupon": false,
+    "deliveryFeeType": "PAID",
+    "deliveryFee": 3000
+   },
+   "shoppingConnectLinked": true,
+   "id": "cshop-pouch-check-double-kitty"
+  }
+ ],
+ "excluded": [
+  {
+   "seq": 143,
+   "channelProductNo": 12585511448,
+   "productName": "양말 헬로 키티 코튼 귀여운 여성 미드 튜브 캐릭터 고양이 흰색 세트 1 화이트 2켤레 프리사이즈 35-40",
+   "reason": "기존 130번 cshop-socks-cotton-midtube-kitty(2026-12-21 반영, channelProductNo 12562539440)와 상품 이미지 지각 해시 거리 0.0%(사실상 동일 사진: IN:TOUR 헬로키티 코튼 미드 튜브 양말 2켤레)이고 상품명 원문도 동일 계열. 같은 상품이 더 낮은 가격(11,300원 vs 기존 13,710원)으로 다시 등록된 중복 건이라 132번 선례대로 제외."
+  }
+ ],
+ "duplicate_check": {
+  "method": "channelProductNo·productUrl 원문 대조 + 기존 assets/items 409장 dhash 지각 해시 + 상품명 키워드 대조 + 육안 확인",
+  "excluded": [
+   143
+  ],
+  "notes": "150번 달력은 기존 136(핑크 다이컷)·127(체크)과 다른 스누피·산리오 스프링 탁상달력, 146번 텀블러는 기존 107(스노우맨 빨대텀블러)과 다른 핑크 리본 세라믹 코팅 700ml, 145번 양치컵 세트는 기존 cp-kitty-travel-cup(접이식 여행컵)과 다른 칫솔·치약 케이스 세트로 각각 별개 상품 확인."
+ }
+}
