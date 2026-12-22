@@ -1,0 +1,123 @@
+{
+  "item": "pack-1222-1300-pouchbag",
+  "title": "키티 파우치·가방고리 3종 (체크 이중 파우치 · 미니 파우치 키링 · 체크 리본 인형 키링)",
+  "file": "assets/reels/2026-12-22/pack-1222-1300-pouchbag.mp4",
+  "cover": "assets/reels/2026-12-22/pack-1222-1300-pouchbag-cover.jpg",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티가방고리",
+  "hook": {
+    "main": "키티 파우치·가방고리 / 3종",
+    "sub": "체크 이중 파우치부터 미니 파우치 키링·인형 키링까지, 가방 속 키티 3종",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 체크 이중 파우치 (레드)",
+    "헬로키티 미니 파우치 키링 (가방고리·에어팟·동전지갑)",
+    "헬로키티 체크 리본 곰인형 타이니참 키링"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 71,
+  "growth_reason": "연말 선물·가방 소품 수요를 겨냥해 '키티가방고리'라는 새 축으로 묶었다. 헬로키티 체크 이중 파우치(레드), 헬로키티 미니 파우치 키링, 헬로키티 체크 리본 곰인형 타이니참 키링까지 크리에이터샵 12.22 신규 등록 3종 모두 헬로키티 단일 캐릭터 실물 사진과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 있다. 상단 실사와 하단 화이트 텍스트 블록으로 상품을 차례로 보여 주는 2단 매거진 스프레드 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-22/pack-1222-1300-pouchbag.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3849920,
+    "stills": [
+      "assets/reels/2026-12-22/pack-1222-1300-pouchbag-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1300-pouchbag-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1300-pouchbag-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-22/pack-1222-1300-pouchbag-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 214.42,
+      "ink_ratio": 0.2482
+    },
+    "cover": "assets/reels/2026-12-22/pack-1222-1300-pouchbag-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 214.42,
+      "ink_ratio": 0.2482
+    },
+    "motion_diff_0.4s": 9.8,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 17.7,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 22.9,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 24.1,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 37.1,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-22/pack-1222-1300-pouchbag-check"
+  }
+}
