@@ -1,0 +1,123 @@
+{
+  "item": "pack-1224-0400-stationery",
+  "title": "키티 문구 3종 (편지지 세트 · 학용품 선물 세트 · 북클립)",
+  "file": "assets/reels/2026-12-24/pack-1224-0400-stationery.mp4",
+  "cover": "assets/reels/2026-12-24/pack-1224-0400-stationery-cover.jpg",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티문구선물",
+  "hook": {
+    "main": "키티 문구 / 3종",
+    "sub": "편지지·학용품 선물 세트·북클립으로 채우는 키티 책상",
+    "practical": ""
+  },
+  "products": [
+    "산리오 헬로키티 편지지 세트 G",
+    "헬로 키티 문구 학용품 선물 세트 (필통·볼펜·칫솔)",
+    "헬로키티 클립 북클립"
+  ],
+  "recommended_slot": "06",
+  "growth_score": 72,
+  "growth_reason": "12월 마지막 주 책상 정리와 연말·새 학기 문구 선물 수요를 겨냥해 크리에이터샵 헬로키티 문구 3종(산리오 헬로키티 편지지 세트 G, 헬로 키티 문구 학용품 선물 세트, 헬로키티 클립 북클립)을 '키티문구선물'이라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 크리에이터샵 제휴 직링크가 확보돼 있다. 오프화이트 바탕에 굵은 상하 더블 라인과 신문 헤드라인형 명사 제목을 쓰는 저널 헤드라인 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-24/pack-1224-0400-stationery.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3618007,
+    "stills": [
+      "assets/reels/2026-12-24/pack-1224-0400-stationery-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-24/pack-1224-0400-stationery-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-24/pack-1224-0400-stationery-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-24/pack-1224-0400-stationery-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 236.41,
+      "ink_ratio": 0.0751
+    },
+    "cover": "assets/reels/2026-12-24/pack-1224-0400-stationery-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 236.41,
+      "ink_ratio": 0.0751
+    },
+    "motion_diff_0.4s": 7.7,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 12.5,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 22.5,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 22.9,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 28.8,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-24/pack-1224-0400-stationery-check"
+  }
+}
