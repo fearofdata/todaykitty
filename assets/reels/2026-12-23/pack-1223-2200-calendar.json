@@ -1,0 +1,123 @@
+{
+  "item": "pack-1223-2200-calendar",
+  "title": "2027 키티 달력·다이어리 3종 (벽걸이 · 체크 벽걸이 · 다이어리)",
+  "file": "assets/reels/2026-12-23/pack-1223-2200-calendar.mp4",
+  "cover": "assets/reels/2026-12-23/pack-1223-2200-calendar-cover.jpg",
+  "template": "editorial_white",
+  "theme": "editorial_white",
+  "theme_index": 1,
+  "template_label": "매거진 에디토리얼",
+  "theme_en": "EDITORIAL WHITE",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티2027",
+  "hook": {
+    "main": "2027 키티 / 달력·다이어리",
+    "sub": "벽걸이 달력·체크 벽걸이·다이어리 3종",
+    "practical": ""
+  },
+  "products": [
+    "산리오 헬로키티 2027년 벽걸이 달력",
+    "헬로키티 2027년 벽걸이 달력 (체크 패턴)",
+    "2027년 키티 다이어리 (먼슬리)"
+  ],
+  "recommended_slot": "23",
+  "growth_score": 71,
+  "growth_reason": "연말을 앞두고 새해 달력·신년 선물 수요를 겨냥해 크리에이터샵 헬로키티 2027년 달력·다이어리 3종(벽걸이 달력·체크 패턴 벽걸이 달력·2027년 키티 다이어리)을 '키티2027'이라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 크리에이터샵 제휴 직링크가 확보돼 있다. 화이트 바탕에 얇은 헤어라인과 세리프 제목, 큰 무테두리 실사로 달력 표지를 크게 보여 주는 매거진 에디토리얼 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-23/pack-1223-2200-calendar.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3213923,
+    "stills": [
+      "assets/reels/2026-12-23/pack-1223-2200-calendar-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-23/pack-1223-2200-calendar-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-23/pack-1223-2200-calendar-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-23/pack-1223-2200-calendar-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 226.11,
+      "ink_ratio": 0.2042
+    },
+    "cover": "assets/reels/2026-12-23/pack-1223-2200-calendar-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 226.11,
+      "ink_ratio": 0.2042
+    },
+    "motion_diff_0.4s": 9.71,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 28.4,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 23.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 14.8,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 36.5,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-23/pack-1223-2200-calendar-check"
+  }
+}
