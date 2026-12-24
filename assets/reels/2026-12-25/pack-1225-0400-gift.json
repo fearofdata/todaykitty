@@ -1,0 +1,123 @@
+{
+  "item": "pack-1225-0400-gift",
+  "title": "키티 선물 3종 (인형 꽃다발 · 볼빨간 사운드 인형 · 하트 인형 선물세트)",
+  "file": "assets/reels/2026-12-25/pack-1225-0400-gift.mp4",
+  "cover": "assets/reels/2026-12-25/pack-1225-0400-gift-cover.jpg",
+  "template": "mono_black",
+  "theme": "mono_black",
+  "theme_index": 6,
+  "template_label": "모노 블랙 럭셔리",
+  "theme_en": "MONO BLACK",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티선물세트",
+  "hook": {
+    "main": "키티 선물 / 3종",
+    "sub": "인형 꽃다발·볼빨간 사운드 인형·하트 인형 선물세트",
+    "practical": ""
+  },
+  "products": [
+    "모리앤 산리오 인형 꽃다발 (헬로키티)",
+    "산리오 볼빨간 헬로키티 사운드 인형",
+    "산리오 하트 인형 선물세트 (헬로키티)"
+  ],
+  "recommended_slot": "20",
+  "growth_score": 75,
+  "growth_reason": "크리스마스·연말 선물 수요를 겨냥해 쿠팡·크리에이터샵의 헬로키티 인형 선물 3종(모리앤 산리오 인형 꽃다발 (헬로키티), 산리오 볼빨간 헬로키티 사운드 인형, 산리오 하트 인형 선물세트 (헬로키티))을 '키티선물세트'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 제휴 직링크가 확보돼 있다. 매트 블랙 바탕에 얇은 화이트 라인과 갤러리 컷 실사를 쓰는 모노 블랙 럭셔리 테마로 인형 꽃다발·사운드 인형·하트 인형 선물세트를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-25/pack-1225-0400-gift.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3027391,
+    "stills": [
+      "assets/reels/2026-12-25/pack-1225-0400-gift-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0400-gift-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0400-gift-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0400-gift-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 102.85,
+      "ink_ratio": 0.7239
+    },
+    "cover": "assets/reels/2026-12-25/pack-1225-0400-gift-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 102.85,
+      "ink_ratio": 0.7239
+    },
+    "motion_diff_0.4s": 5.73,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 64.8,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 57.4,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 57.2,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 75.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-25/pack-1225-0400-gift-check"
+  }
+}
