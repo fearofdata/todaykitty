@@ -1,0 +1,123 @@
+{
+  "item": "pack-1224-1930-magazine",
+  "title": "키티 잡지부록 3종 (토트백&파우치 · 똑딱이 파우치 · 스티커미니북)",
+  "file": "assets/reels/2026-12-24/pack-1224-1930-magazine.mp4",
+  "cover": "assets/reels/2026-12-24/pack-1224-1930-magazine-cover.jpg",
+  "template": "journal_press",
+  "theme": "journal_press",
+  "theme_index": 10,
+  "template_label": "저널 헤드라인",
+  "theme_en": "JOURNAL PRESS",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티잡지부록",
+  "hook": {
+    "main": "키티 잡지 / 부록 3종",
+    "sub": "토트백&파우치·똑딱이 파우치·스티커미니북",
+    "practical": ""
+  },
+  "products": [
+    "大人のおしゃれ手帖 增刊 2026.11 (헬로키티 토트백&파우치)",
+    "인레드 IN RED 2026.12 (헬로키티 똑딱이 파우치)",
+    "헬로키티 프렌드 스티커미니북"
+  ],
+  "recommended_slot": "19",
+  "growth_score": 72,
+  "growth_reason": "부록 하나로 일본 잡지를 사는 '잡지부록 굿즈북' 수요를 겨냥해 교보문고에서 파는 키티 잡지·미니북 3종(大人のおしゃれ手帖 增刊 2026.11 헬로키티 토트백&파우치, IN RED 2026.12 헬로키티 똑딱이 파우치, 헬로키티 프렌드 스티커미니북)을 '키티잡지부록'이라는 새 축으로 묶었다. 세 상품 모두 교보문고 제휴 링크와 실물 사진(950~1000px)이 확보돼 있다. 오프화이트 바탕에 굵은 상하 더블 라인과 신문 헤드라인형 명사 제목, 실사 컷을 얹는 저널 헤드라인 테마로 잡지 지면 느낌을 살렸다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-24/pack-1224-1930-magazine.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3550478,
+    "stills": [
+      "assets/reels/2026-12-24/pack-1224-1930-magazine-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1930-magazine-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1930-magazine-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1930-magazine-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 227.91,
+      "ink_ratio": 0.0975
+    },
+    "cover": "assets/reels/2026-12-24/pack-1224-1930-magazine-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 227.91,
+      "ink_ratio": 0.0975
+    },
+    "motion_diff_0.4s": 8.66,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 17.2,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 46.8,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 44.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 26.4,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-24/pack-1224-1930-magazine-check"
+  }
+}
