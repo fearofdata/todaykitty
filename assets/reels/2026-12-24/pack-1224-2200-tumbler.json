@@ -1,0 +1,123 @@
+{
+  "item": "pack-1224-2200-tumbler",
+  "title": "키티 보온병·텀블러 3종 (스텐 보온 물병 · 이중 스텐 텀블러 350ml · 세라믹 코팅 텀블러 700ml)",
+  "file": "assets/reels/2026-12-24/pack-1224-2200-tumbler.mp4",
+  "cover": "assets/reels/2026-12-24/pack-1224-2200-tumbler-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티보온병",
+  "hook": {
+    "main": "키티 보온병 / 텀블러 3종",
+    "sub": "보온 물병·350ml 텀블러·700ml 세라믹 텀블러",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 스텐 보온 물병 (핑크 플라워)",
+    "헬로키티 이중 스텐 텀블러 350ml",
+    "헬로키티 대용량 세라믹 코팅 텀블러 700ml (빨대형·화이트)"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 73,
+  "growth_reason": "겨울철 보온 물통 수요를 겨냥해 크리에이터샵의 헬로키티 보온병·텀블러 3종(헬로키티 스텐 보온 물병 (핑크 플라워), 헬로키티 이중 스텐 텀블러 350ml, 헬로키티 대용량 세라믹 코팅 텀블러 700ml)을 '키티보온병'이라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진(800~1440px)과 네이버 쇼핑커넥트(크리에이터샵) 제휴 직링크가 확보돼 있다. 크림 종이 위에 화이트 인화 사진 프레임을 얹고 감성 세리프 제목으로 용량별 차이를 차분히 보여 주는 아카이브 필름 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-24/pack-1224-2200-tumbler.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2979458,
+    "stills": [
+      "assets/reels/2026-12-24/pack-1224-2200-tumbler-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-24/pack-1224-2200-tumbler-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-24/pack-1224-2200-tumbler-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-24/pack-1224-2200-tumbler-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 231.74,
+      "ink_ratio": 0.0643
+    },
+    "cover": "assets/reels/2026-12-24/pack-1224-2200-tumbler-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 231.74,
+      "ink_ratio": 0.0643
+    },
+    "motion_diff_0.4s": 2.03,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 6.1,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 12.0,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 25.1,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 25.0,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-24/pack-1224-2200-tumbler-check"
+  }
+}
