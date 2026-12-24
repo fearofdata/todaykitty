@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-24",
+ "fetched_at": "2026-12-24 10:10 KST",
+ "source": "공개 크리에이터샵 목록 API (creator-shops/1027120044737248/products)",
+ "total": 160,
+ "top_seq": 164,
+ "missing_seqs": [
+  64,
+  67,
+  83,
+  131
+ ],
+ "missing_131": {
+  "id": "cshop-blanket-flannel-nap-kitty",
+  "name": "헬로키티 낮잠 담요 플란넬 사계절 무릎담요 MTK402",
+  "note": "2026-12-23 19:30 스냅숏에서 이미 누락(161개) — 12/23 10:20(162개) 이후 이탈"
+ },
+ "missing_83": {
+  "id": "cshop-pouch-baggu-lunchbag-kitty",
+  "name": "BAGGU 바쿠 런치백 산리오 헬로키티 보냉백",
+  "note": "2026-12-23 22:00 스냅숏에는 있음(161개) · 2026-12-24 10:10 스냅숏에서 누락(160개)"
+ },
+ "new": []
+}
