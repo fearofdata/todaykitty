@@ -1,0 +1,123 @@
+{
+  "item": "pack-1225-0100-winter",
+  "title": "키티 겨울 나들이 3종 (플란넬 담요 · 원터치 텀블러 · PVC 파우치)",
+  "file": "assets/reels/2026-12-25/pack-1225-0100-winter.mp4",
+  "cover": "assets/reels/2026-12-25/pack-1225-0100-winter-cover.jpg",
+  "template": "dual_spread",
+  "theme": "dual_spread",
+  "theme_index": 7,
+  "template_label": "2단 매거진 스프레드",
+  "theme_en": "DUAL SPREAD",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티겨울나들이",
+  "hook": {
+    "main": "키티 겨울 / 나들이 3종",
+    "sub": "플란넬 담요·원터치 텀블러·PVC 파우치",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 플란넬 낮잠 담요 150×110cm (MTK402)",
+    "헬로키티 원터치 텀블러 360ml",
+    "헬로키티 PVC 대용량 파우치"
+  ],
+  "recommended_slot": "01",
+  "growth_score": 70,
+  "growth_reason": "연말 외출과 차 안·사무실 낮잠 수요를 겨냥해 크리에이터샵의 헬로키티 겨울 나들이 소품 3종(헬로키티 플란넬 낮잠 담요 150×110cm, 헬로키티 원터치 텀블러 360ml, 헬로키티 PVC 대용량 파우치)을 '키티겨울나들이'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진(800~1000px)과 제휴 직링크가 확보돼 있다. 상단 실사와 하단 화이트 텍스트 블록의 2단 매거진 스프레드 테마로 담요·텀블러·파우치를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-25/pack-1225-0100-winter.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3852856,
+    "stills": [
+      "assets/reels/2026-12-25/pack-1225-0100-winter-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0100-winter-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0100-winter-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-25/pack-1225-0100-winter-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 205.79,
+      "ink_ratio": 0.3537
+    },
+    "cover": "assets/reels/2026-12-25/pack-1225-0100-winter-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 205.79,
+      "ink_ratio": 0.3537
+    },
+    "motion_diff_0.4s": 8.66,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 22.2,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 36.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 35.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 59.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-25/pack-1225-0100-winter-check"
+  }
+}
