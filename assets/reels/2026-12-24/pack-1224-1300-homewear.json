@@ -1,0 +1,123 @@
+{
+  "item": "pack-1224-1300-homewear",
+  "title": "키티 홈웨어 3종 (긴팔 잠옷 · 오렌지 양말 · 네잎클로버 쿠션 담요)",
+  "file": "assets/reels/2026-12-24/pack-1224-1300-homewear.mp4",
+  "cover": "assets/reels/2026-12-24/pack-1224-1300-homewear-cover.jpg",
+  "template": "editorial_white",
+  "theme": "editorial_white",
+  "theme_index": 1,
+  "template_label": "매거진 에디토리얼",
+  "theme_en": "EDITORIAL WHITE",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티홈웨어",
+  "hook": {
+    "main": "키티 홈웨어 / 3종",
+    "sub": "긴팔 잠옷·오렌지 양말·네잎클로버 쿠션 담요",
+    "practical": ""
+  },
+  "products": [
+    "화이트 헬로키티 긴팔 잠옷 세트",
+    "라이즈올5 헬로키티 여성 양말 (오렌지)",
+    "헬로키티 캐릭터 네잎클로버 쿠션 담요 161564"
+  ],
+  "recommended_slot": "21",
+  "growth_score": 71,
+  "growth_reason": "추운 겨울 집에서 입고 덮는 '홈웨어·홈리빙' 수요를 겨냥해 화이트 헬로키티 긴팔 잠옷 세트(크리에이터샵 제휴), 라이즈올5 헬로키티 여성 양말 오렌지(크리에이터샵 제휴), 헬로키티 캐릭터 네잎클로버 쿠션 담요(G마켓 제휴)를 '키티홈웨어'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진(600~1000px)과 제휴 직링크가 확보돼 있다. 화이트 바탕에 얇은 헤어라인과 세리프 제목, 큰 무테두리 실사로 보여 주는 매거진 에디토리얼 테마를 배정했다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-24/pack-1224-1300-homewear.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3592588,
+    "stills": [
+      "assets/reels/2026-12-24/pack-1224-1300-homewear-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1300-homewear-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1300-homewear-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-24/pack-1224-1300-homewear-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 215.05,
+      "ink_ratio": 0.3601
+    },
+    "cover": "assets/reels/2026-12-24/pack-1224-1300-homewear-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 215.05,
+      "ink_ratio": 0.3601
+    },
+    "motion_diff_0.4s": 8.53,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 25.1,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 17.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 17.9,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 37.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-24/pack-1224-1300-homewear-check"
+  }
+}
