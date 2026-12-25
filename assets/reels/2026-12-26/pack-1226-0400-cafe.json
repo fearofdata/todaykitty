@@ -1,0 +1,123 @@
+{
+  "item": "pack-1226-0400-cafe",
+  "title": "키티 홈카페 3종 (엔젤 키티 머그컵 · 시리얼볼 · 텀블러 700ml)",
+  "file": "assets/reels/2026-12-26/pack-1226-0400-cafe.mp4",
+  "cover": "assets/reels/2026-12-26/pack-1226-0400-cafe-cover.jpg",
+  "template": "editorial_white",
+  "theme": "editorial_white",
+  "theme_index": 1,
+  "template_label": "매거진 에디토리얼",
+  "theme_en": "EDITORIAL WHITE",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티홈카페",
+  "hook": {
+    "main": "키티 홈카페 / 3종",
+    "sub": "엔젤 머그컵·시리얼볼·텀블러",
+    "practical": ""
+  },
+  "products": [
+    "산리오 엔젤 키티 다이컷 머그컵 280ml",
+    "데이니즈 산리오캐릭터즈 시리얼볼",
+    "산리오 헬로키티 텀블러 700ml"
+  ],
+  "recommended_slot": "20",
+  "growth_score": 70,
+  "growth_reason": "연말연시 집에서 보내는 아침·홈카페 시간을 겨냥해 쿠팡의 헬로키티 홈카페 3종(산리오 엔젤 키티 다이컷 머그컵 280ml, 데이니즈 산리오캐릭터즈 시리얼볼, 산리오 헬로키티 텀블러 700ml)을 '키티홈카페'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 쿠팡파트너스 제휴 직링크가 확보돼 있다. 화이트 바탕에 얇은 헤어라인과 세리프 제목을 쓰는 매거진 에디토리얼 테마로 머그컵·시리얼볼·텀블러를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-26/pack-1226-0400-cafe.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2219675,
+    "stills": [
+      "assets/reels/2026-12-26/pack-1226-0400-cafe-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-cafe-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-cafe-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-cafe-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 232.17,
+      "ink_ratio": 0.2195
+    },
+    "cover": "assets/reels/2026-12-26/pack-1226-0400-cafe-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 232.17,
+      "ink_ratio": 0.2195
+    },
+    "motion_diff_0.4s": 5.46,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 23.0,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 21.4,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 19.6,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 13.0,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-26/pack-1226-0400-cafe-check"
+  }
+}

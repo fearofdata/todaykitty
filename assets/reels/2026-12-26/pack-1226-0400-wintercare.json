@@ -1,0 +1,123 @@
+{
+  "item": "pack-1226-0400-wintercare",
+  "title": "키티 겨울 케어 3종 (립케어 · 핸드크림 · 울 목도리)",
+  "file": "assets/reels/2026-12-26/pack-1226-0400-wintercare.mp4",
+  "cover": "assets/reels/2026-12-26/pack-1226-0400-wintercare-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티겨울케어",
+  "hook": {
+    "main": "키티 겨울 케어 / 3종",
+    "sub": "립케어·핸드크림·울 목도리",
+    "practical": ""
+  },
+  "products": [
+    "아텍스 산리오캐릭터즈 립케어 헬로키티",
+    "아텍스 헬로키티 핸드크림 3개",
+    "헬로키티 울 양모 목도리"
+  ],
+  "recommended_slot": "13",
+  "growth_score": 74,
+  "growth_reason": "한파가 이어지는 연말, 입술·손·목을 한 번에 챙기는 겨울 케어 수요를 겨냥해 쿠팡의 헬로키티 겨울 케어 3종(아텍스 산리오캐릭터즈 립케어 헬로키티, 아텍스 헬로키티 핸드크림 3개, 헬로키티 울 양모 목도리)을 '키티겨울케어'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 쿠팡파트너스 제휴 직링크가 확보돼 있다. 크림 종이 바탕에 화이트 인화 사진 프레임과 감성 세리프를 쓰는 아카이브 필름 테마로 립케어·핸드크림·목도리를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-26/pack-1226-0400-wintercare.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 3772163,
+    "stills": [
+      "assets/reels/2026-12-26/pack-1226-0400-wintercare-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-wintercare-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-wintercare-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-wintercare-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 213.41,
+      "ink_ratio": 0.2007
+    },
+    "cover": "assets/reels/2026-12-26/pack-1226-0400-wintercare-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 213.41,
+      "ink_ratio": 0.2007
+    },
+    "motion_diff_0.4s": 12.93,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 19.3,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 26.2,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 16.4,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 22.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-26/pack-1226-0400-wintercare-check"
+  }
+}

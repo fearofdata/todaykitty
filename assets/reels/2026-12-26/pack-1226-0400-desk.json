@@ -1,0 +1,123 @@
+{
+  "item": "pack-1226-0400-desk",
+  "title": "키티 겨울방학 책상 3종 (픽셀 장패드 · 노트 · 펜홀더)",
+  "file": "assets/reels/2026-12-26/pack-1226-0400-desk.mp4",
+  "cover": "assets/reels/2026-12-26/pack-1226-0400-desk-cover.jpg",
+  "template": "catalog_index",
+  "theme": "catalog_index",
+  "theme_index": 9,
+  "template_label": "카탈로그 인덱스",
+  "theme_en": "CATALOG INDEX",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티책상정리",
+  "hook": {
+    "main": "키티 겨울방학 / 책상 3종",
+    "sub": "픽셀 장패드·노트·펜홀더",
+    "practical": ""
+  },
+  "products": [
+    "산리오 픽셀 데스크 장패드 (헬로키티)",
+    "모트모트 산리오캐릭터즈 노트 페이퍼 B5",
+    "헬로키티 꽂이함 펜홀더"
+  ],
+  "recommended_slot": "07",
+  "growth_score": 72,
+  "growth_reason": "겨울방학 첫 주말(12.26)이자 새해 준비를 시작하는 시점을 겨냥해 쿠팡의 헬로키티 책상 소품 3종(산리오 픽셀 데스크 장패드, 모트모트 산리오캐릭터즈 노트 페이퍼 B5, 헬로키티 꽂이함 펜홀더)을 '키티책상정리'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 쿠팡파트너스 제휴 직링크가 확보돼 있다. 상단 스펙 인덱스 라인과 큰 제품 컷을 쓰는 카탈로그 인덱스 테마로 장패드·노트·펜홀더를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-26/pack-1226-0400-desk.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2220603,
+    "stills": [
+      "assets/reels/2026-12-26/pack-1226-0400-desk-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-desk-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-desk-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-26/pack-1226-0400-desk-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 238.51,
+      "ink_ratio": 0.0706
+    },
+    "cover": "assets/reels/2026-12-26/pack-1226-0400-desk-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 238.51,
+      "ink_ratio": 0.0706
+    },
+    "motion_diff_0.4s": 4.57,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 20.4,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 17.7,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 41.9,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 49.5,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-26/pack-1226-0400-desk-check"
+  }
+}
