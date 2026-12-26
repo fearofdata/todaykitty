@@ -1,0 +1,123 @@
+{
+  "item": "pack-1227-0400-newyear",
+  "title": "키티 2027 캘린더 3종 (벽걸이 달력 · 탁상 달력 · 다이어리)",
+  "file": "assets/reels/2026-12-27/pack-1227-0400-newyear.mp4",
+  "cover": "assets/reels/2026-12-27/pack-1227-0400-newyear-cover.jpg",
+  "template": "archive_film",
+  "theme": "archive_film",
+  "theme_index": 4,
+  "template_label": "아카이브 필름",
+  "theme_en": "ARCHIVE FILM",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티2027캘린더",
+  "hook": {
+    "main": "키티 2027 / 캘린더 3종",
+    "sub": "벽걸이 달력·탁상 달력·다이어리",
+    "practical": ""
+  },
+  "products": [
+    "산리오 헬로키티 2027년 벽걸이 달력",
+    "헬로키티 2027년 탁상 달력",
+    "2027년 키티 다이어리 (먼슬리)"
+  ],
+  "recommended_slot": "10",
+  "growth_score": 77,
+  "growth_reason": "2026년이 나흘 남은 12월 27일, 2027년 새 달력을 미리 장만하려는 수요가 가장 높은 시점이다. 크리에이터샵의 헬로키티 2027 캘린더 3종(산리오 헬로키티 2027년 벽걸이 달력, 헬로키티 2027년 탁상 달력, 2027년 키티 다이어리)을 '키티2027캘린더'라는 새 축으로 묶었다. 세 상품 모두 헬로키티 단일 캐릭터 실물 사진과 네이버 쇼핑커넥트 제휴 직링크가 확보돼 있다. 크림 종이 바탕에 화이트 인화 사진 프레임과 감성 세리프를 쓰는 아카이브 필름 테마로 벽걸이 달력·탁상 달력·다이어리를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "assets/reels/2026-12-27/pack-1227-0400-newyear.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 2841990,
+    "stills": [
+      "assets/reels/2026-12-27/pack-1227-0400-newyear-check/frame-1-0.0s.jpg",
+      "assets/reels/2026-12-27/pack-1227-0400-newyear-check/frame-2-0.5s.jpg",
+      "assets/reels/2026-12-27/pack-1227-0400-newyear-check/frame-3-5.4s.jpg",
+      "assets/reels/2026-12-27/pack-1227-0400-newyear-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 225.92,
+      "ink_ratio": 0.1506
+    },
+    "cover": "assets/reels/2026-12-27/pack-1227-0400-newyear-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 225.92,
+      "ink_ratio": 0.1506
+    },
+    "motion_diff_0.4s": 5.59,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 13.3,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 19.1,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 12.4,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 19.6,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "assets/reels/2026-12-27/pack-1227-0400-newyear-check"
+  }
+}
