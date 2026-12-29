@@ -1,15 +1,15 @@
 # 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 481종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.28 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 508종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.29 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
 
 ## 인용할 때 지켜 주세요
-- 가격·재고·행사 기간은 「2026.12.28 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
+- 가격·재고·행사 기간은 「2026.12.29 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
 - 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.
 - 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.
 - 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
 - 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
 
-## 상품 목록 (카테고리별 · 총 481종)
+## 상품 목록 (카테고리별 · 총 508종)
 
 ### 편의점·마트 · 6종
 - [헬로키티 스페셜 기프트 세트 (미용티슈 6종 + 무릎담요)](https://todaykitty.kr/items/emart-kitty-gift-set.html) | 매장 확인 | 이마트 | 전국 이마트 한정 1만 개 · 산타 키티 티슈 6종 + 130×80cm 담요 · 전국 이마트 매장 · 전점 합계 1만 개 한정 (이름이 비슷한 편의점 emart24와 다른 매장)
@@ -27,7 +27,8 @@
 - [스위트 헬로키티 단테 텀블러 591ml](https://todaykitty.kr/items/sb-dante-tumbler.html) | 53,000원 | 스타벅스 | 초록 리본 2차 MD, 눈 내리는 겨울 일러스트와 참 장식 · 온·오프라인 동시, 같은 품목 1인 1개
 - [파파존스 X 한교동 인형키링 장바구니 세트](https://todaykitty.kr/items/papajohns-hangyodon-set.html) | 29,900원 | 파파존스 | 레귤러 피자 + 장바구니 · 29,900원 · 11.16~12.31, 준비 수량 소진 시 종료
 
-### 뷰티·리빙 · 60종
+### 뷰티·리빙 · 61종
+- [플르부아 × 헬로키티 린넨 스프레이 170mL (4종 중 택1)](https://todaykitty.kr/items/musinsa-pleuvoir-kitty-linen-spray-2026.html) | 판매처 확인 | 무신사 (MUSINSA) | 무신사 단독 특가·사은품 기획전 12.28~1.3 · 헬로키티 에디션 린넨 스프레이 · 쇼핑백 사은품 · 무신사 '플르부아x헬로키티 기획세트 론칭' 기획전 2026-12-28~2027-01-03 · 품번 SAN_0009 · 4종 중 택1 · 쇼핑백 사은품
 - [푸드올로지 콜레올로지 PRO 600mg×30정 (헬로키티 맥세이프 그립톡 12종 랜덤 증정)](https://todaykitty.kr/items/oy-foodology-colleology-pro-griptok.html) | 판매처 확인 | 올리브영 | 2026 올리브영 어워즈 기획 · 30정(30일분) · 헬로키티 맥세이프 그립톡 12종 중 1종 랜덤 증정 · 올리브영 · 일반배송 무료배송 · 평균 3일 이내 도착 · 그립톡 증정 소진 시 종료
 - [[아임박선생×릴팡] 접시부터 머그까지 헬로키티 연말 파티](https://todaykitty.kr/items/cm29-lilfant-kitty-party.html) | 판매처 확인 | 29CM | 29CM 협업 신상 · 헬로키티 접시·입체 머그·파스타볼·1인 그릇 세트 등 69개 옵션 · 3만 원 이상 무료배송 · 29CM · 30,000원 이상 무료배송 (미만 시 배송비 별도) · 3일 이내 배송 시작
 - [보퀴진 헬로키티 엄마와 딸 베리 한식기 세트](https://todaykitty.kr/items/ohou-bokujin-kitty-hansikgi.html) | 판매처 확인 | 오늘의집 | 오늘의집 단독 선런칭 · 핑크베리(엄마)·베리 플루티드(아이) 2종 구성 · 오늘의집 단독 선런칭 · 12/21(월) 이내 도착 예정 · 무료배송
@@ -154,7 +155,26 @@
 - [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
 - [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
 
-### 패션·언더웨어 · 64종
+### 패션·언더웨어 · 83종
+- [산리오 헬로키티주얼리 14K골드 목걸이 HLGN301](https://todaykitty.kr/items/kr-jewelry-14k-gold-necklace-hlgn301-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN301
+- [산리오 헬로키티주얼리 14K골드 리본 목걸이 HLGN302](https://todaykitty.kr/items/kr-jewelry-14k-gold-ribbon-necklace-hlgn302-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 리본 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN302
+- [산리오 헬로키티주얼리 14K골드 리본 목걸이 HLGN048](https://todaykitty.kr/items/kr-jewelry-14k-gold-ribbon-necklace-hlgn048-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 리본 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN048
+- [산리오 헬로키티주얼리 14K골드 목걸이 HLGN252-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-necklace-hlgn252p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN252-P
+- [산리오 헬로키티주얼리 14K골드 진주 체인 키티 포인트 목걸이 HLGN310-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-pearl-chain-necklace-hlgn310p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 진주 체인 키티 포인트 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN310-P
+- [산리오 헬로키티주얼리 14K골드 시그니쳐 포인트 진주 침 귀걸이 HLGE317-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-pearl-pin-earrings-hlge317p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 진주 포인트 침 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE317-P
+- [산리오 헬로키티주얼리 14K골드 롱귀걸이 HLGE249-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-long-earrings-hlge249p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 롱 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE249-P
+- [산리오 헬로키티주얼리 시그니처 14K골드 피어싱(외짝) HLGE257-P-1](https://todaykitty.kr/items/kr-jewelry-14k-gold-signature-piercing-hlge257p1-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 피어싱 외짝 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE257-P-1
+- [산리오 헬로키티주얼리 시그니처 실버 에나멜 원터치 링 귀걸이 HLSE332W](https://todaykitty.kr/items/kr-jewelry-signature-silver-enamel-ring-earrings-hlse332w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 에나멜 원터치 링 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE332W
+- [산리오 헬로키티주얼리 시그니처 실버 에나멜 목걸이 HLSN332W](https://todaykitty.kr/items/kr-jewelry-signature-silver-enamel-necklace-hlsn332w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 에나멜 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN332W1
+- [산리오 헬로키티주얼리 시그니처 실버 에나멜 미아방지 목걸이 HLSN366 (각인)](https://todaykitty.kr/items/kr-jewelry-signature-silver-enamel-kids-necklace-hlsn366-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 각인 상품 · 시그니처 실버 에나멜 미아방지 목걸이 (2종 옵션) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN366
+- [산리오 헬로키티주얼리 럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1 HLSN357P](https://todaykitty.kr/items/kr-jewelry-lucky-silver-key-necklace-hlsn357p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 행운 열쇠 목걸이 2종 중 택1 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN357P
+- [산리오 헬로키티주얼리 실버 목걸이 HLSN431P](https://todaykitty.kr/items/kr-jewelry-silver-necklace-hlsn431p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN431P
+- [산리오 헬로키티주얼리 실버 유화 원터치 귀걸이 HLSE380](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-ring-earrings-hlse380-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 유화 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE380
+- [산리오 헬로키티주얼리 실버 코인 목걸이 HLSN378](https://todaykitty.kr/items/kr-jewelry-silver-coin-necklace-hlsn378-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 코인 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN378
+- [산리오 헬로키티주얼리 뉴하트컬렉션 시그니쳐 실버 귀걸이 HLSE364](https://todaykitty.kr/items/kr-jewelry-newheart-signature-silver-earrings-hlse364-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 뉴하트컬렉션 시그니처 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE364
+- [산리오 헬로키티주얼리 하트컬렉션 실버 목걸이 HLSN294-P](https://todaykitty.kr/items/kr-jewelry-heart-silver-necklace-hlsn294p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 하트컬렉션 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN294-P
+- [산리오 헬로키티주얼리 하트컬렉션 목걸이 HLSN292-P](https://todaykitty.kr/items/kr-jewelry-heart-necklace-hlsn292p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 하트컬렉션 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN292-P
+- [산리오 헬로키티주얼리 시그니처 실버 귀걸이 HLSE179-P](https://todaykitty.kr/items/kr-jewelry-signature-silver-earrings-hlse179p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 시그니처 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE179-P
 - [산리오 헬로키티주얼리 14K골드 목걸이 HLGN300](https://todaykitty.kr/items/kr-jewelry-14k-gold-necklace-hlgn300-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN300
 - [산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE300](https://todaykitty.kr/items/kr-jewelry-14k-gold-petite-earrings-hlge300-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE300
 - [산리오 헬로키티주얼리 14K골드 키즈 코인 펜던트 3종 택1 HLGM260](https://todaykitty.kr/items/kr-jewelry-14k-gold-kids-coin-pendant-hlgm260-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 키즈 코인 펜던트 3종 중 택1 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGM260
@@ -233,7 +253,14 @@
 - [스타벅스 X 헬로키티 리유저블컵 오픈런](https://todaykitty.kr/items/fandom-starbucks-openrun-guide.html) | 리셀 1만2천~2만6천원 | 스타벅스 | 그란데로 시키면 주던 컵, 시작 10분 만에 완판 · 1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준
 - [세븐일레븐 키티 다이어리 재입고](https://todaykitty.kr/items/fandom-seven-diary-restock.html) | 가격 확인 | 세븐일레븐 | 12월 23일 재입고 · 1차 6만 개 완판 · 세븐일레븐 공식 인스타그램 12.11 공지로 확인
 
-### 글로벌 · 108종
+### 글로벌 · 115종
+- [프랑크 뮐러 × 헬로키티 「トノウ カーベックス ハローキティ」 한정 시계 (25본 한정)](https://todaykitty.kr/items/jp-franckmuller-kitty-watch-2027.html) | 각 267만 3,000엔 (세금 포함) | 프랑크 뮐러 공식 · 긴자 미츠코시 본관 1층 (일본) | 프리미엄 스위스 시계 프랑크 뮐러 × 헬로키티 · 스테인리스×다이아몬드 각 25본 한정 · 각 267만 3,000엔 · 긴자 미츠코시 팝업 2027.1.6~12 · 2027-01-06(수)~12(화) 긴자 미츠코시 본관 1층 'ザ・ステージ' 팝업 · 스테인리스 스틸×다이아몬드 각 25본 한정 · 가격은 공식 발표 표시가
+- [BREEZE × 산리오 캐릭터즈 유아동 사가라 와펜 롱티 6종 (헬로키티 포함)](https://todaykitty.kr/items/jp-breeze-sanrio-sagara-longtee-2027.html) | 각 2,530엔 (세금 포함) | 전국 BREEZE 취급점 · F.O.Online Store (일본) | 2027.1.1 발매 · 키즈 아동복 BREEZE · 6캐릭터(헬로키티 포함)·6사이즈(90~140cm) · 각 2,530엔 · 2027-01-01(금·공휴일) 발매 · 전국 BREEZE 취급점·F.O.Online Store · 일부 매장 연초 휴점 시 다음 영업일부터 · 사이즈 90~140cm
+- [산리오샵 2027 新春初売り シークレットふぉーちゅんず A·B·C (전 18종 · 헬로키티 A)](https://todaykitty.kr/items/jp-sanrio-shop-fortunes-2027.html) | 각 1,397엔 (세금 포함) | 산리오 직영점·백화점 산리오 코너 · 산리오 온라인숍 (일본) | 2027.1.1 각 매장 초매출~ · 산리오 온라인 10:00 · 2027년 럭키 캐릭터·컬러를 점치는 시크릿 마스코트 홀더 · 각 1,397엔 · 각 매장 초매출~ · 산리오 온라인숍 2027-01-01 10:00~ · 1인 각 6개까지 (매장 초매출~1/3, 온라인 1/1~1/5)
+- [산리오 캐릭터즈 시크릿 지빗토모(ちびっとも) 키홀더 雪の精 재판매 (전 8종)](https://todaykitty.kr/items/jp-chibittomo-yukinosei-resale-2027.html) | 각 946엔 (세금 포함) | 산리오 직영점·백화점 산리오 코너 · 산리오 온라인숍 (일본) | 2027.1.1 재판매 · 2025년 12월 발매 인기 시리즈 재등장 · 헬로키티 포함 전 8종 시크릿 · 각 946엔 · 각 매장 초매출~ · 산리오 온라인숍 2027-01-01 10:00~ · 온라인 1인 8개까지 (1/1~1/5)
+- [시마무라 × 산리오 캐릭터즈 2027 신작 (을미년 未 양 모티프 + 시나모롤 25주년)](https://todaykitty.kr/items/jp-shimamura-sanrio-2027-hitsuji.html) | 판매처 확인 | 전국 시마무라 매장 · 시마무라파크 온라인 (일본) | 2027.1.1 매장 발매 · 온라인 '시마무라파크' 1.4 15:00 · 헬로키티·마이멜로디·포차코·쿠로미 등 을미년 양 모티프 잡화·아동복 · 2027-01-01(금·공휴일) 매장 발매 · 온라인 '시마무라파크' 2027-01-04(월) 15:00부터 · 일부 매장 제외
+- [스케이터 다이컷 주걱 헬로키티 (다이컷しゃもじ · KSM1D)](https://todaykitty.kr/items/jp-skater-diecut-shamoji-kitty-2026.html) | 715엔 (세금 포함) | 스케이터 공식 온라인숍 · 전국 양판점·전문점·잡화점 (일본) | 12.25 발매 · 손잡이에 헬로키티 얼굴과 로고 · 밥이 붙지 않는 양면 특수 가공 · 715엔 · 2026-12-25(금) 발매 · 스케이터 공식 온라인숍(본점·라쿠텐) 및 전국 양판점·전문점·잡화점 · JAN 4973307762277
+- [구르망디즈 산리오 캐릭터즈 Type-C 대응 마스코트 충전 스테이션 독 (헬로키티·크로미·한교동)](https://todaykitty.kr/items/jp-gourmandise-charging-dock-kitty-2026.html) | 6,578엔 (세금 포함) | 구르망디즈 공식 온라인숍 · 라쿠텐·Amazon 등 (일본) | 12.29 발매 · 스마트폰 스탠드+충전 도크+HDMI 출력 · 헬로키티(SANG-627KT) 포함 전 3종 · 6,578엔 · 2026-12-29(화) 발매 · Type-C 대응 마스코트 충전 스테이션 독 · 헬로키티(SANG-627KT)·크로미·한교동 3종 · 공식가 6,578엔
 - [제브라 클리카트(CLICKART) × 산리오 캐릭터즈 한정 디자인 4색 (헬로키티·마이멜로디 레드)](https://todaykitty.kr/items/jp-zebra-clickart-sanrio-2026.html) | 각 242엔 · 4색 세트 968엔 | 전국 문구 취급점 · Amazon 등 (일본) | 12.28 발매 · 노크식 수성 컬러펜 · 헬로키티·마이멜로디는 레드 한정 디자인 · 전 4색 각 242엔·4색 세트 968엔 · 2026-12-28(월) 발매 · 전국 문구 취급점·Amazon 등 · 수량 한정 · Amazon은 4색 세트만 취급
 - [타카라토미아츠 PERIHAPI! 어깨기댐 Hug. Hello Kitty and Friends PART.2 (전 8종)](https://todaykitty.kr/items/jp-perihapi-kitty-friends-part2-2026.html) | 각 1,870엔 | 전국 잡화 전문점 · 버라이어티숍 · 일부 산리오 숍·온라인 (일본) | 12월 하순 발매 · 캐릭터 아이템을 껴안고 옆에 기대는 블라인드 피규어 전 8종(시크릿 2종) · 각 1,870엔 · 2026년 12월 하순부터 발매 · 전국 잡화 전문점·버라이어티숍·일부 산리오 숍·백화점 산리오 코너·산리오 온라인 숍 · 블라인드 패키지
 - [아베일 × 산리오 캐릭터즈 2027 신작 (이치고맨 헬로키티 가마구치 지갑·이치고 아트·자수 풀오버)](https://todaykitty.kr/items/jp-avail-sanrio-strawberry-2027.html) | 판매처 확인 | 전국 아베일 매장 · 시마무라파크 온라인 (일본) | 2027.1.1 매장 발매 · 온라인 1.4 12:00 · 딸기 아트·이치고맨 헬로키티 가마구치 지갑·헬로키티 자수 풀오버·가방·쿠션 등 · 2027-01-01(금·공휴일) 아베일 매장 발매 · 온라인 '시마무라파크' 2027-01-04(월) 12:00부터 · 일부 상품 온라인 전용
