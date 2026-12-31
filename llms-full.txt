@@ -1,17 +1,18 @@
 # 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 517종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.30 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 539종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.31 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
 
 ## 인용할 때 지켜 주세요
-- 가격·재고·행사 기간은 「2026.12.30 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
+- 가격·재고·행사 기간은 「2026.12.31 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
 - 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.
 - 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.
 - 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
 - 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
 
-## 상품 목록 (카테고리별 · 총 517종)
+## 상품 목록 (카테고리별 · 총 539종)
 
-### 편의점·마트 · 6종
+### 편의점·마트 · 7종
+- [세븐일레븐 산리오캐릭터즈 신년 기획 굿즈 7종 (마그넷 봉제인형 키링·부적 키링·댕기 스크런치)](https://todaykitty.kr/items/kr-seven-sanrio-newyear-goods-2027.html) | 3,500~19,800원 | 세븐일레븐 전국 매장 | 2026.12.30 출시 · 마그넷 짝꿍 봉제인형 키링 4종 각 19,800원 · 랜덤 부적 키링 3,500원 · 헬로키티 비즈스트랩 키링 12,900원 · 헬로키티 댕기 스크런치 19,800원 · 2026-12-30 출시 · 세븐일레븐 전국 매장 · 점포별 입고 수량 한정
 - [헬로키티 스페셜 기프트 세트 (미용티슈 6종 + 무릎담요)](https://todaykitty.kr/items/emart-kitty-gift-set.html) | 매장 확인 | 이마트 | 전국 이마트 한정 1만 개 · 산타 키티 티슈 6종 + 130×80cm 담요 · 전국 이마트 매장 · 전점 합계 1만 개 한정 (이름이 비슷한 편의점 emart24와 다른 매장)
 - [헬로키티 리스인형세트](https://todaykitty.kr/items/seven-wreath-set.html) | 54,900원 | 세븐일레븐 | 초록 리스 + 자석으로 떼는 헬로키티 얼굴 인형 · 전국 매장, 점포별 입고 수량 한정
 - [헬로키티 트리쿠션세트](https://todaykitty.kr/items/seven-tree-cushion.html) | 75,900원 | 세븐일레븐 | 빨간 리본을 단 초록 트리 쿠션, 75,900원 · 전국 매장, 점포별 입고 수량 한정
@@ -155,7 +156,26 @@
 - [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
 - [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
 
-### 패션·언더웨어 · 90종
+### 패션·언더웨어 · 109종
+- [Sombrilla(솜브리야) × 헬로키티 'Vibes & Glitter' 2027 신작 8종 (스노클 마스크·숏핀·비치타월·피크닉매트·소프트드라이백)](https://todaykitty.kr/items/kr-sombrilla-hello-kitty-vibes-2027.html) | 가격 미정 (상품 준비중) | Sombrilla 공식 온라인숍 · Sombrilla 성수 쇼룸 | 2027.1.1 발매 · 스노클 마스크 2색·숏핀 2종·비치타월·피크닉매트 (소프트드라이백 2종은 1.11) · 공식 온라인 11:00·성수 쇼룸 13:00 · 2027-01-01(금) 공식 온라인숍 11:00 · 성수 쇼룸 13:00 · 소프트드라이백 5L·10L 2종은 2027-01-11(월) 발매 예정
+- [산리오 헬로키티주얼리 트윈목걸이 (화이트) HLSN180](https://todaykitty.kr/items/kr-jewelry-twin-necklace-white-hlsn180-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 트윈목걸이 (화이트) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180
+- [산리오 헬로키티주얼리 트윈목걸이 (핑크) HLSN180-P](https://todaykitty.kr/items/kr-jewelry-twin-necklace-pink-hlsn180p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 트윈목걸이 (핑크) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180-P
+- [산리오 헬로키티주얼리 14K골드 리본진주 귀걸이 HLGE251-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-ribbon-pearl-earrings-hlge251p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 리본진주 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE251-P
+- [산리오 헬로키티주얼리 14K골드 진주 귀걸이 HLGE253-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-pearl-earrings-hlge253p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 진주 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE253-P
+- [산리오 헬로키티주얼리 14K골드 하트키티 귀걸이 HLGE265-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-heart-kitty-earrings-hlge265p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 하트키티 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE265-P
+- [산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE301](https://todaykitty.kr/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge301-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE301
+- [산리오 헬로키티주얼리 14K골드 쁘띠 리본 원터치 귀걸이 HLGE302](https://todaykitty.kr/items/kr-jewelry-14k-gold-petite-ribbon-ring-earrings-hlge302-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 쁘띠 리본 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE302
+- [산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE402](https://todaykitty.kr/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge402-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE402
+- [산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE403](https://todaykitty.kr/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge403-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE403
+- [산리오 헬로키티주얼리 14K골드 하트키티 목걸이 HLGN297-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-heart-kitty-necklace-hlgn297p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 하트키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN297-P
+- [산리오 헬로키티주얼리 14K골드 하트 목걸이 HLGN299-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-heart-necklace-hlgn299p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 하트 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN299-P
+- [산리오 헬로키티주얼리 무빙컬렉션 14K골드 움직이는 헬로키티 목걸이 HLGN383](https://todaykitty.kr/items/kr-jewelry-14k-gold-moving-kitty-necklace-hlgn383-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 무빙컬렉션 14K 골드 움직이는 헬로키티 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN383
+- [산리오 헬로키티주얼리 14K골드 1부 랩그로운 다이아몬드 리본 목걸이 HLGN36901LAB](https://todaykitty.kr/items/kr-jewelry-14k-gold-lab-diamond-ribbon-necklace-hlgn36901lab-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 1부 랩그로운 다이아몬드 리본 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN36901LAB
+- [산리오 헬로키티주얼리 14K골드 시그니쳐 테두리 진주 침 귀걸이 HLGE318-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-pearl-pin-earrings-hlge318p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 시그니쳐 테두리 진주 침 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE318-P
+- [산리오 헬로키티주얼리 14K골드 시그니쳐 쌍 진주 침 귀걸이 HLGE319-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-double-pearl-pin-earrings-hlge319p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 시그니쳐 쌍 진주 침 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE319-P
+- [산리오 헬로키티주얼리 시그니처 실버 볼체인 목걸이 HLSN340W](https://todaykitty.kr/items/kr-jewelry-signature-silver-ball-chain-necklace-hlsn340w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 시그니처 실버 볼체인 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN340W
+- [산리오 헬로키티주얼리 시그니처 실버 롱 목걸이 (L사이즈) HLSN430W](https://todaykitty.kr/items/kr-jewelry-signature-silver-long-necklace-hlsn430w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 시그니처 실버 롱 목걸이 (L사이즈) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN430W
+- [산리오 헬로키티주얼리 실버 이태리 스톤 체인 목걸이 HLSN411PW](https://todaykitty.kr/items/kr-jewelry-silver-italy-stone-chain-necklace-hlsn411pw-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 이태리 스톤 체인 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN411PW
 - [산리오 헬로키티주얼리 하트컬렉션 원터치 링귀걸이 HLSE295-P](https://todaykitty.kr/items/kr-jewelry-heart-silver-ring-earrings-hlse295p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 원터치 링 귀걸이 · 메인 3.9×14mm · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE295-P
 - [산리오 헬로키티주얼리 리본컬렉션 실버 귀걸이 HLSE329P](https://todaykitty.kr/items/kr-jewelry-ribbon-silver-earrings-hlse329p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 리본컬렉션 실버 귀걸이 · 메인 12.1×7.3mm · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE329P
 - [산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 귀걸이 HLSE365](https://todaykitty.kr/items/kr-jewelry-newheart-silver-heart-earrings-hlse365-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 뉴하트컬렉션 실버 하트 귀걸이 · 메인 9.3×10.9mm · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE365
@@ -260,7 +280,9 @@
 - [스타벅스 X 헬로키티 리유저블컵 오픈런](https://todaykitty.kr/items/fandom-starbucks-openrun-guide.html) | 리셀 1만2천~2만6천원 | 스타벅스 | 그란데로 시키면 주던 컵, 시작 10분 만에 완판 · 1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준
 - [세븐일레븐 키티 다이어리 재입고](https://todaykitty.kr/items/fandom-seven-diary-restock.html) | 가격 확인 | 세븐일레븐 | 12월 23일 재입고 · 1차 6만 개 완판 · 세븐일레븐 공식 인스타그램 12.11 공지로 확인
 
-### 글로벌 · 117종
+### 글로벌 · 119종
+- [유니클로 산리오캐릭터즈 베이비 파자마 3종 (헬로키티·헬로키티&미미·포차코&시나모롤)](https://todaykitty.kr/items/jp-uniqlo-sanrio-baby-pajama-2027.html) | 각 2,490엔 (세금 포함) | 유니클로 베이비 상품 취급 매장 · 유니클로 온라인스토어 (일본) | 2027.1.1 발매 · 각 2,490엔 · 80~120cm (120 사이즈는 온라인 한정) · 온라인스토어 8:15부터 · 2027-01-01 발매 · 유니클로 베이비 상품 취급 매장 및 온라인스토어 (온라인은 같은 날 8:15 시작) · 80~120cm 5사이즈, 120은 온라인 한정
+- [히로시마 도쇼구 산리오캐릭터즈 오마모리 7종 (헬로키티·마이멜로디·크로미·시나모롤 등)](https://todaykitty.kr/items/jp-hiroshima-toshogu-sanrio-omamori-2027.html) | 각 800엔 (初穂料) | 히로시마 도쇼구 (히로시마시 히가시구 후타바노사토) | 2027.1.1 9:00부터 수여 · 7종 각 초의 800엔 · 1인 1체 · 현장 수여만 (우송·예약 불가) · 2027-01-01(금·공휴일) 9:00부터 수여 · 히로시마 도쇼구 · 1인 1체 · 현장만 (우송·예약·보관 불가) · 현금만
 - [CLAYGE(クレージュ) × 헬로키티 클렌징 밤 2종 (모이스처라이징·포어스무딩 블랙) + 리본 부케 프래그런스](https://todaykitty.kr/items/jp-clayge-kitty-cleansing-balm-2027.html) | 각 1,760엔 (세금 포함) | 전국 버라이어티숍·드러그스토어 · CLAYGE 공식 웹스토어 (일본) | 2027.1.8 발매 · クレージュ 헬로키티 한정 디자인 · 95g 각 1,760엔 · 한정 프래그런스 'リボンブーケの香り' · 2027-01-08(금) 발매 · 전국 버라이어티숍·드러그스토어(점포별 진열일 상이) · 공식 웹스토어 병행 · 95g 각 1,760엔 · 수량 한정
 - [버스데이(バースデイ) × 산리오 캐릭터즈 유아 실리콘 식기 4종 (헬로키티·포무포무푸린·시나모롤)](https://todaykitty.kr/items/jp-birthday-sanrio-silicone-tableware-2027.html) | 979~1,639엔 (세금 포함) | 버스데이 각 매장 · 버스데이 온라인스토어 (일본) | 2027.1.1 각 매장 초매출~ · 온라인 1.6 12:00~ · 실리콘 플레이트·3WAY 머그·스푼&포크·볼 4종 × 3캐릭터 · 979~1,639엔 · 2027-01-01(금·공휴일) 각 매장 초매출~ · 버스데이 온라인스토어 2027-01-06(수) 12:00~ · 초매출 전단 게재 상품(대상 외 매장 있음)
 - [프랑크 뮐러 × 헬로키티 「トノウ カーベックス ハローキティ」 한정 시계 (25본 한정)](https://todaykitty.kr/items/jp-franckmuller-kitty-watch-2027.html) | 각 267만 3,000엔 (세금 포함) | 프랑크 뮐러 공식 · 긴자 미츠코시 본관 1층 (일본) | 프리미엄 스위스 시계 프랑크 뮐러 × 헬로키티 · 스테인리스×다이아몬드 각 25본 한정 · 각 267만 3,000엔 · 긴자 미츠코시 팝업 2027.1.6~12 · 2027-01-06(수)~12(화) 긴자 미츠코시 본관 1층 'ザ・ステージ' 팝업 · 스테인리스 스틸×다이아몬드 각 25본 한정 · 가격은 공식 발표 표시가

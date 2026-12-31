@@ -1,7 +1,7 @@
 {
  "title": "헬로키티 신상 허브",
- "updated": "2026-12-30",
- "notice": "가격·재고·행사 기간은 2026-12-30 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+ "updated": "2026-12-31",
+ "notice": "가격·재고·행사 기간은 2026-12-31 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
  "categories": [
   "편의점·마트",
   "카페·푸드",
@@ -24,6 +24,2209 @@
   "현장 방문"
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-seven-sanrio-newyear-goods-2027",
+   "image": "./assets/items/kr-seven-sanrio-newyear-goods-2027.jpg?v=2026123101",
+   "id": "kr-seven-sanrio-newyear-goods-2027",
+   "date_label": "12.30 출시 · 세븐일레븐",
+   "badge": "신년 한정",
+   "category": "편의점·마트",
+   "title": "세븐일레븐 산리오캐릭터즈 신년 기획 굿즈 7종 (마그넷 봉제인형 키링·부적 키링·댕기 스크런치)",
+   "subtitle": "2026.12.30 출시 · 마그넷 짝꿍 봉제인형 키링 4종 각 19,800원 · 랜덤 부적 키링 3,500원 · 헬로키티 비즈스트랩 키링 12,900원 · 헬로키티 댕기 스크런치 19,800원",
+   "imageCredit": "연합뉴스 (세븐일레븐 제공)",
+   "store": "세븐일레븐 전국 매장",
+   "price": "3,500~19,800원",
+   "icon": "🧧",
+   "link": "https://www.yna.co.kr/view/AKR20261231024300030",
+   "link_label": "출시 보도 (연합뉴스 12.31)",
+   "tags": [
+    "헬로키티",
+    "산리오",
+    "세븐일레븐",
+    "신년",
+    "부적키링",
+    "키링",
+    "스크런치",
+    "한정",
+    "편의점"
+   ],
+   "sale_method": "현장 판매",
+   "sale_note": "2026-12-30 출시 · 세븐일레븐 전국 매장 · 점포별 입고 수량 한정",
+   "channel_type": "offline",
+   "dday": {
+    "type": "ongoing",
+    "from": "2026-12-30"
+   },
+   "price_table": [
+    {
+     "name": "마그넷 짝꿍 봉제인형 키링 4종 (헬로키티·디어다니엘·마이멜로디·마이스윗피아노)",
+     "released": "12.30",
+     "price": "각 19,800원",
+     "channel": "세븐일레븐"
+    },
+    {
+     "name": "산리오캐릭터즈 랜덤 부적 키링 (전 5종 랜덤)",
+     "released": "12.30",
+     "price": "3,500원",
+     "channel": "세븐일레븐"
+    },
+    {
+     "name": "헬로키티 비즈스트랩 키링",
+     "released": "12.30",
+     "price": "12,900원",
+     "channel": "세븐일레븐"
+    },
+    {
+     "name": "헬로키티 댕기 스크런치 (머리끈)",
+     "released": "12.30",
+     "price": "19,800원",
+     "channel": "세븐일레븐"
+    }
+   ],
+   "channels": [
+    {
+     "label": "출시 보도 (연합뉴스 2026.12.31)",
+     "url": "https://www.yna.co.kr/view/AKR20261231024300030"
+    },
+    {
+     "label": "보도 (뉴스핌 12.31)",
+     "url": "https://member.newspim.com/news/view/20261231000077"
+    },
+    {
+     "label": "보도 (ZDNet 코리아 12.31)",
+     "url": "https://zdnet.co.kr/view/?no=20261231083607"
+    }
+   ],
+   "stock_guide": {
+    "app": "세븐일레븐 앱",
+    "steps": [
+     "세븐일레븐 앱 실행 → '재고찾기'에서 상품명 검색",
+     "마그넷 짝꿍 봉제인형 키링 4종 · 랜덤 부적 키링 · 헬로키티 비즈스트랩 키링 · 헬로키티 댕기 스크런치 구성",
+     "점포별 입고 수량이 한정이라 앱 재고 표시 후 방문 전 전화로 남은 수량 확인"
+    ],
+    "tip": "앱 재고는 입고 반영까지 최대 2일 걸릴 수 있습니다."
+   },
+   "specs": [
+    [
+     "출시",
+     "2026-12-30"
+    ],
+    [
+     "판매처",
+     "세븐일레븐 전국 매장"
+    ],
+    [
+     "구성",
+     "마그넷 짝꿍 봉제인형 키링 4종 · 랜덤 부적 키링 · 헬로키티 비즈스트랩 키링 · 헬로키티 댕기 스크런치"
+    ],
+    [
+     "가격",
+     "키링 3,500~19,800원"
+    ],
+    [
+     "재고",
+     "점포별 입고·재고 상이 (세븐일레븐 앱 재고찾기)"
+    ]
+   ],
+   "note": "2026-12-31 연합뉴스·뉴스핌·ZDNet 코리아 보도에서 확인했습니다. 세븐일레븐이 새해를 맞아 산리오캐릭터즈 신년 기획 굿즈 7종을 출시했습니다. 헬로키티는 마그넷 봉제인형 키링·비즈스트랩 키링·댕기 스크런치에 포함됩니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티신년굿즈"
+  },
+  {
+   "date": "2026-12-31",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#jp-uniqlo-sanrio-baby-pajama-2027",
+   "image": "./assets/items/jp-uniqlo-sanrio-baby-pajama-2027.jpg?v=2026123101",
+   "id": "jp-uniqlo-sanrio-baby-pajama-2027",
+   "date_label": "2027.1.1 발매 · D-1",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "유니클로 산리오캐릭터즈 베이비 파자마 3종 (헬로키티·헬로키티&미미·포차코&시나모롤)",
+   "subtitle": "2027.1.1 발매 · 각 2,490엔 · 80~120cm (120 사이즈는 온라인 한정) · 온라인스토어 8:15부터",
+   "imageCredit": "© 2026 SANRIO CO., LTD. / ユニクロ",
+   "store": "유니클로 베이비 상품 취급 매장 · 유니클로 온라인스토어 (일본)",
+   "price": "각 2,490엔 (세금 포함)",
+   "icon": "🛌",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193536.html",
+   "link_label": "발매 보도 (インサイド 12.31)",
+   "tags": [
+    "일본",
+    "산리오",
+    "헬로키티",
+    "유니클로",
+    "파자마",
+    "베이비",
+    "아동복",
+    "신년"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2027-01-01 발매 · 유니클로 베이비 상품 취급 매장 및 온라인스토어 (온라인은 같은 날 8:15 시작) · 80~120cm 5사이즈, 120은 온라인 한정",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2027-01-01",
+    "label": "발매"
+   },
+   "price_table": [
+    {
+     "name": "01 OFF WHITE (헬로키티)",
+     "released": "2027.1.1",
+     "price": "2,490엔",
+     "channel": "유니클로"
+    },
+    {
+     "name": "10 PINK (헬로키티&미미)",
+     "released": "2027.1.1",
+     "price": "2,490엔",
+     "channel": "유니클로"
+    },
+    {
+     "name": "60 LIGHT BLUE (포차코&시나모롤)",
+     "released": "2027.1.1",
+     "price": "2,490엔",
+     "channel": "유니클로"
+    }
+   ],
+   "channels": [
+    {
+     "label": "발매 보도 (インサイド 2026.12.31)",
+     "url": "https://www.inside-games.jp/article/2026/12/31/193536.html"
+    }
+   ],
+   "stock_guide": {
+    "app": "유니클로 온라인스토어 (일본)",
+    "steps": [
+     "2027-01-01(금·공휴일) 전국 유니클로 베이비 상품 취급 매장 및 온라인스토어에서 발매",
+     "온라인스토어는 같은 날 8:15부터 판매",
+     "사이즈 80~120cm 5종 · 120 사이즈는 온라인스토어 한정"
+    ],
+    "tip": "가격은 공식 표시가(세금 포함 엔화)입니다. 취급 매장은 유니클로 공식 사이트에서 확인하세요."
+   },
+   "specs": [
+    [
+     "발매",
+     "2027-01-01(금·공휴일) · 온라인스토어 8:15 시작"
+    ],
+    [
+     "브랜드",
+     "유니클로 × 산리오 캐릭터즈"
+    ],
+    [
+     "라인업",
+     "베이비 파자마 3종 — 헬로키티 / 헬로키티&미미 / 포차코&시나모롤"
+    ],
+    [
+     "사이즈",
+     "80~120cm 5사이즈 (120은 온라인스토어 한정)"
+    ],
+    [
+     "가격",
+     "각 2,490엔 (세금 포함)"
+    ]
+   ],
+   "note": "2026-12-31 インサイド 보도에서 확인했습니다. 유니클로가 2027년 1월 1일 베이비용 '산리오캐릭터즈 パジャマ' 3종을 발매합니다. 헬로키티 단독 디자인과 헬로키티&미미 디자인이 포함됩니다. 가격은 공식 표시가(세금 포함 엔화)입니다.",
+   "content_type": "global",
+   "role": "bait",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티유니클로파자마"
+  },
+  {
+   "date": "2026-12-31",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-sombrilla-hello-kitty-vibes-2027",
+   "image": "./assets/items/kr-sombrilla-hello-kitty-vibes-2027.jpg?v=2026123101",
+   "id": "kr-sombrilla-hello-kitty-vibes-2027",
+   "date_label": "2027.1.1 발매 · D-1",
+   "badge": "한정 콜라보",
+   "category": "패션·언더웨어",
+   "title": "Sombrilla(솜브리야) × 헬로키티 'Vibes & Glitter' 2027 신작 8종 (스노클 마스크·숏핀·비치타월·피크닉매트·소프트드라이백)",
+   "subtitle": "2027.1.1 발매 · 스노클 마스크 2색·숏핀 2종·비치타월·피크닉매트 (소프트드라이백 2종은 1.11) · 공식 온라인 11:00·성수 쇼룸 13:00",
+   "imageCredit": "© 2026 SANRIO CO., LTD. / Sombrilla",
+   "store": "Sombrilla 공식 온라인숍 · Sombrilla 성수 쇼룸",
+   "price": "가격 미정 (상품 준비중)",
+   "icon": "🤿",
+   "link": "https://www.k-trendtimes.com/articles/sombrilla-8-1-1-261230",
+   "link_label": "발매 보도 (K-TREND TIMES 12.30)",
+   "tags": [
+    "헬로키티",
+    "산리오",
+    "Sombrilla",
+    "솜브리야",
+    "비치",
+    "스노클",
+    "숏핀",
+    "비치타월",
+    "피크닉매트",
+    "소프트드라이백",
+    "콜라보",
+    "한정"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2027-01-01(금) 공식 온라인숍 11:00 · 성수 쇼룸 13:00 · 소프트드라이백 5L·10L 2종은 2027-01-11(월) 발매 예정",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2027-01-01",
+    "label": "발매"
+   },
+   "price_table": [
+    {
+     "name": "Snorkel Mask (Hello Kitty) Vibes Blue / Vibes Pink",
+     "released": "2027.1.1",
+     "price": "상품 준비중",
+     "channel": "Sombrilla"
+    },
+    {
+     "name": "Short Fin (Hello Kitty) Vibes Glitter / Vibes PPP",
+     "released": "2027.1.1",
+     "price": "상품 준비중",
+     "channel": "Sombrilla"
+    },
+    {
+     "name": "Beach Towel (Hello Kitty) Vibes",
+     "released": "2027.1.1",
+     "price": "상품 준비중",
+     "channel": "Sombrilla"
+    },
+    {
+     "name": "Picnic Mat (Hello Kitty) Vibes",
+     "released": "2027.1.1",
+     "price": "상품 준비중",
+     "channel": "Sombrilla"
+    },
+    {
+     "name": "Soft DryBag 5L / 10L (Hello Kitty) Vibes",
+     "released": "2027.1.11",
+     "price": "상품 준비중",
+     "channel": "Sombrilla"
+    }
+   ],
+   "channels": [
+    {
+     "label": "발매 보도 (K-TREND TIMES 2026.12.30)",
+     "url": "https://www.k-trendtimes.com/articles/sombrilla-8-1-1-261230"
+    },
+    {
+     "label": "Sombrilla Hello Kitty edition (공식)",
+     "url": "https://sombrilla.me/product/list.html?cate_no=51"
+    }
+   ],
+   "stock_guide": {
+    "app": "Sombrilla 공식 온라인숍 · 성수 쇼룸",
+    "steps": [
+     "2027-01-01(금) Sombrilla 공식 온라인숍 11:00 오픈 · 서울 성수 쇼룸 13:00 오픈",
+     "스노클 마스크 2색 · 숏핀 2종 · 비치타월 · 피크닉매트는 1월 1일, 소프트드라이백 5L·10L 2종은 1월 11일 발매 예정",
+     "신라 인터넷 면세점 취급 일정은 추후 안내 예정"
+    ],
+    "tip": "2026-12-31 시점 공식 온라인숍에서 가격은 '상품 준비중'으로 표시됩니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "발매",
+     "2027-01-01(금) 공식 온라인 11:00 · 성수 쇼룸 13:00 (소프트드라이백 2종은 2027-01-11)"
+    ],
+    [
+     "브랜드",
+     "Sombrilla (솜브리야 · 한국) × 헬로키티"
+    ],
+    [
+     "라인업",
+     "8종 — 스노클 마스크 2색 · 숏핀 2종 · 비치타월 · 피크닉매트 · 소프트드라이백 5L·10L"
+    ],
+    [
+     "가격",
+     "미정 (공식 온라인숍 '상품 준비중')"
+    ],
+    [
+     "판매처",
+     "Sombrilla 공식 온라인숍 · 성수 쇼룸"
+    ]
+   ],
+   "note": "2026-12-30 K-TREND TIMES 보도와 Sombrilla 공식 온라인숍에서 확인했습니다. Sombrilla의 2027년 헬로키티 컬렉션 'Vibes & Glitter' 8종입니다. 12-31 시점 공식 온라인숍 가격은 '상품 준비중'으로 표시되어 가격을 적지 않았습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "여행·테마파크",
+    "패션·소품"
+   ],
+   "dm_keyword": "키티솜브리야"
+  },
+  {
+   "date": "2026-12-31",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#jp-hiroshima-toshogu-sanrio-omamori-2027",
+   "image": "./assets/items/jp-hiroshima-toshogu-sanrio-omamori-2027.jpg?v=2026123101",
+   "id": "jp-hiroshima-toshogu-sanrio-omamori-2027",
+   "date_label": "2027.1.1 수여 시작 · D-1",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "히로시마 도쇼구 산리오캐릭터즈 오마모리 7종 (헬로키티·마이멜로디·크로미·시나모롤 등)",
+   "subtitle": "2027.1.1 9:00부터 수여 · 7종 각 초의 800엔 · 1인 1체 · 현장 수여만 (우송·예약 불가)",
+   "imageCredit": "© 2026 SANRIO CO., LTD. / 広島東照宮",
+   "store": "히로시마 도쇼구 (히로시마시 히가시구 후타바노사토)",
+   "price": "각 800엔 (初穂料)",
+   "icon": "🎐",
+   "link": "https://kawaii.navilly.com/info/hiroshima-toshogu-sanrio-omamori-20270101/",
+   "link_label": "수여 안내 (kawaiiナビ 12.28)",
+   "tags": [
+    "일본",
+    "산리오",
+    "헬로키티",
+    "히로시마",
+    "도쇼구",
+    "오마모리",
+    "신년",
+    "한정"
+   ],
+   "sale_method": "현장 판매",
+   "sale_note": "2027-01-01(금·공휴일) 9:00부터 수여 · 히로시마 도쇼구 · 1인 1체 · 현장만 (우송·예약·보관 불가) · 현금만",
+   "channel_type": "offline",
+   "dday": {
+    "type": "upcoming",
+    "from": "2027-01-01",
+    "label": "수여 시작"
+   },
+   "price_table": [
+    {
+     "name": "산리오캐릭터즈 오마모리 7종 (헬로키티·마이멜로디·크로미·시나모롤·포차코·포무포무푸린·마이스위트피아노)",
+     "released": "2027.1.1",
+     "price": "각 800엔",
+     "channel": "히로시마 도쇼구"
+    }
+   ],
+   "channels": [
+    {
+     "label": "수여 안내 (kawaiiナビ 2026.12.28)",
+     "url": "https://kawaii.navilly.com/info/hiroshima-toshogu-sanrio-omamori-20270101/"
+    },
+    {
+     "label": "보도 (히로시마 경제신문)",
+     "url": "https://hiroshima.keizai.biz/headline/4785/"
+    }
+   ],
+   "stock_guide": {
+    "app": "히로시마 도쇼구 (현지)",
+    "steps": [
+     "2027-01-01(금·공휴일) 9:00부터 수여 시작",
+     "7종 — 헬로키티·마이멜로디·크로미·시나모롤·포차코·포무포무푸린·마이스위트피아노",
+     "초의 800엔 · 현금만 · 1인 1체 · 우송·예약·보관 불가 (본인 방문만)"
+    ],
+    "tip": "수량 한정이고 원일 초참이 혼잡합니다. 시나모롤 25주년 오마모리는 2027년 1월 중순 추가 예정입니다."
+   },
+   "specs": [
+    [
+     "수여 시작",
+     "2027-01-01(금·공휴일) 9:00"
+    ],
+    [
+     "장소",
+     "히로시마 도쇼구 (広島東照宮 · 히로시마시 히가시구)"
+    ],
+    [
+     "종류",
+     "7종 — 헬로키티·마이멜로디·크로미·시나모롤·포차코·포무포무푸린·마이스위트피아노"
+    ],
+    [
+     "초의",
+     "각 800엔 (현금만)"
+    ],
+    [
+     "제한",
+     "수량 한정 · 1인 1체 · 현장 수여만 (우송·예약 불가)"
+    ]
+   ],
+   "note": "2026-12-28 kawaiiナビ·히로시마 경제신문 보도에서 확인했습니다. 히로시마 도쇼구가 2027년 원일부터 산리오캐릭터즈 오마모리 7종을 수여합니다. 현장 수여만 하며 온라인 판매는 없습니다.",
+   "content_type": "global",
+   "role": "bait",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "여행·테마파크"
+   ],
+   "dm_keyword": "키티오마모리"
+  },
+  {
+   "id": "kr-jewelry-twin-necklace-white-hlsn180-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 트윈목걸이 (화이트) HLSN180",
+   "subtitle": "프리미엄 실버 트윈목걸이 (화이트) · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-twin-necklace-white-hlsn180-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965757",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "트윈",
+    "화이트",
+    "실버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965757"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN180를 검색",
+     "프리미엄 실버 트윈목걸이 (화이트) · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "트윈목걸이 (화이트)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN180"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 트윈목걸이(화이트) HLSN180입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티트윈목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-twin-necklace-white-hlsn180-kitty"
+  },
+  {
+   "id": "kr-jewelry-twin-necklace-pink-hlsn180p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 트윈목걸이 (핑크) HLSN180-P",
+   "subtitle": "프리미엄 실버 트윈목걸이 (핑크) · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-twin-necklace-pink-hlsn180p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965614",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "트윈",
+    "핑크",
+    "실버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965614"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN180-P를 검색",
+     "프리미엄 실버 트윈목걸이 (핑크) · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "트윈목걸이 (핑크)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN180-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 트윈목걸이(핑크) HLSN180-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티트윈핑크",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-twin-necklace-pink-hlsn180p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-ribbon-pearl-earrings-hlge251p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 리본진주 귀걸이 HLGE251-P",
+   "subtitle": "프리미엄 14K 골드 리본진주 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-ribbon-pearl-earrings-hlge251p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637636",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "리본",
+    "진주",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE251-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637636"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE251-P를 검색",
+     "프리미엄 14K 골드 리본진주 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 리본진주 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE251-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 리본진주 귀걸이 HLGE251-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티251귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-ribbon-pearl-earrings-hlge251p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-pearl-earrings-hlge253p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 진주 귀걸이 HLGE253-P",
+   "subtitle": "프리미엄 14K 골드 진주 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-pearl-earrings-hlge253p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637583",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "진주",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE253-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637583"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE253-P를 검색",
+     "프리미엄 14K 골드 진주 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 진주 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE253-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 진주 귀걸이 HLGE253-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티253귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-pearl-earrings-hlge253p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-heart-kitty-earrings-hlge265p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 하트키티 귀걸이 HLGE265-P",
+   "subtitle": "프리미엄 14K 골드 하트키티 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-heart-kitty-earrings-hlge265p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637548",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "하트",
+    "키티",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE265-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637548"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE265-P를 검색",
+     "프리미엄 14K 골드 하트키티 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 하트키티 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE265-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 하트키티 귀걸이 HLGE265-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티265귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-heart-kitty-earrings-hlge265p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-petite-ring-earrings-hlge301-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE301",
+   "subtitle": "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge301-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637647",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "원터치귀걸이",
+    "14K골드",
+    "쁘띠",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE301",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637647"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE301를 검색",
+     "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 쁘띠 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE301"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 쁘띠 원터치 귀걸이 HLGE301입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티301귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-petite-ring-earrings-hlge301-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-petite-ribbon-ring-earrings-hlge302-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 쁘띠 리본 원터치 귀걸이 HLGE302",
+   "subtitle": "프리미엄 14K 골드 쁘띠 리본 원터치 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-petite-ribbon-ring-earrings-hlge302-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637857",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "원터치귀걸이",
+    "14K골드",
+    "리본",
+    "쁘띠",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE302",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637857"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE302를 검색",
+     "프리미엄 14K 골드 쁘띠 리본 원터치 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 쁘띠 리본 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE302"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 쁘띠 리본 원터치 귀걸이 HLGE302입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티302귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-petite-ribbon-ring-earrings-hlge302-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-petite-ring-earrings-hlge402-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE402",
+   "subtitle": "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge402-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637674",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "원터치귀걸이",
+    "14K골드",
+    "쁘띠",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE402",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637674"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE402를 검색",
+     "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 쁘띠 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE402"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 쁘띠 원터치 귀걸이 HLGE402입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티402귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-petite-ring-earrings-hlge402-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-petite-ring-earrings-hlge403-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 쁘띠 원터치 귀걸이 HLGE403",
+   "subtitle": "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-petite-ring-earrings-hlge403-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637653",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "원터치귀걸이",
+    "14K골드",
+    "쁘띠",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE403",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637653"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE403를 검색",
+     "프리미엄 14K 골드 쁘띠 원터치 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 쁘띠 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE403"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 쁘띠 원터치 귀걸이 HLGE403입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티403귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-petite-ring-earrings-hlge403-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-heart-kitty-necklace-hlgn297p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 하트키티 목걸이 HLGN297-P",
+   "subtitle": "프리미엄 14K 골드 하트키티 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-heart-kitty-necklace-hlgn297p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637680",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "하트",
+    "키티",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN297-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637680"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN297-P를 검색",
+     "프리미엄 14K 골드 하트키티 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 하트키티 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN297-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 하트키티 목걸이 HLGN297-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티297목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-heart-kitty-necklace-hlgn297p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-heart-necklace-hlgn299p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 하트 목걸이 HLGN299-P",
+   "subtitle": "프리미엄 14K 골드 하트 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-heart-necklace-hlgn299p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637639",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN299-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637639"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN299-P를 검색",
+     "프리미엄 14K 골드 하트 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 하트 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN299-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 하트 목걸이 HLGN299-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티299목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-heart-necklace-hlgn299p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-moving-kitty-necklace-hlgn383-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 무빙컬렉션 14K골드 움직이는 헬로키티 목걸이 HLGN383",
+   "subtitle": "프리미엄 무빙컬렉션 14K 골드 움직이는 헬로키티 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-moving-kitty-necklace-hlgn383-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637591",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "무빙",
+    "움직이는",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN383",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637591"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN383를 검색",
+     "프리미엄 무빙컬렉션 14K 골드 움직이는 헬로키티 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "무빙컬렉션 14K 골드 움직이는 헬로키티 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN383"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 무빙컬렉션 14K 골드 움직이는 헬로키티 목걸이 HLGN383입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티383목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-moving-kitty-necklace-hlgn383-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-lab-diamond-ribbon-necklace-hlgn36901lab-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 1부 랩그로운 다이아몬드 리본 목걸이 HLGN36901LAB",
+   "subtitle": "프리미엄 14K 골드 1부 랩그로운 다이아몬드 리본 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-lab-diamond-ribbon-necklace-hlgn36901lab-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637679",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "랩그로운다이아몬드",
+    "다이아몬드",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN36901LAB",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637679"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN36901LAB를 검색",
+     "프리미엄 14K 골드 1부 랩그로운 다이아몬드 리본 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 1부 랩그로운 다이아몬드 리본 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드 · 랩그로운 다이아몬드"
+    ],
+    [
+     "품번",
+     "HLGN36901LAB"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 1부 랩그로운 다이아몬드 리본 목걸이 HLGN36901LAB입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티369목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-lab-diamond-ribbon-necklace-hlgn36901lab-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-pearl-pin-earrings-hlge318p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 시그니쳐 테두리 진주 침 귀걸이 HLGE318-P",
+   "subtitle": "프리미엄 14K 골드 시그니쳐 테두리 진주 침 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-pearl-pin-earrings-hlge318p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637651",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "진주",
+    "시그니쳐",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE318-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637651"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE318-P를 검색",
+     "프리미엄 14K 골드 시그니쳐 테두리 진주 침 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 시그니쳐 테두리 진주 침 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (침)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE318-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 시그니쳐 테두리 진주 침 귀걸이 HLGE318-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티318귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-pearl-pin-earrings-hlge318p-kitty"
+  },
+  {
+   "id": "kr-jewelry-14k-gold-double-pearl-pin-earrings-hlge319p-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 시그니쳐 쌍 진주 침 귀걸이 HLGE319-P",
+   "subtitle": "프리미엄 14K 골드 시그니쳐 쌍 진주 침 귀걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-14k-gold-double-pearl-pin-earrings-hlge319p-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637688",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "진주",
+    "시그니쳐",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE319-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637688"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE319-P를 검색",
+     "프리미엄 14K 골드 시그니쳐 쌍 진주 침 귀걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 시그니쳐 쌍 진주 침 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (침)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE319-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K 골드 시그니쳐 쌍 진주 침 귀걸이 HLGE319-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티319귀걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-double-pearl-pin-earrings-hlge319p-kitty"
+  },
+  {
+   "id": "kr-jewelry-signature-silver-ball-chain-necklace-hlsn340w-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 시그니처 실버 볼체인 목걸이 HLSN340W",
+   "subtitle": "프리미엄 시그니처 실버 볼체인 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-signature-silver-ball-chain-necklace-hlsn340w-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965574",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "볼체인",
+    "시그니처",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN340W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965574"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN340W를 검색",
+     "프리미엄 시그니처 실버 볼체인 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "시그니처 실버 볼체인 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN340W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 시그니처 실버 볼체인 목걸이 HLSN340W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티340목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-signature-silver-ball-chain-necklace-hlsn340w-kitty"
+  },
+  {
+   "id": "kr-jewelry-signature-silver-long-necklace-hlsn430w-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 시그니처 실버 롱 목걸이 (L사이즈) HLSN430W",
+   "subtitle": "프리미엄 시그니처 실버 롱 목걸이 (L사이즈) · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-signature-silver-long-necklace-hlsn430w-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965185",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "롱목걸이",
+    "실버",
+    "시그니처",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN430W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965185"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN430W를 검색",
+     "프리미엄 시그니처 실버 롱 목걸이 (L사이즈) · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "시그니처 실버 롱 목걸이 (L사이즈)"
+    ],
+    [
+     "종류",
+     "목걸이 (롱)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN430W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 시그니처 실버 롱 목걸이(L사이즈) HLSN430W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티430목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-signature-silver-long-necklace-hlsn430w-kitty"
+  },
+  {
+   "id": "kr-jewelry-silver-italy-stone-chain-necklace-hlsn411pw-kitty",
+   "date": "2026-12-31",
+   "date_label": "상시 판매 · 12.31 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 이태리 스톤 체인 목걸이 HLSN411PW",
+   "subtitle": "프리미엄 실버 이태리 스톤 체인 목걸이 · 현대Hmall·신세계몰",
+   "image": "./assets/items/kr-jewelry-silver-italy-stone-chain-necklace-hlsn411pw-kitty.jpg?v=2026123101",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965925",
+   "link_label": "현대Hmall 상품 페이지",
+   "affiliate_links": {},
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "스톤",
+    "체인",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN411PW",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965925"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN411PW를 검색",
+     "프리미엄 실버 이태리 스톤 체인 목걸이 · 현대Hmall·신세계몰",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 이태리 스톤 체인 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN411PW"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2026-12-31 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 이태리 스톤 체인 목걸이 HLSN411PW입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티411목걸이",
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-italy-stone-chain-necklace-hlsn411pw-kitty"
+  },
   {
    "date": "2026-12-30",
    "badge": "일본 현지",
