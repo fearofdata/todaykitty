@@ -1,7 +1,7 @@
 {
  "title": "헬로키티 신상 허브",
- "updated": "2026-12-31",
- "notice": "가격·재고·행사 기간은 2026-12-31 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
+ "updated": "2027-01-01",
+ "notice": "가격·재고·행사 기간은 2027-01-01 확인 기준이며, 판매처 사정에 따라 달라질 수 있습니다.",
  "categories": [
   "편의점·마트",
   "카페·푸드",
@@ -24,6 +24,6384 @@
   "현장 방문"
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-kids-coin-necklace-3types-hlgn260-1-kitty",
+   "image": "./assets/items/kr-jewelry-14k-gold-kids-coin-necklace-3types-hlgn260-1-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-14k-gold-kids-coin-necklace-3types-hlgn260-1-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 키즈 코인 목걸이 3종 택1 HLGN260-1",
+   "subtitle": "프리미엄 14K 골드 목걸이 (키즈) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637617",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "키즈",
+    "코인",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN260-1",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637617"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN260-1를 검색",
+     "14K 골드 키즈 코인 목걸이 3종 택1",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 키즈 코인 목걸이 3종 택1"
+    ],
+    [
+     "종류",
+     "목걸이 (키즈)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN260-1"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K골드 키즈 코인 목걸이 3종 택1 HLGN260-1입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티260코인목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-double-round-necklace-hlgn263p-kitty",
+   "image": "./assets/items/kr-jewelry-14k-gold-double-round-necklace-hlgn263p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-14k-gold-double-round-necklace-hlgn263p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 더블라운드 목걸이 HLGN263-P",
+   "subtitle": "프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637623",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "더블라운드",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN263-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637623"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN263-P를 검색",
+     "14K 골드 더블라운드 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 더블라운드 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN263-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K골드 더블라운드 목걸이 HLGN263-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티263목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-heart-kitty-necklace-hlgn265p-kitty",
+   "image": "./assets/items/kr-jewelry-14k-gold-heart-kitty-necklace-hlgn265p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-14k-gold-heart-kitty-necklace-hlgn265p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 하트키티 목걸이 HLGN265-P",
+   "subtitle": "프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637655",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "하트",
+    "키티",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN265-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637655"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN265-P를 검색",
+     "14K 골드 하트키티 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 하트키티 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN265-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K골드 하트키티 목걸이 HLGN265-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티265목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-14k-gold-mini-ribbon-necklace-hlgn283p-kitty",
+   "image": "./assets/items/kr-jewelry-14k-gold-mini-ribbon-necklace-hlgn283p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-14k-gold-mini-ribbon-necklace-hlgn283p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 14K골드 미니리본 목걸이 HLGN283-P",
+   "subtitle": "프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637538",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "14K골드",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGN283-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637538"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGN283-P를 검색",
+     "14K 골드 미니리본 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "14K 골드 미니리본 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGN283-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 14K골드 미니리본 목걸이 HLGN283-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티283목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-signature-14k-gold-ring-earrings-hlge155-kitty",
+   "image": "./assets/items/kr-jewelry-signature-14k-gold-ring-earrings-hlge155-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-signature-14k-gold-ring-earrings-hlge155-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 시그니쳐 14K골드 원터치귀걸이 HLGE155",
+   "subtitle": "프리미엄 14K 골드 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637662",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "14K골드",
+    "시그니쳐",
+    "원터치귀걸이",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLGE155",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250637662"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLGE155를 검색",
+     "시그니쳐 14K 골드 원터치 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "시그니쳐 14K 골드 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "14K 골드"
+    ],
+    [
+     "품번",
+     "HLGE155"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 시그니쳐 14K골드 원터치귀걸이 HLGE155입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티155귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-ball-chain-kids-necklace-hlsn340kids-kitty",
+   "image": "./assets/items/kr-jewelry-silver-ball-chain-kids-necklace-hlsn340kids-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-ball-chain-kids-necklace-hlsn340kids-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 (각인상품) 실버 볼체인 미아방지 목걸이 HLSN340KIDS",
+   "subtitle": "프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965711",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "미아방지",
+    "각인",
+    "볼체인",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN340KIDS",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965711"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN340KIDS를 검색",
+     "실버 볼체인 미아방지 목걸이 (각인상품)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 볼체인 미아방지 목걸이 (각인상품)"
+    ],
+    [
+     "종류",
+     "목걸이 (미아방지)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN340KIDS"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 (각인상품) 실버 볼체인 미아방지 목걸이 HLSN340KIDS입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티340키즈목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-lucky-silver-key-necklace-2types-hlsn356-kitty",
+   "image": "./assets/items/kr-jewelry-lucky-silver-key-necklace-2types-hlsn356-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-lucky-silver-key-necklace-2types-hlsn356-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1 HLSN356",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965195",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "럭키",
+    "열쇠",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN356",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965195"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN356를 검색",
+     "럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN356"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1 HLSN356입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티356목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-fullstone-necklace-hlsn032-kitty",
+   "image": "./assets/items/kr-jewelry-silver-fullstone-necklace-hlsn032-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-fullstone-necklace-hlsn032-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 풀스톤 목걸이 HLSN032",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966045",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "풀스톤",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN032",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966045"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN032를 검색",
+     "실버 풀스톤 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 풀스톤 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN032"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 풀스톤 목걸이 HLSN032입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티032목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-12zodiac-silver-kids-necklace-hlsn245-kitty",
+   "image": "./assets/items/kr-jewelry-12zodiac-silver-kids-necklace-hlsn245-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-12zodiac-silver-kids-necklace-hlsn245-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 (각인상품) 12간지 실버 미아방지 목걸이 12종 택1 HLSN245",
+   "subtitle": "프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966035",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "미아방지",
+    "각인",
+    "12간지",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN245",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966035"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN245를 검색",
+     "12간지 실버 미아방지 목걸이 12종 택1 (각인상품)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "12간지 실버 미아방지 목걸이 12종 택1 (각인상품)"
+    ],
+    [
+     "종류",
+     "목걸이 (미아방지)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN245"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 (각인상품) 12간지 실버 미아방지 목걸이 12종 택1 HLSN245입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티245목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-moving-silver-kids-necklace-hlsn385kids-kitty",
+   "image": "./assets/items/kr-jewelry-moving-silver-kids-necklace-hlsn385kids-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-moving-silver-kids-necklace-hlsn385kids-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 (각인상품) 무빙컬렉션 실버 미아방지 목걸이 HLSN385KIDS",
+   "subtitle": "프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966049",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "미아방지",
+    "각인",
+    "무빙",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN385KIDS",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966049"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN385KIDS를 검색",
+     "무빙컬렉션 실버 미아방지 목걸이 (각인상품)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "무빙컬렉션 실버 미아방지 목걸이 (각인상품)"
+    ],
+    [
+     "종류",
+     "목걸이 (미아방지)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN385KIDS"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 (각인상품) 무빙컬렉션 실버 미아방지 목걸이 HLSN385KIDS입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티385키즈목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-newheart-silver-heart-necklace-hlsn361-kitty",
+   "image": "./assets/items/kr-jewelry-newheart-silver-heart-necklace-hlsn361-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-newheart-silver-heart-necklace-hlsn361-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN361",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965131",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "뉴하트",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN361",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965131"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN361를 검색",
+     "뉴하트컬렉션 실버 하트 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "뉴하트컬렉션 실버 하트 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN361"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN361입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티361목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-pearl-bead-necklace-hlspn410-kitty",
+   "image": "./assets/items/kr-jewelry-pearl-bead-necklace-hlspn410-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-pearl-bead-necklace-hlspn410-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 진주비드 목걸이 HLSPN410",
+   "subtitle": "프리미엄 실버 · 진주 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965990",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "진주",
+    "비드",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSPN410",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965990"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSPN410를 검색",
+     "진주비드 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "진주비드 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 진주"
+    ],
+    [
+     "품번",
+     "HLSPN410"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 진주비드 목걸이 HLSPN410입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티410목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-nabi-silver-ring-earrings-white-hlse330w-kitty",
+   "image": "./assets/items/kr-jewelry-nabi-silver-ring-earrings-white-hlse330w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-nabi-silver-ring-earrings-white-hlse330w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 나비컬렉션 실버 원터치 귀걸이 (화이트) HLSE330-W",
+   "subtitle": "프리미엄 실버 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965785",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "나비",
+    "화이트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE330-W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965785"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE330-W를 검색",
+     "나비컬렉션 실버 원터치 귀걸이 (화이트)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "나비컬렉션 실버 원터치 귀걸이 (화이트)"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE330-W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 나비컬렉션 실버 원터치 귀걸이 (화이트) HLSE330-W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티330화이트귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-string-necklace-black-hlsn375z-kitty",
+   "image": "./assets/items/kr-jewelry-silver-string-necklace-black-hlsn375z-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-string-necklace-black-hlsn375z-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 스트링 목걸이 (블랙) HLSN375Z",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965605",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "스트링",
+    "블랙",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN375Z",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965605"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN375Z를 검색",
+     "실버 스트링 목걸이 (블랙)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 스트링 목걸이 (블랙)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN375Z"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 스트링 목걸이 (블랙) HLSN375Z입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티375블랙목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-kids-necklace-925-silver-hlsn273p-kitty",
+   "image": "./assets/items/kr-jewelry-kids-necklace-925-silver-hlsn273p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-kids-necklace-925-silver-hlsn273p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN273-P",
+   "subtitle": "프리미엄 실버 (92.5) 목걸이 (키즈) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965709",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "키즈",
+    "925실버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN273-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965709"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN273-P를 검색",
+     "키즈목걸이 (92.5silver)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "키즈목걸이 (92.5silver)"
+    ],
+    [
+     "종류",
+     "목걸이 (키즈)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 (92.5)"
+    ],
+    [
+     "품번",
+     "HLSN273-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN273-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티273목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-kids-necklace-925-silver-hlsn272pw-kitty",
+   "image": "./assets/items/kr-jewelry-kids-necklace-925-silver-hlsn272pw-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-kids-necklace-925-silver-hlsn272pw-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN272-PW",
+   "subtitle": "프리미엄 실버 (92.5) 목걸이 (키즈) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965192",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "키즈",
+    "925실버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN272-PW",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965192"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN272-PW를 검색",
+     "키즈목걸이 (92.5silver)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "키즈목걸이 (92.5silver)"
+    ],
+    [
+     "종류",
+     "목걸이 (키즈)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 (92.5)"
+    ],
+    [
+     "품번",
+     "HLSN272-PW"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN272-PW입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티272목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-string-necklace-pink-hlsn375p-kitty",
+   "image": "./assets/items/kr-jewelry-silver-string-necklace-pink-hlsn375p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-string-necklace-pink-hlsn375p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 스트링 목걸이 (핑크) HLSN375P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965752",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "스트링",
+    "핑크",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN375P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965752"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN375P를 검색",
+     "실버 스트링 목걸이 (핑크)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 스트링 목걸이 (핑크)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN375P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 스트링 목걸이 (핑크) HLSN375P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티375핑크목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-summermarine-silver-necklace-hlsn346w-kitty",
+   "image": "./assets/items/kr-jewelry-summermarine-silver-necklace-hlsn346w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-summermarine-silver-necklace-hlsn346w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 썸머마린컬렉션 실버 목걸이 HLSN346W",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965142",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "썸머마린",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN346W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965142"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN346W를 검색",
+     "썸머마린컬렉션 실버 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "썸머마린컬렉션 실버 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN346W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 썸머마린컬렉션 실버 목걸이 HLSN346W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티346목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-summermarine-silver-anklet-hlsbf351w-kitty",
+   "image": "./assets/items/kr-jewelry-summermarine-silver-anklet-hlsbf351w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-summermarine-silver-anklet-hlsbf351w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 썸머마린컬렉션 실버 발찌 HLSBF351W",
+   "subtitle": "프리미엄 실버 발찌 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965180",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "발찌",
+    "실버",
+    "썸머마린",
+    "발찌",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSBF351W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965180"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSBF351W를 검색",
+     "썸머마린컬렉션 실버 발찌",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "썸머마린컬렉션 실버 발찌"
+    ],
+    [
+     "종류",
+     "발찌"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSBF351W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 썸머마린컬렉션 실버 발찌 HLSBF351W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티351발찌"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-newheart-silver-heart-ring-hlsr361-kitty",
+   "image": "./assets/items/kr-jewelry-newheart-silver-heart-ring-hlsr361-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-newheart-silver-heart-ring-hlsr361-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 반지 HLSR361",
+   "subtitle": "프리미엄 실버 반지 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965903",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "반지",
+    "실버",
+    "뉴하트",
+    "하트",
+    "반지",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSR361",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965903"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSR361를 검색",
+     "뉴하트컬렉션 실버 하트 반지",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "뉴하트컬렉션 실버 하트 반지"
+    ],
+    [
+     "종류",
+     "반지"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSR361"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 반지 HLSR361입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티361반지"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-yuhwa-necklace-hlsn380-kitty",
+   "image": "./assets/items/kr-jewelry-silver-yuhwa-necklace-hlsn380-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-yuhwa-necklace-hlsn380-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 유화 목걸이 HLSN380",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965527",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "유화",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN380",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965527"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN380를 검색",
+     "실버 유화 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 유화 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN380"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 유화 목걸이 HLSN380입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티380목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-gemstone-silver-onix-necklace-hlsn413pz-kitty",
+   "image": "./assets/items/kr-jewelry-gemstone-silver-onix-necklace-hlsn413pz-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-gemstone-silver-onix-necklace-hlsn413pz-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 원석컬렉션 실버 오닉스 목걸이 HLSN413PZ",
+   "subtitle": "프리미엄 실버 · 오닉스 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965608",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "원석",
+    "오닉스",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PZ",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965608"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN413PZ를 검색",
+     "원석컬렉션 실버 오닉스 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "원석컬렉션 실버 오닉스 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 오닉스"
+    ],
+    [
+     "품번",
+     "HLSN413PZ"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 원석컬렉션 실버 오닉스 목걸이 HLSN413PZ입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티413오닉스목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-gemstone-silver-malachite-necklace-hlsn413pg-kitty",
+   "image": "./assets/items/kr-jewelry-gemstone-silver-malachite-necklace-hlsn413pg-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-gemstone-silver-malachite-necklace-hlsn413pg-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 원석컬렉션 실버 말라카이트 목걸이 HLSN413PG",
+   "subtitle": "프리미엄 실버 · 말라카이트 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965343",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "원석",
+    "말라카이트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PG",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965343"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN413PG를 검색",
+     "원석컬렉션 실버 말라카이트 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "원석컬렉션 실버 말라카이트 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 말라카이트"
+    ],
+    [
+     "품번",
+     "HLSN413PG"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 원석컬렉션 실버 말라카이트 목걸이 HLSN413PG입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티413말라카이트목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-yuhwa-ring-earrings-hlse429-kitty",
+   "image": "./assets/items/kr-jewelry-silver-yuhwa-ring-earrings-hlse429-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-yuhwa-ring-earrings-hlse429-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 유화 원터치 귀걸이 HLSE429",
+   "subtitle": "프리미엄 실버 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965217",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "유화",
+    "원터치귀걸이",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE429",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965217"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE429를 검색",
+     "실버 유화 원터치 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 유화 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE429"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 유화 원터치 귀걸이 HLSE429입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티429귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-gemstone-silver-carnelian-necklace-hlsn413pr-kitty",
+   "image": "./assets/items/kr-jewelry-gemstone-silver-carnelian-necklace-hlsn413pr-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-gemstone-silver-carnelian-necklace-hlsn413pr-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 원석컬렉션 실버 커닐리언 목걸이 HLSN413PR",
+   "subtitle": "프리미엄 실버 · 커넬리언 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965972",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "원석",
+    "커넬리언",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PR",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965972"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN413PR를 검색",
+     "원석컬렉션 실버 커닐리언 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "원석컬렉션 실버 커닐리언 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 커넬리언"
+    ],
+    [
+     "품번",
+     "HLSN413PR"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 원석컬렉션 실버 커닐리언 목걸이 HLSN413PR입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티413커넬리언목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-gemstone-silver-white-shell-ring-earrings-hlse428p1-kitty",
+   "image": "./assets/items/kr-jewelry-gemstone-silver-white-shell-ring-earrings-hlse428p1-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-gemstone-silver-white-shell-ring-earrings-hlse428p1-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 원터치 귀걸이 HLSE428P1",
+   "subtitle": "프리미엄 실버 · 화이트자개 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965310",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "원석",
+    "화이트자개",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE428P1",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965310"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE428P1를 검색",
+     "원석컬렉션 실버 화이트자개 원터치 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "원석컬렉션 실버 화이트자개 원터치 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 화이트자개"
+    ],
+    [
+     "품번",
+     "HLSE428P1"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 원터치 귀걸이 HLSE428P1입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티428자개귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-gemstone-silver-white-shell-carnelian-earrings-hlse428p-kitty",
+   "image": "./assets/items/kr-jewelry-gemstone-silver-white-shell-carnelian-earrings-hlse428p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-gemstone-silver-white-shell-carnelian-earrings-hlse428p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 커넬리언 귀걸이 HLSE428P",
+   "subtitle": "프리미엄 실버 · 화이트자개 · 커넬리언 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965659",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "원석",
+    "화이트자개",
+    "커넬리언",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE428P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965659"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE428P를 검색",
+     "원석컬렉션 실버 화이트자개 커넬리언 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "원석컬렉션 실버 화이트자개 커넬리언 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 화이트자개 · 커넬리언"
+    ],
+    [
+     "품번",
+     "HLSE428P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 커넬리언 귀걸이 HLSE428P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티428귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-moving-silver-kids-necklace-hlsn272w1-kitty",
+   "image": "./assets/items/kr-jewelry-moving-silver-kids-necklace-hlsn272w1-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-moving-silver-kids-necklace-hlsn272w1-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 무빙컬렉션 실버 미아방지 목걸이 HLSN272W1",
+   "subtitle": "프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966037",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "미아방지",
+    "무빙",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN272W1",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966037"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN272W1를 검색",
+     "무빙컬렉션 실버 미아방지 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "무빙컬렉션 실버 미아방지 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이 (미아방지)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN272W1"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 무빙컬렉션 실버 미아방지 목걸이 HLSN272W1입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티272키즈목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-yuhwa-ring-hlsr379-kitty",
+   "image": "./assets/items/kr-jewelry-silver-yuhwa-ring-hlsr379-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-yuhwa-ring-hlsr379-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 유화 반지 HLSR379",
+   "subtitle": "프리미엄 실버 반지 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965655",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "반지",
+    "실버",
+    "유화",
+    "반지",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSR379",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965655"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSR379를 검색",
+     "실버 유화 반지",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 유화 반지"
+    ],
+    [
+     "종류",
+     "반지"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSR379"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 유화 반지 HLSR379입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티379반지"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-yuhwa-ring-hlsr380-kitty",
+   "image": "./assets/items/kr-jewelry-silver-yuhwa-ring-hlsr380-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-yuhwa-ring-hlsr380-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 유화 반지 HLSR380",
+   "subtitle": "프리미엄 실버 반지 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965778",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "반지",
+    "실버",
+    "유화",
+    "반지",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSR380",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965778"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSR380를 검색",
+     "실버 유화 반지",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 유화 반지"
+    ],
+    [
+     "종류",
+     "반지"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSR380"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 유화 반지 HLSR380입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티380반지"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-silver-yuhwa-ring-hlsr381-kitty",
+   "image": "./assets/items/kr-jewelry-silver-yuhwa-ring-hlsr381-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-silver-yuhwa-ring-hlsr381-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 실버 유화 반지 HLSR381",
+   "subtitle": "프리미엄 실버 반지 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965237",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "반지",
+    "실버",
+    "유화",
+    "반지",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSR381",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965237"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSR381를 검색",
+     "실버 유화 반지",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "실버 유화 반지"
+    ],
+    [
+     "종류",
+     "반지"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSR381"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 실버 유화 반지 HLSR381입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티381반지"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-newheart-silver-heart-earrings-hlse360-kitty",
+   "image": "./assets/items/kr-jewelry-newheart-silver-heart-earrings-hlse360-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-newheart-silver-heart-earrings-hlse360-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 귀걸이 HLSE360",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965570",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "뉴하트",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE360",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965570"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE360를 검색",
+     "뉴하트컬렉션 실버 하트 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "뉴하트컬렉션 실버 하트 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE360"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 귀걸이 HLSE360입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티360귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-necklace-hlsn303p-kitty",
+   "image": "./assets/items/kr-jewelry-flower-necklace-hlsn303p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-necklace-hlsn303p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN303-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965205",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "플라워",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN303-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965205"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN303-P를 검색",
+     "플라워컬렉션 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN303-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN303-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티303목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-heart-ring-earrings-hlse294p-kitty",
+   "image": "./assets/items/kr-jewelry-heart-ring-earrings-hlse294p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-heart-ring-earrings-hlse294p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 하트컬렉션 원터치 링귀걸이 HLSE294-P",
+   "subtitle": "프리미엄 실버 귀걸이 (원터치 링) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965695",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "하트",
+    "링귀걸이",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE294-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965695"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE294-P를 검색",
+     "하트컬렉션 원터치 링귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "하트컬렉션 원터치 링귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치 링)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE294-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 하트컬렉션 원터치 링귀걸이 HLSE294-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티294귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-wishfulmoon-star-earrings-hlse325w-kitty",
+   "image": "./assets/items/kr-jewelry-wishfulmoon-star-earrings-hlse325w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-wishfulmoon-star-earrings-hlse325w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 위시풀문컬렉션 별 귀걸이 HLSE325-W",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965145",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "위시풀문",
+    "별",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE325-W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965145"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE325-W를 검색",
+     "위시풀문컬렉션 별 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "위시풀문컬렉션 별 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE325-W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 위시풀문컬렉션 별 귀걸이 HLSE325-W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티325귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-heart-earrings-hlse292p-kitty",
+   "image": "./assets/items/kr-jewelry-heart-earrings-hlse292p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-heart-earrings-hlse292p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE292-P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965719",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE292-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965719"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE292-P를 검색",
+     "하트컬렉션 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "하트컬렉션 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE292-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE292-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티292귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-wishfulmoon-fullmoon-earrings-hlse323p-kitty",
+   "image": "./assets/items/kr-jewelry-wishfulmoon-fullmoon-earrings-hlse323p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-wishfulmoon-fullmoon-earrings-hlse323p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 위시풀문컬렉션 만월 소원 귀걸이 HLSE323-P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965989",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "위시풀문",
+    "만월",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE323-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965989"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE323-P를 검색",
+     "위시풀문컬렉션 만월 소원 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "위시풀문컬렉션 만월 소원 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE323-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 위시풀문컬렉션 만월 소원 귀걸이 HLSE323-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티323귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-ribbon-heart-silver-earrings-hlse328p-kitty",
+   "image": "./assets/items/kr-jewelry-ribbon-heart-silver-earrings-hlse328p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-ribbon-heart-silver-earrings-hlse328p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 리본컬렉션 하트 실버 귀걸이 HLSE328P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965199",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "리본",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE328P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965199"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE328P를 검색",
+     "리본컬렉션 하트 실버 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "리본컬렉션 하트 실버 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE328P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 리본컬렉션 하트 실버 귀걸이 HLSE328P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티328귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-necklace-hlsn306p-kitty",
+   "image": "./assets/items/kr-jewelry-flower-necklace-hlsn306p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-necklace-hlsn306p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN306-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965763",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "플라워",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN306-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965763"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN306-P를 검색",
+     "플라워컬렉션 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN306-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN306-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티306목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-malachite-earrings-hlse307pg-kitty",
+   "image": "./assets/items/kr-jewelry-flower-malachite-earrings-hlse307pg-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-malachite-earrings-hlse307pg-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 귀걸이 HLSE307PG",
+   "subtitle": "프리미엄 실버 · 말라카이트 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965773",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "플라워",
+    "말라카이트",
+    "원석",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE307PG",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965773"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE307PG를 검색",
+     "플라워컬렉션 말라카이트 원석 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 말라카이트 원석 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 말라카이트"
+    ],
+    [
+     "품번",
+     "HLSE307PG"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 귀걸이 HLSE307PG입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티307말라카이트귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-luckyclover-silver-earrings-hlse352p-kitty",
+   "image": "./assets/items/kr-jewelry-luckyclover-silver-earrings-hlse352p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-luckyclover-silver-earrings-hlse352p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 럭키클로버컬렉션 실버 귀걸이 HLSE352P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965243",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "럭키클로버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE352P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965243"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE352P를 검색",
+     "럭키클로버컬렉션 실버 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "럭키클로버컬렉션 실버 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE352P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 럭키클로버컬렉션 실버 귀걸이 HLSE352P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티352귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-pearl-ribbon-point-ring-silver-earrings-hlse315p-kitty",
+   "image": "./assets/items/kr-jewelry-pearl-ribbon-point-ring-silver-earrings-hlse315p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-pearl-ribbon-point-ring-silver-earrings-hlse315p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 진주 리본 포인트 원터치 실버 귀걸이 HLSE315-P",
+   "subtitle": "프리미엄 실버 · 진주 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965123",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "진주",
+    "리본",
+    "원터치귀걸이",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE315-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965123"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE315-P를 검색",
+     "진주 리본 포인트 원터치 실버 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "진주 리본 포인트 원터치 실버 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 진주"
+    ],
+    [
+     "품번",
+     "HLSE315-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 진주 리본 포인트 원터치 실버 귀걸이 HLSE315-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티315귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-ribbon-silver-necklace-hlsn329p-kitty",
+   "image": "./assets/items/kr-jewelry-ribbon-silver-necklace-hlsn329p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-ribbon-silver-necklace-hlsn329p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN329P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965133",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN329P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965133"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN329P를 검색",
+     "리본컬렉션 실버 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "리본컬렉션 실버 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN329P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN329P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티329목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-pearl-ribbon-point-cubic-ring-silver-earrings-hlse316p-kitty",
+   "image": "./assets/items/kr-jewelry-pearl-ribbon-point-cubic-ring-silver-earrings-hlse316p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-pearl-ribbon-point-cubic-ring-silver-earrings-hlse316p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 진주 리본 포인트 큐빅 원터치 실버 귀걸이 HLSE316-P",
+   "subtitle": "프리미엄 실버 · 진주 · 큐빅 귀걸이 (원터치) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965172",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "진주",
+    "리본",
+    "큐빅",
+    "원터치귀걸이",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE316-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965172"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE316-P를 검색",
+     "진주 리본 포인트 큐빅 원터치 실버 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "진주 리본 포인트 큐빅 원터치 실버 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이 (원터치)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 진주 · 큐빅"
+    ],
+    [
+     "품번",
+     "HLSE316-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 진주 리본 포인트 큐빅 원터치 실버 귀걸이 HLSE316-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티316귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-heart-earrings-hlse293p-kitty",
+   "image": "./assets/items/kr-jewelry-heart-earrings-hlse293p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-heart-earrings-hlse293p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE293-P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965802",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE293-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965802"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE293-P를 검색",
+     "하트컬렉션 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "하트컬렉션 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE293-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE293-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티293귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-wishfulmoon-crescent-earrings-hlse324p-kitty",
+   "image": "./assets/items/kr-jewelry-wishfulmoon-crescent-earrings-hlse324p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-wishfulmoon-crescent-earrings-hlse324p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 위시풀문컬렉션 초승달 귀걸이 HLSE324-P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965712",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "위시풀문",
+    "초승달",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE324-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965712"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE324-P를 검색",
+     "위시풀문컬렉션 초승달 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "위시풀문컬렉션 초승달 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE324-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 위시풀문컬렉션 초승달 귀걸이 HLSE324-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티324귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-luckyclover-silver-necklace-hlsn352p-kitty",
+   "image": "./assets/items/kr-jewelry-luckyclover-silver-necklace-hlsn352p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-luckyclover-silver-necklace-hlsn352p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 럭키클로버컬렉션 실버 목걸이 HLSN352P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965182",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "럭키클로버",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN352P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965182"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN352P를 검색",
+     "럭키클로버컬렉션 실버 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "럭키클로버컬렉션 실버 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN352P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 럭키클로버컬렉션 실버 목걸이 HLSN352P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티352목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-malachite-necklace-hlsn307pg-kitty",
+   "image": "./assets/items/kr-jewelry-flower-malachite-necklace-hlsn307pg-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-malachite-necklace-hlsn307pg-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 목걸이 HLSN307PG",
+   "subtitle": "프리미엄 실버 · 말라카이트 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965257",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "플라워",
+    "말라카이트",
+    "원석",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN307PG",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965257"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN307PG를 검색",
+     "플라워컬렉션 말라카이트 원석 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 말라카이트 원석 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 말라카이트"
+    ],
+    [
+     "품번",
+     "HLSN307PG"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 목걸이 HLSN307PG입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티307말라카이트목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-wishfulmoon-star-necklace-hlsn325w-kitty",
+   "image": "./assets/items/kr-jewelry-wishfulmoon-star-necklace-hlsn325w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-wishfulmoon-star-necklace-hlsn325w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 위시풀문컬렉션 별 목걸이 HLSN325-W",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965126",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "위시풀문",
+    "별",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN325-W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965126"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN325-W를 검색",
+     "위시풀문컬렉션 별 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "위시풀문컬렉션 별 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN325-W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 위시풀문컬렉션 별 목걸이 HLSN325-W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티325목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-newheart-silver-heart-necklace-hlsn365-kitty",
+   "image": "./assets/items/kr-jewelry-newheart-silver-heart-necklace-hlsn365-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-newheart-silver-heart-necklace-hlsn365-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN365",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965776",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "뉴하트",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN365",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965776"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN365를 검색",
+     "뉴하트컬렉션 실버 하트 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "뉴하트컬렉션 실버 하트 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN365"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN365입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티365목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-ribbon-silver-earrings-hlse327p-kitty",
+   "image": "./assets/items/kr-jewelry-ribbon-silver-earrings-hlse327p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-ribbon-silver-earrings-hlse327p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 리본컬렉션 실버 귀걸이 HLSE327P",
+   "subtitle": "프리미엄 실버 귀걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965911",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "귀걸이",
+    "실버",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSE327P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965911"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSE327P를 검색",
+     "리본컬렉션 실버 귀걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "리본컬렉션 실버 귀걸이"
+    ],
+    [
+     "종류",
+     "귀걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSE327P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 리본컬렉션 실버 귀걸이 HLSE327P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티327귀걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-pearl-ribbon-point-silver-necklace-hlsn315p-kitty",
+   "image": "./assets/items/kr-jewelry-pearl-ribbon-point-silver-necklace-hlsn315p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-pearl-ribbon-point-silver-necklace-hlsn315p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 진주 리본 포인트 실버 목걸이 HLSN315-P",
+   "subtitle": "프리미엄 실버 · 진주 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965916",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "진주",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN315-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965916"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN315-P를 검색",
+     "진주 리본 포인트 실버 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "진주 리본 포인트 실버 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버 · 진주"
+    ],
+    [
+     "품번",
+     "HLSN315-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 진주 리본 포인트 실버 목걸이 HLSN315-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티315목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-necklace-hlsn304p-kitty",
+   "image": "./assets/items/kr-jewelry-flower-necklace-hlsn304p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-necklace-hlsn304p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN304-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965196",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "플라워",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN304-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965196"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN304-P를 검색",
+     "플라워컬렉션 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN304-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN304-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티304목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-wishfulmoon-crescent-necklace-hlsn324p-kitty",
+   "image": "./assets/items/kr-jewelry-wishfulmoon-crescent-necklace-hlsn324p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-wishfulmoon-crescent-necklace-hlsn324p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 위시풀문컬렉션 초승달 목걸이 HLSN324-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965771",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "위시풀문",
+    "초승달",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN324-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965771"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN324-P를 검색",
+     "위시풀문컬렉션 초승달 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "위시풀문컬렉션 초승달 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN324-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 위시풀문컬렉션 초승달 목걸이 HLSN324-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티324목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-ribbon-silver-necklace-hlsn327p-kitty",
+   "image": "./assets/items/kr-jewelry-ribbon-silver-necklace-hlsn327p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-ribbon-silver-necklace-hlsn327p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN327P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965751",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "리본",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN327P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965751"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN327P를 검색",
+     "리본컬렉션 실버 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "리본컬렉션 실버 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN327P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN327P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티327목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-flower-necklace-hlsn307p-kitty",
+   "image": "./assets/items/kr-jewelry-flower-necklace-hlsn307p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-flower-necklace-hlsn307p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN307-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965766",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "플라워",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN307-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965766"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN307-P를 검색",
+     "플라워컬렉션 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "플라워컬렉션 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN307-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN307-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티307목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-heart-necklace-hlsn293p-kitty",
+   "image": "./assets/items/kr-jewelry-heart-necklace-hlsn293p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-heart-necklace-hlsn293p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 하트컬렉션 목걸이 HLSN293-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965661",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "하트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN293-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965661"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN293-P를 검색",
+     "하트컬렉션 목걸이",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "하트컬렉션 목걸이"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN293-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 하트컬렉션 목걸이 HLSN293-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티293목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-signature-silver-necklace-pink-hlsn179p-kitty",
+   "image": "./assets/items/kr-jewelry-signature-silver-necklace-pink-hlsn179p-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-signature-silver-necklace-pink-hlsn179p-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 시그니처 목걸이 (핑크) HLSN179-P",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965120",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "시그니처",
+    "핑크",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN179-P",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965120"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN179-P를 검색",
+     "시그니처 목걸이 (핑크)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "시그니처 목걸이 (핑크)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN179-P"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 시그니처 목걸이 (핑크) HLSN179-P입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티179목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-signature-silver-necklace-m-hlsn164w1-kitty",
+   "image": "./assets/items/kr-jewelry-signature-silver-necklace-m-hlsn164w1-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-signature-silver-necklace-m-hlsn164w1-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 시그니처 실버 목걸이 (M사이즈) HLSN164-W-1",
+   "subtitle": "프리미엄 실버 목걸이 (M사이즈) · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966038",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "시그니처",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN164-W-1",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249966038"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN164-W-1를 검색",
+     "시그니처 실버 목걸이 (M사이즈)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "시그니처 실버 목걸이 (M사이즈)"
+    ],
+    [
+     "종류",
+     "목걸이 (M사이즈)"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN164-W-1"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 시그니처 실버 목걸이 (M사이즈) HLSN164-W-1입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티164목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-jewelry-heart-silver-necklace-white-hlsn294w-kitty",
+   "image": "./assets/items/kr-jewelry-heart-silver-necklace-white-hlsn294w-kitty.jpg?v=2027010101",
+   "id": "kr-jewelry-heart-silver-necklace-white-hlsn294w-kitty",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 쥬얼리",
+   "category": "패션·언더웨어",
+   "title": "산리오 헬로키티주얼리 하트컬렉션 실버 목걸이 (화이트) HLSN294-W",
+   "subtitle": "프리미엄 실버 목걸이 · 현대Hmall·신세계몰",
+   "imageCredit": "산리오 헬로키티주얼리 (쥬얼밸리) / 현대Hmall·신세계몰",
+   "store": "현대Hmall·신세계몰 (온라인)",
+   "price": "판매처 확인",
+   "icon": "💍",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965891",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "산리오",
+    "헬로키티주얼리",
+    "목걸이",
+    "실버",
+    "하트",
+    "화이트",
+    "프리미엄",
+    "쥬얼리"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall·신세계몰 온라인 판매 · 품번 HLSN294-W",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249965891"
+    },
+    {
+     "label": "신세계몰 헬로키티 브랜드관",
+     "url": "https://shinsegaemall.ssg.com/disp/brandShop.ssg?brandId=2000003047"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall · 신세계몰",
+    "steps": [
+     "판매처에서 '헬로키티주얼리' 또는 품번 HLSN294-W를 검색",
+     "하트컬렉션 실버 목걸이 (화이트)",
+     "상품 페이지에서 재고·가격·배송 일정 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "하트컬렉션 실버 목걸이 (화이트)"
+    ],
+    [
+     "종류",
+     "목걸이"
+    ],
+    [
+     "브랜드",
+     "산리오 헬로키티주얼리 (제조·판매 쥬얼밸리)"
+    ],
+    [
+     "소재",
+     "실버"
+    ],
+    [
+     "품번",
+     "HLSN294-W"
+    ],
+    [
+     "제조국",
+     "중국"
+    ],
+    [
+     "판매처",
+     "현대Hmall·신세계몰"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 산리오 헬로키티주얼리 하트컬렉션 실버 목걸이 (화이트) HLSN294-W입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티294화이트목걸이"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-crocs-hello-kitty-friends-classic-clog",
+   "image": "./assets/items/kr-crocs-hello-kitty-friends-classic-clog.jpg?v=2027010101",
+   "id": "kr-crocs-hello-kitty-friends-classic-clog",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 콜라보",
+   "category": "패션·언더웨어",
+   "title": "크록스 × 헬로키티 앤 프렌즈 레이스 클래식 클로그",
+   "subtitle": "프리미엄 콜라보 클로그 · 헬로키티 앤 프렌즈 레이스 · 현대Hmall",
+   "imageCredit": "크록스 × 헬로키티 앤 프렌즈 / 현대Hmall",
+   "store": "현대Hmall (온라인)",
+   "price": "판매처 확인",
+   "icon": "👟",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258802652",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "크록스",
+    "헬로키티",
+    "클로그",
+    "샌들",
+    "레이스",
+    "콜라보",
+    "프리미엄",
+    "신발"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258802652"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall",
+    "steps": [
+     "현대Hmall에서 '크록스 × 헬로키티 앤 프렌즈 레이스 클래식 클로그' 또는 모델명을 검색",
+     "프리미엄 콜라보 클로그 · 헬로키티 앤 프렌즈 레이스 · 현대Hmall",
+     "상품 페이지에서 옵션·재고·가격 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "헬로키티 앤 프렌즈 레이스 클래식 클로그"
+    ],
+    [
+     "종류",
+     "클로그 (샌들)"
+    ],
+    [
+     "브랜드",
+     "크록스 × 헬로키티 앤 프렌즈"
+    ],
+    [
+     "판매처",
+     "현대Hmall"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 크록스 × 헬로키티 앤 프렌즈 레이스 클래식 클로그입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티크록스"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-converse-hello-kitty-cardigan",
+   "image": "./assets/items/kr-converse-hello-kitty-cardigan.jpg?v=2027010101",
+   "id": "kr-converse-hello-kitty-cardigan",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 콜라보",
+   "category": "패션·언더웨어",
+   "title": "컨버스 × 헬로키티 가디건",
+   "subtitle": "프리미엄 콜라보 가디건 · 현대Hmall",
+   "imageCredit": "컨버스 × 헬로키티 / 현대Hmall",
+   "store": "현대Hmall (온라인)",
+   "price": "판매처 확인",
+   "icon": "🧥",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259038333",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "컨버스",
+    "헬로키티",
+    "가디건",
+    "니트",
+    "콜라보",
+    "프리미엄",
+    "의류"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259038333"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall",
+    "steps": [
+     "현대Hmall에서 '컨버스 × 헬로키티 가디건' 또는 모델명을 검색",
+     "프리미엄 콜라보 가디건 · 현대Hmall",
+     "상품 페이지에서 옵션·재고·가격 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "종류",
+     "가디건"
+    ],
+    [
+     "브랜드",
+     "컨버스 × 헬로키티"
+    ],
+    [
+     "판매처",
+     "현대Hmall"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 컨버스 × 헬로키티 가디건입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티컨버스가디건"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-puma-hello-kitty-mini-hobo-bag",
+   "image": "./assets/items/kr-puma-hello-kitty-mini-hobo-bag.jpg?v=2027010101",
+   "id": "kr-puma-hello-kitty-mini-hobo-bag",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 콜라보",
+   "category": "패션·언더웨어",
+   "title": "PUMA × HELLO KITTY 미니 호보백",
+   "subtitle": "프리미엄 콜라보 미니 호보백 · 현대Hmall",
+   "imageCredit": "PUMA × HELLO KITTY / 현대Hmall",
+   "store": "현대Hmall (온라인)",
+   "price": "판매처 확인",
+   "icon": "👜",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255594621",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "푸마",
+    "PUMA",
+    "헬로키티",
+    "호보백",
+    "가방",
+    "콜라보",
+    "프리미엄"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255594621"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall",
+    "steps": [
+     "현대Hmall에서 'PUMA × HELLO KITTY 미니 호보백' 또는 모델명을 검색",
+     "프리미엄 콜라보 미니 호보백 · 현대Hmall",
+     "상품 페이지에서 옵션·재고·가격 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "종류",
+     "가방 (미니 호보백)"
+    ],
+    [
+     "브랜드",
+     "PUMA × HELLO KITTY"
+    ],
+    [
+     "판매처",
+     "현대Hmall"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. PUMA × HELLO KITTY 미니 호보백입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티호보백"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-roice-hello-kitty-mechanical-keyboard",
+   "image": "./assets/items/kr-roice-hello-kitty-mechanical-keyboard.jpg?v=2027010101",
+   "id": "kr-roice-hello-kitty-mechanical-keyboard",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 콜라보",
+   "category": "굿즈",
+   "title": "로이체 산리오 헬로키티 저소음 기계식 키보드 SAN-MEK-E-HK",
+   "subtitle": "헬로키티 디자인 저소음 기계식 키보드 · 모델 SAN-MEK-E-HK · 현대Hmall",
+   "imageCredit": "로이체 × 산리오 헬로키티 / 현대Hmall",
+   "store": "현대Hmall (온라인)",
+   "price": "판매처 확인",
+   "icon": "⌨️",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258754251",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "로이체",
+    "헬로키티",
+    "키보드",
+    "기계식키보드",
+    "데스크",
+    "테크",
+    "프리미엄"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258754251"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall",
+    "steps": [
+     "현대Hmall에서 '로이체 산리오 헬로키티 저소음 기계식 키보드 SAN-MEK-E-HK' 또는 모델명을 검색",
+     "헬로키티 디자인 저소음 기계식 키보드 · 모델 SAN-MEK-E-HK · 현대Hmall",
+     "상품 페이지에서 옵션·재고·가격 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "특징",
+     "저소음 기계식 키보드"
+    ],
+    [
+     "종류",
+     "키보드 (기계식)"
+    ],
+    [
+     "브랜드",
+     "로이체 × 산리오 헬로키티"
+    ],
+    [
+     "모델",
+     "SAN-MEK-E-HK"
+    ],
+    [
+     "판매처",
+     "현대Hmall"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 로이체 산리오 헬로키티 저소음 기계식 키보드 SAN-MEK-E-HK입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티로이체키보드"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#kr-fila-kids-hello-kitty-backpack-set",
+   "image": "./assets/items/kr-fila-kids-hello-kitty-backpack-set.jpg?v=2027010101",
+   "id": "kr-fila-kids-hello-kitty-backpack-set",
+   "date_label": "상시 판매 · 1.1 확인",
+   "badge": "프리미엄 콜라보",
+   "category": "패션·언더웨어",
+   "title": "휠라 키즈 헬로키티 책가방 세트 (FK3BEG1S03X_PIK)",
+   "subtitle": "헬로키티 핑크 책가방 세트 · 모델 FK3BEG1S03X_PIK · 현대Hmall",
+   "imageCredit": "휠라 키즈 × 헬로키티 / 현대Hmall",
+   "store": "현대Hmall (온라인)",
+   "price": "판매처 확인",
+   "icon": "🎒",
+   "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254782180",
+   "link_label": "현대Hmall 상품 페이지",
+   "tags": [
+    "휠라",
+    "휠라키즈",
+    "헬로키티",
+    "책가방",
+    "가방",
+    "키즈",
+    "프리미엄"
+   ],
+   "sale_method": "온라인 판매",
+   "sale_note": "현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인",
+   "channel_type": "online",
+   "dday": {
+    "type": "always"
+   },
+   "price_table": [],
+   "channels": [
+    {
+     "label": "현대Hmall 상품 페이지",
+     "url": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254782180"
+    }
+   ],
+   "stock_guide": {
+    "app": "현대Hmall",
+    "steps": [
+     "현대Hmall에서 '휠라 키즈 헬로키티 책가방 세트 (FK3BEG1S03X_PIK)' 또는 모델명을 검색",
+     "헬로키티 핑크 책가방 세트 · 모델 FK3BEG1S03X_PIK · 현대Hmall",
+     "상품 페이지에서 옵션·재고·가격 확인"
+    ],
+    "tip": "가격·할인은 실시간 확인 원칙에 따라 적지 않았습니다. 판매처에서 확인하세요."
+   },
+   "specs": [
+    [
+     "종류",
+     "책가방 세트"
+    ],
+    [
+     "브랜드",
+     "휠라 키즈 × 헬로키티"
+    ],
+    [
+     "모델",
+     "FK3BEG1S03X_PIK"
+    ],
+    [
+     "판매처",
+     "현대Hmall"
+    ],
+    [
+     "가격",
+     "판매처 확인"
+    ]
+   ],
+   "note": "2027-01-01 현대Hmall 모바일 상품 페이지에서 확인했습니다. 휠라 키즈 헬로키티 책가방 세트 (FK3BEG1S03X_PIK)입니다. 가격·할인은 실시간 확인 원칙에 따라 기재하지 않습니다.",
+   "content_type": "sale",
+   "role": "revenue",
+   "season_themes": [
+    "신년"
+   ],
+   "curation_themes": [
+    "패션·소품"
+   ],
+   "dm_keyword": "키티책가방"
+  },
+  {
+   "date": "2027-01-01",
+   "affiliate_links": {},
+   "direct_url": "https://todaykitty.kr/#jp-tamashii-chogokin-hello-kitty-2-2027",
+   "image": "./assets/items/jp-tamashii-chogokin-hello-kitty-2-2027.jpg?v=2027010101",
+   "id": "jp-tamashii-chogokin-hello-kitty-2-2027",
+   "date_label": "2027.1.30 발매 · D-29",
+   "badge": "일본 현지",
+   "category": "글로벌",
+   "title": "TAMASHII NATIONS 초합금 헬로키티 2.0 (다이캐스트 피규어 · 전고 약 110mm)",
+   "subtitle": "2027.1.30 발매 · 11,000엔(세금 포함) · 빛나고 소리 나는 초합금 헬로키티 2.0 · 전고 약 110mm",
+   "imageCredit": "© 2027 SANRIO CO., LTD. / BANDAI SPIRITS",
+   "store": "TAMASHII NATIONS (반다이 스피리츠) · 일본 일반 점포",
+   "price": "11,000엔 (세금 포함)",
+   "icon": "🤖",
+   "link": "https://tamashiiweb.com/item/15918/",
+   "link_label": "魂ウェブ(TAMASHII NATIONS) 상품 페이지",
+   "tags": [
+    "일본",
+    "헬로키티",
+    "초합금",
+    "TAMASHII NATIONS",
+    "반다이스피리츠",
+    "피규어",
+    "다이캐스트",
+    "프리미엄"
+   ],
+   "sale_method": "온·오프라인",
+   "sale_note": "2027-01-30 발매 · 일본 일반 점포 판매 · 예약 2026-08-03부터 · 대상 연령 15세 이상",
+   "channel_type": "both",
+   "dday": {
+    "type": "upcoming",
+    "from": "2027-01-30",
+    "label": "발매"
+   },
+   "price_table": [
+    {
+     "name": "超合金 ハローキティ 2.0",
+     "released": "2027.1.30",
+     "price": "11,000엔",
+     "channel": "TAMASHII NATIONS"
+    }
+   ],
+   "channels": [
+    {
+     "label": "魂ウェブ 상품 페이지",
+     "url": "https://tamashiiweb.com/item/15918/"
+    },
+    {
+     "label": "TAMASHII NATIONS STORE TOKYO",
+     "url": "https://tamashiiweb.com/store/tokyo/items/detail/15918.html"
+    }
+   ],
+   "stock_guide": {
+    "app": "TAMASHII NATIONS (魂ウェブ)",
+    "steps": [
+     "2027-01-30 발매 · 예약은 2026-08-03부터 시작",
+     "전고 약 110mm · ABS&다이캐스트 제조 · 전용 대좌 포함",
+     "일본 일반 점포 및 TAMASHII NATIONS STORE에서 판매"
+    ],
+    "tip": "가격은 메이커 희망소매가(세금 포함 엔화)입니다."
+   },
+   "specs": [
+    [
+     "발매",
+     "2027-01-30"
+    ],
+    [
+     "브랜드",
+     "超合金 / BANDAI SPIRITS (TAMASHII NATIONS)"
+    ],
+    [
+     "크기",
+     "전고 약 110mm"
+    ],
+    [
+     "소재",
+     "ABS · 다이캐스트"
+    ],
+    [
+     "구성",
+     "본체 · 전용 대좌"
+    ],
+    [
+     "가격",
+     "11,000엔 (세금 포함)"
+    ],
+    [
+     "대상 연령",
+     "15세 이상"
+    ]
+   ],
+   "note": "2027-01-01 魂ウェブ(TAMASHII NATIONS 공식) 상품 페이지에서 확인했습니다. 반다이 스피리츠의 초합금 헬로키티 2.0으로, 2027-01-30 발매 예정입니다. 가격은 메이커 희망소매가(11,000엔 세금 포함)입니다.",
+   "content_type": "global",
+   "role": "revenue",
+   "season_themes": [
+    "신년",
+    "연말 선물"
+   ],
+   "curation_themes": [
+    "선물·파티"
+   ],
+   "dm_keyword": "키티초합금"
+  },
   {
    "date": "2026-12-31",
    "affiliate_links": {},

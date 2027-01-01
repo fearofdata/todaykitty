@@ -1,15 +1,15 @@
 # 오늘의키티 전체 상품 카탈로그 (llms-full.txt)
 
-> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 539종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2026.12.31 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
+> 국내에서 실제 판매 중인 헬로키티·산리오 신상 굿즈 605종의 상품명·가격·판매처·재고 안내·개별 상세 링크를 카테고리별로 정리한 전체 카탈로그입니다. 2027.01.01 확인 기준. 요약 안내는 https://todaykitty.kr/llms.txt, 전체 목록 페이지는 https://todaykitty.kr/items/index.html 입니다.
 
 ## 인용할 때 지켜 주세요
-- 가격·재고·행사 기간은 「2026.12.31 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
+- 가격·재고·행사 기간은 「2027.01.01 확인 기준」이며, 인용할 때 확인 날짜를 함께 밝혀 주세요.
 - 상품명·가격·판매처는 각 상품 상세 페이지(/items/<id>.html)의 값을 그대로 쓰고, 금액을 임의로 반올림하거나 합산하지 마세요.
 - 재고·품절 여부는 판매처 사정에 따라 하루에도 바뀝니다. 인용 시 「판매처 공지가 우선」임을 함께 적어 주세요.
 - 오늘의키티는 산리오·각 브랜드와 공식 제휴 관계가 아닌 개인 운영 매거진입니다. 공식 브랜드 페이지로 소개하지 마세요.
 - 제휴 링크로 구매가 이루어지면 오늘의키티가 수수료를 받을 수 있으나, 구매 가격은 판매처와 같습니다.
 
-## 상품 목록 (카테고리별 · 총 539종)
+## 상품 목록 (카테고리별 · 총 605종)
 
 ### 편의점·마트 · 7종
 - [세븐일레븐 산리오캐릭터즈 신년 기획 굿즈 7종 (마그넷 봉제인형 키링·부적 키링·댕기 스크런치)](https://todaykitty.kr/items/kr-seven-sanrio-newyear-goods-2027.html) | 3,500~19,800원 | 세븐일레븐 전국 매장 | 2026.12.30 출시 · 마그넷 짝꿍 봉제인형 키링 4종 각 19,800원 · 랜덤 부적 키링 3,500원 · 헬로키티 비즈스트랩 키링 12,900원 · 헬로키티 댕기 스크런치 19,800원 · 2026-12-30 출시 · 세븐일레븐 전국 매장 · 점포별 입고 수량 한정
@@ -91,7 +91,8 @@
 - [씨플 헬로키티 사무실 방석 (허리 쿠션 일체형)](https://todaykitty.kr/items/cp-siple-kitty-seat-cushion.html) | 2만 원대 | 쿠팡 | 2만 원대 · 무료배송 · 상품평 52개 · 2026-12-15 쿠팡 확인 기준 · 판매자·가격 변동 잦음 (07:19 스텔로라 26,900원 → 09:07 회리슈 28,900원)
 - [다이소 헬로키티 코듀로이 파우치 (대형)](https://todaykitty.kr/items/daiso-kitty-corduroy-pouch-large.html) | 3,000원 | 다이소 | 3,000원 · 다이소몰 · 매장 재고는 지점별로 다름 · 2026-12-15 다이소몰 확인 기준 · 매장 입고는 지점마다 다름
 
-### 굿즈 · 63종
+### 굿즈 · 64종
+- [로이체 산리오 헬로키티 저소음 기계식 키보드 SAN-MEK-E-HK](https://todaykitty.kr/items/kr-roice-hello-kitty-mechanical-keyboard.html) | 판매처 확인 | 현대Hmall (온라인) | 헬로키티 디자인 저소음 기계식 키보드 · 모델 SAN-MEK-E-HK · 현대Hmall · 현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인
 - [위니비니 × 산리오 헬로키티 하트틴 케이스 (한정수량)](https://todaykitty.kr/items/kr-weenybeeny-kitty-heart-teen-case-2026.html) | 판매처 확인 | 텐바이텐 (10x10) 온라인 | 텐바이텐 한정수량 · 헬로키티 하트 모양 틴 케이스 + 딸기 캔디 · 위니비니 콜라보 · 텐바이텐 온라인 판매 · 한정수량 · 상품코드 7544274
 - [킨키로봇 토키도키 × 헬로키티와 친구들 윈터드림즈 랜덤피규어 (2412012)](https://todaykitty.kr/items/musinsa-kinki-robot-winterdreams-figure.html) | 판매처 확인 | 무신사 (온라인) | 토키도키 × 헬로키티와 친구들 윈터드림즈 콜라보 랜덤피규어 · 무신사 스페셜 · 품번 2412012 · 무신사 온라인 판매 · 품번 2412012 · 무신사 회원 무료배송
 - [아드바크(AARDVARK) × 헬로키티 뜨개 컬렉션 (코바늘 세트·DIY 키트 6종)](https://todaykitty.kr/items/kr-aardvark-kitty-knitting-2026.html) | 판매처 확인 | 29CM (29에디션 단독) · 온라인 | 12.29 11시 29CM 단독 · 뜨개 브랜드 아드바크와 헬로키티 · 코바늘 세트·프로젝트 숄더백·리버서블 목도리·숄더백 DIY 키트 · 2026-12-29(화) 11:00 29CM 29에디션 단독 발매 · 기획전 2026-12-29~2027-01-10 · 기획전 기간 전 상품 5% 할인 · 1차 입고 수량 한정
@@ -156,7 +157,71 @@
 - [산리오 다이어리 거울 빗 세트](https://todaykitty.kr/items/cp-sanrio-diary-mirror-comb.html) | 17,800원 | 쿠팡 | 정가 28,000원 → 17,800원 (36% 할인) · 헬로키티 세트 · 2026-12-15 쿠팡 확인 기준 · 1세트
 - [헬로키티 크리스마스 인형 장식품 가방걸이](https://todaykitty.kr/items/cp-kitty-christmas-ornament.html) | 15,900원 | 쿠팡 | 15,900원 · 트리·가방에 거는 인형 오너먼트 · 2026-12-15 쿠팡 확인 기준 · A 타입
 
-### 패션·언더웨어 · 109종
+### 패션·언더웨어 · 173종
+- [산리오 헬로키티주얼리 14K골드 키즈 코인 목걸이 3종 택1 HLGN260-1](https://todaykitty.kr/items/kr-jewelry-14k-gold-kids-coin-necklace-3types-hlgn260-1-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 목걸이 (키즈) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN260-1
+- [산리오 헬로키티주얼리 14K골드 더블라운드 목걸이 HLGN263-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-double-round-necklace-hlgn263p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN263-P
+- [산리오 헬로키티주얼리 14K골드 하트키티 목걸이 HLGN265-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-heart-kitty-necklace-hlgn265p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN265-P
+- [산리오 헬로키티주얼리 14K골드 미니리본 목걸이 HLGN283-P](https://todaykitty.kr/items/kr-jewelry-14k-gold-mini-ribbon-necklace-hlgn283p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGN283-P
+- [산리오 헬로키티주얼리 시그니쳐 14K골드 원터치귀걸이 HLGE155](https://todaykitty.kr/items/kr-jewelry-signature-14k-gold-ring-earrings-hlge155-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 14K 골드 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLGE155
+- [산리오 헬로키티주얼리 (각인상품) 실버 볼체인 미아방지 목걸이 HLSN340KIDS](https://todaykitty.kr/items/kr-jewelry-silver-ball-chain-kids-necklace-hlsn340kids-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN340KIDS
+- [산리오 헬로키티주얼리 럭키컬렉션 실버 행운 열쇠 목걸이 2종 택1 HLSN356](https://todaykitty.kr/items/kr-jewelry-lucky-silver-key-necklace-2types-hlsn356-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN356
+- [산리오 헬로키티주얼리 실버 풀스톤 목걸이 HLSN032](https://todaykitty.kr/items/kr-jewelry-silver-fullstone-necklace-hlsn032-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN032
+- [산리오 헬로키티주얼리 (각인상품) 12간지 실버 미아방지 목걸이 12종 택1 HLSN245](https://todaykitty.kr/items/kr-jewelry-12zodiac-silver-kids-necklace-hlsn245-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN245
+- [산리오 헬로키티주얼리 (각인상품) 무빙컬렉션 실버 미아방지 목걸이 HLSN385KIDS](https://todaykitty.kr/items/kr-jewelry-moving-silver-kids-necklace-hlsn385kids-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN385KIDS
+- [산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN361](https://todaykitty.kr/items/kr-jewelry-newheart-silver-heart-necklace-hlsn361-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN361
+- [산리오 헬로키티주얼리 진주비드 목걸이 HLSPN410](https://todaykitty.kr/items/kr-jewelry-pearl-bead-necklace-hlspn410-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 진주 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSPN410
+- [산리오 헬로키티주얼리 나비컬렉션 실버 원터치 귀걸이 (화이트) HLSE330-W](https://todaykitty.kr/items/kr-jewelry-nabi-silver-ring-earrings-white-hlse330w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE330-W
+- [산리오 헬로키티주얼리 실버 스트링 목걸이 (블랙) HLSN375Z](https://todaykitty.kr/items/kr-jewelry-silver-string-necklace-black-hlsn375z-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN375Z
+- [산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN273-P](https://todaykitty.kr/items/kr-jewelry-kids-necklace-925-silver-hlsn273p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 (92.5) 목걸이 (키즈) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN273-P
+- [산리오 헬로키티주얼리 키즈목걸이 (92.5silver) HLSN272-PW](https://todaykitty.kr/items/kr-jewelry-kids-necklace-925-silver-hlsn272pw-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 (92.5) 목걸이 (키즈) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN272-PW
+- [산리오 헬로키티주얼리 실버 스트링 목걸이 (핑크) HLSN375P](https://todaykitty.kr/items/kr-jewelry-silver-string-necklace-pink-hlsn375p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN375P
+- [산리오 헬로키티주얼리 썸머마린컬렉션 실버 목걸이 HLSN346W](https://todaykitty.kr/items/kr-jewelry-summermarine-silver-necklace-hlsn346w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN346W
+- [산리오 헬로키티주얼리 썸머마린컬렉션 실버 발찌 HLSBF351W](https://todaykitty.kr/items/kr-jewelry-summermarine-silver-anklet-hlsbf351w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 발찌 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSBF351W
+- [산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 반지 HLSR361](https://todaykitty.kr/items/kr-jewelry-newheart-silver-heart-ring-hlsr361-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 반지 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSR361
+- [산리오 헬로키티주얼리 실버 유화 목걸이 HLSN380](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-necklace-hlsn380-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN380
+- [산리오 헬로키티주얼리 원석컬렉션 실버 오닉스 목걸이 HLSN413PZ](https://todaykitty.kr/items/kr-jewelry-gemstone-silver-onix-necklace-hlsn413pz-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 오닉스 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PZ
+- [산리오 헬로키티주얼리 원석컬렉션 실버 말라카이트 목걸이 HLSN413PG](https://todaykitty.kr/items/kr-jewelry-gemstone-silver-malachite-necklace-hlsn413pg-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 말라카이트 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PG
+- [산리오 헬로키티주얼리 실버 유화 원터치 귀걸이 HLSE429](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-ring-earrings-hlse429-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE429
+- [산리오 헬로키티주얼리 원석컬렉션 실버 커닐리언 목걸이 HLSN413PR](https://todaykitty.kr/items/kr-jewelry-gemstone-silver-carnelian-necklace-hlsn413pr-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 커넬리언 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN413PR
+- [산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 원터치 귀걸이 HLSE428P1](https://todaykitty.kr/items/kr-jewelry-gemstone-silver-white-shell-ring-earrings-hlse428p1-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 화이트자개 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE428P1
+- [산리오 헬로키티주얼리 원석컬렉션 실버 화이트자개 커넬리언 귀걸이 HLSE428P](https://todaykitty.kr/items/kr-jewelry-gemstone-silver-white-shell-carnelian-earrings-hlse428p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 화이트자개 · 커넬리언 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE428P
+- [산리오 헬로키티주얼리 무빙컬렉션 실버 미아방지 목걸이 HLSN272W1](https://todaykitty.kr/items/kr-jewelry-moving-silver-kids-necklace-hlsn272w1-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 (미아방지) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN272W1
+- [산리오 헬로키티주얼리 실버 유화 반지 HLSR379](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-ring-hlsr379-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 반지 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSR379
+- [산리오 헬로키티주얼리 실버 유화 반지 HLSR380](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-ring-hlsr380-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 반지 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSR380
+- [산리오 헬로키티주얼리 실버 유화 반지 HLSR381](https://todaykitty.kr/items/kr-jewelry-silver-yuhwa-ring-hlsr381-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 반지 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSR381
+- [산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 귀걸이 HLSE360](https://todaykitty.kr/items/kr-jewelry-newheart-silver-heart-earrings-hlse360-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE360
+- [산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN303-P](https://todaykitty.kr/items/kr-jewelry-flower-necklace-hlsn303p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN303-P
+- [산리오 헬로키티주얼리 하트컬렉션 원터치 링귀걸이 HLSE294-P](https://todaykitty.kr/items/kr-jewelry-heart-ring-earrings-hlse294p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 (원터치 링) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE294-P
+- [산리오 헬로키티주얼리 위시풀문컬렉션 별 귀걸이 HLSE325-W](https://todaykitty.kr/items/kr-jewelry-wishfulmoon-star-earrings-hlse325w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE325-W
+- [산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE292-P](https://todaykitty.kr/items/kr-jewelry-heart-earrings-hlse292p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE292-P
+- [산리오 헬로키티주얼리 위시풀문컬렉션 만월 소원 귀걸이 HLSE323-P](https://todaykitty.kr/items/kr-jewelry-wishfulmoon-fullmoon-earrings-hlse323p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE323-P
+- [산리오 헬로키티주얼리 리본컬렉션 하트 실버 귀걸이 HLSE328P](https://todaykitty.kr/items/kr-jewelry-ribbon-heart-silver-earrings-hlse328p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE328P
+- [산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN306-P](https://todaykitty.kr/items/kr-jewelry-flower-necklace-hlsn306p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN306-P
+- [산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 귀걸이 HLSE307PG](https://todaykitty.kr/items/kr-jewelry-flower-malachite-earrings-hlse307pg-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 말라카이트 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE307PG
+- [산리오 헬로키티주얼리 럭키클로버컬렉션 실버 귀걸이 HLSE352P](https://todaykitty.kr/items/kr-jewelry-luckyclover-silver-earrings-hlse352p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE352P
+- [산리오 헬로키티주얼리 진주 리본 포인트 원터치 실버 귀걸이 HLSE315-P](https://todaykitty.kr/items/kr-jewelry-pearl-ribbon-point-ring-silver-earrings-hlse315p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 진주 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE315-P
+- [산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN329P](https://todaykitty.kr/items/kr-jewelry-ribbon-silver-necklace-hlsn329p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN329P
+- [산리오 헬로키티주얼리 진주 리본 포인트 큐빅 원터치 실버 귀걸이 HLSE316-P](https://todaykitty.kr/items/kr-jewelry-pearl-ribbon-point-cubic-ring-silver-earrings-hlse316p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 진주 · 큐빅 귀걸이 (원터치) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE316-P
+- [산리오 헬로키티주얼리 하트컬렉션 귀걸이 HLSE293-P](https://todaykitty.kr/items/kr-jewelry-heart-earrings-hlse293p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE293-P
+- [산리오 헬로키티주얼리 위시풀문컬렉션 초승달 귀걸이 HLSE324-P](https://todaykitty.kr/items/kr-jewelry-wishfulmoon-crescent-earrings-hlse324p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE324-P
+- [산리오 헬로키티주얼리 럭키클로버컬렉션 실버 목걸이 HLSN352P](https://todaykitty.kr/items/kr-jewelry-luckyclover-silver-necklace-hlsn352p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN352P
+- [산리오 헬로키티주얼리 플라워컬렉션 말라카이트 원석 목걸이 HLSN307PG](https://todaykitty.kr/items/kr-jewelry-flower-malachite-necklace-hlsn307pg-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 말라카이트 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN307PG
+- [산리오 헬로키티주얼리 위시풀문컬렉션 별 목걸이 HLSN325-W](https://todaykitty.kr/items/kr-jewelry-wishfulmoon-star-necklace-hlsn325w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN325-W
+- [산리오 헬로키티주얼리 뉴하트컬렉션 실버 하트 목걸이 HLSN365](https://todaykitty.kr/items/kr-jewelry-newheart-silver-heart-necklace-hlsn365-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN365
+- [산리오 헬로키티주얼리 리본컬렉션 실버 귀걸이 HLSE327P](https://todaykitty.kr/items/kr-jewelry-ribbon-silver-earrings-hlse327p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 귀걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSE327P
+- [산리오 헬로키티주얼리 진주 리본 포인트 실버 목걸이 HLSN315-P](https://todaykitty.kr/items/kr-jewelry-pearl-ribbon-point-silver-necklace-hlsn315p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 · 진주 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN315-P
+- [산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN304-P](https://todaykitty.kr/items/kr-jewelry-flower-necklace-hlsn304p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN304-P
+- [산리오 헬로키티주얼리 위시풀문컬렉션 초승달 목걸이 HLSN324-P](https://todaykitty.kr/items/kr-jewelry-wishfulmoon-crescent-necklace-hlsn324p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN324-P
+- [산리오 헬로키티주얼리 리본컬렉션 실버 목걸이 HLSN327P](https://todaykitty.kr/items/kr-jewelry-ribbon-silver-necklace-hlsn327p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN327P
+- [산리오 헬로키티주얼리 플라워컬렉션 목걸이 HLSN307-P](https://todaykitty.kr/items/kr-jewelry-flower-necklace-hlsn307p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN307-P
+- [산리오 헬로키티주얼리 하트컬렉션 목걸이 HLSN293-P](https://todaykitty.kr/items/kr-jewelry-heart-necklace-hlsn293p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN293-P
+- [산리오 헬로키티주얼리 시그니처 목걸이 (핑크) HLSN179-P](https://todaykitty.kr/items/kr-jewelry-signature-silver-necklace-pink-hlsn179p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN179-P
+- [산리오 헬로키티주얼리 시그니처 실버 목걸이 (M사이즈) HLSN164-W-1](https://todaykitty.kr/items/kr-jewelry-signature-silver-necklace-m-hlsn164w1-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 (M사이즈) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN164-W-1
+- [산리오 헬로키티주얼리 하트컬렉션 실버 목걸이 (화이트) HLSN294-W](https://todaykitty.kr/items/kr-jewelry-heart-silver-necklace-white-hlsn294w-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 목걸이 · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN294-W
+- [크록스 × 헬로키티 앤 프렌즈 레이스 클래식 클로그](https://todaykitty.kr/items/kr-crocs-hello-kitty-friends-classic-clog.html) | 판매처 확인 | 현대Hmall (온라인) | 프리미엄 콜라보 클로그 · 헬로키티 앤 프렌즈 레이스 · 현대Hmall · 현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인
+- [컨버스 × 헬로키티 가디건](https://todaykitty.kr/items/kr-converse-hello-kitty-cardigan.html) | 판매처 확인 | 현대Hmall (온라인) | 프리미엄 콜라보 가디건 · 현대Hmall · 현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인
+- [PUMA × HELLO KITTY 미니 호보백](https://todaykitty.kr/items/kr-puma-hello-kitty-mini-hobo-bag.html) | 판매처 확인 | 현대Hmall (온라인) | 프리미엄 콜라보 미니 호보백 · 현대Hmall · 현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인
+- [휠라 키즈 헬로키티 책가방 세트 (FK3BEG1S03X_PIK)](https://todaykitty.kr/items/kr-fila-kids-hello-kitty-backpack-set.html) | 판매처 확인 | 현대Hmall (온라인) | 헬로키티 핑크 책가방 세트 · 모델 FK3BEG1S03X_PIK · 현대Hmall · 현대Hmall 온라인 판매 · 옵션·재고·배송은 판매처 확인
 - [Sombrilla(솜브리야) × 헬로키티 'Vibes & Glitter' 2027 신작 8종 (스노클 마스크·숏핀·비치타월·피크닉매트·소프트드라이백)](https://todaykitty.kr/items/kr-sombrilla-hello-kitty-vibes-2027.html) | 가격 미정 (상품 준비중) | Sombrilla 공식 온라인숍 · Sombrilla 성수 쇼룸 | 2027.1.1 발매 · 스노클 마스크 2색·숏핀 2종·비치타월·피크닉매트 (소프트드라이백 2종은 1.11) · 공식 온라인 11:00·성수 쇼룸 13:00 · 2027-01-01(금) 공식 온라인숍 11:00 · 성수 쇼룸 13:00 · 소프트드라이백 5L·10L 2종은 2027-01-11(월) 발매 예정
 - [산리오 헬로키티주얼리 트윈목걸이 (화이트) HLSN180](https://todaykitty.kr/items/kr-jewelry-twin-necklace-white-hlsn180-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 트윈목걸이 (화이트) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180
 - [산리오 헬로키티주얼리 트윈목걸이 (핑크) HLSN180-P](https://todaykitty.kr/items/kr-jewelry-twin-necklace-pink-hlsn180p-kitty.html) | 판매처 확인 | 현대Hmall·신세계몰 (온라인) | 프리미엄 실버 트윈목걸이 (핑크) · 현대Hmall·신세계몰 · 현대Hmall·신세계몰 온라인 판매 · 품번 HLSN180-P
@@ -280,7 +345,8 @@
 - [스타벅스 X 헬로키티 리유저블컵 오픈런](https://todaykitty.kr/items/fandom-starbucks-openrun-guide.html) | 리셀 1만2천~2만6천원 | 스타벅스 | 그란데로 시키면 주던 컵, 시작 10분 만에 완판 · 1차 11.30~12.03 · 2차 12.07~12.10 증정 모두 종료. 수치는 한국경제·뉴시스·이데일리·이투데이·헤럴드경제 보도(12.02~12.08) 기준
 - [세븐일레븐 키티 다이어리 재입고](https://todaykitty.kr/items/fandom-seven-diary-restock.html) | 가격 확인 | 세븐일레븐 | 12월 23일 재입고 · 1차 6만 개 완판 · 세븐일레븐 공식 인스타그램 12.11 공지로 확인
 
-### 글로벌 · 119종
+### 글로벌 · 120종
+- [TAMASHII NATIONS 초합금 헬로키티 2.0 (다이캐스트 피규어 · 전고 약 110mm)](https://todaykitty.kr/items/jp-tamashii-chogokin-hello-kitty-2-2027.html) | 11,000엔 (세금 포함) | TAMASHII NATIONS (반다이 스피리츠) · 일본 일반 점포 | 2027.1.30 발매 · 11,000엔(세금 포함) · 빛나고 소리 나는 초합금 헬로키티 2.0 · 전고 약 110mm · 2027-01-30 발매 · 일본 일반 점포 판매 · 예약 2026-08-03부터 · 대상 연령 15세 이상
 - [유니클로 산리오캐릭터즈 베이비 파자마 3종 (헬로키티·헬로키티&미미·포차코&시나모롤)](https://todaykitty.kr/items/jp-uniqlo-sanrio-baby-pajama-2027.html) | 각 2,490엔 (세금 포함) | 유니클로 베이비 상품 취급 매장 · 유니클로 온라인스토어 (일본) | 2027.1.1 발매 · 각 2,490엔 · 80~120cm (120 사이즈는 온라인 한정) · 온라인스토어 8:15부터 · 2027-01-01 발매 · 유니클로 베이비 상품 취급 매장 및 온라인스토어 (온라인은 같은 날 8:15 시작) · 80~120cm 5사이즈, 120은 온라인 한정
 - [히로시마 도쇼구 산리오캐릭터즈 오마모리 7종 (헬로키티·마이멜로디·크로미·시나모롤 등)](https://todaykitty.kr/items/jp-hiroshima-toshogu-sanrio-omamori-2027.html) | 각 800엔 (初穂料) | 히로시마 도쇼구 (히로시마시 히가시구 후타바노사토) | 2027.1.1 9:00부터 수여 · 7종 각 초의 800엔 · 1인 1체 · 현장 수여만 (우송·예약 불가) · 2027-01-01(금·공휴일) 9:00부터 수여 · 히로시마 도쇼구 · 1인 1체 · 현장만 (우송·예약·보관 불가) · 현금만
 - [CLAYGE(クレージュ) × 헬로키티 클렌징 밤 2종 (모이스처라이징·포어스무딩 블랙) + 리본 부케 프래그런스](https://todaykitty.kr/items/jp-clayge-kitty-cleansing-balm-2027.html) | 각 1,760엔 (세금 포함) | 전국 버라이어티숍·드러그스토어 · CLAYGE 공식 웹스토어 (일본) | 2027.1.8 발매 · クレージュ 헬로키티 한정 디자인 · 95g 각 1,760엔 · 한정 프래그런스 'リボンブーケの香り' · 2027-01-08(금) 발매 · 전국 버라이어티숍·드러그스토어(점포별 진열일 상이) · 공식 웹스토어 병행 · 95g 각 1,760엔 · 수량 한정
