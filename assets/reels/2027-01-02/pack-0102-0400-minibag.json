@@ -1,0 +1,123 @@
+{
+  "item": "pack-0102-0400-minibag",
+  "title": "키티 겨울 미니백·멀티 파우치 3종 (헬로키티 미니 스트랩 레디백 · 다잇하우스 헬로키티 멀티 파우치 · 산리오 헬로키티 플랫 파우치)",
+  "file": "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag.mp4",
+  "cover": "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-cover.jpg",
+  "template": "catalog_index",
+  "theme": "catalog_index",
+  "theme_index": 9,
+  "template_label": "카탈로그 인덱스",
+  "theme_en": "CATALOG INDEX",
+  "duration": 12.0,
+  "frames": 360,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "cuts": 5,
+  "cut_kinds": [
+    "cover",
+    "item",
+    "item",
+    "item",
+    "close"
+  ],
+  "cut_seconds": [
+    2.4,
+    2.4,
+    2.4,
+    2.4,
+    2.4
+  ],
+  "boundaries": [
+    2.4,
+    4.8,
+    7.2,
+    9.6
+  ],
+  "keyword": "키티미니스트랩백",
+  "hook": {
+    "main": "키티 겨울 / 미니백·파우치 3종",
+    "sub": "미니 스트랩 레디백·멀티 파우치·플랫 파우치",
+    "practical": ""
+  },
+  "products": [
+    "헬로키티 미니 스트랩 레디백",
+    "다잇하우스 헬로키티 멀티 파우치",
+    "산리오 헬로키티 플랫 파우치"
+  ],
+  "recommended_slot": "22",
+  "growth_score": 70,
+  "growth_reason": "1월 2일 겨울 나들이에 들고 나기 좋은 미니백·파우치 수요를 겨냥해 헬로키티 미니백·파우치 3종(헬로키티 미니 스트랩 레디백, 다잇하우스 헬로키티 멀티 파우치, 산리오 헬로키티 플랫 파우치)을 '키티미니스트랩백'이라는 새 축으로 묶었다. 세 상품 모두 헬로키티 실물 사진과 제휴 직링크(레디백·멀티 파우치는 네이버 쇼핑커넥트(크리에이터샵), 플랫 파우치는 쿠팡파트너스)가 확보돼 있다. 상단 스펙 인덱스 라인과 큰 제품 컷, 하단 요약을 쓰는 카탈로그 인덱스 테마로 미니 스트랩 레디백·멀티 파우치·플랫 파우치를 차례로 보여 준다. 실시간 가격 확인 없이 링크만 반영해 가격은 쓰지 않았다.",
+  "bgm": null,
+  "audio": "ambient(무음 방지)",
+  "ok": true,
+  "verify": {
+    "file": "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag.mp4",
+    "ok": true,
+    "problems": [],
+    "size": [
+      1080,
+      1920
+    ],
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "fps": "30/1",
+    "acodec": "aac",
+    "duration": 12.0,
+    "bytes": 4615360,
+    "stills": [
+      "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-check/frame-1-0.0s.jpg",
+      "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-check/frame-2-0.5s.jpg",
+      "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-check/frame-3-5.4s.jpg",
+      "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-check/frame-4-11.7s.jpg"
+    ],
+    "first_frame": {
+      "file": "frame-1-0.0s.jpg",
+      "mean": 204.82,
+      "ink_ratio": 0.3005
+    },
+    "cover": "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-cover.jpg",
+    "cover_size": [
+      1080,
+      1920
+    ],
+    "cover_stats": {
+      "mean": 204.82,
+      "ink_ratio": 0.3005
+    },
+    "motion_diff_0.4s": 12.37,
+    "frames": 360,
+    "cut_timing": {
+      "boundaries": [
+        {
+          "at": 2.4,
+          "frame": 72,
+          "diff": 36.6,
+          "peak_frame": 72
+        },
+        {
+          "at": 4.8,
+          "frame": 144,
+          "diff": 31.4,
+          "peak_frame": 144
+        },
+        {
+          "at": 7.2,
+          "frame": 216,
+          "diff": 34.5,
+          "peak_frame": 216
+        },
+        {
+          "at": 9.6,
+          "frame": 288,
+          "diff": 47.3,
+          "peak_frame": 288
+        }
+      ],
+      "ok": true
+    },
+    "check_dir": "/workspace/todaykitty/assets/reels/2027-01-02/pack-0102-0400-minibag-check"
+  }
+}
